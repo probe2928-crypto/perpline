@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -1785,6 +1785,127 @@ def _guides(V, pct, net, link, config, tg_dm):
         body=body16, faqs=faqs16, signup=sign16,
         side_big=pct(net(C0_T, rc)), side_label=f"BTCC VIP 0 taker you effectively pay after the {rc}% rebate (standard {pct(C0_T)})",
     ))
+
+    # ---- BTCC vs Bitunix futures fees (2026-11-29, 서이오) ------------------------------------------------
+    # Target query: "btcc vs bitunix" / "btcc vs bitunix fees". No new numbers: every rate below is the one
+    # already verified on each exchange's own page and used in its single-exchange guide:
+    #  BTCC  (C_FEE, checked 2026-11-29): VIP0 0.03/0.055, VIP1 0.025/0.05 (200 USDT value OR 500k futures 30d), VIP2 0.022/0.045 (15k / 7.5M)
+    #  Bitunix (U_FEE, page 2026-09-07, checked 2026-11-26): VIP0 0.02/0.06, VIP1 0.02/0.05 (1,000 USDT balance OR 1M futures 30d), VIP2 0.016/0.05
+    # VENUES btcc (0.025/0.045) is not used for the same reason as the BTCC guide.
+    xu17 = V["bitunix"]
+    ru17, rc17 = xu17["rebate"], xc["rebate"]
+    sign17c = link(xc, "guide-btcc-vs-bitunix")
+    sign17u = link(xu17, "guide-btcc-vs-bitunix")
+    CM0, CT0, CM1, CT1 = 0.03, 0.055, 0.025, 0.05
+    UM0, UT0, UM1, UT1 = 0.02, 0.06, 0.02, 0.05
+    def s17(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p17(x):
+        return pct(round(x, 4))
+    pos17, n17 = 10000, 20
+    hab17 = [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]
+    def leg17(m, t, k):  # k = number of maker legs in a round trip
+        return m * k + t * (2 - k)
+    rows17 = ""
+    for h, k in hab17:
+        c, u = leg17(CM0, CT0, k), leg17(UM0, UT0, k)
+        cf, uf = pos17 * c / 100 * n17, pos17 * u / 100 * n17
+        rows17 += (f"<tr><td>{h}</td><td>{s17(cf)}</td><td>{s17(cf * (1 - rc17 / 100))}</td>"
+                   f"<td>{s17(uf)}</td><td>{s17(uf * (1 - ru17 / 100))}</td></tr>")
+    # maker share at which the two venues cost the same per fill (before and after rebate), VIP 0
+    be_gross = (UT0 - CT0) / ((UT0 - UM0) - (CT0 - CM0))
+    cn_t, cn_m, un_t, un_m = net(CT0, rc17), net(CM0, rc17), net(UT0, ru17), net(UM0, ru17)
+    be_net = (un_t - cn_t) / ((un_t - un_m) - (cn_t - cn_m))
+    tier17 = [("VIP 0", "new account", p17(CM0), p17(CT0), "new account", p17(UM0), p17(UT0)),
+              ("VIP 1", "200 USDT account value, or 500,000 USDT futures volume (30 days)", p17(CM1), p17(CT1),
+               "1,000 USDT balance, or 1,000,000 USDT futures volume (30 days)", p17(UM1), p17(UT1))]
+    tierrows17 = "".join(f"<tr><td>{a}</td><td>{b}</td><td>{c} / {d}</td><td>{e}</td><td>{f} / {g}</td></tr>" for a, b, c, d, e, f, g in tier17)
+    mo_c_mm = pos17 * leg17(CM0, CT0, 0) / 100 * n17
+    mo_u_mm = pos17 * leg17(UM0, UT0, 0) / 100 * n17
+    mo_c_ll = pos17 * leg17(CM0, CT0, 2) / 100 * n17
+    mo_u_ll = pos17 * leg17(UM0, UT0, 2) / 100 * n17
+    body17 = f"""
+<h2>The short version</h2>
+<p>BTCC and Bitunix are two of the higher-rebate exchanges on our list, and on paper their entry fees look almost the same. They are not the same in practice, because each one is cheap on a different side of the order book. At VIP 0, <b>BTCC charges less for taker orders</b> ({p17(CT0)} against {p17(UT0)}) and <b>Bitunix charges less for maker orders</b> ({p17(UM0)} against {p17(CM0)}).</p>
+<p>So the cheaper exchange depends on how you trade. If you mostly use market orders and stops, BTCC usually costs less. If most of your fills are resting limit orders, Bitunix usually does. After {config['brand']}'s rebates ({rc17}% on BTCC, {ru17}% on Bitunix), the crossover sits at roughly <b>{be_net * 100:.0f}% maker fills</b>. Below that BTCC is cheaper, above it Bitunix is.</p>
+<p class="src">Rates from <a href="{C_FEE}" target="_blank" rel="noopener">BTCC's VIP fee table</a> (checked 29 Nov 2026) and <a href="{U_FEE}" target="_blank" rel="noopener">Bitunix: Bitunix Fees 2026</a> (page dated 7 Sep 2026, checked 26 Nov 2026). The rate in your own logged-in account always takes precedence.</p>
+
+<h2>Entry-level fees side by side</h2>
+<p>Both exchanges charge futures fees on the full position value, once when an order opens a position and once when an order closes it. Both also run VIP programmes where you qualify by meeting <b>any one</b> of several conditions, and both let you qualify on account balance alone, without trading more. The thresholds differ, though.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Level</th><th>BTCC: how to reach</th><th>BTCC maker / taker</th><th>Bitunix: how to reach</th><th>Bitunix maker / taker</th></tr></thead>
+  <tbody>{tierrows17}</tbody>
+</table></div>
+<p class="src">BTCC: <a href="{C_FEE}" target="_blank" rel="noopener">VIP requirements and fee rates</a>, checked 29 Nov 2026 (levels refresh daily at 17:00 UTC). Bitunix: <a href="{U_FEE}" target="_blank" rel="noopener">fee and VIP page</a>, checked 26 Nov 2026. A spot-volume route exists on both and is left out here.</p>
+<p>Two details stand out. First, BTCC's VIP 1 opens at a 200 USDT account value, which many traders already hold, while Bitunix asks for a 1,000 USDT balance. Second, at VIP 1 the taker rate on both is {p17(CT1)}, and the gap moves entirely to the maker side: {p17(CM1)} on BTCC against {p17(UM1)} on Bitunix. Comparison tables elsewhere, our own exchange ranking included, do not always show the same tier, so use each exchange's own table as the reference.</p>
+
+<h2>One month of trading on each</h2>
+<p>Here is the same trader on both venues at VIP 0: a {s17(pos17)} position, for example {s17(1000)} of margin at 10×, opened and closed {n17} times in a month. Three order habits, with fees before and after the {config['brand']} rebate on each exchange.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>BTCC fees</th><th>BTCC after {rc17}%</th><th>Bitunix fees</th><th>Bitunix after {ru17}%</th></tr></thead>
+  <tbody>{rows17}</tbody>
+</table></div>
+<p class="src">Arithmetic on the VIP 0 rates above. Funding, slippage and promotions are not included. This shows costs only and is not a forecast of anyone's trading.</p>
+<p>Read across a row and the pattern is clear. With market orders both ways, BTCC's bill is {s17(mo_c_mm)} against {s17(mo_u_mm)} on Bitunix, and BTCC stays cheaper after the rebate too. With limit orders both ways, it flips: {s17(mo_c_ll)} on BTCC against {s17(mo_u_ll)} on Bitunix. The middle row, limit in and market out, is where most traders actually land, and there the two end up close.</p>
+
+<h2>Where the crossover sits</h2>
+<p>Most people do not trade purely with one order type, so it helps to think in terms of the share of fills that are maker. Before any rebate, the two exchanges cost the same per fill when about {be_gross * 100:.0f}% of your fills are maker; above that, Bitunix's cheaper maker rate wins. After the rebates, the effective rates are:</p>
+<ul>
+  <li><b>BTCC, VIP 0, after {rc17}%:</b> {p17(cn_m)} maker, {p17(cn_t)} taker.</li>
+  <li><b>Bitunix, VIP 0, after {ru17}%:</b> {p17(un_m)} maker, {p17(un_t)} taker.</li>
+</ul>
+<p>Because BTCC's rebate share is larger, the crossover moves up to about {be_net * 100:.0f}% maker fills. If you are honest with yourself about how often your stop-losses, breakout entries and quick exits hit the market, you will know which side of that line you are on. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders count as which, and the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a> lets you put in your own size and trade count.</p>
+
+<h2>Funding works the same way on both</h2>
+<p>Perpetual futures on both exchanges carry funding, a payment that passes between long and short holders and is not a fee to the exchange. BTCC describes it as settled every eight hours. Bitunix says it is typically settled every 8 hours, at 00:00, 08:00 and 16:00 UTC+8, with some low-liquidity pairs settling hourly. On both, the amount is your position value times the live rate, and you pay or receive depending on which side you hold and the sign of the rate.</p>
+<p>Because funding does not go to the exchange, no rebate applies to it on either venue. For trades held across several settlements, the funding rate on the contract page can matter more than the gap in trading fees. Our guide to <a href="how-funding-fees-work.html">how funding fees work</a> goes through the formula.</p>
+<p class="src">Funding: <a href="{C_ACAD2}" target="_blank" rel="noopener">BTCC Academy: About BTCC fees</a> (checked 29 Nov 2026) and <a href="{U_TERMS}" target="_blank" rel="noopener">Bitunix Academy: futures page terms</a> (checked 26 Nov 2026).</p>
+
+<h2>Fees are not the only thing to compare</h2>
+<p>The gap between these two exchanges is a few cents per {s17(1000)} traded. That matters if you trade often, but it should not outweigh whether the exchange serves your country, has the pairs and order types you use, and feels reliable to you. If you already trade on one of them and know the platform, a small fee difference is rarely worth moving for. Changing your order habit saves more on either venue.</p>
+<p>For the full picture on each, read our <a href="btcc-futures-fees.html">BTCC futures fees guide</a> and <a href="bitunix-futures-fees.html">Bitunix futures fees guide</a>, or see every venue we list sorted by the taker fee left after the rebate in the <a href="../index.html#venues">exchange ranking</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Open a new account through our link</b><p><a href="{sign17c}" target="_blank" rel="sponsored nofollow noopener">Sign up to BTCC ({rc17}% back)</a> or <a href="{sign17u}" target="_blank" rel="sponsored nofollow noopener">sign up to Bitunix ({ru17}% back)</a>. The referral is attached by the link, so there is no code to type. It only works for a new account, not one you already have.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, and complete identity verification if the exchange asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Open your profile in the app or on the website. The UID is the account number shown there.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "BTCC + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">More on each account: <a href="../exchanges/btcc.html">BTCC referral page</a> · <a href="../exchanges/bitunix.html">Bitunix referral page</a> · <a href="how-fee-rebates-work.html">How futures fee rebates work</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">BTCC and Bitunix each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs17 = [
+        ("Is BTCC or Bitunix cheaper for futures?",
+         f"It depends on your order mix. At VIP 0, BTCC charges {p17(CM0)} maker and {p17(CT0)} taker, and Bitunix charges {p17(UM0)} maker and {p17(UT0)} taker. Mostly market orders: BTCC is cheaper. Mostly resting limit orders: Bitunix is cheaper. After {config['brand']}'s rebates ({rc17}% and {ru17}%), the two cost the same at roughly {be_net * 100:.0f}% maker fills."),
+        ("What balance do I need for VIP 1 on BTCC and Bitunix?",
+         "On BTCC's table, VIP 1 is reached with a 200 USDT account value or 500,000 USDT of futures volume in 30 days. On Bitunix's page, it is a 1,000 USDT balance or 1,000,000 USDT of futures volume in 30 days. Meeting any one condition is enough on both. Check the live tables, as programmes change."),
+        ("Can I get a rebate on both exchanges?",
+         f"Yes, if you open a new account on each through our links and send each UID on Telegram. Through {config['brand']}, {rc17}% of your BTCC futures fees and {ru17}% of your Bitunix futures fees come back in USDT every Monday. Funding is not rebated, and existing accounts cannot be added."),
+    ]
+    out.append(dict(
+        slug="btcc-vs-bitunix-futures-fees",
+        venue=xc,
+        title=f"BTCC vs Bitunix Futures Fees 2026: Maker, Taker, VIP & Rebates | {config['brand']}",
+        h1="BTCC vs Bitunix: <em>which is cheaper depends on your orders.</em>",
+        crumb="BTCC vs Bitunix fees",
+        desc=(f"BTCC vs Bitunix futures fees: BTCC is cheaper for takers ({p17(CT0)} vs {p17(UT0)}), Bitunix for makers ({p17(UM0)} vs {p17(CM0)}). "
+              f"Monthly dollar examples, VIP 1 thresholds and where the crossover sits after {rc17}% / {ru17}% rebates."),
+        lede=(f"BTCC is cheaper when you take, Bitunix when you make. Here is the same month of trading on both, "
+              f"the balance each needs for VIP 1, and the order mix where one overtakes the other."),
+        published="2026-11-29", modified="2026-11-29", checked="29 Nov 2026 (BTCC) · 26 Nov 2026 (Bitunix)",
+        keyword="btcc vs bitunix",
+        body=body17, faqs=faqs17, signup=sign17c,
+        side_big=p17(cn_t), side_label=f"BTCC VIP 0 taker you effectively pay after the {rc17}% rebate (Bitunix: {p17(un_t)})",
+    ))
+
 
 
     return out
