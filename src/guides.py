@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -1672,6 +1672,118 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="bingx uid",
         body=body15, faqs=faqs15, signup=sign15,
         side_big=pct(net(B_TAKER, r15)), side_label=f"BingX taker you effectively pay after the {r15}% rebate (standard {pct(B_TAKER)})",
+    ))
+
+
+    # ---- BTCC futures fees (2026-11-29, 서이오) ----------------------------------------------------------
+    # Target query: "btcc futures fees" / "btcc fees". Fee rows read 2026-11-29 on BTCC's own VIP page
+    # (btcc.com/en-US/fees, 'Fee rates' tab, USDT values; levels refresh daily 17:00 UTC):
+    #  V0 0 / 0 / 0            futures taker 0.055% maker 0.03%   spot 0.3% / 0.2%
+    #  V1 200 assets OR 500,000 futures OR 100,000 spot (30d)      futures 0.05% / 0.025%
+    #  V2 15,000 OR 7,500,000 OR 700,000                           futures 0.045% / 0.022%
+    #  V7 3,000,000 OR 1,000,000,000 OR 60,000,000                 futures 0.015% / 0.01%
+    # Fee on full position value, funding every 8 hours: BTCC Academy articles (2026-07-23, 2026-06-03).
+    # NOTE: VENUES btcc maker/taker (0.025/0.045) is not used here — it does not match the V0 row (logged in ops).
+    xc = V["btcc"]
+    rc = xc["rebate"]
+    sign16 = link(xc, "guide-btcc-fees")
+    C_FEE = "https://www.btcc.com/en-US/fees"
+    C_ACAD = "https://www.btcc.com/en-US/academy/btcc-guide/binance-vs-btcc-fee-comparison"
+    C_ACAD2 = "https://www.btcc.com/en-US/academy/btcc-guide/about-btcc-fees-guide"
+    C_TIERS = [("VIP 0", "0", "0", 0.055, 0.03), ("VIP 1", "200", "500,000", 0.05, 0.025), ("VIP 2", "15,000", "7,500,000", 0.045, 0.022)]
+    C0_T, C0_M = 0.055, 0.03
+    def s16(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    pos16, trips16 = 5000, 20
+    tier_rows16 = "".join(f"<tr><td>{lv}</td><td>{a}</td><td>{fv}</td><td>{pct(m)}</td><td>{pct(t)}</td></tr>" for lv, a, fv, t, m in C_TIERS)
+    cost_rows16 = "".join(
+        f"<tr><td>{lv}</td><td>{s16(pos16 * (m + t) / 100)}</td><td>{s16(pos16 * (m + t) / 100 * trips16)}</td>"
+        f"<td>+{s16(pos16 * (m + t) / 100 * trips16 * rc / 100)}</td><td>{s16(pos16 * (m + t) / 100 * trips16 * (1 - rc / 100))}</td></tr>"
+        for lv, a, fv, t, m in C_TIERS)
+    t1_16, m1_16 = pos16 * C0_T / 100, pos16 * C0_M / 100
+    mo0_16 = pos16 * (C0_T + C0_M) / 100 * trips16
+    vol16 = pos16 * 2 * trips16
+    body16 = f"""
+<h2>The short version</h2>
+<p>A brand-new BTCC account sits at <b>VIP 0</b>, where USDT-margined perpetual futures cost <b>{pct(C0_M)} for maker orders and {pct(C0_T)} for taker orders</b>. The first step down is cheap to reach: BTCC moves an account to VIP 1, at {pct(0.025)} maker and {pct(0.05)} taker, once its estimated total value is 200 USDT, or once it has traded 500,000 USDT of futures in the last 30 days. Those are the rows on BTCC's own VIP fee table, which we read on 29 November 2026.</p>
+<p>This guide turns those percentages into dollars: what one trade costs, what a normal month costs at the first three VIP levels, where funding fits, and how much of the bill comes back through {config['brand']}'s {rc}% rebate on BTCC.</p>
+<p class="src">Source: <a href="{C_FEE}" target="_blank" rel="noopener">BTCC VIP requirements and fee rates</a> (btcc.com, "Fee rates" tab), checked 29 Nov 2026. BTCC says VIP levels and fee rates are updated and take effect at 17:00 UTC every day, so the rate on your logged-in account is the one that applies.</p>
+
+<h2>BTCC futures fee tiers that matter for most traders</h2>
+<p>BTCC's table runs from VIP 0 to VIP 7. A level is reached by meeting <b>any one</b> of three conditions: account value, 30-day futures volume or 30-day spot volume. The first three levels are the ones a retail trader is realistically choosing between.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Level</th><th>Account value (USDT)</th><th>or 30-day futures volume</th><th>Maker</th><th>Taker</th></tr></thead>
+  <tbody>{tier_rows16}</tbody>
+</table></div>
+<p class="src">From <a href="{C_FEE}" target="_blank" rel="noopener">BTCC's VIP page</a>, checked 29 Nov 2026. The 30-day spot-volume route (100,000 USDT for VIP 1, 700,000 for VIP 2) is left out for space. At the top of the table, VIP 7 lists {pct(0.01)} maker and {pct(0.015)} taker. Spot trading has its own rate of 0.2% maker and 0.3% taker at these levels.</p>
+<p>The detail worth noticing is the account-value route. Plenty of traders never trade half a million dollars a month, but many keep 200 USDT or more on the exchange. If you do, BTCC's own rules put you at VIP 1 rather than VIP 0, and the taker rate drops from {pct(C0_T)} to {pct(0.05)}. Rate lists on comparison sites, our own exchange ranking included, do not always show the same tier, so treat BTCC's table as the reference.</p>
+
+<h2>How the fee is calculated</h2>
+<p>BTCC charges futures fees on the full position value, not on the margin you post. Its own academy puts it plainly: a $10,000 BTC position opened at 20x may need only $500 of collateral, but the trading fee is still worked out on the whole $10,000. Leverage does not change the rate. It changes how large a position the same margin can open, which is why fees feel heavy at high leverage.</p>
+<p>Take a {s16(pos16)} position, for example {s16(500)} of margin at 10x. At VIP 0 a taker fill costs {s16(pos16)} × {pct(C0_T)} = <b>{s16(t1_16)}</b>, and a maker fill costs {s16(pos16)} × {pct(C0_M)} = <b>{s16(m1_16)}</b>. You pay on each fill, once to open and once to close, so entering with a resting limit order and leaving with a market order costs {s16(t1_16 + m1_16)} for the round trip.</p>
+<p class="src">Fee basis from <a href="{C_ACAD}" target="_blank" rel="noopener">BTCC Academy: Binance vs. BTCC fee comparison</a> (updated 23 Jul 2026), checked 29 Nov 2026. The dollar figures are our arithmetic on the VIP 0 rates above.</p>
+
+<h2>What a month costs, before and after the rebate</h2>
+<p>Here is one trader who opens and closes that {s16(pos16)} position {trips16} times in a month, limit order in and market order out, at each of the first three levels. That is {s16(vol16)} of futures volume, under the 500,000 threshold, so for this trader the level depends on account value.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Level</th><th>Per round trip</th><th>Fees for {trips16}</th><th>Rebate {rc}%</th><th>Net cost</th></tr></thead>
+  <tbody>{cost_rows16}</tbody>
+</table></div>
+<p class="src">Rates from <a href="{C_FEE}" target="_blank" rel="noopener">BTCC's VIP fee table</a>, checked 29 Nov 2026. Funding is not included. This is arithmetic on published rates, not a forecast of anyone's trading.</p>
+<p>At VIP 0, {s16(mo0_16)} of monthly fees returns {s16(mo0_16 * rc / 100)}. In rate terms the {rc}% rebate brings the VIP 0 taker fee you effectively pay from {pct(C0_T)} to <b>{pct(net(C0_T, rc))}</b>, and maker from {pct(C0_M)} to {pct(net(C0_M, rc))}. At VIP 1 the effective taker rate is {pct(net(0.05, rc))}. You still pay BTCC's normal fee when you trade; the rebate is paid back afterwards, in USDT, every Monday. To try your own size and trade count, use the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>Funding is a separate cost</h2>
+<p>Perpetual futures also carry funding payments. BTCC describes them as a small charge that long and short positions pay each other every eight hours, and notes that the exchange does not keep them. Depending on which side of the market you are on and the sign of the rate, you either pay or receive.</p>
+<p>Because funding passes from trader to trader, there is no commission on it and no rebate applies. If you hold positions across several funding times, check the current rate on the contract page before opening; for short-term trades, the trading fee is usually the bigger and more predictable line. Our explainer on <a href="how-funding-fees-work.html">how funding fees work</a> walks through the formula.</p>
+<p class="src">Sources: <a href="{C_ACAD2}" target="_blank" rel="noopener">BTCC Academy: About BTCC fees</a> (updated 3 Jun 2026) and the fee comparison article above, both checked 29 Nov 2026.</p>
+
+<h2>Ways to pay less on BTCC</h2>
+<ul>
+  <li><b>Check which level you are on.</b> If your account holds 200 USDT or more, BTCC's table places it at VIP 1. Levels refresh daily at 17:00 UTC.</li>
+  <li><b>Make instead of take where you can.</b> At VIP 0 a resting limit order costs {pct(C0_M)} against {pct(C0_T)} for a market order. Stops and fast exits will still be taker fills, so most traders pay a mix. Our guide to <a href="maker-vs-taker-fees.html">maker vs taker fees</a> explains why.</li>
+  <li><b>Read promotion terms before counting on them.</b> BTCC lists campaigns such as reduced fees on featured pairs. They cover selected markets for a limited time, so check the live terms rather than assuming every trade qualifies.</li>
+  <li><b>Get part of every fee back.</b> Open a new account through a rebate partner. Through {config['brand']}, {rc}% of your BTCC futures fees is returned each week, on top of whatever VIP level you reach.</li>
+</ul>
+
+<h2>How to sign up and claim the {rc}% rebate on BTCC</h2>
+<ol class="gd-steps">
+  <li><div><b>Open a new BTCC account through our link</b><p><a href="{sign16}" target="_blank" rel="sponsored nofollow noopener">Sign up to BTCC ({rc}% back)</a>. The referral is attached by the link, so there is nothing to type. It only works for a new account.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, and complete identity verification if BTCC asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Open your account profile in the BTCC app or on the website. The UID is the account number shown there.</p></div></li>
+  <li><div><b>Send "BTCC + your UID" on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>. We confirm within 24 hours. Never send a password, 2FA code or API key.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your BTCC futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p style="margin-top:20px">Comparing venues first? The <a href="../index.html#venues">exchange ranking</a> sorts every exchange we list by the taker fee left after the rebate, and our <a href="how-fee-rebates-work.html">rebate explainer</a> shows where the money comes from. For the account itself, see the <a href="../exchanges/btcc.html">BTCC referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">BTCC decides which countries it serves, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns a referral commission from BTCC and shares part of it with you as the rebate.</p>
+</div>
+"""
+    faqs16 = [
+        ("What are BTCC futures fees?",
+         f"On BTCC's own VIP table (checked 29 November 2026), a VIP 0 account pays {pct(C0_M)} maker and {pct(C0_T)} taker on perpetual futures. VIP 1 pays {pct(0.025)} maker and {pct(0.05)} taker, and VIP 2 pays {pct(0.022)} and {pct(0.045)}. The fee is charged on the full position value, not your margin."),
+        ("How do I reach VIP 1 on BTCC?",
+         "BTCC's table lists three routes, and meeting any one is enough: an estimated account value of 200 USDT, 500,000 USDT of futures volume in the last 30 days, or 100,000 USDT of spot volume in the last 30 days. Levels and rates are updated daily at 17:00 UTC."),
+        ("What does BTCC cost after a rebate?",
+         f"Through {config['brand']}, {rc}% of your BTCC futures trading fees is paid back in USDT every Monday. That brings the VIP 0 taker rate you effectively pay to {pct(net(C0_T, rc))} and VIP 1 to {pct(net(0.05, rc))}. Funding is not rebated, and the rebate only applies to a new account opened through our link."),
+    ]
+    out.append(dict(
+        slug="btcc-futures-fees",
+        venue=xc,
+        title=f"BTCC Futures Fees 2026: VIP Maker/Taker Rates, Funding & a {rc}% Rebate | {config['brand']}",
+        h1="BTCC futures fees, <em>tier by tier.</em>",
+        crumb="BTCC futures fees",
+        desc=(f"BTCC futures fees start at {pct(C0_M)} maker / {pct(C0_T)} taker (VIP 0) and drop to {pct(0.05)} taker at VIP 1 from 200 USDT. "
+              f"Dollar examples, funding, and how a {rc}% rebate cuts taker to {pct(net(C0_T, rc))}."),
+        lede=(f"{pct(C0_M)} maker and {pct(C0_T)} taker for a new account, {pct(0.05)} taker once you hold 200 USDT. "
+              f"Here is what that means per trade and per month, and how to get {rc}% of it back."),
+        published="2026-11-29", modified="2026-11-29", checked="29 Nov 2026",
+        keyword="btcc futures fees",
+        body=body16, faqs=faqs16, signup=sign16,
+        side_big=pct(net(C0_T, rc)), side_label=f"BTCC VIP 0 taker you effectively pay after the {rc}% rebate (standard {pct(C0_T)})",
     ))
 
 

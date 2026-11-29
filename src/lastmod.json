@@ -1,146 +1,150 @@
 {
  "alphax.html": [
-  "12f7f8558efb33e1",
-  "2026-11-27"
+  "7dd3465232c6099d",
+  "2026-11-29"
  ],
  "exchanges/biconomy.html": [
-  "4ba5f924371b1784",
-  "2026-11-27"
+  "79c955fd430ac08c",
+  "2026-11-29"
  ],
  "exchanges/bingx.html": [
-  "bb3cf4910b863052",
-  "2026-11-27"
+  "ed69f12d4fee5b92",
+  "2026-11-29"
  ],
  "exchanges/bitget.html": [
-  "aaa48694239ac895",
-  "2026-11-27"
+  "cc4d4fc8fdb9d6a8",
+  "2026-11-29"
  ],
  "exchanges/bitunix.html": [
-  "b12c661cff382c1f",
-  "2026-11-27"
+  "115a10882a7d70d2",
+  "2026-11-29"
  ],
  "exchanges/blofin.html": [
-  "1d7c4541e4587a38",
-  "2026-11-27"
+  "9a9b80b548a45005",
+  "2026-11-29"
  ],
  "exchanges/btcc.html": [
-  "d30a58c9b54a4939",
-  "2026-11-27"
+  "3cdccaaeeff126a1",
+  "2026-11-29"
  ],
  "exchanges/crypfine.html": [
-  "f0f8724ab68ef2bd",
-  "2026-11-27"
+  "8a1adc7567b792e2",
+  "2026-11-29"
  ],
  "exchanges/deepcoin.html": [
-  "85d92f040a566fe1",
-  "2026-11-27"
+  "7dc1d45af08c1454",
+  "2026-11-29"
  ],
  "exchanges/gate.html": [
-  "fc50bad84de70a1f",
-  "2026-11-27"
+  "3338ce581214720c",
+  "2026-11-29"
  ],
  "exchanges/okx.html": [
-  "78b17fde622b9854",
-  "2026-11-27"
+  "e603808ef719c683",
+  "2026-11-29"
  ],
  "exchanges/orangex.html": [
-  "53ead9508426596f",
-  "2026-11-27"
+  "e440c99abdd41064",
+  "2026-11-29"
  ],
  "guides/bingx-futures-fees.html": [
-  "8e6452b67146fb59",
-  "2026-11-27"
+  "cb177f1b88c23ac6",
+  "2026-11-29"
  ],
  "guides/bingx-uid.html": [
-  "ec4c5a57c9a82eec",
-  "2026-11-27"
+  "a91e33cf19256657",
+  "2026-11-29"
  ],
  "guides/bingx-vs-bitget-futures-fees.html": [
-  "e9ed6b34fd743c40",
-  "2026-11-27"
+  "391d8505355b9588",
+  "2026-11-29"
  ],
  "guides/bitget-futures-fees.html": [
-  "ebc26f823ed24a2f",
-  "2026-11-27"
+  "b99495f08295e434",
+  "2026-11-29"
  ],
  "guides/bitget-uid.html": [
-  "5295211290ab8e7b",
-  "2026-11-27"
+  "84a8dcdc2d243888",
+  "2026-11-29"
  ],
  "guides/bitunix-futures-fees.html": [
-  "b5e528b4c396e988",
-  "2026-11-27"
+  "3564409660857dcc",
+  "2026-11-29"
+ ],
+ "guides/btcc-futures-fees.html": [
+  "0704445a4d5bb830",
+  "2026-11-29"
  ],
  "guides/crypto-scalping-fees.html": [
-  "e70aaff86e153c9b",
-  "2026-11-27"
+  "c7cc960b5713c0f6",
+  "2026-11-29"
  ],
  "guides/futures-break-even-price.html": [
-  "b5c811fcf4f34ed2",
-  "2026-11-27"
+  "f2d806905713adf9",
+  "2026-11-29"
  ],
  "guides/gate-futures-fees.html": [
-  "541f0400999cc4ae",
-  "2026-11-27"
+  "a0c617005dad7dda",
+  "2026-11-29"
  ],
  "guides/how-fee-rebates-work.html": [
-  "733713311c231bf0",
-  "2026-11-27"
+  "fe732578e361f079",
+  "2026-11-29"
  ],
  "guides/how-funding-fees-work.html": [
-  "1e81a278ab8eed3e",
-  "2026-11-27"
+  "ac84968deed4f839",
+  "2026-11-29"
  ],
  "guides/index.html": [
-  "1ead1f933ea3bed5",
-  "2026-11-27"
+  "6032587075bdd8e5",
+  "2026-11-29"
  ],
  "guides/maker-vs-taker-fees.html": [
-  "59651a06dd6623bf",
-  "2026-11-27"
+  "5a7d99534a9210f4",
+  "2026-11-29"
  ],
  "guides/okx-futures-fees.html": [
-  "dfa7d990fd060630",
-  "2026-11-27"
+  "fc1ed5d7b6650bd7",
+  "2026-11-29"
  ],
  "guides/okx-uid.html": [
-  "0c3526e4a225f51b",
-  "2026-11-27"
+  "37a1ff4ce2a52db8",
+  "2026-11-29"
  ],
  "guides/okx-vs-bitget-futures-fees.html": [
-  "64bf7aa2ab49bc2e",
-  "2026-11-27"
+  "e8bd323d8a7e3299",
+  "2026-11-29"
  ],
  "index.html": [
-  "513a95517b403d0e",
-  "2026-11-27"
+  "90847e4259527a22",
+  "2026-11-29"
  ],
  "partners.html": [
-  "03099191681f77ea",
-  "2026-11-27"
+  "45a943e9661fe8c9",
+  "2026-11-29"
  ],
  "privacy.html": [
-  "1d9414d47b639c0f",
-  "2026-11-27"
+  "2fdd6e7acffbc81b",
+  "2026-11-29"
  ],
  "projects.html": [
-  "0a4085c137823ad3",
-  "2026-11-27"
+  "701bcb7bb43b6301",
+  "2026-11-29"
  ],
  "promos/alphax.html": [
   "d91e1762de69f9eb",
   "2026-11-16"
  ],
  "returns.html": [
-  "b263d7d0887a4750",
-  "2026-11-27"
+  "795ca869854daaa0",
+  "2026-11-29"
  ],
  "terms.html": [
-  "b41f55f9442e1400",
-  "2026-11-27"
+  "162d874febe68a65",
+  "2026-11-29"
  ],
  "tools/futures-fee-calculator.html": [
-  "d8744cc130adbdc1",
-  "2026-11-27"
+  "7b71d1f2b013e5a9",
+  "2026-11-29"
  ]
 }
