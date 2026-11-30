@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -1906,6 +1906,120 @@ def _guides(V, pct, net, link, config, tg_dm):
         side_big=p17(cn_t), side_label=f"BTCC VIP 0 taker you effectively pay after the {rc17}% rebate (Bitunix: {p17(un_t)})",
     ))
 
+
+
+    # ---- Bitunix vs BingX futures fees (2026-11-30, 서이오) ------------------------------------------------
+    # Target query: "bitunix vs bingx" / "bitunix vs bingx fees" (SERP 11/30: thin comparison blogs only).
+    # No new numbers. Reuses only rates verified on each exchange's own pages and already used above:
+    #  BingX (B_FEE, checked 2026-11-25): 0.02/0.05, funding 00/08/16 UTC+8, rate clamped -0.3%..0.3%; UID steps (B_UID, 2026-11-27).
+    #  Bitunix (U_FEE dated 2026-09-07, checked 2026-11-26): VIP0 0.02/0.06, VIP1 0.02/0.05 (1,000 USDT balance OR 1M futures 30d);
+    #   funding (U_TERMS): typically 8h at 00/08/16 UTC+8, some low-liquidity pairs hourly.
+    #  BingX VIP thresholds not verified -> not stated. No official Bitunix UID article -> generic wording.
+    xb18, xu18 = V["bingx"], V["bitunix"]
+    rb18, ru18 = xb18["rebate"], xu18["rebate"]
+    sign18u = link(xu18, "guide-bitunix-vs-bingx")
+    sign18b = link(xb18, "guide-bitunix-vs-bingx")
+    def s18(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    pos18, n18 = 10000, 20
+    def leg18(m, t, k):  # k = maker legs in a round trip
+        return m * k + t * (2 - k)
+    hab18 = [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]
+    rows18 = ""
+    for h, k in hab18:
+        u, b = pos18 * leg18(U_MAKER, U_TAKER, k) / 100 * n18, pos18 * leg18(B_MAKER, B_TAKER, k) / 100 * n18
+        rows18 += (f"<tr><td>{h}</td><td>{s18(u)}</td><td>{s18(u * (1 - ru18 / 100))}</td>"
+                   f"<td>{s18(b)}</td><td>{s18(b * (1 - rb18 / 100))}</td></tr>")
+    un_t, un_m, bn_t, bn_m = net(U_TAKER, ru18), net(U_MAKER, ru18), net(B_TAKER, rb18), net(B_MAKER, rb18)
+    u_fill_t, b_fill_t = pos18 * U_TAKER / 100, pos18 * B_TAKER / 100        # one $10k taker fill, list price
+    u_fill_tn, b_fill_tn = u_fill_t * (1 - ru18 / 100), b_fill_t * (1 - rb18 / 100)
+    flip18 = un_t <= bn_t  # with current rebates Bitunix's net taker is at or below BingX's
+    mo_u_mm, mo_b_mm = pos18 * U_TAKER * 2 / 100 * n18, pos18 * B_TAKER * 2 / 100 * n18
+    u1_t = 0.05  # Bitunix VIP 1 taker
+    lead18 = (f"after the rebates, Bitunix comes out marginally cheaper on both sides: {pct(un_m)} maker and {pct(un_t)} taker, against {pct(bn_m)} and {pct(bn_t)} on BingX"
+              if flip18 and un_m <= bn_m else
+              f"after the rebates the effective rates are {pct(un_m)} / {pct(un_t)} on Bitunix and {pct(bn_m)} / {pct(bn_t)} on BingX")
+    body18 = f"""
+<h2>The short version</h2>
+<p>On the published fee schedules, BingX is the cheaper of the two. Both charge <b>{pct(B_MAKER)} for maker orders</b> on perpetual futures at the standard level, but BingX charges <b>{pct(B_TAKER)} for taker orders</b> where Bitunix charges <b>{pct(U_TAKER)}</b>. If you pay list price, BingX never costs more than Bitunix, whatever your order mix.</p>
+<p>The picture changes once a fee rebate is involved, because the rebate shares are not the same. Through {config['brand']}, {ru18}% of your Bitunix futures fees come back each week, and {rb18}% of your BingX fees. With those shares, {lead18}. The gap is small. What matters more is that the exchange you would have dismissed on the headline rate ends up level with, or a touch below, the other.</p>
+<p class="src">Rates from <a href="{B_FEE}" target="_blank" rel="noopener">BingX: Perpetual Futures | Fee Schedule</a> (checked 25 Nov 2026) and <a href="{U_FEE}" target="_blank" rel="noopener">Bitunix: Bitunix Fees 2026</a> (page dated 7 Sep 2026, checked 26 Nov 2026). The rate in your own logged-in account always takes precedence over this page.</p>
+
+<h2>Standard fees side by side</h2>
+<p>Both exchanges charge futures fees on the full position value, not on your margin, and both charge on every fill: once when an order opens the position and once when an order closes it. A {s18(1000)} margin at 10× is a {s18(pos18)} position, and the fee is worked out on the {s18(pos18)}.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Standard account</th><th>Maker</th><th>Taker</th><th>Taker after rebate</th></tr></thead>
+  <tbody>
+    <tr><td>Bitunix (VIP 0, {ru18}% back)</td><td>{pct(U_MAKER)}</td><td>{pct(U_TAKER)}</td><td>{pct(un_t)}</td></tr>
+    <tr><td>BingX (standard, {rb18}% back)</td><td>{pct(B_MAKER)}</td><td>{pct(B_TAKER)}</td><td>{pct(bn_t)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for each exchange.</p>
+<p>In dollars, one {s18(pos18)} taker fill costs {s18(u_fill_t)} on Bitunix and {s18(b_fill_t)} on BingX. After the weekly rebate, those become {s18(u_fill_tn)} and {s18(b_fill_tn)}. That is the whole story in one line: a dollar apart on the fee schedule, a few cents apart after the rebate.</p>
+
+<h2>One month of trading on each</h2>
+<p>Here is the same trader on both exchanges at the standard level: a {s18(pos18)} position, opened and closed {n18} times in a month, under three order habits.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Bitunix fees</th><th>Bitunix after {ru18}%</th><th>BingX fees</th><th>BingX after {rb18}%</th></tr></thead>
+  <tbody>{rows18}</tbody>
+</table></div>
+<p class="src">Arithmetic on the standard rates above. Funding, slippage, VIP discounts and promotions are not included. This shows costs only and is not a forecast of anyone's trading.</p>
+<p>The rows tell you two things. First, the order habit moves the bill far more than the choice of exchange. Going from market orders on both legs to limit orders on both legs cuts the monthly cost by more than half on either venue, before any rebate. Second, the more of your fills are taker, the more the list-price gap shows: {s18(mo_u_mm)} against {s18(mo_b_mm)} a month with market orders both ways. With limit orders both ways, the list price is identical and only the rebate share separates them. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders count as which, including when a limit order still fills as taker.</p>
+
+<h2>VIP levels: where we can compare and where we cannot</h2>
+<p>Bitunix publishes its VIP table on the same fee page. VIP 1 keeps the {pct(U_MAKER)} maker rate and lowers taker to {pct(u1_t)}, and you reach it by meeting <b>any one</b> of three conditions: 1,000,000 USDT of futures volume in 30 days, 100,000 USDT of spot volume in 30 days, or a <b>1,000 USDT account balance</b>. The balance route means a trader who keeps a four-figure balance there can pay {pct(u1_t)} taker without trading more, which after the {ru18}% rebate is {pct(net(u1_t, ru18))}.</p>
+<p>BingX's fee schedule says VIP users receive a discount and points to a separate page for the levels. We could not confirm the current BingX VIP thresholds on BingX's own pages, so we do not compare tiers here. If you expect to trade in large size, read the live VIP table in your BingX account and set it against the rebate, since the two are calculated differently and do not cancel out.</p>
+<p class="src">Bitunix VIP figures from <a href="{U_FEE}" target="_blank" rel="noopener">Bitunix's fee and VIP page</a> (dated 7 Sep 2026), checked 26 Nov 2026. Programmes change; check before relying on a tier.</p>
+
+<h2>Funding runs on the same clock</h2>
+<p>Perpetual futures on both exchanges carry funding, a payment between long and short holders that keeps the contract near the spot price. Both settle at 00:00, 08:00 and 16:00 UTC+8, which is 16:00, 00:00 and 08:00 UTC. Bitunix adds that some low-liquidity pairs may settle every hour. BingX's fee schedule caps the rate between −0.3% and 0.3% per settlement. On both, the payment is your position value times the live rate, and when the rate is positive, longs pay shorts.</p>
+<p>Funding does not go to the exchange as a fee, so no rebate applies to it on either venue. For positions held across several settlements, the funding rate on the contract page can outweigh the difference in trading fees, in either direction. Our <a href="how-funding-fees-work.html">funding fees guide</a> goes through the formula.</p>
+<p class="src">Funding: <a href="{B_FEE}" target="_blank" rel="noopener">BingX fee schedule</a> (checked 25 Nov 2026) and <a href="{U_TERMS}" target="_blank" rel="noopener">Bitunix Academy: futures page terms</a> (checked 26 Nov 2026).</p>
+
+<h2>So which one?</h2>
+<p>If you are choosing on fees alone and will claim a rebate, the two are close enough that the fee should not be the deciding factor. Mostly taker and no rebate: BingX. Patient limit-order trader: list prices match, and the larger rebate share tilts it toward Bitunix. Holding a 1,000 USDT balance anyway: Bitunix's VIP 1 is within easy reach.</p>
+<p>Beyond fees, check that the exchange serves your country, lists the pairs you trade, and offers the order types you rely on. If you already know one of these platforms well, a few cents per trade is rarely worth moving for. For each exchange in depth, read our <a href="bitunix-futures-fees.html">Bitunix futures fees guide</a> and <a href="bingx-futures-fees.html">BingX futures fees guide</a>, or see every venue sorted by the taker fee left after the rebate in the <a href="../index.html#venues">exchange ranking</a>. The <a href="../tools/futures-fee-calculator.html">futures fee calculator</a> takes your own size and trade count.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Open a new account through our link</b><p><a href="{sign18u}" target="_blank" rel="sponsored nofollow noopener">Sign up to Bitunix ({ru18}% back)</a> or <a href="{sign18b}" target="_blank" rel="sponsored nofollow noopener">sign up to BingX ({rb18}% back)</a>. The referral is attached by the link, so there is no code to type. It only works for a new account, not one you already have.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, and complete identity verification if the exchange asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>BingX website: hover over the profile icon in the top-right corner; the UID is in the dropdown with a copy icon. BingX app: tap the Profile icon in the upper-left corner; the UID is beside your avatar. Bitunix: open your profile in the app or on the website; the UID is the account number shown there.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "Bitunix + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">BingX UID steps from <a href="{B_UID}" target="_blank" rel="noopener">BingX Tutorial: How to Find My UID?</a>, checked 27 Nov 2026. More: <a href="../exchanges/bitunix.html">Bitunix referral page</a> · <a href="../exchanges/bingx.html">BingX referral page</a> · <a href="bingx-uid.html">How to find your BingX UID</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Bitunix and BingX each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs18 = [
+        ("Is Bitunix or BingX cheaper for futures trading?",
+         f"On the published schedules, BingX: both charge {pct(B_MAKER)} maker, and BingX charges {pct(B_TAKER)} taker against {pct(U_TAKER)} on Bitunix. After {config['brand']}'s rebates ({ru18}% on Bitunix, {rb18}% on BingX), the effective rates are {pct(un_m)} / {pct(un_t)} on Bitunix and {pct(bn_m)} / {pct(bn_t)} on BingX, so the two are within a few cents per {s18(pos18)} traded."),
+        ("Do Bitunix and BingX charge fees on margin or on position size?",
+         f"On position size. Both charge the fee on the full notional value of each fill, once to open and once to close. A {s18(1000)} margin at 10× is a {s18(pos18)} position, so one taker fill costs {s18(u_fill_t)} on Bitunix and {s18(b_fill_t)} on BingX at standard rates."),
+        ("Is funding included in the rebate on Bitunix or BingX?",
+         "No. Funding is paid between long and short holders, settled at 00:00, 08:00 and 16:00 UTC+8 on both exchanges (some low-liquidity Bitunix pairs settle hourly). It does not go to the exchange as a fee, so only trading fees are rebated."),
+    ]
+    out.append(dict(
+        slug="bitunix-vs-bingx-futures-fees",
+        venue=xu18,
+        title=f"Bitunix vs BingX Futures Fees 2026: Maker, Taker, VIP & Rebates | {config['brand']}",
+        h1="Bitunix vs BingX: <em>cheaper on paper isn't cheaper after rebates.</em>",
+        crumb="Bitunix vs BingX fees",
+        desc=(f"Bitunix vs BingX futures fees: same {pct(B_MAKER)} maker, taker {pct(U_TAKER)} vs {pct(B_TAKER)}. "
+              f"Monthly dollar examples, Bitunix VIP 1 from a 1,000 USDT balance, and effective rates after {ru18}% / {rb18}% rebates."),
+        lede=(f"BingX has the lower taker rate on its fee schedule. Bitunix pays back a bigger share. "
+              f"Here is the same month of trading on both, before and after the rebate, and where VIP levels change the answer."),
+        published="2026-11-30", modified="2026-11-30", checked="26 Nov 2026 (Bitunix) · 25 Nov 2026 (BingX)",
+        keyword="bitunix vs bingx",
+        body=body18, faqs=faqs18, signup=sign18u,
+        side_big=pct(un_t), side_label=f"Bitunix VIP 0 taker you effectively pay after the {ru18}% rebate (BingX: {pct(bn_t)})",
+    ))
 
 
     return out
