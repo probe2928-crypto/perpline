@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -2020,6 +2020,118 @@ def _guides(V, pct, net, link, config, tg_dm):
         body=body18, faqs=faqs18, signup=sign18u,
         side_big=pct(un_t), side_label=f"Bitunix VIP 0 taker you effectively pay after the {ru18}% rebate (BingX: {pct(bn_t)})",
     ))
+
+
+    # ---- Gate UID (2026-11-30 오후, 서이오) ----------------------------------------------------------------
+    # Target query: "gate uid" / "gate.io uid" (SERP 11/30: Gate help page + Gate blog + a third-party docs page only).
+    # No new fee numbers — reuses the Gate block above (G_FEES, VIP 0 0.02/0.05, checked 2026-11-26; G_FUND 8h 00/08/16 UTC).
+    # UID facts re-read 2026-11-30 on Gate's own pages:
+    #  G_UID (Help Center, dated 2025-03-13): web = avatar top right -> UID in first row of 'Personal Information Overview';
+    #    app = avatar top left -> personal homepage -> tap the top -> 'User Center' shows UID. No copy icon mentioned (not claimed).
+    #    "required when contacting customer service or handling account security matters";
+    #    "UID is sensitive information, please do not disclose it to unofficial channels".
+    #  G_UIDBLOG (Gate Blog "What Is UID?", updated 2026-04-01): numeric, assigned in registration order, unchangeable.
+    G_UIDBLOG = "https://www.gate.com/blog/what-is-uid"
+    xg19 = V["gate"]
+    assert (xg19["maker"], xg19["taker"]) == (G_MAKER, G_TAKER), "Gate fee in VENUES no longer matches the verified guide numbers"
+    r19 = xg19["rebate"]
+    sign19 = link(xg19, "guide-gate-uid")
+    def s19(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    size19, trips19 = 6000, 30
+    habits19 = [("Market in, market out", G_TAKER * 2), ("Limit in, market out", G_MAKER + G_TAKER), ("Limit in, limit out", G_MAKER * 2)]
+    rows19 = "".join(
+        f"<tr><td>{h}</td><td>{s19(size19 * rt / 100)}</td><td>{s19(size19 * rt / 100 * trips19)}</td>"
+        f"<td>+{s19(size19 * rt / 100 * trips19 * r19 / 100)}</td><td>{s19(size19 * rt / 100 * trips19 * (1 - r19 / 100))}</td></tr>"
+        for h, rt in habits19)
+    mid19 = size19 * (G_MAKER + G_TAKER) / 100 * trips19
+    body19 = f"""
+<h2>The short version</h2>
+<p>Your Gate UID is the number that identifies your Gate account. On the Gate website, log in and click the <b>avatar in the top-right corner</b> of the navigation bar; the UID is the <b>first row of the Personal Information Overview</b>. In the Gate app, tap the <b>avatar in the top-left corner</b>, tap the top of your personal page, and the UID is shown on the <b>User Center</b> page.</p>
+<p>Gate's own blog describes the UID as a number assigned automatically when you register, in order of registration time, and says it cannot be changed. So once you have found it, it stays the same for the life of the account. The rest of this page covers what Gate says about sharing it, why a rebate service asks for it, why an older account does not qualify, and what the rebate is worth at Gate's published futures rates.</p>
+<p class="src">Sources: <a href="{G_UID}" target="_blank" rel="noopener">Gate Help Center: How to Find my Gate UID</a> (dated 13 Mar 2025) and <a href="{G_UIDBLOG}" target="_blank" rel="noopener">Gate Blog: What Is UID?</a> (updated 1 Apr 2026), both checked 30 Nov 2026. Gate changes its layout from time to time; if a button has moved in your version, the help article is the reference.</p>
+
+<h2>How to find your Gate UID on the website</h2>
+<ol class="gd-steps">
+  <li><div><b>Log in at gate.com</b><p>Use the account you trade futures on. If you run more than one Gate account, check which one you are logged into before you copy anything.</p></div></li>
+  <li><div><b>Click the avatar at the top right</b><p>It sits at the right-hand end of the navigation bar. Clicking it opens your account overview.</p></div></li>
+  <li><div><b>Read the first row of Personal Information Overview</b><p>That row holds your UID, a string of digits. Select it and copy it rather than retyping it by hand.</p></div></li>
+</ol>
+
+<h2>How to find your Gate UID in the app</h2>
+<ol class="gd-steps">
+  <li><div><b>Open the Gate app and log in</b><p>Same rule as on the web: make sure it is the account you want the rebate on.</p></div></li>
+  <li><div><b>Tap the avatar in the top-left corner</b><p>This takes you to your personal homepage.</p></div></li>
+  <li><div><b>Tap the top of the page</b><p>That opens your profile and settings details.</p></div></li>
+  <li><div><b>Find the UID on the User Center page</b><p>Copy it, paste it into a note, and read it back once against the screen.</p></div></li>
+</ol>
+<p style="margin-top:20px">That last check matters more than it sounds. A single wrong digit points to someone else's account, and a rebate cannot be matched to your trades until the number is right.</p>
+
+<h2>Gate calls the UID sensitive. Here is what that means</h2>
+<p>Gate's help article says two things about the UID that are worth reading together. It is "required when contacting customer service or handling account security matters", and it is "sensitive information" that you should not disclose to unofficial channels. Neither statement says the UID is a password. It is an account number: it tells someone which account you mean, but it does not let them log in, place a trade or move funds. Those all need your password, your two-factor codes or an API key.</p>
+<p>The caution is about who you give it to. Scammers often open a conversation by quoting a UID to sound official, or ask for it and then follow up asking for a code. So the sensible rule is to share your UID only with a party you chose to contact, for a reason you understand, and to treat anyone who asks for it together with anything else as a red flag.</p>
+<ul>
+  <li><b>Fine to send to a service you chose:</b> the exchange name and the number, for example "Gate 12345678" with your own UID in place of the example.</li>
+  <li><b>Never send to anyone:</b> passwords, 2FA or email verification codes, API keys, seed phrases, or screenshots that show any of them.</li>
+  <li><b>Be wary of:</b> people who message you first. {config['brand']} only replies to conversations you start, from <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, and never asks for login details.</li>
+</ul>
+
+<h2>Why a rebate service needs your UID</h2>
+<p>When an account is opened through a referral link, Gate records it under the referrer and shares part of the trading fees that account pays. A rebate service such as {config['brand']} hands a slice of that share back to the trader. The UID is the link between the two: it is how we find your account in the referral report and work out last week's rebate. Our guide to <a href="how-fee-rebates-work.html">how fee rebates work</a> explains where the money comes from.</p>
+<p>It is also why the most common question has a disappointing answer. The referral is fixed when the account is created. A Gate account you opened earlier, without our link, is not in our referral report, and because a UID cannot be changed or reassigned, there is no way to move it across. The rebate here is for a <b>new</b> Gate account opened through the sign-up button on this page.</p>
+
+<h2>What the rebate is worth on Gate</h2>
+<p>At VIP 0, where every new account starts, Gate charges <b>{pct(G_MAKER)} maker</b> and <b>{pct(G_TAKER)} taker</b> on USDT-margined perpetual futures. The fee is worked out on the full position value, not on your margin, each time a position is opened, reduced or closed; cancelled or unfilled orders cost nothing. A {s19(600)} margin at 10× is a {s19(size19)} position, and the fee is charged on the {s19(size19)}.</p>
+<p>Here is one trader who opens and closes that {s19(size19)} position {trips19} times in a month, under three order habits, and what comes back through {config['brand']}'s {r19}% rebate on Gate.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Per round trip</th><th>Fees for {trips19}</th><th>Rebate {r19}%</th><th>Net cost</th></tr></thead>
+  <tbody>{rows19}</tbody>
+</table></div>
+<p class="src">Gate VIP 0 perpetual futures rates {pct(G_MAKER)} / {pct(G_TAKER)} from <a href="{G_FEES}" target="_blank" rel="noopener">Gate Learn: Gate.com Fees Explained</a> (last updated 4 Nov 2026), checked 26 Nov 2026. Funding, GT payment discounts and VIP tiers not included. The table is arithmetic on those two rates, not a forecast of anyone's trading. The rate in your own order panel always applies.</p>
+<p>Most traders sit somewhere near the middle row: a limit order to get in, a market order or triggered stop to get out. On that habit, {s19(mid19)} of monthly fees returns {s19(mid19 * r19 / 100)}. In rate terms, the rebate takes the taker fee you effectively pay from {pct(G_TAKER)} to <b>{pct(net(G_TAKER, r19))}</b>, and the maker fee from {pct(G_MAKER)} to {pct(net(G_MAKER, r19))}. You still pay Gate's normal fee when you trade; the rebate arrives afterwards, in USDT, every Monday.</p>
+<p>Funding is the one cost a rebate never touches. On most Gate contracts it settles every 8 hours, at 00:00, 08:00 and 16:00 UTC, and it passes between long and short holders rather than going to Gate, so there is nothing to share back. For the full picture, read <a href="gate-futures-fees.html">Gate futures fees explained</a>, or try your own size in the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the {r19}% rebate on Gate</h2>
+<ol class="gd-steps">
+  <li><div><b>Open a new Gate account through our link</b><p><a href="{sign19}" target="_blank" rel="sponsored nofollow noopener">Sign up to Gate ({r19}% back)</a>. The referral is attached by the link, so there is no code to type. It only works for a new account.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, and complete identity verification if Gate asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Website: click the avatar at the top right; it is the first row of Personal Information Overview. App: avatar at the top left, tap the top of the page, then read it on User Center.</p></div></li>
+  <li><div><b>Send "Gate + your UID" on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>. We confirm within 24 hours. Never send a password, 2FA code or API key.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your Gate futures fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p style="margin-top:20px">Still choosing an exchange? The <a href="../index.html#venues">exchange ranking</a> sorts every venue we list by the taker fee left after the rebate. On another exchange, the same lookup is covered in <a href="okx-uid.html">how to find your OKX UID</a>, <a href="bitget-uid.html">your Bitget UID</a> and <a href="bingx-uid.html">your BingX UID</a>. For the account itself, see our <a href="../exchanges/gate.html">Gate referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A fee rebate lowers your costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Gate decides which countries it serves, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns a referral commission from Gate and shares part of it with you as the rebate.</p>
+</div>
+"""
+    faqs19 = [
+        ("Where do I find my Gate UID?",
+         "On the Gate website, log in and click the avatar in the top-right corner; the UID is the first row of Personal Information Overview. In the app, tap the avatar in the top-left corner, tap the top of your personal page, and the UID is on the User Center page. These steps are from Gate's own help centre, checked 30 November 2026."),
+        ("Is it safe to share my Gate UID?",
+         "Gate calls the UID sensitive information and asks users not to disclose it to unofficial channels. On its own it identifies your account but does not let anyone log in, trade or withdraw, so giving it to a service you chose to contact, such as support or a rebate service, is routine. Never share your password, 2FA or email codes, API keys or seed phrase with anyone."),
+        ("Can I change my Gate UID or get a rebate on an old account?",
+         f"No to both. Gate says a UID is assigned at registration and cannot be changed, and a referral is attached only when an account is created. The {config['brand']} rebate therefore works only on a new Gate account opened through our link; on that account, {r19}% of the futures fees you pay comes back in USDT every Monday."),
+    ]
+    out.append(dict(
+        slug="gate-uid",
+        venue=xg19,
+        title=f"How to Find Your Gate UID (App & Web) and Claim a {r19}% Fee Rebate | {config['brand']}",
+        h1="Your Gate UID: <em>where to find it, and who to give it to.</em>",
+        crumb="Find your Gate UID",
+        desc=(f"Find your Gate.com UID on the website or app in under a minute, what Gate says about sharing it, "
+              f"and how it gets {r19}% of your Gate futures fees back every week."),
+        lede=("Website: click the avatar at the top right, then read the first row of Personal Information Overview. "
+              f"App: avatar at the top left, then User Center. Here is what Gate says about sharing it, and what {r19}% back is worth."),
+        published="2026-11-30", modified="2026-11-30", checked="30 Nov 2026 (UID steps) · 26 Nov 2026 (fees)",
+        keyword="gate uid",
+        body=body19, faqs=faqs19, signup=sign19,
+        side_big=pct(net(G_TAKER, r19)), side_label=f"Gate VIP 0 taker you effectively pay after the {r19}% rebate (standard {pct(G_TAKER)})",
+    ))
+
 
 
     return out
