@@ -9,8 +9,8 @@
    "slug": "btcc",
    "name": "BTCC",
    "rebate": 60,
-   "maker": 0.025,
-   "taker": 0.045,
+   "maker": 0.03,
+   "taker": 0.055,
    "ref": "https://partner.btcc.com/kr/c/DDHOR6",
    "logo": "https://coin-images.coingecko.com/markets/images/12/large/BTCC-LogoOnly_200x200.png?1722494798",
    "page": "https://perpline.tech/exchanges/btcc.html"

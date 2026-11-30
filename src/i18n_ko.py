@@ -14,7 +14,7 @@ EXACT = {
     "Perpline highlights": "Perpline 하이라이트", "La remise": "페이백", "La sélection": "셀렉션", "Le marché": "시황",
     "of your futures fees,": "선물 거래 수수료를,", "back every Monday.": "매주 월요일 돌려드려요.",
     "Eleven exchanges,": "11개 거래소,", "ranked by what they cost.": "수수료 순으로 정렬.",
-    "From BTCC at 0.045% to the 0.018% you pay after our rebate.": "BTCC 0.045%부터, 페이백 후 실제 부담 0.018%까지.",
+    "Taker fees from 0.05%, down to 0.022% after our rebate.": "테이커 수수료 0.05%부터, 페이백 후 실제 부담 0.022%까지.",
     "See the ranking": "순위 보기", "Bitcoin, read": "비트코인,", "three times a week.": "주 3회 읽어드려요.",
     "· desk notes every Monday, Wednesday and Friday.": "· 매주 월·수·금 시황 노트.", "Read the note": "시황 노트 보기",
     "Choose slide": "슬라이드 선택", "Previous slide": "이전 슬라이드", "Next slide": "다음 슬라이드", "Pause slideshow": "슬라이드 멈춤",
@@ -170,6 +170,7 @@ EXACT = {
 # per-exchange notes (list) and about paragraphs
 EXACT.update({
     "Running since 2011, one of the longest-operating crypto exchanges.": "2011년부터 운영된, 가장 오래된 거래소 중 하나.",
+    "VIP 0 rate (0.05% taker from 200 USDT). Running since 2011.": "VIP 0 기준(200 USDT 보유 시 테이커 0.05%). 2011년부터 운영.",
     "Lv.1 rate. Deep BTC liquidity and a full options venue.": "Lv.1 요율. BTC 유동성이 깊고 옵션까지 거래 가능.",
     "VIP0 rate. One of the widest altcoin futures lists.": "VIP0 요율. 알트코인 선물 종목이 가장 많은 편.",
     "Copy trading built in alongside standard perps.": "일반 무기한 선물에 카피트레이딩 내장.",
@@ -179,8 +180,8 @@ EXACT.update({
     "Higher maker fee than most; better suited to market orders.": "메이커 수수료가 높은 편이라 시장가 위주에 적합.",
     "Lists crypto, gold and stock perpetuals.": "코인·금·주식 무기한 선물 상장.",
     "Check the fee schedule on the site.": "수수료표는 사이트에서 확인.",
-    "BTCC has been operating since 2011, which makes it one of the oldest names in crypto trading. Its standard futures taker fee of 0.045% is the lowest on our list.":
-        "BTCC는 2011년부터 운영돼 온, 코인 거래소 중 가장 오래된 이름 중 하나예요. 일반 선물 테이커 수수료 0.045%는 목록에서 가장 낮아요.",
+    "BTCC has been operating since 2011, which makes it one of the oldest names in crypto trading. A new account pays 0.055% taker (0.05% once you hold 200 USDT), and our 60% rebate brings that down to 0.022%, the lowest net taker cost on our list.":
+        "BTCC는 2011년부터 운영돼 온, 코인 거래소 중 가장 오래된 이름 중 하나예요. 신규 계정 테이커 수수료는 0.055%(200 USDT 보유 시 0.05%)이고, 60% 페이백을 받으면 0.022%로 목록에서 실제 부담이 가장 낮아요.",
     "OKX is one of the largest derivatives venues by volume, with perpetuals, dated futures and options in one account. The rate shown is its Lv.1 (entry) fee tier.":
         "OKX는 거래량 기준 최대 파생상품 거래소 중 하나로, 무기한·만기 선물·옵션을 한 계정에서 거래해요. 표시된 요율은 Lv.1(기본) 등급이에요.",
     "Gate has operated since 2013 and lists one of the widest ranges of altcoin perpetuals. The rate shown is its VIP0 (entry) tier for USDT-margined perpetuals.":

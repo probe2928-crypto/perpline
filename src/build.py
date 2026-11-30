@@ -19,7 +19,7 @@ CONFIG = {
     "fees_checked": "Oct–Nov 2026",
     # 2026-11-24 재확인: OKX 0.02/0.05(공식 11/20)·Bitget 0.02/0.06(공식 11/23)·Gate 0.02/0.05(gate.com 가이드 10/16 갱신)·
     # BingX 0.02/0.05(공식 수수료표)·Bitunix 0.02/0.06(CryptoDaily 2026-06)·Deepcoin 0.04/0.06(CoinGecko) = 기존 값과 같음.
-    # 못 한 것: BTCC(FXEmpire 2026-05 0.025/0.045 vs BitDegree 2026-08 0.03/0.048 충돌, 공식 페이지 접속 불가)·
+    # BTCC: 2026-11-29 공식 VIP표 확인 → VIP0 0.03/0.055로 수정(11/30). 못 한 것:
     # OrangeX·BloFin(한국에서 공식 페이지 451 차단) → 기존 값 유지, 파트너 매니저 확인 필요.
     "bm_conversion_id": "6ae072e08c8ba13fe33ec70b",  # Bitmedia conversion "Exchange sign-up click" (empty = off)
     "bm_event": "signupclick",
@@ -29,10 +29,10 @@ CONFIG = {
 # rebate = % of the trading fees the user paid that Perpline returns
 # code = referral code shown on the page (None = applied through the link only)
 VENUES = [
-    dict(slug="btcc",     name="BTCC",     maker=0.025, taker=0.045, rebate=60, code="DDHOR6",
+    dict(slug="btcc",     name="BTCC",     maker=0.03, taker=0.055, rebate=60, code="DDHOR6",
          ref="https://partner.btcc.com/kr/c/DDHOR6",
-         note="Running since 2011, one of the longest-operating crypto exchanges.",
-         about="BTCC has been operating since 2011, which makes it one of the oldest names in crypto trading. Its standard futures taker fee of 0.045% is the lowest on our list."),
+         note="VIP 0 rate (0.05% taker from 200 USDT). Running since 2011.",
+         about="BTCC has been operating since 2011, which makes it one of the oldest names in crypto trading. A new account pays 0.055% taker (0.05% once you hold 200 USDT), and our 60% rebate brings that down to 0.022%, the lowest net taker cost on our list."),
     dict(slug="okx",      name="OKX",      maker=0.02, taker=0.05, rebate=40, code="96335797",
          ref="https://www.okx.com/join/96335797",
          note="Lv.1 rate. Deep BTC liquidity and a full options venue.",
@@ -946,7 +946,7 @@ def build_index():
         <div class="slide-in wrap">
           <span class="label">La sélection</span>
           <h2>Eleven exchanges,<br><em>ranked by what they cost.</em></h2>
-          <p class="lede">From BTCC at 0.045% to the 0.018% you pay after our rebate.</p>
+          <p class="lede">Taker fees from 0.05%, down to 0.022% after our rebate.</p>
           <div class="cta"><a class="btn inv" href="#venues">See the ranking</a></div>
         </div>
       </article>
