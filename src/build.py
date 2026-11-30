@@ -12,8 +12,8 @@ CONFIG = {
     "domain": "https://perpline.tech",  # custom domain (Porkbun, 2026-11-05)
     "brand": "Perpline",
     "telegram_dm": "btcbullit",                # 1:1 support
-    "telegram_group_url": "https://t.me/+_QeSr3G2JGYxMmJl",   # community group invite link
-    "telegram_group_name": "Perpline Community",
+    "telegram_group_url": "https://t.me/perpline",   # public channel @perpline (11/30, replaces empty private group)
+    "telegram_group_name": "Perpline Channel",
     "track_base": "",                          # your Worker URL, e.g. https://perpline-api.xxx.workers.dev  (empty = direct links)
     "form_endpoint": "",                       # same Worker URL (CS form posts here). Empty = opens Telegram
     "fees_checked": "Oct–Nov 2026",
