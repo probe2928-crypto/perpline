@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -2132,6 +2132,134 @@ def _guides(V, pct, net, link, config, tg_dm):
         side_big=pct(net(G_TAKER, r19)), side_label=f"Gate VIP 0 taker you effectively pay after the {r19}% rebate (standard {pct(G_TAKER)})",
     ))
 
+
+
+    # ---- OKX vs BingX futures fees (2026-12-01, 서이오) ---------------------------------------------------
+    # Target query: "okx vs bingx" / "okx vs bingx fees" (SERP 12/1: OKX Learn generic comparison + coinperps + blogs).
+    # All facts re-read 2026-12-01 on each exchange's own pages:
+    #  OKX_CALC (updated 2026-08-26): "If the fee level is lv1, then the taker fee rate is 0.05%, and the maker fee rate is 0.02%";
+    #    fee = contract value x contracts x price x rate; liquidation fee charged at the taker rate.
+    #  OKX_VIPN "Advance Notice: Adjustments to VIP Tier Thresholds and Futures Fee Rates" (published 2026-03-24, effective 2026-04-08):
+    #    Regular row 0.0200% maker / 0.0500% taker before and after; Regular volume trigger <5,000,000 USD (was <10,000,000).
+    #    VIP 1/2 new rates garbled in extraction -> NOT stated.
+    #  OKX_RULES (en-us, updated 2026-09-09): VIP by asset amount or 30-day volume, best level applies; forced liquidation at current taker rate.
+    #  OKX_FUND (updated 2026-10-28): every 8h at 00:00/08:00/16:00 UTC by default, can be 1/2/4h; interest rate 0.01%; no service fee.
+    #  B_FEE (BingX, re-read 2026-12-01): taker 0.05% / maker 0.02%; funding 00/08/16 UTC+8; clamp -0.3%..0.3%; interest 0;
+    #    "Funding fees do not go to the exchange"; MMR 0.5%, liquidation when margin rate <= MMR + taker fee rate. VIP thresholds not stated.
+    OKX_VIPN = "https://www.okx.com/en-us/help/advance-notice-adjustment-to-vip-tier-and-future-fees"
+    OKX_RULES_US = "https://www.okx.com/en-us/help/trading-fee-rules-faq"
+    xo20, xb20 = V["okx"], V["bingx"]
+    assert (xo20["maker"], xo20["taker"]) == (O_MAKER, O_TAKER), "OKX fee in VENUES no longer matches the verified guide numbers"
+    assert (xb20["maker"], xb20["taker"]) == (B_MAKER, B_TAKER), "BingX fee in VENUES no longer matches the verified guide numbers"
+    ro20, rb20 = xo20["rebate"], xb20["rebate"]
+    sign20o = link(xo20, "guide-okx-vs-bingx")
+    sign20b = link(xb20, "guide-okx-vs-bingx")
+    def s20(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p20(x):
+        return pct(round(x, 4)) if round(x, 4) * 1000 == int(round(x, 4) * 1000) else (f"{round(x, 4):.4f}".rstrip("0") + "%")
+    pos20, n20 = 10000, 20
+    def leg20(m, t, k):  # k = maker legs in a round trip
+        return m * k + t * (2 - k)
+    hab20 = [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]
+    rows20 = ""
+    for h, k in hab20:
+        o_, b_ = pos20 * leg20(O_MAKER, O_TAKER, k) / 100 * n20, pos20 * leg20(B_MAKER, B_TAKER, k) / 100 * n20
+        rows20 += (f"<tr><td>{h}</td><td>{s20(o_)}</td><td>{s20(o_ * (1 - ro20 / 100))}</td>"
+                   f"<td>{s20(b_ * (1 - rb20 / 100))}</td><td>{s20(o_ * (1 - ro20 / 100) - b_ * (1 - rb20 / 100))}</td></tr>")
+    on_t, on_m = O_TAKER * (1 - ro20 / 100), O_MAKER * (1 - ro20 / 100)
+    bn20_t, bn20_m = B_TAKER * (1 - rb20 / 100), B_MAKER * (1 - rb20 / 100)
+    fill20 = pos20 * O_TAKER / 100                       # one $10k taker fill at list price (same on both)
+    fo20, fb20 = fill20 * (1 - ro20 / 100), fill20 * (1 - rb20 / 100)
+    mo20 = pos20 * leg20(O_MAKER, O_TAKER, 1) / 100 * n20  # middle habit, list price
+    cheaper20 = "BingX" if bn20_t < on_t else ("OKX" if on_t < bn20_t else None)
+    body20 = f"""
+<h2>The short version</h2>
+<p>At the level every new account starts on, OKX and BingX charge exactly the same for USDT-margined perpetual futures: <b>{pct(O_MAKER)} for maker orders and {pct(O_TAKER)} for taker orders</b>. OKX calls this level Lv1, or Regular; BingX simply lists it as its standard rate. Same position, same order type, same fee, to the cent.</p>
+<p>So the fee schedule does not separate them. Three other things do: the share of fees a rebate service returns, how funding is calculated, and what happens to fees when a position is liquidated. Through {config['brand']}, {ro20}% of your OKX futures fees and {rb20}% of your BingX fees come back each week, which puts the taker rate you effectively pay at <b>{p20(on_t)} on OKX</b> and <b>{p20(bn20_t)} on BingX</b>. On a {s20(pos20)} taker fill, that is {s20(fo20)} against {s20(fb20)}.</p>
+<p class="src">Sources: <a href="{OKX_CALC}" target="_blank" rel="noopener">OKX: How are futures trading fees calculated?</a> (updated 26 Aug 2026) and <a href="{B_FEE}" target="_blank" rel="noopener">BingX: Perpetual Futures | Fee Schedule</a>, both re-read on 1 Dec 2026. OKX runs regional entities with their own terms, and both exchanges can change rates, so the fee shown in your own logged-in account always applies.</p>
+
+<h2>Standard fees side by side</h2>
+<p>Both exchanges work the fee out on the full position value, not on the margin you put up, and both charge it on every fill: once when you open and again when you close. A {s20(1000)} margin at 10× leverage is a {s20(pos20)} position, and the fee is charged on the {s20(pos20)}. OKX's help centre spells the formula out as contract value × number of contracts × price × fee rate, which for a USDT perpetual comes to the same thing.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Entry level, USDT perpetuals</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Taker after rebate</th></tr></thead>
+  <tbody>
+    <tr><td>OKX (Lv1 / Regular)</td><td>{pct(O_MAKER)}</td><td>{pct(O_TAKER)}</td><td>{ro20}%</td><td>{p20(on_t)}</td></tr>
+    <tr><td>BingX (standard)</td><td>{pct(B_MAKER)}</td><td>{pct(B_TAKER)}</td><td>{rb20}%</td><td>{p20(bn20_t)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). The rebate shares are {config['brand']}'s current terms for each exchange; the published rates were checked on 1 Dec 2026.</p>
+<p>One detail on OKX's side is worth knowing. In March 2026 OKX published a notice changing its VIP thresholds and some VIP futures rates from 8 April 2026. The Regular row in that notice shows {pct(O_MAKER)} maker and {pct(O_TAKER)} taker both before and after the change, so the entry rate was not touched. If you read an older comparison quoting different OKX numbers, it is probably describing a VIP level, not the rate a new account pays.</p>
+
+<h2>One month of trading on each</h2>
+<p>Here is the same trader on both exchanges at the entry level: a {s20(pos20)} position, opened and closed {n20} times in a month, under three order habits. Because the list prices are identical, the list-price bill is one column; the difference comes only from the rebate.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Fees on either</th><th>OKX after {ro20}%</th><th>BingX after {rb20}%</th><th>Difference</th></tr></thead>
+  <tbody>{rows20}</tbody>
+</table></div>
+<p class="src">Arithmetic on the entry rates above. Funding, slippage, VIP discounts and promotions are not included. This shows costs only and is not a forecast of anyone's trading.</p>
+<p>Read the table from the left before you read it from the right. Moving from market orders on both legs to limit orders on both legs cuts the monthly bill by more than half on either exchange, which is a far bigger saving than anything in the last column. A trader on the middle habit, a limit order in and a market order or triggered stop out, pays {s20(mo20)} a month at list price on either venue. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders count as which, including when a limit order still fills as taker.</p>
+
+<h2>VIP levels</h2>
+<p>OKX's trading fee rules say VIP levels are set by your asset balance <b>or</b> your trading volume over the past 30 days, and that you get whichever of the two gives the better rate. The March 2026 notice draws the Regular line at under $5 million of 30-day futures volume. That threshold is set for large accounts: someone trading the {s20(pos20)} position above, {n20} times a month, does {s20(pos20 * 2 * n20)} of volume and stays on the entry rate.</p>
+<p>BingX's fee schedule says VIP users receive a trading fee discount but does not list the levels on that page. We could not confirm current BingX VIP thresholds on BingX's own pages, so we do not compare tiers here. If you expect to trade in size, compare the live VIP table in each account with the rebate, since a VIP discount and a rebate are calculated separately.</p>
+<p class="src">OKX VIP rules from the <a href="{OKX_RULES_US}" target="_blank" rel="noopener">OKX Trading Fee Rules FAQ</a> (updated 9 Sep 2026) and the <a href="{OKX_VIPN}" target="_blank" rel="noopener">OKX VIP threshold notice</a> (published 24 Mar 2026), both checked 1 Dec 2026.</p>
+
+<h2>Funding: same three moments, different formula</h2>
+<p>Perpetual futures on both exchanges carry funding, a payment between long and short holders that keeps the contract price near the spot price. On the default schedule the two settle at the same moments. OKX exchanges funding every 8 hours at 00:00, 08:00 and 16:00 UTC. BingX settles at 00:00, 08:00 and 16:00 in UTC+8, which is 16:00, 00:00 and 08:00 UTC. If you hold a position across one of those times, you pay or receive funding on either exchange.</p>
+<p>The formulas are not the same, though. OKX's funding page includes an interest-rate component of 0.01% and says a contract's interval can change to every 1, 2 or 4 hours, with the cap and floor adjustable in real time. BingX's fee schedule sets the interest component at zero and clamps the rate between −0.3% and 0.3% per settlement for its perpetual pairs, and BingX also posts notices when it changes the settlement frequency of a particular pair. Both exchanges say they take nothing from funding: OKX says it does not collect or retain any of it, and BingX says funding fees do not go to the exchange.</p>
+<p>Because funding is not a fee to the exchange, no rebate applies to it on either venue. For a position held for days, the live funding rate on the contract page can matter more than the rebate gap in the table above, in either direction. Our <a href="how-funding-fees-work.html">funding fees guide</a> works through the arithmetic.</p>
+<p class="src">Funding: <a href="{OKX_FUND}" target="_blank" rel="noopener">OKX: Perpetual funding fee mechanism</a> (updated 28 Oct 2026) and the <a href="{B_FEE}" target="_blank" rel="noopener">BingX fee schedule</a>, both checked 1 Dec 2026.</p>
+
+<h2>Liquidation and fees</h2>
+<p>Fees also show up when a trade goes badly. OKX's fee rules say a forced liquidation is charged at the taker rate of your current level, on top of the loss on the position. BingX builds the taker rate into its liquidation trigger instead: its schedule says a position is liquidated when the margin rate falls to the 0.5% maintenance margin rate plus the taker fee rate. Either way, the practical lesson is the same. High leverage leaves very little room between your entry and the point where fees and losses close the position, and a rebate does nothing to widen it.</p>
+
+<h2>So which one?</h2>
+<p>On fees alone, these two are as close as two exchanges get. With no rebate, they cost exactly the same. With {config['brand']}'s rebates, {"<b>" + cheaper20 + "</b> comes out slightly cheaper, by " + s20(abs(fo20 - fb20)) + " per " + s20(pos20) + " taker fill" if cheaper20 else "they still cost the same"}. That is too small to be the deciding factor for most traders.</p>
+<p>So decide on the things that differ more: whether the exchange serves your country, whether it lists the pairs you trade, the order types and tools you rely on, and which app you find easier to use under pressure. If you already know one of them well, there is no fee reason to switch. For each exchange in depth, read our <a href="okx-futures-fees.html">OKX futures fees guide</a> and <a href="bingx-futures-fees.html">BingX futures fees guide</a>, see every venue sorted by the taker fee left after the rebate in the <a href="../index.html#venues">exchange ranking</a>, or put your own size into the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Open a new account through our link</b><p><a href="{sign20o}" target="_blank" rel="sponsored nofollow noopener">Sign up to OKX ({ro20}% back)</a> or <a href="{sign20b}" target="_blank" rel="sponsored nofollow noopener">sign up to BingX ({rb20}% back)</a>. The referral is attached by the link, so there is no code to type. It only works for a new account, not one you already have.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, and complete identity verification if the exchange asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>OKX website: hover over the profile option, or open Profile &gt; Personal info and use the copy button. OKX app: open the menu, then User Center. BingX website: hover over the profile icon at the top right; the UID is in the dropdown. BingX app: tap the Profile icon at the upper left; the UID is beside your avatar.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "BingX + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">UID steps in more detail: <a href="okx-uid.html">How to find your OKX UID</a> · <a href="bingx-uid.html">How to find your BingX UID</a>. Account pages: <a href="../exchanges/okx.html">OKX referral page</a> · <a href="../exchanges/bingx.html">BingX referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">OKX and BingX each decide which countries they serve, and OKX operates through regional entities with different products, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs20 = [
+        ("Is OKX or BingX cheaper for futures trading?",
+         f"At the entry level they charge the same: {pct(O_MAKER)} maker and {pct(O_TAKER)} taker on USDT perpetuals (checked 1 December 2026 on each exchange's own pages). With {config['brand']}'s rebates, {ro20}% on OKX and {rb20}% on BingX, the effective taker rate is {p20(on_t)} on OKX and {p20(bn20_t)} on BingX, a difference of {s20(abs(fo20 - fb20))} per {s20(pos20)} taker fill."),
+        ("Do OKX and BingX settle funding at the same time?",
+         "On the default schedule, yes. OKX settles every 8 hours at 00:00, 08:00 and 16:00 UTC, and BingX at 00:00, 08:00 and 16:00 UTC+8, which are the same three moments. Some contracts on either exchange can move to a shorter interval. Funding is paid between traders, not to the exchange, so no rebate applies to it."),
+        ("Can I get the rebate on an OKX or BingX account I already have?",
+         f"No. The referral is attached when an account is created, so the {config['brand']} rebate applies only to a new account opened through our link. On that account, {ro20}% of your OKX futures fees or {rb20}% of your BingX futures fees come back in USDT every Monday."),
+    ]
+    out.append(dict(
+        slug="okx-vs-bingx-futures-fees",
+        venue=xb20 if cheaper20 == "BingX" else xo20,
+        title=f"OKX vs BingX Futures Fees 2026: Same Rates, Different Rebates | {config['brand']}",
+        h1="OKX vs BingX: <em>identical fee schedules, so what actually differs?</em>",
+        crumb="OKX vs BingX fees",
+        desc=(f"OKX vs BingX futures fees compared: both {pct(O_MAKER)} maker / {pct(O_TAKER)} taker at entry level. "
+              f"Monthly dollar examples, funding and liquidation rules, and effective rates after {ro20}% / {rb20}% rebates."),
+        lede=(f"Both charge {pct(O_MAKER)} maker and {pct(O_TAKER)} taker on USDT perpetuals at the entry level. "
+              "Here is where they still differ: the rebate, the funding formula, liquidation fees and VIP rules."),
+        published="2026-12-01", modified="2026-12-01", checked="1 Dec 2026",
+        keyword="okx vs bingx",
+        body=body20, faqs=faqs20, signup=sign20b if cheaper20 == "BingX" else sign20o,
+        side_big=p20(bn20_t if cheaper20 == "BingX" else on_t),
+        side_label=(f"BingX taker you effectively pay after the {rb20}% rebate (OKX: {p20(on_t)})" if cheaper20 == "BingX"
+                    else f"OKX taker you effectively pay after the {ro20}% rebate (BingX: {p20(bn20_t)})"),
+    ))
 
 
     return out
