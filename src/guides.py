@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -2259,6 +2259,124 @@ def _guides(V, pct, net, link, config, tg_dm):
         side_big=p20(bn20_t if cheaper20 == "BingX" else on_t),
         side_label=(f"BingX taker you effectively pay after the {rb20}% rebate (OKX: {p20(on_t)})" if cheaper20 == "BingX"
                     else f"OKX taker you effectively pay after the {ro20}% rebate (BingX: {p20(bn20_t)})"),
+    ))
+
+    # ---- OKX vs Gate (2026-12-01, 서이오) -----------------------------------------------------------------
+    # Target query: "okx vs gate" / "gate.io vs okx" (12/1 SERP: dev.to, coinperps, tradingview, g2, thin comparison blogs).
+    # No new fee numbers. Gate: G_FEES (Gate Learn, last updated 2026-11-04) re-read 2026-12-01: VIP0 perpetual maker 0.020% /
+    #   taker 0.050%, charged when positions are opened, closed or reduced, cancelled/unfilled orders free; GT fee payment gives
+    #   extra discounts (no futures GT rate stated -> none used); funding every 8 hours between longs and shorts, separate from fees.
+    #   G_CALC / G_FUND / G_TRADFI facts from the 2026-11-26 check (date shown as such in the text): fee = position value x rate
+    #   regardless of leverage, taken from position margin; 8h contracts 00/08/16 UTC, 4h contracts every 4h, can switch to 1h when
+    #   the rate hits its limit, Gate charges no funding fee; TradFi USDT-M perps on their own schedule from 1 Sep 2026, VIP0 also 0.02/0.05.
+    #   Gate funding/VIP/TradFi pages could not be re-opened on 12/1 (fetch blocked) -> older check date kept in the text.
+    # OKX: same block as okx-vs-bingx (all re-read 2026-12-01).
+    xo21, xg21 = V["okx"], V["gate"]
+    assert (xo21["maker"], xo21["taker"]) == (O_MAKER, O_TAKER), "OKX fee in VENUES no longer matches the verified guide numbers"
+    assert (xg21["maker"], xg21["taker"]) == (G_MAKER, G_TAKER), "Gate fee in VENUES no longer matches the verified guide numbers"
+    ro21, rg21 = xo21["rebate"], xg21["rebate"]
+    sign21o = link(xo21, "guide-okx-vs-gate")
+    sign21g = link(xg21, "guide-okx-vs-gate")
+    def s21(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p21(x):
+        return pct(round(x, 4)) if round(x, 4) * 1000 == int(round(x, 4) * 1000) else (f"{round(x, 4):.4f}".rstrip("0") + "%")
+    pos21, n21 = 6000, 30
+    def leg21(m, t, k):
+        return m * k + t * (2 - k)
+    rows21 = ""
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        o_, g_ = pos21 * leg21(O_MAKER, O_TAKER, k) / 100 * n21, pos21 * leg21(G_MAKER, G_TAKER, k) / 100 * n21
+        rows21 += (f"<tr><td>{h}</td><td>{s21(o_)}</td><td>{s21(o_ * (1 - ro21 / 100))}</td>"
+                   f"<td>{s21(g_ * (1 - rg21 / 100))}</td><td>{s21(o_ * (1 - ro21 / 100) - g_ * (1 - rg21 / 100))}</td></tr>")
+    on21_t, on21_m = O_TAKER * (1 - ro21 / 100), O_MAKER * (1 - ro21 / 100)
+    gn21_t, gn21_m = G_TAKER * (1 - rg21 / 100), G_MAKER * (1 - rg21 / 100)
+    fill21 = 10000 * O_TAKER / 100
+    fo21, fg21 = fill21 * (1 - ro21 / 100), fill21 * (1 - rg21 / 100)
+    mid21 = pos21 * leg21(O_MAKER, O_TAKER, 1) / 100 * n21
+    cheaper21 = "Gate" if gn21_t < on21_t else ("OKX" if on21_t < gn21_t else None)
+    body21 = f"""
+<h2>The short version</h2>
+<p>For a new account trading USDT-margined perpetual futures, OKX and Gate publish the same price: <b>{pct(O_MAKER)} for a maker order and {pct(O_TAKER)} for a taker order</b>. OKX calls this entry level Lv1 or Regular, Gate calls it VIP 0. A {s21(10000)} position filled at market costs {s21(fill21)} on either exchange, going in and again coming out.</p>
+<p>That means the published fee table cannot pick a winner. What separates the two for a typical trader is the share of fees a rebate returns, a few rules about funding, and the products each exchange lists. Through {config['brand']}, {ro21}% of your OKX futures fees and {rg21}% of your Gate futures fees come back in USDT each Monday. After that, the taker rate you effectively pay is <b>{p21(on21_t)} on OKX</b> and <b>{p21(gn21_t)} on Gate</b>, or {s21(fo21)} against {s21(fg21)} on a {s21(10000)} taker fill.</p>
+<p class="src">Sources: <a href="{OKX_CALC}" target="_blank" rel="noopener">OKX: How are futures trading fees calculated?</a> (updated 26 Aug 2026) and <a href="{G_FEES}" target="_blank" rel="noopener">Gate Learn: Gate.com Fees Explained</a> (last updated 4 Nov 2026), both read on 1 Dec 2026. Either exchange can change its rates, and OKX runs regional entities with their own terms, so the fee shown in your logged-in order panel is the one that applies.</p>
+
+<h2>Entry-level fees side by side</h2>
+<p>Both exchanges charge the fee on the full position value, not on the margin you put up. Gate's help centre says so directly: the fee is position value multiplied by the rate, regardless of leverage, and it is taken from the position margin. OKX writes the same thing as contract value × number of contracts × price × fee rate. So {s21(1200)} of margin at 5× leverage is a {s21(pos21)} position, and the fee is worked out on the {s21(pos21)}.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Entry level, USDT perpetuals</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Taker after rebate</th></tr></thead>
+  <tbody>
+    <tr><td>OKX (Lv1 / Regular)</td><td>{pct(O_MAKER)}</td><td>{pct(O_TAKER)}</td><td>{ro21}%</td><td>{p21(on21_t)}</td></tr>
+    <tr><td>Gate (VIP 0)</td><td>{pct(G_MAKER)}</td><td>{pct(G_TAKER)}</td><td>{rg21}%</td><td>{p21(gn21_t)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Maker after rebate: {p21(on21_m)} on OKX, {p21(gn21_m)} on Gate. Gate fee calculation from the <a href="{G_CALC}" target="_blank" rel="noopener">Gate help centre</a>, checked 26 Nov 2026.</p>
+<p>Two Gate details are worth knowing. Its fee article says the fee is charged when a position is opened, closed or reduced, and an order that is cancelled or never fills costs nothing. And a <a href="{G_TRADFI}" target="_blank" rel="noopener">Gate announcement</a> (checked 26 Nov 2026) says that since 1 September 2026, its USDT-margined perpetuals on traditional assets such as stocks, metals and indices sit on their own fee schedule, which also starts at {pct(G_MAKER)} / {pct(G_TAKER)} at VIP 0. On OKX, the March 2026 VIP notice left the Regular row at {pct(O_MAKER)} / {pct(O_TAKER)}, so an older article quoting other OKX numbers is usually describing a VIP level.</p>
+
+<h2>A month of trading on each</h2>
+<p>Take a trader who opens and closes a {s21(pos21)} position {n21} times a month, which is roughly one trade a day. The list-price bill is identical on both exchanges, so it gets one column; the gap comes only from the rebate.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Fees on either</th><th>OKX after {ro21}%</th><th>Gate after {rg21}%</th><th>Difference</th></tr></thead>
+  <tbody>{rows21}</tbody>
+</table></div>
+<p class="src">Arithmetic on the entry rates above. Funding, slippage, VIP or GT discounts and promotions are not included. This shows costs only and is not a forecast of anyone's trading.</p>
+<p>The largest number on this page is not in the last column. Switching from market orders on both legs to limit orders on both legs cuts the monthly bill by more than half on either exchange. Most traders end up on the middle row, patient on entry and a market order or triggered stop on exit, which costs {s21(mid21)} a month at list price before any rebate. The <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders count as which, including when a limit order still fills as taker.</p>
+
+<h2>VIP levels and fee discounts</h2>
+<p>OKX sets VIP levels by your asset balance or your 30-day trading volume, whichever gives the better rate, and its March 2026 notice puts the Regular line at under $5 million of 30-day futures volume. The trader in the table above does {s21(pos21 * 2 * n21)} a month, far inside the entry level.</p>
+<p>Gate's levels draw on assets, GT holdings and trading volume, and Gate also lets you pay fees in its GT token for an extra discount. Gate's fee article does not publish a futures rate for that GT option, so we do not put a number on it here. If you hold GT anyway, check the rate in your account settings before and after switching the option on; a GT discount and a rebate are calculated separately.</p>
+<p class="src">OKX VIP rules from the <a href="{OKX_RULES_US}" target="_blank" rel="noopener">OKX Trading Fee Rules FAQ</a> (updated 9 Sep 2026) and <a href="{OKX_VIPN}" target="_blank" rel="noopener">VIP threshold notice</a> (24 Mar 2026), read 1 Dec 2026. Gate GT fee option from <a href="{G_FEES}" target="_blank" rel="noopener">Gate Learn</a>, read 1 Dec 2026.</p>
+
+<h2>Funding on OKX and Gate</h2>
+<p>Funding is the payment between long and short holders that keeps a perpetual contract close to the spot price. On the default schedule, both exchanges settle at 00:00, 08:00 and 16:00 UTC. Gate also runs some contracts on a 4-hour cycle, and says a contract can move to hourly settlement when its rate hits the limit. OKX says intervals can be 1, 2 or 4 hours on some contracts, and its formula includes a 0.01% interest-rate component.</p>
+<p>Both exchanges say they keep none of it: the payment goes from one side of the market to the other. That is also why no rebate applies to funding on either venue. For a position held for days, the live funding rate on the contract page can matter more than the rebate gap in the table above. The <a href="how-funding-fees-work.html">funding fees guide</a> shows the arithmetic.</p>
+<p class="src">Funding: <a href="{OKX_FUND}" target="_blank" rel="noopener">OKX perpetual funding fee mechanism</a> (updated 28 Oct 2026, read 1 Dec 2026) and <a href="{G_FUND}" target="_blank" rel="noopener">Gate: Futures Funding Rate and Funding Fee Overview</a> (checked 26 Nov 2026).</p>
+
+<h2>So which one?</h2>
+<p>With no rebate, these two cost exactly the same at the entry level. With {config['brand']}'s rebates, {"<b>" + cheaper21 + "</b> is slightly cheaper, by " + s21(abs(fo21 - fg21)) + " per " + s21(10000) + " taker fill" if cheaper21 else "they still cost the same"}. That gap is real but small, and it should rarely decide the question on its own.</p>
+<p>What usually decides it: whether the exchange serves your country, whether it lists the contracts you trade (Gate is known for a long tail of altcoin perpetuals; OKX for deep BTC and ETH books plus options in the same account), and which app you trust when a position moves against you. If you already know one of them well, there is no fee reason to move. For more depth, read our <a href="okx-futures-fees.html">OKX futures fees guide</a> and <a href="gate-futures-fees.html">Gate futures fees guide</a>, see <a href="okx-vs-bitget-futures-fees.html">OKX vs Bitget</a> and <a href="okx-vs-bingx-futures-fees.html">OKX vs BingX</a>, or compare every venue in the <a href="../index.html#venues">exchange ranking</a> and the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Open a new account through our link</b><p><a href="{sign21o}" target="_blank" rel="sponsored nofollow noopener">Sign up to OKX ({ro21}% back)</a> or <a href="{sign21g}" target="_blank" rel="sponsored nofollow noopener">sign up to Gate ({rg21}% back)</a>. The referral is attached by the link, so there is no code to type. It only works for a new account.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, and complete identity verification if the exchange asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>OKX website: hover over the profile option, or open Profile &gt; Personal info and use the copy button; app: open the menu, then User Center. Gate website: click your avatar at the top right, the UID is the first row of Personal Information Overview; app: tap your avatar at the top left, then the top of the page to open User Center.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "Gate + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">UID steps in more detail: <a href="okx-uid.html">How to find your OKX UID</a> · <a href="gate-uid.html">How to find your Gate UID</a>. Account pages: <a href="../exchanges/okx.html">OKX referral page</a> · <a href="../exchanges/gate.html">Gate referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">OKX and Gate each decide which countries they serve, and OKX operates through regional entities with different products, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs21 = [
+        ("Is OKX or Gate cheaper for futures trading?",
+         f"At the entry level they charge the same: {pct(O_MAKER)} maker and {pct(O_TAKER)} taker on USDT perpetuals (read on 1 December 2026 on each exchange's own pages). With {config['brand']}'s rebates, {ro21}% on OKX and {rg21}% on Gate, the effective taker rate is {p21(on21_t)} on OKX and {p21(gn21_t)} on Gate, a difference of {s21(abs(fo21 - fg21))} per {s21(10000)} taker fill."),
+        ("Does leverage change the fee on OKX or Gate?",
+         "Not the rate. Both exchanges charge the fee on the full position value, so higher leverage on the same margin means a bigger position and a bigger fee in dollars. Gate's help centre states the fee applies regardless of leverage and is taken from the position margin."),
+        ("Can I get the rebate on an OKX or Gate account I already have?",
+         f"No. The referral is attached when an account is created, so the {config['brand']} rebate applies only to a new account opened through our link. On that account, {ro21}% of your OKX futures fees or {rg21}% of your Gate futures fees come back in USDT every Monday."),
+    ]
+    out.append(dict(
+        slug="okx-vs-gate-futures-fees",
+        venue=xg21 if cheaper21 == "Gate" else xo21,
+        title=f"OKX vs Gate Futures Fees 2026: Same 0.02%/0.05%, Different Rebates | {config['brand']}",
+        h1="OKX vs Gate: <em>the same fee table, a different bill.</em>",
+        crumb="OKX vs Gate fees",
+        desc=(f"OKX vs Gate futures fees: both {pct(O_MAKER)} maker / {pct(O_TAKER)} taker at entry level. "
+              f"A month of trades in dollars, VIP and GT discounts, funding rules, and effective rates after {ro21}% / {rg21}% rebates."),
+        lede=(f"Both charge {pct(O_MAKER)} maker and {pct(O_TAKER)} taker on USDT perpetuals for a new account. "
+              "Here is what still differs: the rebate, VIP and GT discounts, and how funding settles."),
+        published="2026-12-01", modified="2026-12-01", checked="1 Dec 2026",
+        keyword="okx vs gate",
+        body=body21, faqs=faqs21, signup=sign21g if cheaper21 == "Gate" else sign21o,
+        side_big=p21(gn21_t if cheaper21 == "Gate" else on21_t),
+        side_label=(f"Gate taker you effectively pay after the {rg21}% rebate (OKX: {p21(on21_t)})" if cheaper21 == "Gate"
+                    else f"OKX taker you effectively pay after the {ro21}% rebate (Gate: {p21(gn21_t)})"),
     ))
 
 
