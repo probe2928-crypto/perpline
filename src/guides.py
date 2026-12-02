@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -2495,6 +2495,127 @@ def _guides(V, pct, net, link, config, tg_dm):
         side_big=p22(cn22_t if cheaper22 == "BTCC" else on22_t),
         side_label=(f"BTCC taker you effectively pay after the {rc22}% rebate (OKX: {p22(on22_t)})" if cheaper22 == "BTCC"
                     else f"OKX taker you effectively pay after the {ro22}% rebate (BTCC: {p22(cn22_t)})"),
+    ))
+
+    # ---- Bitget vs Bitunix futures fees (2026-12-02, 서이오) ------------------------------------------------
+    # Target query: "bitget vs bitunix" / "bitunix vs bitget" (SERP 12/2: airdropalert, cryptowinrate, iseoptions,
+    #  Bitget Academy self-comparison - no dollar-per-month page).
+    # No new numbers. 12/2 re-read of both official pages was blocked (fetch permission), so each fact keeps its check date:
+    #  Bitget standard futures 0.02% / 0.06%, VIP by volume/assets/BGB, funding every 8 hours (Trading Fees FAQ updated 2026-08-20,
+    #   checked 2026-11-03 and 2026-11-23); Bitget UID steps (support article dated 2026-01-30, checked 2026-11-19/23).
+    #  Bitunix (U_FEE dated 2026-09-07, checked 2026-11-26): VIP0 0.02/0.06, VIP1 0.02/0.05 by meeting any one of
+    #   1,000 USDT balance / 1,000,000 USDT 30d futures / 100,000 USDT 30d spot; funding (U_TERMS, checked 2026-11-26):
+    #   typically 8h at 00/08/16 UTC+8, some low-liquidity pairs hourly.
+    #  Bitget VIP thresholds and rates not verified -> not stated. No official Bitunix UID article -> generic wording.
+    xg23, xu23 = V["bitget"], V["bitunix"]
+    assert (xg23["maker"], xg23["taker"]) == (MAKER, TAKER), "Bitget fee in VENUES no longer matches the verified guide numbers"
+    assert (xu23["maker"], xu23["taker"]) == (U_MAKER, U_TAKER), "Bitunix fee in VENUES no longer matches the verified guide numbers"
+    rg23, ru23 = xg23["rebate"], xu23["rebate"]
+    sign23g, sign23u = link(xg23, "guide-bitget-vs-bitunix"), link(xu23, "guide-bitget-vs-bitunix")
+    def s23(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    pos23, n23 = 8000, 25
+    def leg23(m, t, k): return m * k + t * (2 - k)  # k = maker legs in a round trip
+    hab23 = [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]
+    rows23 = ""
+    for h, k in hab23:
+        g_, u_ = pos23 * leg23(MAKER, TAKER, k) / 100 * n23, pos23 * leg23(U_MAKER, U_TAKER, k) / 100 * n23
+        rows23 += (f"<tr><td>{h}</td><td>{s23(g_)}</td><td>{s23(g_ * (1 - rg23 / 100))}</td>"
+                   f"<td>{s23(u_)}</td><td>{s23(u_ * (1 - ru23 / 100))}</td></tr>")
+    gn_t, gn_m, un23_t, un23_m = net(TAKER, rg23), net(MAKER, rg23), net(U_TAKER, ru23), net(U_MAKER, ru23)
+    fill23 = pos23 * TAKER / 100                      # one taker fill, same list price on both
+    g_fill_n, u_fill_n = fill23 * (1 - rg23 / 100), fill23 * (1 - ru23 / 100)
+    mo23 = pos23 * TAKER * 2 / 100 * n23             # market both ways, list price (same on both)
+    save23 = mo23 * (1 - rg23 / 100) - mo23 * (1 - ru23 / 100)
+    u1_23 = 0.05                                      # Bitunix VIP 1 taker
+    u1n23 = net(u1_23, ru23)
+    def p23(x):
+        x = round(x, 4)
+        return pct(x) if x * 1000 == int(x * 1000) else (f"{x:.4f}".rstrip("0") + "%")
+    same_list = (MAKER, TAKER) == (U_MAKER, U_TAKER)
+    cheaper23 = "Bitunix" if un23_t < gn_t else ("Bitget" if gn_t < un23_t else None)
+    body23 = f"""
+<h2>The short version</h2>
+<p>{"On a standard account, Bitget and Bitunix charge exactly the same for perpetual futures" if same_list else "The two standard fee schedules are close"}: <b>{pct(MAKER)} for maker orders and {pct(TAKER)} for taker orders</b>{"" if same_list else f" on Bitget, {pct(U_MAKER)} / {pct(U_TAKER)} on Bitunix"}. If you compare the two on the published rates alone, there is nothing to choose between them, which is probably why most "Bitget vs Bitunix" pages end up talking about app design and coin listings instead.</p>
+<p>The difference shows up after the fee is paid. Through {config['brand']}, {ru23}% of your Bitunix futures fees come back every week, against {rg23}% on Bitget. That turns an identical {pct(TAKER)} taker rate into an effective <b>{pct(un23_t)} on Bitunix</b> and <b>{pct(gn_t)} on Bitget</b>. Bitunix also has a cheaper VIP 1 tier that you can reach by simply holding 1,000 USDT in the account. Both points are worked through in dollars below.</p>
+<p class="src">Rates from the <a href="{FAQ_URL}" target="_blank" rel="noopener">Bitget Trading Fees FAQ</a> (updated 20 Aug 2026, checked 23 Nov 2026) and <a href="{U_FEE}" target="_blank" rel="noopener">Bitunix: Bitunix Fees 2026</a> (page dated 7 Sep 2026, checked 26 Nov 2026). The rate shown in your own logged-in account always takes precedence over this page.</p>
+
+<h2>Standard fees side by side</h2>
+<p>Both exchanges work out the fee the same way: order value times the fee rate, charged once when you open a position and again when you close it. Order value means the full position, leverage included. A {s23(800)} margin at 10× is a {s23(pos23)} position, and the fee is charged on the {s23(pos23)}.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Standard account</th><th>Maker</th><th>Taker</th><th>Taker after rebate</th></tr></thead>
+  <tbody>
+    <tr><td>Bitget (standard, {rg23}% back)</td><td>{pct(MAKER)}</td><td>{pct(TAKER)}</td><td>{pct(gn_t)}</td></tr>
+    <tr><td>Bitunix (VIP 0, {ru23}% back)</td><td>{pct(U_MAKER)}</td><td>{pct(U_TAKER)}</td><td>{pct(un23_t)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for each exchange.</p>
+<p>In dollars, one {s23(pos23)} taker fill costs {s23(fill23)} at list price on either exchange. After the weekly rebate, that is {s23(g_fill_n)} on Bitget and {s23(u_fill_n)} on Bitunix. Maker fills follow the same pattern: {pct(gn_m)} effective on Bitget, {pct(un23_m)} on Bitunix.</p>
+
+<h2>One month of trading on each</h2>
+<p>Take one trader with a {s23(pos23)} position, opened and closed {n23} times in a month, and run it through three order habits on both exchanges at the standard level.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Bitget fees</th><th>Bitget after {rg23}%</th><th>Bitunix fees</th><th>Bitunix after {ru23}%</th></tr></thead>
+  <tbody>{rows23}</tbody>
+</table></div>
+<p class="src">Arithmetic on the standard rates above. Funding, slippage, VIP discounts and promotions are not included. This shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>Read across any row and the fee columns match, because the list prices match. The rebate columns do not. With market orders both ways, the month costs {s23(mo23)} in fees on either venue, and the rebate difference alone is worth {s23(save23)}. Read down the rows and you see the bigger lever: going from market orders to limit orders on both legs cuts the bill by two thirds before any rebate, because the maker rate is a third of the taker rate on both exchanges. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders count as which, including when a limit order still fills as a taker.</p>
+
+<h2>VIP levels and the 1,000 USDT shortcut</h2>
+<p>Bitunix publishes its VIP table on the same fee page. <b>VIP 1</b> keeps the {pct(U_MAKER)} maker rate and lowers taker to {pct(u1_23)}. You qualify by meeting <b>any one</b> of three conditions: 1,000,000 USDT of futures volume in 30 days, 100,000 USDT of spot volume in 30 days, or a 1,000 USDT account balance. The balance route is the unusual one. A trader who keeps a four-figure balance on Bitunix anyway reaches VIP 1 without trading more, and after the {ru23}% rebate that taker rate becomes {p23(u1n23)}.</p>
+<p>Bitget also lowers fees as you move up its VIP levels, which its FAQ says depend on trading volume, assets or BGB holdings. We have not reproduced Bitget's tier thresholds or VIP rates here because we did not confirm the current table on Bitget's own pages for this guide. If you expect to trade in size, open the live VIP page in your Bitget account and compare it with the rebate. The two work differently: a VIP discount lowers the rate you pay, while the rebate returns a share of whatever you did pay, so a lower VIP rate means a smaller rebate in dollars but a lower total cost.</p>
+<p class="src">Bitunix VIP figures from <a href="{U_FEE}" target="_blank" rel="noopener">Bitunix's fee and VIP page</a> (dated 7 Sep 2026), checked 26 Nov 2026. Bitget VIP basis from the <a href="{FAQ_URL}" target="_blank" rel="noopener">Bitget Trading Fees FAQ</a>, checked 23 Nov 2026. Programmes change; check before relying on a tier.</p>
+
+<h2>Funding is separate on both</h2>
+<p>Perpetual futures carry funding, a payment between long and short holders that keeps the contract price close to spot. Bitget's FAQ says funding is exchanged every 8 hours. Bitunix says its funding typically settles every 8 hours, at 00:00, 08:00 and 16:00 UTC+8, and that some low-liquidity pairs may settle every hour. On both, the amount is your position value times the live funding rate; when the rate is positive, longs pay shorts.</p>
+<p>Funding goes from trader to trader, not to the exchange, so no rebate applies to it on either venue. If you hold positions across several settlements, check the live rate and countdown on the contract page before you open. Our <a href="how-funding-fees-work.html">funding fees guide</a> walks through the formula.</p>
+<p class="src">Funding: <a href="{FAQ_URL}" target="_blank" rel="noopener">Bitget Trading Fees FAQ</a> (checked 3 Nov 2026) and <a href="{U_TERMS}" target="_blank" rel="noopener">Bitunix Academy: futures page terms</a> (checked 26 Nov 2026).</p>
+
+<h2>So which one?</h2>
+<p>On fees alone, {f"{cheaper23} comes out cheaper once the rebate is counted, on every order habit, because the list prices are identical and the rebate share is larger" if cheaper23 else "the two come out level once the rebate is counted"}. The gap is a few cents per trade, not a reason to abandon a platform you already know well. It matters most for traders who use market orders heavily, since that is where the dollar amounts are largest.</p>
+<p>Fees are not the only test. Check that the exchange serves your country, lists the pairs you trade, and supports the order types you rely on, such as post-only limits and reduce-only stops. For each exchange in depth, read our <a href="bitget-futures-fees.html">Bitget futures fees guide</a> and <a href="bitunix-futures-fees.html">Bitunix futures fees guide</a>, or compare every venue by the taker fee left after the rebate in the <a href="../index.html#venues">exchange ranking</a>. The <a href="../tools/futures-fee-calculator.html">futures fee calculator</a> takes your own size and trade count.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Open a new account through our link</b><p><a href="{sign23u}" target="_blank" rel="sponsored nofollow noopener">Sign up to Bitunix ({ru23}% back)</a> or <a href="{sign23g}" target="_blank" rel="sponsored nofollow noopener">sign up to Bitget ({rg23}% back)</a>. The referral is attached by the link, so there is no code to type. It only works for a new account, not one you already have.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, and complete identity verification if the exchange asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Bitget website: hover over the profile icon in the top-right corner and click the UID to copy it. Bitget app: tap the profile icon at the top left of the Home page, then Profile. Bitunix: open your profile in the app or on the website; the UID is the account number shown there.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "Bitunix + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">Bitget UID steps from <a href="{UID_URL}" target="_blank" rel="noopener">Bitget: How to Check Your Bitget Account UID</a> (dated 30 Jan 2026), checked 23 Nov 2026. More: <a href="../exchanges/bitunix.html">Bitunix referral page</a> · <a href="../exchanges/bitget.html">Bitget referral page</a> · <a href="bitget-uid.html">How to find your Bitget UID</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Bitget and Bitunix each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs23 = [
+        ("Is Bitget or Bitunix cheaper for futures trading?",
+         f"At list price they are the same: {pct(MAKER)} maker and {pct(TAKER)} taker on a standard account at both. After {config['brand']}'s rebates ({ru23}% on Bitunix, {rg23}% on Bitget), the effective taker rate is {pct(un23_t)} on Bitunix and {pct(gn_t)} on Bitget, so Bitunix costs less per trade. Rates from each exchange's own fee page, checked November 2026."),
+        ("How do I get Bitunix VIP 1 fees?",
+         f"Bitunix's fee page lists three ways, and meeting any one is enough: a 1,000 USDT account balance, 1,000,000 USDT of futures volume in 30 days, or 100,000 USDT of spot volume in 30 days. VIP 1 lowers the futures taker rate to {pct(u1_23)} while maker stays {pct(U_MAKER)}."),
+        ("Does the rebate cover funding fees on Bitget or Bitunix?",
+         "No. Funding is paid between long and short holders, usually every 8 hours on both exchanges (some low-liquidity Bitunix pairs settle hourly). It does not go to the exchange as a fee, so only trading fees are rebated."),
+    ]
+    out.append(dict(
+        slug="bitget-vs-bitunix-futures-fees",
+        venue=xu23 if cheaper23 != "Bitget" else xg23,
+        title=f"Bitget vs Bitunix Futures Fees 2026: Same List Price, Different Bill | {config['brand']}",
+        h1="Bitget vs Bitunix: <em>the same fee, until the rebate.</em>",
+        crumb="Bitget vs Bitunix fees",
+        desc=(f"Bitget vs Bitunix futures fees: both {pct(MAKER)} maker / {pct(TAKER)} taker at standard level. A month of trades in dollars, "
+              f"Bitunix's 1,000 USDT VIP 1 route, funding, and rates after {rg23}% / {ru23}% rebates."),
+        lede=(f"Both exchanges list {pct(MAKER)} maker and {pct(TAKER)} taker on a standard account. After a {ru23}% rebate on Bitunix and {rg23}% on Bitget, "
+              "the fee you actually pay is not the same. Here is the gap per trade and per month."),
+        published="2026-12-02", modified="2026-12-02", checked="3–26 Nov 2026",
+        keyword="bitget vs bitunix",
+        body=body23, faqs=faqs23, signup=sign23u if cheaper23 != "Bitget" else sign23g,
+        side_big=pct(un23_t if cheaper23 != "Bitget" else gn_t),
+        side_label=(f"Bitunix taker you effectively pay after the {ru23}% rebate (Bitget: {pct(gn_t)})" if cheaper23 != "Bitget"
+                    else f"Bitget taker you effectively pay after the {rg23}% rebate (Bitunix: {pct(un23_t)})"),
     ))
 
 
