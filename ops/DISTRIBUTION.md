@@ -37,6 +37,10 @@
 2026-12-01 10:13 | X @chainbrief_hq (Typefully 12121037, 스레드 I OKX vs Bitget 월 비용) | x.com/chainbrief_hq/status/2127571633510756578 | 확인 불가 | 게시됨 · 가이드 okx-vs-bitget-futures-fees
 2026-12-01 | X 예약 점검 | 예약 | - | 12/2 J(12148746)·12/3 K(12223756)·12/4 M(12289125) 10:13 KST scheduled → 앞으로 3일치 확보, 추가 예약 불필요. L(12267063)은 11/30 error 그대로
 2026-12-01 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 1 계속 보관
+2026-12-02 | X @chainbrief_hq (Typefully 12148746, 스레드 J OKX UID) | 게시 실패 | - | 12/2 10:13 KST 예약이 status=error로 끝남(x_post_published_at 비어 있음, 게시 안 됨). 재예약 안 함(이미 날짜 지남)
+2026-12-02 | X @chainbrief_hq (Typefully 예약 12343777·12343778) | 예약 | - | 스레드 N BTCC vs OKX 월 수수료 달러 비교(12/5 10:13, 가이드 btcc-vs-okx-futures-fees) · 스레드 O OKX vs Gate 월 수수료 달러 비교(12/6 10:13, 가이드 okx-vs-gate-futures-fees) → 12/3 K(12223756)·12/4 M(12289125)·12/5 N·12/6 O 4일치 확보
+2026-12-02 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 1 계속 보관
+2026-12-02 | 숫자(Savri 7일, 11/25~11/30 완료일, 12/1 미집계) | - | - | 방문 63·페이지뷰 93 · 가입 클릭 목표 3(11/25~12/2; 경로 btcc·bitunix 등) · 유입: aads 36·perpline.tech 15·직접 14·google 4·chainbrief.app 3·instagram 2·aihub 2·linkedin 1·bitmedia 1 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · Savri 무료 체험 종료(통계는 12/30까지)
 
 ## 대기 글 (브라우저 연결되면 채널당 하루 1건씩 게시)
 공통: 광고 문구·수익 약속·가격 예측 금지. 마지막 줄에만 링크. utm_source는 게시 채널명으로 교체.
