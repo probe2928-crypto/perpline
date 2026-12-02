@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -2377,6 +2377,124 @@ def _guides(V, pct, net, link, config, tg_dm):
         side_big=p21(gn21_t if cheaper21 == "Gate" else on21_t),
         side_label=(f"Gate taker you effectively pay after the {rg21}% rebate (OKX: {p21(on21_t)})" if cheaper21 == "Gate"
                     else f"OKX taker you effectively pay after the {ro21}% rebate (Gate: {p21(gn21_t)})"),
+    ))
+
+    # ---- BTCC vs OKX futures fees (2026-12-02, 서이오) ----------------------------------------------------
+    # Target query: "btcc vs okx" / "btcc vs okx fees" (12/2 SERP: tradingview broker-compare pages, tradersunion, OKX Learn
+    # generic article — no page doing the dollar maths). No new numbers; 12/2 re-read was blocked (fetch permission), so each
+    # figure keeps the date it was actually read:
+    #  BTCC (C_FEE, checked 2026-11-29): VIP0 0.03/0.055, VIP1 0.025/0.05 (200 USDT value OR 500k futures 30d), VIP2 0.022/0.045;
+    #    levels refresh daily 17:00 UTC; fee on full position value (C_ACAD 2026-07-23); funding every 8h, not kept (C_ACAD2 2026-06-03).
+    #  OKX (read 2026-12-01): Lv1 0.02/0.05, liquidation at taker rate (OKX_CALC 2026-08-26, OKX_RULES_US 2026-09-09),
+    #    Regular row unchanged by VIPN (2026-03-24), funding 00/08/16 UTC default, 1/2/4h possible, 0.01% interest, no fee (OKX_FUND).
+    #  BTCC liquidation fee rule not verified -> not stated.
+    xo22, xc22 = V["okx"], V["btcc"]
+    assert (xo22["maker"], xo22["taker"]) == (O_MAKER, O_TAKER), "OKX fee in VENUES no longer matches the verified guide numbers"
+    assert (xc22["maker"], xc22["taker"]) == (C0_M, C0_T), "BTCC fee in VENUES no longer matches the verified VIP 0 numbers"
+    ro22, rc22 = xo22["rebate"], xc22["rebate"]
+    sign22o = link(xo22, "guide-btcc-vs-okx")
+    sign22c = link(xc22, "guide-btcc-vs-okx")
+    C1_M, C1_T = 0.025, 0.05
+    def s22(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p22(x):
+        return pct(round(x, 4)) if round(x, 4) * 1000 == int(round(x, 4) * 1000) else (f"{round(x, 4):.4f}".rstrip("0") + "%")
+    pos22, n22 = 5000, 20
+    def leg22(m, t, k):
+        return m * k + t * (2 - k)
+    rows22 = ""
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        o_ = pos22 * leg22(O_MAKER, O_TAKER, k) / 100 * n22
+        c_ = pos22 * leg22(C0_M, C0_T, k) / 100 * n22
+        rows22 += (f"<tr><td>{h}</td><td>{s22(o_)}</td><td>{s22(o_ * (1 - ro22 / 100))}</td>"
+                   f"<td>{s22(c_)}</td><td>{s22(c_ * (1 - rc22 / 100))}</td></tr>")
+    on22_t, on22_m = O_TAKER * (1 - ro22 / 100), O_MAKER * (1 - ro22 / 100)
+    cn22_t, cn22_m = C0_T * (1 - rc22 / 100), C0_M * (1 - rc22 / 100)
+    c1n22_t, c1n22_m = C1_T * (1 - rc22 / 100), C1_M * (1 - rc22 / 100)
+    fill22 = 10000
+    fo22, fc22 = fill22 * on22_t / 100, fill22 * cn22_t / 100
+    mid_o22 = pos22 * leg22(O_MAKER, O_TAKER, 1) / 100 * n22 * (1 - ro22 / 100)
+    mid_c22 = pos22 * leg22(C0_M, C0_T, 1) / 100 * n22 * (1 - rc22 / 100)
+    cheaper22 = "BTCC" if cn22_t < on22_t else ("OKX" if on22_t < cn22_t else None)
+    body22 = f"""
+<h2>The short version</h2>
+<p>On the published fee tables, OKX is the cheaper of the two. A new OKX account pays <b>{pct(O_MAKER)} maker and {pct(O_TAKER)} taker</b> on USDT-margined perpetual futures. A new BTCC account starts at VIP 0, which is <b>{pct(C0_M)} maker and {pct(C0_T)} taker</b>. On a {s22(fill22)} market order, that is {s22(fill22 * O_TAKER / 100)} on OKX against {s22(fill22 * C0_T / 100)} on BTCC.</p>
+<p>The order flips once a rebate is counted. Through {config['brand']}, {rc22}% of your BTCC futures fees and {ro22}% of your OKX futures fees come back in USDT every Monday. After that, the taker rate you effectively pay is <b>{p22(cn22_t)} on BTCC</b> and <b>{p22(on22_t)} on OKX</b>, or {s22(fc22)} against {s22(fo22)} on the same {s22(fill22)} fill. Maker orders end up level: {p22(cn22_m)} on both.</p>
+<p class="src">Sources: <a href="{C_FEE}" target="_blank" rel="noopener">BTCC VIP requirements and fee rates</a> (checked 29 Nov 2026) and <a href="{OKX_CALC}" target="_blank" rel="noopener">OKX: How are futures trading fees calculated?</a> (updated 26 Aug 2026, read 1 Dec 2026). Fee tables change, and OKX runs regional entities with their own terms, so the rate in your logged-in order panel is the one that applies.</p>
+
+<h2>Entry-level fees side by side</h2>
+<p>Both exchanges work out the fee on the full position value, not on the margin you post. BTCC's academy gives the example of a {s22(10000)} position opened at 20x with {s22(500)} of collateral: the fee is still charged on {s22(10000)}. OKX writes the same rule as contract value × number of contracts × price × fee rate. Leverage does not change the rate; it only changes how big a position the same margin can open.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>USDT perpetuals</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>OKX (Lv1 / Regular)</td><td>{pct(O_MAKER)}</td><td>{pct(O_TAKER)}</td><td>{ro22}%</td><td>{p22(on22_m)}</td><td>{p22(on22_t)}</td></tr>
+    <tr><td>BTCC (VIP 0)</td><td>{pct(C0_M)}</td><td>{pct(C0_T)}</td><td>{rc22}%</td><td>{p22(cn22_m)}</td><td>{p22(cn22_t)}</td></tr>
+    <tr><td>BTCC (VIP 1)</td><td>{pct(C1_M)}</td><td>{pct(C1_T)}</td><td>{rc22}%</td><td>{p22(c1n22_m)}</td><td>{p22(c1n22_t)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). BTCC fee basis from <a href="{C_ACAD}" target="_blank" rel="noopener">BTCC Academy</a> (updated 23 Jul 2026, checked 29 Nov 2026).</p>
+<p>The BTCC VIP 1 row matters more than it looks. BTCC moves an account to VIP 1 when its estimated value reaches <b>200 USDT</b>, or after 500,000 USDT of futures volume in 30 days; meeting either is enough, and levels refresh daily at 17:00 UTC. A trader who keeps a few hundred dollars on the exchange is therefore on {pct(C1_M)} / {pct(C1_T)}, the same taker rate as OKX's entry level before any rebate. OKX's Regular level covers anyone under $5 million of 30-day futures volume, with the level set by assets or volume, whichever is better for you.</p>
+<p class="src">OKX levels from the <a href="{OKX_RULES_US}" target="_blank" rel="noopener">OKX Trading Fee Rules FAQ</a> (updated 9 Sep 2026) and <a href="{OKX_VIPN}" target="_blank" rel="noopener">VIP threshold notice</a> (24 Mar 2026), read 1 Dec 2026.</p>
+
+<h2>A month of trading on each</h2>
+<p>Take a trader who opens and closes a {s22(pos22)} position {n22} times a month, for example {s22(500)} of margin at 10x. That is {s22(pos22 * 2 * n22)} of monthly volume, well inside OKX's Regular level and below BTCC's 500,000 volume route, so we use BTCC VIP 0 here to keep the comparison strict.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>OKX list</th><th>OKX after {ro22}%</th><th>BTCC VIP 0 list</th><th>BTCC after {rc22}%</th></tr></thead>
+  <tbody>{rows22}</tbody>
+</table></div>
+<p class="src">Arithmetic on the entry rates above. Funding, slippage, promotions and VIP upgrades are not included. It shows costs only and is not a forecast of anyone's trading.</p>
+<p>Three things stand out. Before any rebate, OKX is cheaper on every row. After the rebate, BTCC is cheaper whenever a market order is involved, by {s22(mid_o22 - mid_c22)} a month on the middle row, which is how most people actually trade: patient on the way in, a market order or stop on the way out. And on the bottom row, where both legs are limit orders, the two come out the same. If you trade almost entirely with resting orders, the rebate gap disappears and other things should decide. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders count as which.</p>
+
+<h2>Funding on BTCC and OKX</h2>
+<p>Funding is the payment between long and short holders that keeps a perpetual close to the spot price. Both exchanges settle it every eight hours by default. OKX names the times, 00:00, 08:00 and 16:00 UTC, and says some contracts can switch to 1, 2 or 4-hour intervals; its formula includes a 0.01% interest-rate component. BTCC describes funding as a charge longs and shorts pay each other every eight hours.</p>
+<p>Both say the exchange keeps none of it, which is also why no rebate applies to funding on either. For trades that last minutes or hours, the trading fee is the bigger, more predictable cost. For positions held over many funding times, check the live rate on the contract page before opening. The <a href="how-funding-fees-work.html">funding fees guide</a> shows the arithmetic.</p>
+<p class="src">Funding: <a href="{OKX_FUND}" target="_blank" rel="noopener">OKX perpetual funding fee mechanism</a> (updated 28 Oct 2026, read 1 Dec 2026) and <a href="{C_ACAD2}" target="_blank" rel="noopener">BTCC Academy: About BTCC fees</a> (updated 3 Jun 2026, checked 29 Nov 2026). OKX also says a forced liquidation is charged at the current taker rate.</p>
+
+<h2>So which one?</h2>
+<p>If you are not using a rebate, OKX's entry rate is lower than BTCC's VIP 0, and level with BTCC's VIP 1 on taker. With {config['brand']}'s rebates, {"<b>" + cheaper22 + "</b> works out cheaper for taker fills, by " + s22(abs(fo22 - fc22)) + " per " + s22(fill22) if cheaper22 else "the two cost the same for taker fills"}, and the two are level for maker fills.</p>
+<p>Fees are rarely the whole decision. OKX is a large venue with deep BTC and ETH books, options and spot in the same account. BTCC is a smaller, futures-focused venue whose VIP table rewards simply keeping a modest balance on the exchange. Check which one serves your country, whether it lists the contracts you trade, and which app you are comfortable using when a position moves fast. For more depth, read the <a href="btcc-futures-fees.html">BTCC futures fees guide</a> and <a href="okx-futures-fees.html">OKX futures fees guide</a>, see <a href="btcc-vs-bitunix-futures-fees.html">BTCC vs Bitunix</a> and <a href="okx-vs-bitget-futures-fees.html">OKX vs Bitget</a>, or compare every venue in the <a href="../index.html#venues">exchange ranking</a> and the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Open a new account through our link</b><p><a href="{sign22c}" target="_blank" rel="sponsored nofollow noopener">Sign up to BTCC ({rc22}% back)</a> or <a href="{sign22o}" target="_blank" rel="sponsored nofollow noopener">sign up to OKX ({ro22}% back)</a>. The referral is attached by the link, so there is no code to type. It only works for a new account.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, and complete identity verification if the exchange asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>BTCC: open your account profile in the app or on the website; the UID is the account number shown there. OKX website: hover over the profile option, or open Profile &gt; Personal info and use the copy button; app: open the menu, then User Center.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "BTCC + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">More on each account: <a href="../exchanges/btcc.html">BTCC referral page</a> · <a href="../exchanges/okx.html">OKX referral page</a> · <a href="okx-uid.html">How to find your OKX UID</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">BTCC and OKX each decide which countries they serve, and OKX operates through regional entities with different products, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs22 = [
+        ("Is BTCC or OKX cheaper for futures trading?",
+         f"At list price, OKX: {pct(O_MAKER)} maker / {pct(O_TAKER)} taker for a new account, against {pct(C0_M)} / {pct(C0_T)} at BTCC VIP 0 (BTCC table checked 29 November 2026, OKX read 1 December 2026). After {config['brand']}'s rebates, {rc22}% on BTCC and {ro22}% on OKX, the effective taker rate is {p22(cn22_t)} on BTCC and {p22(on22_t)} on OKX, and maker is {p22(cn22_m)} on both."),
+        ("How do I get BTCC VIP 1 fees?",
+         f"BTCC's table lists three routes and any one is enough: an estimated account value of 200 USDT, 500,000 USDT of futures volume in 30 days, or 100,000 USDT of spot volume in 30 days. VIP 1 is {pct(C1_M)} maker and {pct(C1_T)} taker, and levels refresh daily at 17:00 UTC."),
+        ("Can I get the rebate on a BTCC or OKX account I already have?",
+         f"No. The referral is attached when an account is created, so the {config['brand']} rebate applies only to a new account opened through our link. On that account, {rc22}% of your BTCC futures fees or {ro22}% of your OKX futures fees come back in USDT every Monday. Funding payments are not rebated."),
+    ]
+    out.append(dict(
+        slug="btcc-vs-okx-futures-fees",
+        venue=xc22 if cheaper22 == "BTCC" else xo22,
+        title=f"BTCC vs OKX Futures Fees 2026: List Price vs After-Rebate Cost | {config['brand']}",
+        h1="BTCC vs OKX: <em>cheaper on paper is not cheaper on the bill.</em>",
+        crumb="BTCC vs OKX fees",
+        desc=(f"BTCC vs OKX futures fees: OKX {pct(O_MAKER)}/{pct(O_TAKER)} vs BTCC VIP 0 {pct(C0_M)}/{pct(C0_T)}. "
+              f"A month of trades in dollars, BTCC's 200 USDT VIP 1 route, funding, and rates after {rc22}% / {ro22}% rebates."),
+        lede=(f"OKX charges less at list price. After a {rc22}% rebate on BTCC and {ro22}% on OKX, the taker fee you actually pay flips. "
+              "Here are the numbers, per trade and per month."),
+        published="2026-12-02", modified="2026-12-02", checked="29 Nov–1 Dec 2026",
+        keyword="btcc vs okx",
+        body=body22, faqs=faqs22, signup=sign22c if cheaper22 == "BTCC" else sign22o,
+        side_big=p22(cn22_t if cheaper22 == "BTCC" else on22_t),
+        side_label=(f"BTCC taker you effectively pay after the {rc22}% rebate (OKX: {p22(on22_t)})" if cheaper22 == "BTCC"
+                    else f"OKX taker you effectively pay after the {ro22}% rebate (BTCC: {p22(cn22_t)})"),
     ))
 
 
