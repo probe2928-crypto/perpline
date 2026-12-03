@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -2616,6 +2616,124 @@ def _guides(V, pct, net, link, config, tg_dm):
         side_big=pct(un23_t if cheaper23 != "Bitget" else gn_t),
         side_label=(f"Bitunix taker you effectively pay after the {ru23}% rebate (Bitget: {pct(gn_t)})" if cheaper23 != "Bitget"
                     else f"Bitget taker you effectively pay after the {rg23}% rebate (Bitunix: {pct(un23_t)})"),
+    ))
+
+    # ---- BTCC vs BingX futures fees (2026-12-03, 서이오) ------------------------------------------------
+    # Target query: "btcc vs bingx" / "bingx vs btcc fees" (12/3 SERP: medium 3-way blog, tradingview/sourceforge broker
+    #  compare pages, tradersunion — no page doing the dollar maths after rebates).
+    # No new numbers. 12/3 re-read of both official pages was blocked (fetch permission), so each fact keeps its check date:
+    #  BTCC (C_FEE, checked 2026-11-29): VIP0 0.03/0.055, VIP1 0.025/0.05 (200 USDT value OR 500k futures 30d), levels refresh
+    #   daily 17:00 UTC; fee on full position value (C_ACAD, 2026-07-23); funding every 8h between traders (C_ACAD2, 2026-06-03).
+    #  BingX (B_FEE, checked 2026-11-25): 0.02/0.05, VIP discount mentioned without a table, funding 00/08/16 UTC+8,
+    #   rate clamped -0.3%..0.3%, liquidation at Margin Rate <= 0.5% MMR + taker rate; UID steps (B_UID, checked 2026-11-27).
+    #  BingX VIP thresholds and BTCC liquidation fee rule not verified -> not stated.
+    xc24, xb24 = V["btcc"], V["bingx"]
+    assert (xc24["maker"], xc24["taker"]) == (C0_M, C0_T), "BTCC fee in VENUES no longer matches the verified VIP 0 numbers"
+    assert (xb24["maker"], xb24["taker"]) == (B_MAKER, B_TAKER), "BingX fee in VENUES no longer matches the verified guide numbers"
+    rc24, rb24 = xc24["rebate"], xb24["rebate"]
+    sign24c, sign24b = link(xc24, "guide-btcc-vs-bingx"), link(xb24, "guide-btcc-vs-bingx")
+    def s24(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p24(x):
+        x = round(x, 4)
+        return pct(x) if x * 1000 == int(x * 1000) else (f"{x:.4f}".rstrip("0") + "%")
+    pos24, n24 = 10000, 20
+    def leg24(m, t, k): return m * k + t * (2 - k)  # k = maker legs in a round trip
+    rows24 = ""
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        c_ = pos24 * leg24(C0_M, C0_T, k) / 100 * n24
+        b_ = pos24 * leg24(B_MAKER, B_TAKER, k) / 100 * n24
+        rows24 += (f"<tr><td>{h}</td><td>{s24(c_)}</td><td>{s24(c_ * (1 - rc24 / 100))}</td>"
+                   f"<td>{s24(b_)}</td><td>{s24(b_ * (1 - rb24 / 100))}</td></tr>")
+    cn24_t, cn24_m = net(C0_T, rc24), net(C0_M, rc24)
+    c1n24_t, c1n24_m = net(C1_T, rc24), net(C1_M, rc24)
+    bn24_t, bn24_m = net(B_TAKER, rb24), net(B_MAKER, rb24)
+    # share of maker fills at which the two effective costs meet (after rebates)
+    d_t, d_m = bn24_t - cn24_t, cn24_m - bn24_m
+    cross24 = d_t / (d_t + d_m) if d_t > 0 and d_m > 0 else None
+    fill24 = pos24 * C0_T / 100, pos24 * B_TAKER / 100
+    fill24n = pos24 * cn24_t / 100, pos24 * bn24_t / 100
+    mid24 = (pos24 * leg24(C0_M, C0_T, 1) / 100 * n24 * (1 - rc24 / 100), pos24 * leg24(B_MAKER, B_TAKER, 1) / 100 * n24 * (1 - rb24 / 100))
+    cheaper24 = "BTCC" if cn24_t < bn24_t else ("BingX" if bn24_t < cn24_t else None)
+    body24 = f"""
+<h2>The short version</h2>
+<p>At list price, BingX is the cheaper of the two on every kind of order. A standard BingX account pays <b>{pct(B_MAKER)} maker and {pct(B_TAKER)} taker</b> on perpetual futures. A new BTCC account starts at VIP 0, which is <b>{pct(C0_M)} maker and {pct(C0_T)} taker</b>. On a {s24(pos24)} market order that is {s24(fill24[1])} on BingX against {s24(fill24[0])} on BTCC.</p>
+<p>Count the rebate and the picture changes for taker orders. Through {config['brand']}, {rc24}% of your BTCC futures fees and {rb24}% of your BingX futures fees come back in USDT every Monday. The taker rate you effectively pay becomes <b>{p24(cn24_t)} on BTCC</b> and <b>{p24(bn24_t)} on BingX</b>, or {s24(fill24n[0])} against {s24(fill24n[1])} on the same {s24(pos24)} fill. Maker orders stay slightly cheaper on BingX: {p24(bn24_m)} against {p24(cn24_m)}.</p>
+<p class="src">Sources: <a href="{C_FEE}" target="_blank" rel="noopener">BTCC VIP requirements and fee rates</a> (checked 29 Nov 2026) and <a href="{B_FEE}" target="_blank" rel="noopener">BingX: Perpetual Futures Fee Schedule</a> (checked 25 Nov 2026). A re-read on 3 Dec 2026 was not possible from our side, so each figure carries the date we actually read it. The rate in your own logged-in order panel always takes precedence.</p>
+
+<h2>Fees side by side, before and after the rebate</h2>
+<p>Both exchanges charge the fee on the full position value, not on the margin you post. BTCC's academy uses the example of a {s24(10000)} position opened at 20x with {s24(500)} of collateral, and the fee is still worked out on {s24(10000)}. You pay once when you open and once when you close.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>BingX (standard)</td><td>{pct(B_MAKER)}</td><td>{pct(B_TAKER)}</td><td>{rb24}%</td><td>{p24(bn24_m)}</td><td>{p24(bn24_t)}</td></tr>
+    <tr><td>BTCC (VIP 0)</td><td>{pct(C0_M)}</td><td>{pct(C0_T)}</td><td>{rc24}%</td><td>{p24(cn24_m)}</td><td>{p24(cn24_t)}</td></tr>
+    <tr><td>BTCC (VIP 1)</td><td>{pct(C1_M)}</td><td>{pct(C1_T)}</td><td>{rc24}%</td><td>{p24(c1n24_m)}</td><td>{p24(c1n24_t)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms. BTCC fee basis from <a href="{C_ACAD}" target="_blank" rel="noopener">BTCC Academy</a> (updated 23 Jul 2026, checked 29 Nov 2026).</p>
+<p>Look at the BTCC VIP 1 row. BTCC moves an account to VIP 1 once its estimated value reaches <b>200 USDT</b>, or after 500,000 USDT of futures volume in 30 days; either one is enough, and levels refresh daily at 17:00 UTC. At VIP 1 the list taker rate is {pct(C1_T)}, the same as BingX's standard rate, and after the rebate it is {p24(c1n24_t)} taker and {p24(c1n24_m)} maker, below BingX on both. BingX says VIP users get a trading fee discount, but its fee schedule page does not show the tiers, so we have not quoted any BingX VIP rate here.</p>
+
+<h2>One month of trading on each</h2>
+<p>Take a trader who opens and closes a {s24(pos24)} position {n24} times in a month, for example {s24(1000)} of margin at 10x. That is {s24(pos24 * 2 * n24)} of monthly volume, under BTCC's 500,000 volume route, so the table uses BTCC VIP 0 to keep the comparison strict. A trader holding 200 USDT or more on BTCC would pay less than shown.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>BTCC list</th><th>BTCC after {rc24}%</th><th>BingX list</th><th>BingX after {rb24}%</th></tr></thead>
+  <tbody>{rows24}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, VIP discounts and promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>Read the list columns and BingX wins every row. Read the after-rebate columns and BTCC wins whenever a market order is involved, by {s24(mid24[1] - mid24[0])} a month on the middle row, which is how many people actually trade: a resting limit order to get in, a market order or stop to get out. On the bottom row, with limit orders on both legs, BingX stays a little cheaper.</p>
+{f'<p>Where is the tipping point? With these rates and rebates, BTCC costs less until about <b>{cross24 * 100:.0f}% of your fills are maker fills</b>. Only a trader who almost never takes liquidity would pay less on BingX. If you are not sure of your own mix, look at last month\'s trade history: every stop-loss, liquidation and market close counts as a taker fill. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders count as which.</p>' if cross24 else ''}
+
+<h2>Funding and liquidation</h2>
+<p>Funding is the payment between long and short holders that keeps a perpetual close to the spot price. BingX settles it at 00:00, 08:00 and 16:00 UTC+8, which is 16:00, 00:00 and 08:00 UTC, and caps the rate between −0.3% and 0.3% per period. When the rate is positive, longs pay shorts. BTCC describes funding as a payment between longs and shorts every eight hours. On both, the money goes from trader to trader, not to the exchange, so no rebate applies to it. If you hold through several settlements, check the live rate and countdown on the contract page first; our <a href="how-funding-fees-work.html">funding fees guide</a> walks through the formula.</p>
+<p>The taker rate also shows up in BingX's liquidation rule. Its fee schedule says a position is liquidated when the margin rate falls to the maintenance margin rate of 0.5% plus the taker fee rate. That is one more reason the taker rate is worth knowing even if you mostly use limit orders. We did not confirm BTCC's liquidation fee rule for this guide, so we leave it out rather than guess.</p>
+<p class="src">Funding and liquidation: <a href="{B_FEE}" target="_blank" rel="noopener">BingX fee schedule</a> (checked 25 Nov 2026) and <a href="{C_ACAD2}" target="_blank" rel="noopener">BTCC Academy: About BTCC fees</a> (updated 3 Jun 2026, checked 29 Nov 2026).</p>
+
+<h2>So which one?</h2>
+<p>Without a rebate, BingX is the cheaper venue on paper, and level with BTCC VIP 1 on taker. With {config['brand']}'s rebates, {"<b>" + cheaper24 + "</b> costs less on taker fills, by " + s24(abs(fill24n[1] - fill24n[0])) + " per " + s24(pos24) if cheaper24 else "the two cost the same on taker fills"}, while BingX keeps a small edge on maker fills. For most mixed traders that makes BTCC the cheaper bill; for a strict limit-order trader the gap is a few cents either way.</p>
+<p>Fees are one test among several. Check that the exchange serves your country, lists the contracts you trade, and supports the order types you rely on, such as post-only limits and reduce-only stops. For each exchange in depth, read the <a href="btcc-futures-fees.html">BTCC futures fees guide</a> and the <a href="bingx-futures-fees.html">BingX futures fees guide</a>, see <a href="btcc-vs-okx-futures-fees.html">BTCC vs OKX</a> and <a href="bitunix-vs-bingx-futures-fees.html">Bitunix vs BingX</a>, or compare every venue in the <a href="../index.html#venues">exchange ranking</a>. The <a href="../tools/futures-fee-calculator.html">futures fee calculator</a> takes your own size and trade count.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Open a new account through our link</b><p><a href="{sign24c}" target="_blank" rel="sponsored nofollow noopener">Sign up to BTCC ({rc24}% back)</a> or <a href="{sign24b}" target="_blank" rel="sponsored nofollow noopener">sign up to BingX ({rb24}% back)</a>. The referral is attached by the link, so there is no code to type. It only works for a new account, not one you already have.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, and complete identity verification if the exchange asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>BingX website: move the cursor over the profile icon in the top-right corner; the UID is in the dropdown with a copy icon. BingX app: tap the Profile icon in the upper-left corner; the UID is beside your avatar. BTCC: open your account profile in the app or on the website; the UID is the account number shown there.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "BTCC + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">BingX UID steps from <a href="{B_UID}" target="_blank" rel="noopener">BingX Tutorial: How to Find My UID?</a>, checked 27 Nov 2026. More: <a href="../exchanges/btcc.html">BTCC referral page</a> · <a href="../exchanges/bingx.html">BingX referral page</a> · <a href="bingx-uid.html">How to find your BingX UID</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">BTCC and BingX each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs24 = [
+        ("Is BTCC or BingX cheaper for futures trading?",
+         f"At list price BingX is cheaper: {pct(B_MAKER)} maker and {pct(B_TAKER)} taker, against {pct(C0_M)} and {pct(C0_T)} on a new BTCC account (VIP 0). After {config['brand']}'s rebates ({rc24}% on BTCC, {rb24}% on BingX), the effective taker rate is {p24(cn24_t)} on BTCC and {p24(bn24_t)} on BingX, so BTCC costs less on market orders while BingX stays slightly cheaper on limit orders ({p24(bn24_m)} vs {p24(cn24_m)}). Rates from each exchange's own fee page, checked November 2026."),
+        ("How do I get BTCC VIP 1 fees?",
+         f"BTCC's VIP table moves an account to VIP 1 once its estimated value reaches 200 USDT, or after 500,000 USDT of futures volume in 30 days. Either one is enough, and levels refresh daily at 17:00 UTC. VIP 1 pays {pct(C1_M)} maker and {pct(C1_T)} taker."),
+        ("Does the rebate cover funding fees on BTCC or BingX?",
+         "No. Funding is paid between long and short holders, every 8 hours on both exchanges, and does not go to the exchange as a fee. Only trading fees are rebated."),
+    ]
+    out.append(dict(
+        slug="btcc-vs-bingx-futures-fees",
+        venue=xc24 if cheaper24 != "BingX" else xb24,
+        title=f"BTCC vs BingX Futures Fees 2026: Maker, Taker & After-Rebate Cost | {config['brand']}",
+        h1="BTCC vs BingX: <em>BingX is cheaper, until you count the rebate.</em>",
+        crumb="BTCC vs BingX fees",
+        desc=(f"BTCC vs BingX futures fees: BingX {pct(B_MAKER)}/{pct(B_TAKER)} vs BTCC VIP 0 {pct(C0_M)}/{pct(C0_T)}. "
+              f"A month of trades in dollars, BTCC's 200 USDT VIP 1 route, funding, and rates after {rc24}% / {rb24}% rebates."),
+        lede=(f"BingX charges less at list price on every order. After a {rc24}% rebate on BTCC and {rb24}% on BingX, "
+              "market orders cost less on BTCC while limit orders stay a touch cheaper on BingX. Here is the gap per trade and per month."),
+        published="2026-12-03", modified="2026-12-03", checked="25–29 Nov 2026",
+        keyword="btcc vs bingx",
+        body=body24, faqs=faqs24, signup=sign24c if cheaper24 != "BingX" else sign24b,
+        side_big=p24(cn24_t if cheaper24 != "BingX" else bn24_t),
+        side_label=(f"BTCC VIP 0 taker you effectively pay after the {rc24}% rebate (BingX: {p24(bn24_t)})" if cheaper24 != "BingX"
+                    else f"BingX taker you effectively pay after the {rb24}% rebate (BTCC: {p24(cn24_t)})"),
     ))
 
 
