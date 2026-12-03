@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -2734,6 +2734,125 @@ def _guides(V, pct, net, link, config, tg_dm):
         side_big=p24(cn24_t if cheaper24 != "BingX" else bn24_t),
         side_label=(f"BTCC VIP 0 taker you effectively pay after the {rc24}% rebate (BingX: {p24(bn24_t)})" if cheaper24 != "BingX"
                     else f"BingX taker you effectively pay after the {rb24}% rebate (BTCC: {p24(cn24_t)})"),
+    ))
+
+    # ---- Bitget vs BTCC futures fees (2026-12-03 오후, 서이오) ------------------------------------------
+    # Target query: "bitget vs btcc" / "btcc vs bitget fees" (12/3 SERP: Bitget Academy self-pages, coinstats/mitrade
+    #  syndicated news piece, OKX Learn generic — no page doing the dollar maths after rebates).
+    # No new numbers. 12/3 re-read of both official pages was blocked (fetch permission), so each fact keeps its check date:
+    #  Bitget (FAQ_URL, updated 20 Aug 2026, checked 23 Nov 2026): standard 0.02/0.06, VIP by volume/assets/BGB, funding every 8h;
+    #   UID steps (UID_URL, dated 30 Jan 2026, checked 23 Nov 2026).
+    #  BTCC (C_FEE, checked 29 Nov 2026): VIP0 0.03/0.055, VIP1 0.025/0.05 (200 USDT OR 500k futures 30d), refresh 17:00 UTC;
+    #   fee on full position value (C_ACAD); funding every 8h between traders (C_ACAD2).
+    #  Bitget VIP rates and BTCC liquidation rule not verified -> not stated.
+    xg25, xc25 = V["bitget"], V["btcc"]
+    assert (xg25["maker"], xg25["taker"]) == (MAKER, TAKER), "Bitget fee in VENUES no longer matches the verified guide numbers"
+    assert (xc25["maker"], xc25["taker"]) == (C0_M, C0_T), "BTCC fee in VENUES no longer matches the verified VIP 0 numbers"
+    rg25, rc25 = xg25["rebate"], xc25["rebate"]
+    sign25g, sign25c = link(xg25, "guide-bitget-vs-btcc"), link(xc25, "guide-bitget-vs-btcc")
+    def s25(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p25(x):
+        x = round(x, 4)
+        return pct(x) if x * 1000 == int(x * 1000) else (f"{x:.4f}".rstrip("0") + "%")
+    pos25, n25 = 5000, 30
+    def leg25(m, t, k): return m * k + t * (2 - k)  # k = maker legs in a round trip
+    rows25, month25 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        g_ = pos25 * leg25(MAKER, TAKER, k) / 100 * n25
+        c_ = pos25 * leg25(C0_M, C0_T, k) / 100 * n25
+        month25.append((g_, g_ * (1 - rg25 / 100), c_, c_ * (1 - rc25 / 100)))
+        rows25 += (f"<tr><td>{h}</td><td>{s25(g_)}</td><td>{s25(g_ * (1 - rg25 / 100))}</td>"
+                   f"<td>{s25(c_)}</td><td>{s25(c_ * (1 - rc25 / 100))}</td></tr>")
+    gn25_t, gn25_m = net(TAKER, rg25), net(MAKER, rg25)
+    cn25_t, cn25_m = net(C0_T, rc25), net(C0_M, rc25)
+    c1n25_t, c1n25_m = net(C1_T, rc25), net(C1_M, rc25)
+    # list-price tipping point: share of maker fills at which Bitget and BTCC VIP 0 cost the same
+    dt25, dm25 = TAKER - C0_T, C0_M - MAKER
+    cross25 = dt25 / (dt25 + dm25) if dt25 > 0 and dm25 > 0 else None
+    fill25 = pos25 * TAKER / 100, pos25 * C0_T / 100
+    fill25n = pos25 * gn25_t / 100, pos25 * cn25_t / 100
+    same_m25 = abs(gn25_m - cn25_m) < 1e-9
+    cheaper25 = "BTCC" if cn25_t < gn25_t else ("Bitget" if gn25_t < cn25_t else None)
+    body25 = f"""
+<h2>The short version</h2>
+<p>Bitget and BTCC split the list prices between them. A standard Bitget account pays <b>{pct(MAKER)} maker and {pct(TAKER)} taker</b> on USDT-margined perpetual futures. A new BTCC account starts at VIP 0, which is <b>{pct(C0_M)} maker and {pct(C0_T)} taker</b>. So Bitget is cheaper for limit orders that rest on the book, and BTCC is cheaper for market orders. On a {s25(pos25)} market order the fee is {s25(fill25[0])} on Bitget and {s25(fill25[1])} on BTCC.</p>
+<p>The rebate settles the question. Through {config['brand']}, {rc25}% of your BTCC futures fees and {rg25}% of your Bitget futures fees come back in USDT every Monday. After that, the taker rate you effectively pay is <b>{p25(cn25_t)} on BTCC</b> against <b>{p25(gn25_t)} on Bitget</b>, and the maker rate is {p25(cn25_m)} on BTCC against {p25(gn25_m)} on Bitget{" — exactly level" if same_m25 else ""}. Bitget's list-price advantage on maker orders disappears, and BTCC's advantage on taker orders gets wider.</p>
+<p class="src">Sources: <a href="{FAQ_URL}" target="_blank" rel="noopener">Bitget Trading Fees FAQ</a> (updated 20 Aug 2026, checked 23 Nov 2026) and <a href="{C_FEE}" target="_blank" rel="noopener">BTCC VIP requirements and fee rates</a> (checked 29 Nov 2026). We could not re-open either page on 3 Dec 2026, so each figure carries the date we actually read it. The rate in your own logged-in order panel always takes precedence.</p>
+
+<h2>Fees side by side, before and after the rebate</h2>
+<p>Both exchanges charge the fee on the full position value, not on the margin you put up, and they charge it twice: once to open, once to close. BTCC's academy gives the example of a {s25(10000)} position opened at 20x with {s25(500)} of collateral; the fee is still worked out on {s25(10000)}. Bitget's FAQ describes the same order-value basis.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>Bitget (standard)</td><td>{pct(MAKER)}</td><td>{pct(TAKER)}</td><td>{rg25}%</td><td>{p25(gn25_m)}</td><td>{p25(gn25_t)}</td></tr>
+    <tr><td>BTCC (VIP 0)</td><td>{pct(C0_M)}</td><td>{pct(C0_T)}</td><td>{rc25}%</td><td>{p25(cn25_m)}</td><td>{p25(cn25_t)}</td></tr>
+    <tr><td>BTCC (VIP 1)</td><td>{pct(C1_M)}</td><td>{pct(C1_T)}</td><td>{rc25}%</td><td>{p25(c1n25_m)}</td><td>{p25(c1n25_t)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms. BTCC fee basis from <a href="{C_ACAD}" target="_blank" rel="noopener">BTCC Academy</a> (updated 23 Jul 2026, checked 29 Nov 2026).</p>
+<p>The VIP 1 row is worth a second look. BTCC moves an account to VIP 1 once its estimated value reaches <b>200 USDT</b>, or after 500,000 USDT of futures volume in 30 days. Either condition is enough, and levels refresh daily at 17:00 UTC. At VIP 1 the effective rates after the rebate drop to {p25(c1n25_m)} maker and {p25(c1n25_t)} taker. Bitget also lowers its rates by VIP level, based on trading volume, assets or BGB holdings according to its FAQ, but we did not confirm Bitget's current tier table for this guide, so we have not quoted any Bitget VIP rate.</p>
+
+<h2>One month of trading on each</h2>
+<p>Numbers per trade look tiny, so here is a month. Take a trader who opens and closes a {s25(pos25)} position {n25} times, for example {s25(500)} of margin at 10x. That is {s25(pos25 * 2 * n25)} of monthly volume, below BTCC's 500,000 volume route, so the table uses BTCC VIP 0 to keep the comparison strict.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Bitget list</th><th>Bitget after {rg25}%</th><th>BTCC list</th><th>BTCC after {rc25}%</th></tr></thead>
+  <tbody>{rows25}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, VIP discounts and promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>The list columns show the split. With market orders both ways, BTCC is {s25(month25[0][0] - month25[0][2])} cheaper for the month. With limit orders both ways, Bitget is {s25(month25[2][2] - month25[2][0])} cheaper.{f" At list price the two cost the same when about <b>{cross25 * 100:.0f}% of your fills are maker fills</b>; below that BTCC is cheaper, above it Bitget is." if cross25 else ""}</p>
+<p>The after-rebate columns tell a simpler story. BTCC costs {s25(month25[0][1] - month25[0][3])} less on the top row and {s25(month25[1][1] - month25[1][3])} less on the middle row, which is how many people actually trade: a resting limit order to get in, then a market order or stop to get out. On the bottom row the two {"are level" if abs(month25[2][1] - month25[2][3]) < 0.005 else "differ by " + s25(abs(month25[2][1] - month25[2][3]))}. If you are not sure of your own mix, look at last month's trade history: every stop-loss, liquidation and market close is a taker fill. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders count as which.</p>
+
+<h2>Funding is separate on both</h2>
+<p>Perpetual futures also carry funding, a payment between long and short holders that keeps the contract price close to spot. Bitget's FAQ says funding is exchanged every 8 hours, and BTCC describes the same 8-hour cycle. The amount is your position value times the live funding rate; when the rate is positive, longs pay shorts, and when it is negative, shorts pay longs.</p>
+<p>Funding goes from trader to trader, not to the exchange, so no rebate applies to it on either venue. If you plan to hold through several settlements, check the live rate and the countdown on the contract page before you open. Our <a href="how-funding-fees-work.html">funding fees guide</a> walks through the formula, and the <a href="futures-break-even-price.html">break-even guide</a> shows how fees move the price you need to reach. We did not confirm BTCC's liquidation fee rule for this guide, so we leave it out rather than guess.</p>
+<p class="src">Funding: <a href="{FAQ_URL}" target="_blank" rel="noopener">Bitget Trading Fees FAQ</a> (checked 23 Nov 2026) and <a href="{C_ACAD2}" target="_blank" rel="noopener">BTCC Academy: About BTCC fees</a> (updated 3 Jun 2026, checked 29 Nov 2026).</p>
+
+<h2>So which one?</h2>
+<p>Without a rebate, the answer depends on how you trade: Bitget for patient limit-order traders, BTCC for anyone who takes liquidity often. With {config['brand']}'s rebates, {"<b>" + cheaper25 + "</b> costs less on taker fills, by " + s25(abs(fill25n[0] - fill25n[1])) + " per " + s25(pos25) + " fill," if cheaper25 else "the two cost the same on taker fills,"} and {"the two are level on maker fills" if same_m25 else "the maker gap is a fraction of a cent"}. In practice that makes BTCC the cheaper bill for almost every order mix, and the gap grows with how often you use market orders and stops.</p>
+<p>Fees are one test among several. Check that the exchange serves your country, lists the contracts you trade, and supports the order types you rely on, such as post-only limits and reduce-only stops. If you already have a Bitget account, the rebate only works on a new account opened through a referral link, so weigh that against the savings. For each exchange in depth, read the <a href="bitget-futures-fees.html">Bitget futures fees guide</a> and the <a href="btcc-futures-fees.html">BTCC futures fees guide</a>, see <a href="bitget-vs-bitunix-futures-fees.html">Bitget vs Bitunix</a> and <a href="btcc-vs-bingx-futures-fees.html">BTCC vs BingX</a>, or compare every venue in the <a href="../index.html#venues">exchange ranking</a>. The <a href="../tools/futures-fee-calculator.html">futures fee calculator</a> takes your own size and trade count.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Open a new account through our link</b><p><a href="{sign25c}" target="_blank" rel="sponsored nofollow noopener">Sign up to BTCC ({rc25}% back)</a> or <a href="{sign25g}" target="_blank" rel="sponsored nofollow noopener">sign up to Bitget ({rg25}% back)</a>. The referral is attached by the link, so there is no code to type. It only works for a new account, not one you already have.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, and complete identity verification if the exchange asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Bitget website: hover over the profile icon in the top-right corner and click the UID to copy it. Bitget app: tap the profile icon at the top left of the Home page, then Profile. BTCC: open your account profile in the app or on the website; the UID is the account number shown there.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "BTCC + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">Bitget UID steps from <a href="{UID_URL}" target="_blank" rel="noopener">Bitget: How to Check Your Bitget Account UID</a> (dated 30 Jan 2026), checked 23 Nov 2026. More: <a href="../exchanges/btcc.html">BTCC referral page</a> · <a href="../exchanges/bitget.html">Bitget referral page</a> · <a href="bitget-uid.html">How to find your Bitget UID</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Bitget and BTCC each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs25 = [
+        ("Is Bitget or BTCC cheaper for futures trading?",
+         f"At list price it depends on the order type: Bitget charges {pct(MAKER)} maker and {pct(TAKER)} taker, a new BTCC account (VIP 0) {pct(C0_M)} maker and {pct(C0_T)} taker, so Bitget is cheaper for limit orders and BTCC for market orders. After {config['brand']}'s rebates ({rc25}% on BTCC, {rg25}% on Bitget), the effective taker rate is {p25(cn25_t)} on BTCC and {p25(gn25_t)} on Bitget, and maker is {p25(cn25_m)} against {p25(gn25_m)}. Rates from each exchange's own fee page, checked November 2026."),
+        ("How do I get BTCC VIP 1 fees?",
+         f"BTCC's VIP table moves an account to VIP 1 once its estimated value reaches 200 USDT, or after 500,000 USDT of futures volume in 30 days. Either one is enough, and levels refresh daily at 17:00 UTC. VIP 1 pays {pct(C1_M)} maker and {pct(C1_T)} taker."),
+        ("Does the rebate cover funding fees on Bitget or BTCC?",
+         "No. Funding is paid between long and short holders every 8 hours on both exchanges and does not go to the exchange as a fee. Only trading fees are rebated."),
+    ]
+    out.append(dict(
+        slug="bitget-vs-btcc-futures-fees",
+        venue=xc25 if cheaper25 != "Bitget" else xg25,
+        title=f"Bitget vs BTCC Futures Fees 2026: Maker, Taker & After-Rebate Cost | {config['brand']}",
+        h1="Bitget vs BTCC: <em>a split on paper, one winner after the rebate.</em>",
+        crumb="Bitget vs BTCC fees",
+        desc=(f"Bitget vs BTCC futures fees: Bitget {pct(MAKER)}/{pct(TAKER)} vs BTCC VIP 0 {pct(C0_M)}/{pct(C0_T)}. "
+              f"A month of trades in dollars, BTCC's 200 USDT VIP 1 route, funding, and rates after {rg25}% / {rc25}% rebates."),
+        lede=(f"Bitget is cheaper for limit orders at list price, BTCC for market orders. After a {rc25}% rebate on BTCC and {rg25}% on Bitget, "
+              "maker fees come out level and BTCC's taker edge widens. Here is the gap per trade and per month."),
+        published="2026-12-03", modified="2026-12-03", checked="23–29 Nov 2026",
+        keyword="bitget vs btcc",
+        body=body25, faqs=faqs25, signup=sign25c if cheaper25 != "Bitget" else sign25g,
+        side_big=p25(cn25_t if cheaper25 != "Bitget" else gn25_t),
+        side_label=(f"BTCC VIP 0 taker you effectively pay after the {rc25}% rebate (Bitget: {p25(gn25_t)})" if cheaper25 != "Bitget"
+                    else f"Bitget taker you effectively pay after the {rg25}% rebate (BTCC: {p25(cn25_t)})"),
     ))
 
 
