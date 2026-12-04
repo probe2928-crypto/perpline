@@ -51,6 +51,10 @@
 2026-12-04 | X @chainbrief_hq (Typefully 예약 12397507) | 예약 | - | 스레드 Q Bitget vs BTCC 월 수수료 달러 비교 3트윗(12/8 10:13 KST, 가이드 bitget-vs-btcc-futures-fees) → 12/5 N·12/6 O·12/7 P·12/8 Q 4일치 확보
 2026-12-04 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 1 계속 보관
 2026-12-04 | 숫자(Savri 7일, 11/27~12/2 완료일, 12/3 미집계) | - | - | 방문 66·페이지뷰 92 · 가입 클릭 목표 누적 6(11/11~12/4, 7일치만 분리 확인 불가) · 유입: aads 26·direct 26·perpline.tech 11·google 4·instagram 3·chainbrief.app 3·aihub 2·facebook 1·bitmedia 1 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · Savri 통계는 12/30까지
+2026-12-04 | X @chainbrief_hq (Typefully 12289125 스레드 M 3번 트윗) | 재예약 실패 | - | 1·2번 트윗은 게시됨, 링크 든 3번만 실패. 답글 예약은 X 정책상 API 403(예약·게시 차단) → 수동 게시용 초안 12400433 저장(첫 트윗 x.com/chainbrief_hq/status/2128658797585703181에 답글). 세준이 Typefully에서 직접 게시 필요
+2026-12-04 | X 예약 점검(15시 회차) | 예약 | - | 12/5 N(12343777)·12/6 O(12343778)·12/7 P(12370490)·12/8 Q(12397507) 10:13 KST scheduled → 4일치 확보, 추가 예약 불필요
+2026-12-04 | 텔레그램·레딧 | 없음 | - | 이번 세션에 Claude_Browser 도구 없음(맥 미연결) → 못 올림. 대기 1 계속 보관
+2026-12-04 | 숫자(Savri 7일, 11/27~12/3 완료일) | - | - | 방문 73·페이지뷰 104 · 가입 클릭 목표 누적 6(11/11~12/4, 7일치만 분리 확인 불가) · 페이백 신청 클릭 0 · 유입: aads 31·direct 28·perpline.tech 15·google 4·instagram 3·chainbrief.app 3·aihub 2·facebook 1·bitmedia 1 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가
 
 ## 대기 글 (브라우저 연결되면 채널당 하루 1건씩 게시)
 공통: 광고 문구·수익 약속·가격 예측 금지. 마지막 줄에만 링크. utm_source는 게시 채널명으로 교체.
