@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -2854,6 +2854,127 @@ def _guides(V, pct, net, link, config, tg_dm):
         side_label=(f"BTCC VIP 0 taker you effectively pay after the {rc25}% rebate (Bitget: {p25(gn25_t)})" if cheaper25 != "Bitget"
                     else f"Bitget taker you effectively pay after the {rg25}% rebate (BTCC: {p25(cn25_t)})"),
     ))
+
+    # ---- OKX vs Bitunix futures fees (2026-12-04, 서이오) ------------------------------------------------
+    # Target query: "okx vs bitunix" / "bitunix vs okx fees" (12/4 SERP: cryptowinrate comparison + OKX Learn generic
+    #  "crypto futures fees compared" pages only — no page doing the dollar maths after rebates).
+    # No new numbers. 12/4 re-read of both official pages blocked (fetch permission), so each fact keeps its check date:
+    #  OKX (OKX_CALC updated 26 Aug 2026, re-read 1 Dec 2026): Lv1 0.02/0.05, fee on contract value, liquidation at taker rate (OKX_RULES_US);
+    #   funding every 8h 00/08/16 UTC by default, 1/2/4h at cap/floor, no service fee (OKX_FUND, checked 20 Nov 2026); UID steps (OKX_UID, 20 Nov).
+    #  Bitunix (U_FEE dated 7 Sep 2026, checked 26 Nov 2026): VIP0 0.02/0.06, VIP1 0.02/0.05 (1,000 USDT balance OR 1M futures 30d OR 100k spot 30d);
+    #   fee = amount x rate; funding usually 8h at 00/08/16 UTC+8, some pairs hourly (U_TERMS, checked 26 Nov 2026).
+    #  Bitunix liquidation fee rule and OKX VIP rates not verified -> not stated.
+    xo26, xu26 = V["okx"], V["bitunix"]
+    assert (xo26["maker"], xo26["taker"]) == (O_MAKER, O_TAKER), "OKX fee in VENUES no longer matches the verified guide numbers"
+    assert (xu26["maker"], xu26["taker"]) == (U_MAKER, U_TAKER), "Bitunix fee in VENUES no longer matches the verified guide numbers"
+    U1_M26, U1_T26 = 0.02, 0.05  # Bitunix VIP 1 (U_FEE, checked 26 Nov 2026)
+    ro26, ru26 = xo26["rebate"], xu26["rebate"]
+    sign26o, sign26u = link(xo26, "guide-okx-vs-bitunix"), link(xu26, "guide-okx-vs-bitunix")
+    def s26(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p26(x):
+        x = round(x, 4)
+        return pct(x) if x * 1000 == int(x * 1000) else (f"{x:.4f}".rstrip("0") + "%")
+    pos26, n26 = 6000, 25
+    def leg26(m, t, k): return m * k + t * (2 - k)  # k = maker legs in a round trip
+    rows26, month26 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        o_ = pos26 * leg26(O_MAKER, O_TAKER, k) / 100 * n26
+        u_ = pos26 * leg26(U_MAKER, U_TAKER, k) / 100 * n26
+        month26.append((o_, o_ * (1 - ro26 / 100), u_, u_ * (1 - ru26 / 100)))
+        rows26 += (f"<tr><td>{h}</td><td>{s26(o_)}</td><td>{s26(o_ * (1 - ro26 / 100))}</td>"
+                   f"<td>{s26(u_)}</td><td>{s26(u_ * (1 - ru26 / 100))}</td></tr>")
+    on26_t, on26_m = net(O_TAKER, ro26), net(O_MAKER, ro26)
+    un26_t, un26_m = net(U_TAKER, ru26), net(U_MAKER, ru26)
+    u1n26_t, u1n26_m = net(U1_T26, ru26), net(U1_M26, ru26)
+    fill26 = pos26 * O_TAKER / 100, pos26 * U_TAKER / 100
+    fill26n = pos26 * on26_t / 100, pos26 * un26_t / 100
+    gap_t26, gap_m26 = on26_t - un26_t, on26_m - un26_m
+    same_gap26 = abs(gap_t26 - gap_m26) < 1e-9
+    cheaper26 = "Bitunix" if (un26_t < on26_t and un26_m <= on26_m) else ("OKX" if (on26_t < un26_t and on26_m <= un26_m) else None)
+    diffs26 = [m[1] - m[3] for m in month26]
+    body26 = f"""
+<h2>The short version</h2>
+<p>On paper, OKX is the cheaper of the two. A new OKX account sits on fee level Lv1, which OKX's help centre gives as <b>{pct(O_MAKER)} maker and {pct(O_TAKER)} taker</b> for futures. A standard Bitunix account (VIP 0) pays <b>{pct(U_MAKER)} maker and {pct(U_TAKER)} taker</b>. Maker orders cost the same on both; market orders cost one basis point more on Bitunix. On a {s26(pos26)} market order that is {s26(fill26[0])} on OKX and {s26(fill26[1])} on Bitunix.</p>
+<p>The rebate flips the order. Through {config['brand']}, {ru26}% of your Bitunix futures fees and {ro26}% of your OKX futures fees come back in USDT every Monday. After that, the taker rate you effectively pay is <b>{p26(un26_t)} on Bitunix</b> against <b>{p26(on26_t)} on OKX</b>, and the maker rate is {p26(un26_m)} against {p26(on26_m)}. Bitunix ends up cheaper on both kinds of order{", by the same " + p26(gap_t26) + " on every fill" if same_gap26 else ""}.</p>
+<p class="src">Sources: <a href="{OKX_CALC}" target="_blank" rel="noopener">OKX: How are futures trading fees calculated?</a> (updated 26 Aug 2026, re-read 1 Dec 2026) and <a href="{U_FEE}" target="_blank" rel="noopener">Bitunix Fees 2026: Spot, Futures and VIP Rates</a> (dated 7 Sep 2026, checked 26 Nov 2026). We could not re-open either page on 4 Dec 2026, so each figure carries the date we actually read it. OKX runs regional entities with their own terms, and the rate in your own logged-in order panel always takes precedence.</p>
+
+<h2>Fees side by side, before and after the rebate</h2>
+<p>Both exchanges charge the fee on the full position value, not on the margin you post, and both charge it on every fill: once to open and once to close. Bitunix states the formula as trading amount × fee rate, where the trading amount is margin times leverage. OKX's formula comes to the same dollar value. Either way, {s26(600)} of margin at 10× is a {s26(pos26)} position, and the fee is worked out on {s26(pos26)}.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>OKX (Lv1 / Regular)</td><td>{pct(O_MAKER)}</td><td>{pct(O_TAKER)}</td><td>{ro26}%</td><td>{p26(on26_m)}</td><td>{p26(on26_t)}</td></tr>
+    <tr><td>Bitunix (VIP 0)</td><td>{pct(U_MAKER)}</td><td>{pct(U_TAKER)}</td><td>{ru26}%</td><td>{p26(un26_m)}</td><td>{p26(un26_t)}</td></tr>
+    <tr><td>Bitunix (VIP 1)</td><td>{pct(U1_M26)}</td><td>{pct(U1_T26)}</td><td>{ru26}%</td><td>{p26(u1n26_m)}</td><td>{p26(u1n26_t)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for each exchange.</p>
+<p>The Bitunix VIP 1 row is the one smaller accounts tend to skip. Bitunix's fee page says a tier is reached by meeting any one of three conditions, and for VIP 1 one of them is simply holding a <b>1,000 USDT balance</b>; the others are 1,000,000 USDT of futures volume or 100,000 USDT of spot volume over 30 days. VIP 1 takes the taker rate down to {pct(U1_T26)}, the same as OKX's list price, and after the rebate that is {p26(u1n26_t)}. OKX also lowers fees by VIP level, based on asset balance or 30-day volume, but its thresholds are aimed at large accounts and we have not quoted any OKX VIP rate here.</p>
+
+<h2>One month of trading on each</h2>
+<p>Take a trader who opens and closes a {s26(pos26)} position {n26} times. That is {s26(pos26 * 2 * n26)} of monthly volume, well under Bitunix's volume route to VIP 1, so the table uses Bitunix VIP 0 to keep the comparison strict.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>OKX list</th><th>OKX after {ro26}%</th><th>Bitunix list</th><th>Bitunix after {ru26}%</th></tr></thead>
+  <tbody>{rows26}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, VIP discounts and promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>Read the list columns first. With market orders both ways, OKX is {s26(month26[0][2] - month26[0][0])} cheaper for the month; with limit orders both ways the two cost exactly the same, because the maker rate is identical. At list price there is no order mix where Bitunix wins.</p>
+<p>Now the after-rebate columns. Bitunix comes out {s26(diffs26[0])} cheaper on the top row, {s26(diffs26[1])} on the middle row and {s26(diffs26[2])} on the bottom row.{" The gap is the same on every row because, after the rebates, Bitunix is " + p26(gap_t26) + " cheaper per fill whether the fill is a maker or a taker one. So for this trader your order mix changes the size of the whole bill, but not which exchange is cheaper." if same_gap26 else ""} Stop-losses and market closes are taker fills; our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains the rest.</p>
+
+<h2>Funding is separate, and lands at the same times</h2>
+<p>Perpetual futures also carry funding, a payment between long and short holders that keeps the contract price close to spot. The amount is position value × the funding rate; when the rate is positive, longs pay shorts, and when it is negative, shorts pay longs.</p>
+<p>OKX settles every 8 hours by default at 00:00, 08:00 and 16:00 UTC, and can move a contract to every 1, 2 or 4 hours when its rate hits the cap or floor. Bitunix says it typically settles every 8 hours at 00:00, 08:00 and 16:00 UTC+8, which is 16:00, 00:00 and 08:00 UTC, the same three moments, though some low-liquidity Bitunix pairs settle every hour. Funding moves from trader to trader, not to the exchange, so no rebate applies to it on either venue.</p>
+<p>One more cost to know on OKX: its fee rules say a forcibly liquidated position is charged at the taker rate of your current tier, on top of the loss itself. We did not confirm Bitunix's liquidation fee rule for this guide, so we leave it out rather than guess. See the <a href="how-funding-fees-work.html">funding fees guide</a> for the formula.</p>
+<p class="src">Funding: <a href="{OKX_FUND}" target="_blank" rel="noopener">OKX: Perpetual funding fee mechanism</a> (updated 28 Oct 2026, checked 20 Nov 2026) and <a href="{U_TERMS}" target="_blank" rel="noopener">Bitunix Academy: terms on the futures trading page</a> (dated 22 Sep 2026, checked 26 Nov 2026). Liquidation: <a href="{OKX_RULES_US}" target="_blank" rel="noopener">OKX Trading Fee Rules FAQ</a> (updated 9 Sep 2026).</p>
+
+<h2>So which one?</h2>
+<p>Without a rebate, OKX is the cheaper fee schedule, and the margin is entirely on market orders. With {config['brand']}'s rebates, {"<b>" + cheaper26 + "</b> costs less on every fill: " + s26(abs(fill26n[0] - fill26n[1])) + " less per " + s26(pos26) + " taker fill" if cheaper26 else "the two cost about the same"}, and a 1,000 USDT balance on Bitunix widens the gap further through VIP 1.</p>
+<p>The gap is small, and fees are only one test. Check that the exchange serves your country, lists the contracts you trade and supports the order types you rely on. The rebate only works on a new account opened through a referral link. For each exchange in depth, read the <a href="okx-futures-fees.html">OKX futures fees guide</a> and the <a href="bitunix-futures-fees.html">Bitunix futures fees guide</a>, see <a href="okx-vs-bitget-futures-fees.html">OKX vs Bitget</a> and <a href="btcc-vs-bitunix-futures-fees.html">BTCC vs Bitunix</a>, or compare every venue in the <a href="../index.html#venues">exchange ranking</a>. The <a href="../tools/futures-fee-calculator.html">futures fee calculator</a> takes your own size and trade count.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Open a new account through our link</b><p><a href="{sign26u}" target="_blank" rel="sponsored nofollow noopener">Sign up to Bitunix ({ru26}% back)</a> or <a href="{sign26o}" target="_blank" rel="sponsored nofollow noopener">sign up to OKX ({ro26}% back)</a>. The referral is attached by the link, so there is no code to type. It only works for a new account, not one you already have.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, and complete identity verification if the exchange asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>OKX website: hover over the profile option, or open Profile &gt; Personal info and use the copy button. OKX app: open the menu, go to User Center, and copy the UID from the Profile section. Bitunix: open your profile in the app or on the website; the UID is the account number shown there.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "Bitunix + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">OKX UID steps from <a href="{OKX_UID}" target="_blank" rel="noopener">OKX: How do I find my user ID (UID)?</a> (updated 25 Aug 2026), checked 20 Nov 2026. More: <a href="../exchanges/bitunix.html">Bitunix referral page</a> · <a href="../exchanges/okx.html">OKX referral page</a> · <a href="okx-uid.html">How to find your OKX UID</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">OKX and Bitunix each decide which countries they serve, and OKX runs separate regional entities, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs26 = [
+        ("Is OKX or Bitunix cheaper for futures trading?",
+         f"At list price OKX is cheaper or equal: both charge {pct(O_MAKER)} maker, and OKX's Lv1 taker rate is {pct(O_TAKER)} against {pct(U_TAKER)} on a standard Bitunix account. After {config['brand']}'s rebates ({ru26}% on Bitunix, {ro26}% on OKX), the effective taker rate is {p26(un26_t)} on Bitunix and {p26(on26_t)} on OKX, and maker is {p26(un26_m)} against {p26(on26_m)}. Rates from each exchange's own fee page, checked late November and early December 2026."),
+        ("How do I get Bitunix VIP 1 fees?",
+         f"Bitunix's fee page says VIP 1 is reached by meeting any one of three conditions: a 1,000 USDT account balance, 1,000,000 USDT of futures volume in 30 days, or 100,000 USDT of spot volume in 30 days. VIP 1 pays {pct(U1_M26)} maker and {pct(U1_T26)} taker on futures. Check Bitunix's current VIP page before relying on it."),
+        ("Does the rebate cover funding fees on OKX or Bitunix?",
+         "No. Funding is paid between long and short holders, usually every 8 hours on both exchanges and at the same three times of day, and it does not go to the exchange as a fee. Only trading fees are rebated."),
+    ]
+    out.append(dict(
+        slug="okx-vs-bitunix-futures-fees",
+        venue=xu26 if cheaper26 != "OKX" else xo26,
+        title=f"OKX vs Bitunix Futures Fees 2026: List Price vs After-Rebate Cost | {config['brand']}",
+        h1="OKX vs Bitunix: <em>one wins on paper, the other after the rebate.</em>",
+        crumb="OKX vs Bitunix fees",
+        desc=(f"OKX vs Bitunix futures fees: OKX Lv1 {pct(O_MAKER)}/{pct(O_TAKER)} vs Bitunix VIP 0 {pct(U_MAKER)}/{pct(U_TAKER)}. "
+              f"A month of trades in dollars, Bitunix's 1,000 USDT VIP 1 route, funding, and rates after {ro26}% / {ru26}% rebates."),
+        lede=(f"OKX has the lower list price, but only on market orders. After a {ru26}% rebate on Bitunix and {ro26}% on OKX, "
+              "Bitunix costs less on every fill. Here is the gap per trade and per month."),
+        published="2026-12-04", modified="2026-12-04", checked="26 Nov – 1 Dec 2026",
+        keyword="okx vs bitunix",
+        body=body26, faqs=faqs26, signup=sign26u if cheaper26 != "OKX" else sign26o,
+        side_big=p26(un26_t if cheaper26 != "OKX" else on26_t),
+        side_label=(f"Bitunix VIP 0 taker you effectively pay after the {ru26}% rebate (OKX: {p26(on26_t)})" if cheaper26 != "OKX"
+                    else f"OKX taker you effectively pay after the {ro26}% rebate (Bitunix: {p26(un26_t)})"),
+    ))
+
 
 
     return out
