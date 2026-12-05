@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -3220,6 +3220,137 @@ def _guides(V, pct, net, link, config, tg_dm):
         side_big=p28(gn28_t if cheaper28 != "BingX" else bn28_t),
         side_label=(f"Gate taker you effectively pay after the {rg28}% rebate (BingX: {p28(bn28_t)})" if cheaper28 != "BingX"
                     else f"BingX taker you effectively pay after the {rb28}% rebate (Gate: {p28(gn28_t)})"),
+    ))
+
+
+    # ---- Bitunix vs Gate futures fees (2026-12-05 오후, 서이오) ------------------------------------------
+    # Target query: "bitunix vs gate" / "gate io vs bitunix" (12/5 SERP: iseoptions and madeonsol head-to-head stubs,
+    #  generic Bitunix fee reviews — no page doing the dollar maths after rebates, none showing the maker/taker split).
+    # No new numbers. 12/5 re-read of both official pages was blocked again (fetch permission), so each fact keeps its check date:
+    #  Bitunix (U_FEE dated 7 Sep 2026, checked 26 Nov 2026): VIP0 0.02/0.06, VIP1 0.02/0.05 by meeting any one of
+    #   1,000 USDT balance / 1,000,000 USDT 30d futures / 100,000 USDT 30d spot; fee = trading amount x rate;
+    #   funding usually 8h at 00/08/16 UTC+8, some low-liquidity pairs hourly (U_TERMS, checked 26 Nov 2026).
+    #  Gate (G_FEES last updated 4 Nov 2026, re-read 1 Dec 2026): VIP0 0.02/0.05, charged on open/close/reduce, unfilled free.
+    #   G_CALC / G_FUND / G_VIP / G_TRADFI / G_UID checked 26 Nov 2026 (see Gate block).
+    #  Bitunix liquidation fee rule, Gate liquidation fee rule and Gate futures VIP rates not verified -> not stated.
+    #  No official Bitunix UID article -> generic wording.
+    xu29, xg29 = V["bitunix"], V["gate"]
+    assert (xu29["maker"], xu29["taker"]) == (U_MAKER, U_TAKER), "Bitunix fee in VENUES no longer matches the verified guide numbers"
+    assert (xg29["maker"], xg29["taker"]) == (G_MAKER, G_TAKER), "Gate fee in VENUES no longer matches the verified guide numbers"
+    U1_M29, U1_T29 = 0.02, 0.05  # Bitunix VIP 1 (U_FEE, checked 26 Nov 2026)
+    ru29, rg29 = xu29["rebate"], xg29["rebate"]
+    sign29u, sign29g = link(xu29, "guide-bitunix-vs-gate"), link(xg29, "guide-bitunix-vs-gate")
+    def s29(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p29(x):
+        x = round(x, 4)
+        return pct(x) if x * 1000 == int(x * 1000) else (f"{x:.4f}".rstrip("0") + "%")
+    pos29, n29 = 10000, 20
+    def leg29(m, t, k): return m * k + t * (2 - k)  # k = maker legs in a round trip
+    un29_t, un29_m = net(U_TAKER, ru29), net(U_MAKER, ru29)
+    u1n29_t, u1n29_m = net(U1_T29, ru29), net(U1_M29, ru29)
+    gn29_t, gn29_m = net(G_TAKER, rg29), net(G_MAKER, rg29)
+    rows29, month29 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        u_ = pos29 * leg29(un29_m, un29_t, k) / 100 * n29
+        u1_ = pos29 * leg29(u1n29_m, u1n29_t, k) / 100 * n29
+        g_ = pos29 * leg29(gn29_m, gn29_t, k) / 100 * n29
+        month29.append((u_, g_, u1_))
+        lo = "Gate" if g_ < u_ - 1e-9 else ("Bitunix" if u_ < g_ - 1e-9 else "Level")
+        rows29 += (f"<tr><td>{h}</td><td>{s29(u_)}</td><td>{s29(g_)}</td><td>{s29(u1_)}</td>"
+                   f"<td>{lo}{'' if lo == 'Level' else ' by ' + s29(abs(u_ - g_))}</td></tr>")
+    # share of taker fills at which Bitunix VIP 0 and Gate VIP 0 cost the same after rebates
+    dt29, dm29 = un29_t - gn29_t, gn29_m - un29_m   # Gate's edge per taker fill, Bitunix's edge per maker fill
+    split29 = dm29 / (dt29 + dm29) if (dt29 > 0 and dm29 > 0) else None
+    fill29u, fill29g = pos29 * un29_t / 100, pos29 * gn29_t / 100
+    mfill29u, mfill29g = pos29 * un29_m / 100, pos29 * gn29_m / 100
+    vip1_wins29 = u1n29_t <= gn29_t and u1n29_m <= gn29_m
+    body29 = f"""
+<h2>The short version</h2>
+<p>Bitunix and Gate charge the same for a limit order and different amounts for a market order. A standard Bitunix account (VIP 0) pays <b>{pct(U_MAKER)} maker and {pct(U_TAKER)} taker</b> on futures. A new Gate account sits at VIP 0, which Gate gives as <b>{pct(G_MAKER)} maker and {pct(G_TAKER)} taker</b>. At list price, Gate is one basis point cheaper on every market order and level on every resting limit order.</p>
+<p>The rebate makes it closer than that. Through {config['brand']}, {ru29}% of your Bitunix futures fees and {rg29}% of your Gate futures fees come back in USDT every Monday. After that, Gate still wins on taker fills ({p29(gn29_t)} against {p29(un29_t)}), but Bitunix now wins on maker fills ({p29(un29_m)} against {p29(gn29_m)}). Which exchange is cheaper for you depends on how you place orders{", and the tipping point is simple: if more than " + f"{(1 - split29) * 100:.0f}" + "% of your fills are limit orders that rest on the book, Bitunix costs less" if split29 else ""}.</p>
+<p class="src">Sources: <a href="{U_FEE}" target="_blank" rel="noopener">Bitunix Fees 2026: Spot, Futures and VIP Rates</a> (dated 7 Sep 2026, checked 26 Nov 2026) and <a href="{G_FEES}" target="_blank" rel="noopener">Gate Learn: Gate.com Fees Explained</a> (last updated 4 Nov 2026, read 1 Dec 2026). We could not re-open either page on 5 Dec 2026, so each figure carries the date we actually read it. The rate in your own logged-in order panel always takes precedence.</p>
+
+<h2>Fees side by side, before and after the rebate</h2>
+<p>Both exchanges charge the fee on the full position value, not on the margin you post. Bitunix states it as trading amount × fee rate, where the trading amount is margin times leverage. Gate's help centre says the same in its own words: position value × fee rate, regardless of leverage, taken from the position margin. So {s29(1000)} of margin at 10× is a {s29(pos29)} position, and each fill, opening and closing, is charged on {s29(pos29)}.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>Bitunix (VIP 0)</td><td>{pct(U_MAKER)}</td><td>{pct(U_TAKER)}</td><td>{ru29}%</td><td>{p29(un29_m)}</td><td>{p29(un29_t)}</td></tr>
+    <tr><td>Bitunix (VIP 1)</td><td>{pct(U1_M29)}</td><td>{pct(U1_T29)}</td><td>{ru29}%</td><td>{p29(u1n29_m)}</td><td>{p29(u1n29_t)}</td></tr>
+    <tr><td>Gate (VIP 0)</td><td>{pct(G_MAKER)}</td><td>{pct(G_TAKER)}</td><td>{rg29}%</td><td>{p29(gn29_m)}</td><td>{p29(gn29_t)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for each exchange. Gate fee basis from the <a href="{G_CALC}" target="_blank" rel="noopener">Gate help centre</a>, checked 26 Nov 2026.</p>
+<p>In dollars, a {s29(pos29)} market order costs {s29(fill29g)} on Gate and {s29(fill29u)} on Bitunix after the rebates. A {s29(pos29)} limit order that fills as a maker costs {s29(mfill29u)} on Bitunix and {s29(mfill29g)} on Gate. Neither gap is large on one trade. Both add up over a month.</p>
+
+<h2>The Bitunix VIP 1 row</h2>
+<p>The middle row of that table is the one smaller accounts tend to miss. Bitunix's fee page says a VIP tier is reached by meeting any one of three conditions, and for VIP 1 one of them is simply holding a <b>1,000 USDT balance</b>. The other two are 1,000,000 USDT of futures volume or 100,000 USDT of spot volume over 30 days. VIP 1 takes the Bitunix taker rate from {pct(U_TAKER)} to {pct(U1_T29)}, the same as Gate's VIP 0 list price, and after the {ru29}% rebate that is {p29(u1n29_t)}.</p>
+<p>{"At VIP 1, Bitunix is cheaper than Gate VIP 0 on both kinds of order after rebates, so the order-mix question goes away." if vip1_wins29 else "At VIP 1 the gap narrows but does not close on every order type."} Gate has VIP tiers too: they are set by assets, average GT holdings over 14 days and 30-day trading volume, and Gate's VIP article lists the VIP 1 thresholds as 2,000 USD of assets, 50 GT and 60,000 USD of volume. Whether one or all three are needed is not stated there, and we could not read Gate's futures VIP rates, so we do not quote a Gate VIP 1 rate.</p>
+<p class="src">Bitunix VIP conditions from <a href="{U_FEE}" target="_blank" rel="noopener">Bitunix's fee page</a> (checked 26 Nov 2026). Gate VIP tiers from <a href="{G_VIP}" target="_blank" rel="noopener">Gate Learn: Gate VIP trading fees and discounts</a> (last updated 4 Nov 2026, checked 26 Nov 2026). Holding a balance on any exchange carries its own risk; reach a tier only with money you were going to keep there anyway.</p>
+
+<h2>One month of trading on each</h2>
+<p>Take a trader who opens and closes a {s29(pos29)} position {n29} times in a month, about once per working day. That is {s29(pos29 * 2 * n29)} of monthly volume. The table shows the net cost after each rebate, with three common order habits.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Bitunix VIP 0</th><th>Gate VIP 0</th><th>Bitunix VIP 1</th><th>Cheaper at VIP 0</th></tr></thead>
+  <tbody>{rows29}</tbody>
+</table></div>
+<p class="src">Net of {config['brand']}'s rebates ({ru29}% Bitunix, {rg29}% Gate). Arithmetic on the rates above. Funding, slippage, GT discounts and promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>The answer changes with the row. With market orders both ways, Gate is {s29(abs(month29[0][0] - month29[0][1]))} cheaper for the month. With a limit order in and a market order out, which is how many swing traders work, Gate is still ahead by {s29(abs(month29[1][0] - month29[1][1]))}. With limit orders both ways, Bitunix is cheaper by {s29(abs(month29[2][0] - month29[2][1]))}. Bitunix at VIP 1 is cheaper than Gate on every row; its limit-order rate is the same as VIP 0, so the gain is all on market orders.</p>
+<p>Be honest about your own fills when you read this. Stop-losses, liquidation-avoiding exits and "just get me out" closes are taker fills, even for patient traders. The <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders count as which, and the column-to-column difference above is smaller than the row-to-row one on either exchange.</p>
+
+<h2>Funding is separate, and lands at the same times</h2>
+<p>Perpetual futures also carry funding, a payment between long and short holders that keeps the contract near the spot price. The amount is position value × the funding rate; when the rate is positive, longs pay shorts.</p>
+<p>Bitunix says it typically settles every 8 hours at 00:00, 08:00 and 16:00 UTC+8, which is 16:00, 00:00 and 08:00 UTC. Gate settles its 8-hour contracts at 00:00, 08:00 and 16:00 UTC. That is the same three moments of the day. The exceptions differ: some low-liquidity Bitunix pairs settle every hour, and Gate runs some contracts on a 4-hour cycle and can switch a contract to hourly settlement when its rate hits the limit. Funding goes from trader to trader, so no rebate applies to it on either exchange. Over several days of holding, the live funding rate can outweigh the fee gap in the table; the <a href="how-funding-fees-work.html">funding fees guide</a> shows the arithmetic.</p>
+<p>We did not confirm either exchange's liquidation fee rule for this guide, so we leave it out rather than guess. The safer habit on both is leverage low enough that one move cannot reach liquidation. The <a href="futures-break-even-price.html">break-even guide</a> shows how fees move the price you need.</p>
+<p class="src">Funding: <a href="{U_TERMS}" target="_blank" rel="noopener">Bitunix Academy: terms on the futures trading page</a> (dated 22 Sep 2026, checked 26 Nov 2026) and <a href="{G_FUND}" target="_blank" rel="noopener">Gate: Futures Funding Rate and Funding Fee Overview</a> (checked 26 Nov 2026).</p>
+
+<h2>So which one?</h2>
+<p>If you mostly use market orders, Gate is the cheaper of the two at entry level, by {s29(fill29u - fill29g)} per {s29(pos29)} taker fill after rebates. If you mostly rest limit orders, Bitunix is. If you would keep 1,000 USDT on Bitunix anyway, VIP 1 makes Bitunix the cheaper option across the board. One more Gate detail: since 1 September 2026, according to a <a href="{G_TRADFI}" target="_blank" rel="noopener">Gate announcement</a>, its perpetuals on stocks, metals and indices run on a separate fee schedule that also starts at {pct(G_MAKER)} / {pct(G_TAKER)}, so compare that schedule if those are the contracts you trade.</p>
+<p>The gaps are small, and fees are only one test. Check that the exchange serves your country and lists the contracts and order types you use. The rebate only works on a new account opened through a referral link. For each exchange in depth, read <a href="bitunix-futures-fees.html">Bitunix futures fees explained</a> and <a href="gate-futures-fees.html">Gate futures fees explained</a>, see <a href="bitget-vs-gate-futures-fees.html">Bitget vs Gate</a> and <a href="okx-vs-bitunix-futures-fees.html">OKX vs Bitunix</a>, or compare every venue in the <a href="../index.html#venues">exchange ranking</a>. The <a href="../tools/futures-fee-calculator.html">futures fee calculator</a> takes your own size and trade count.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Open a new account through our link</b><p><a href="{sign29u}" target="_blank" rel="sponsored nofollow noopener">Sign up to Bitunix ({ru29}% back)</a> or <a href="{sign29g}" target="_blank" rel="sponsored nofollow noopener">sign up to Gate ({rg29}% back)</a>. The referral is attached by the link, so there is no code to type. It only works for a new account, not one you already have.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, and complete identity verification if the exchange asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Gate website: click your avatar at the top right; the UID is the first row of Personal Information Overview. Gate app: tap your avatar at the top left, then the top of the page to open User Center. Bitunix: open your profile in the app or on the website; the UID is the account number shown there.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "Bitunix + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">Gate UID steps from <a href="{G_UID}" target="_blank" rel="noopener">Gate: How to find my Gate UID</a> (checked 26 Nov 2026). More: <a href="gate-uid.html">How to find your Gate UID</a> · <a href="../exchanges/bitunix.html">Bitunix referral page</a> · <a href="../exchanges/gate.html">Gate referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Bitunix and Gate each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs29 = [
+        ("Is Bitunix or Gate cheaper for futures trading?",
+         f"It depends on your orders. At list price both charge {pct(G_MAKER)} maker, and Gate VIP 0 charges {pct(G_TAKER)} taker against {pct(U_TAKER)} on Bitunix VIP 0. After {config['brand']}'s rebates ({ru29}% on Bitunix, {rg29}% on Gate), taker is {p29(gn29_t)} on Gate and {p29(un29_t)} on Bitunix, while maker is {p29(un29_m)} on Bitunix and {p29(gn29_m)} on Gate. Mostly market orders favour Gate; mostly limit orders favour Bitunix. Rates from each exchange's own fee pages, checked late November and 1 December 2026."),
+        ("How do I get Bitunix VIP 1 fees?",
+         f"Bitunix's fee page says VIP 1 is reached by meeting any one of three conditions: a 1,000 USDT account balance, 1,000,000 USDT of futures volume in 30 days, or 100,000 USDT of spot volume in 30 days. VIP 1 pays {pct(U1_M29)} maker and {pct(U1_T29)} taker on futures, which after a {ru29}% rebate is {p29(u1n29_m)} and {p29(u1n29_t)}. Check Bitunix's current VIP page before relying on it."),
+        ("Do Bitunix and Gate settle funding at the same time?",
+         "For standard 8-hour contracts, yes. Bitunix typically settles at 00:00, 08:00 and 16:00 UTC+8 (16:00, 00:00 and 08:00 UTC) and Gate at 00:00, 08:00 and 16:00 UTC. Some low-liquidity Bitunix pairs settle hourly, and some Gate contracts run on a 4-hour cycle. Funding is paid between traders, so no rebate applies to it."),
+    ]
+    cheap_side29 = xg29 if gn29_t <= un29_t else xu29
+    out.append(dict(
+        slug="bitunix-vs-gate-futures-fees",
+        venue=cheap_side29,
+        title=f"Bitunix vs Gate Futures Fees 2026: Maker, Taker & After-Rebate Cost | {config['brand']}",
+        h1="Bitunix vs Gate: <em>it comes down to how you place orders.</em>",
+        crumb="Bitunix vs Gate fees",
+        desc=(f"Bitunix vs Gate futures fees: Bitunix {pct(U_MAKER)}/{pct(U_TAKER)} vs Gate VIP 0 {pct(G_MAKER)}/{pct(G_TAKER)}. "
+              f"After {ru29}% / {rg29}% rebates, Gate wins on market orders and Bitunix on limit orders."),
+        lede=(f"Same price for a limit order, one basis point apart on a market order. After a {ru29}% rebate on Bitunix and {rg29}% on Gate, "
+              "each wins on a different kind of fill. Here is where the line falls, per trade and per month."),
+        published="2026-12-05", modified="2026-12-05", checked="26 Nov – 1 Dec 2026",
+        keyword="bitunix vs gate",
+        body=body29, faqs=faqs29, signup=link(cheap_side29, "guide-bitunix-vs-gate"),
+        side_big=p29(gn29_t if cheap_side29 is xg29 else un29_t),
+        side_label=(f"Gate taker you effectively pay after the {rg29}% rebate (Bitunix: {p29(un29_t)}; Bitunix maker {p29(un29_m)})" if cheap_side29 is xg29
+                    else f"Bitunix taker you effectively pay after the {ru29}% rebate (Gate: {p29(gn29_t)})"),
     ))
 
 
