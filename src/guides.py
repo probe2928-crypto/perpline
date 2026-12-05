@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -3099,6 +3099,128 @@ def _guides(V, pct, net, link, config, tg_dm):
     ))
 
 
+    # ---- BingX vs Gate futures fees (2026-12-05, 서이오) ------------------------------------------------
+    # Target query: "bingx vs gate" / "gate io vs bingx" (12/5 SERP: BingX Learn's own comparison, coinperps, rfp.wiki,
+    #  tradingview broker compare, madeonsol — none doing the dollar maths after rebates).
+    # No new numbers. 12/5 re-read of both official pages was blocked (fetch permission), so each fact keeps its check date:
+    #  BingX (B_FEE, re-read 2026-12-01): 0.02/0.05, VIP discount mentioned without a table, funding 00/08/16 UTC+8
+    #   (= 16/00/08 UTC), rate clamped -0.3%..0.3%, "funding fees do not go to the exchange", liquidation at margin rate
+    #   <= 0.5% MMR + taker rate; UID steps (B_UID, checked 2026-11-27).
+    #  Gate (G_FEES last updated 4 Nov 2026, re-read 1 Dec 2026): VIP0 0.02/0.05, charged on open/close/reduce, unfilled free.
+    #   G_CALC / G_FUND / G_TRADFI / G_VIP / G_UID checked 26 Nov 2026 (see bitget-vs-gate block).
+    #  BingX VIP thresholds and Gate liquidation fee rule not verified -> not stated.
+    xb28, xg28 = V["bingx"], V["gate"]
+    assert (xb28["maker"], xb28["taker"]) == (B_MAKER, B_TAKER), "BingX fee in VENUES no longer matches the verified guide numbers"
+    assert (xg28["maker"], xg28["taker"]) == (G_MAKER, G_TAKER), "Gate fee in VENUES no longer matches the verified guide numbers"
+    rb28, rg28 = xb28["rebate"], xg28["rebate"]
+    sign28b, sign28g = link(xb28, "guide-bingx-vs-gate"), link(xg28, "guide-bingx-vs-gate")
+    def s28(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p28(x):
+        x = round(x, 4)
+        return pct(x) if x * 1000 == int(x * 1000) else (f"{x:.4f}".rstrip("0") + "%")
+    pos28, n28 = 10000, 20
+    def leg28(m, t, k): return m * k + t * (2 - k)  # k = maker legs in a round trip
+    rows28, month28 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        b_ = pos28 * leg28(B_MAKER, B_TAKER, k) / 100 * n28
+        g_ = pos28 * leg28(G_MAKER, G_TAKER, k) / 100 * n28
+        month28.append((b_, b_ * (1 - rb28 / 100), g_, g_ * (1 - rg28 / 100)))
+        rows28 += (f"<tr><td>{h}</td><td>{s28(b_)}</td><td>{s28(b_ * (1 - rb28 / 100))}</td>"
+                   f"<td>{s28(g_ * (1 - rg28 / 100))}</td><td>{s28(abs(b_ * (1 - rb28 / 100) - g_ * (1 - rg28 / 100)))}</td></tr>")
+    bn28_t, bn28_m = net(B_TAKER, rb28), net(B_MAKER, rb28)
+    gn28_t, gn28_m = net(G_TAKER, rg28), net(G_MAKER, rg28)
+    same_list28 = abs(B_MAKER - G_MAKER) < 1e-9 and abs(B_TAKER - G_TAKER) < 1e-9
+    fill28 = pos28 * B_TAKER / 100
+    fill28b, fill28g = pos28 * bn28_t / 100, pos28 * gn28_t / 100
+    cheaper28 = "Gate" if (gn28_t < bn28_t and gn28_m <= bn28_m) else ("BingX" if (bn28_t < gn28_t and bn28_m <= gn28_m) else None)
+    other28 = "BingX" if cheaper28 == "Gate" else "Gate"
+    year28 = abs(month28[1][1] - month28[1][3]) * 12
+    body28 = f"""
+<h2>The short version</h2>
+<p>On paper there is nothing to choose between them. BingX's fee schedule for perpetual futures lists <b>{pct(B_MAKER)} maker and {pct(B_TAKER)} taker</b>. A new Gate account sits at VIP 0, which Gate gives as <b>{pct(G_MAKER)} maker and {pct(G_TAKER)} taker</b>. {"Same maker rate, same taker rate. " if same_list28 else ""}On a {s28(pos28)} market order you pay {s28(fill28)} on either exchange.</p>
+<p>So the decision moves to things the headline rate does not show: how much of the fee comes back to you, and the smaller rules around funding, liquidation and which products sit on which schedule. Through {config['brand']}, {rg28}% of your Gate futures fees and {rb28}% of your BingX futures fees are paid back in USDT every Monday. That puts the taker rate you effectively pay at <b>{p28(gn28_t)} on Gate</b> and <b>{p28(bn28_t)} on BingX</b>, and the maker rate at {p28(gn28_m)} against {p28(bn28_m)}.</p>
+<p class="src">Sources: <a href="{B_FEE}" target="_blank" rel="noopener">BingX: Perpetual Futures | Fee Schedule</a> (re-read 1 Dec 2026) and <a href="{G_FEES}" target="_blank" rel="noopener">Gate Learn: Gate.com Fees Explained</a> (last updated 4 Nov 2026, read 1 Dec 2026). We could not re-open either page on 5 Dec 2026, so each figure carries the date we actually read it. The rate in your own logged-in order panel always takes precedence.</p>
+
+<h2>Fees side by side, before and after the rebate</h2>
+<p>Both exchanges charge the fee on the full position value, not on the margin you post. Gate's help centre puts it directly: position value times the fee rate, regardless of leverage, taken from the position margin. So {s28(1000)} of margin at 10x is a {s28(pos28)} position, and each fill, opening and closing, is charged on {s28(pos28)}.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>BingX (standard)</td><td>{pct(B_MAKER)}</td><td>{pct(B_TAKER)}</td><td>{rb28}%</td><td>{p28(bn28_m)}</td><td>{p28(bn28_t)}</td></tr>
+    <tr><td>Gate (VIP 0)</td><td>{pct(G_MAKER)}</td><td>{pct(G_TAKER)}</td><td>{rg28}%</td><td>{p28(gn28_m)}</td><td>{p28(gn28_t)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms. Gate fee basis from the <a href="{G_CALC}" target="_blank" rel="noopener">Gate help centre</a>, checked 26 Nov 2026.</p>
+<p>Per fill the gap is small: {s28(fill28g)} on Gate against {s28(fill28b)} on BingX for the same {s28(pos28)} market order. It only matters once you multiply it by a month of trading.</p>
+
+<h2>One month of trading on each</h2>
+<p>Take a trader who opens and closes a {s28(pos28)} position {n28} times in a month, about once per working day. That is {s28(pos28 * 2 * n28)} of monthly volume, enough to feel the fees but not enough to move either account off its entry rate.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>List price (either)</th><th>BingX after {rb28}%</th><th>Gate after {rg28}%</th><th>Gap</th></tr></thead>
+  <tbody>{rows28}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, VIP or GT discounts and promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>Because the list prices match, a single "list price" column covers both. {"After the rebates, " + cheaper28 + " is cheaper on every row, by " + s28(abs(month28[0][1] - month28[0][3])) + " with market orders both ways, " + s28(abs(month28[1][1] - month28[1][3])) + " on the middle row and " + s28(abs(month28[2][1] - month28[2][3])) + " with limit orders both ways." if cheaper28 else "After the rebates the two come out level."} The middle row is how most people actually trade: a resting limit order to get in, and a market order or triggered stop to get out. Over a year at that pace the gap is about {s28(year28)}.</p>
+<p>Look down the columns too. On either exchange, switching from market orders to limit orders both ways cuts the monthly bill by more than half, far more than the gap between venues. The <a href="maker-vs-taker-fees.html">maker vs taker guide</a> covers which orders count as which.</p>
+
+<h2>VIP levels, token discounts and TradFi contracts</h2>
+<p>BingX's fee schedule mentions a VIP discount but gives no thresholds or rates, so we do not quote them. Gate sets VIP tiers by assets, average GT holdings over 14 days and 30-day trading volume, and its VIP article lists the VIP 1 thresholds as 2,000 USD of assets, 50 GT and 60,000 USD of volume. Whether one or all three are needed is not stated, and no futures VIP or GT-discount rate was readable, so we quote none.</p>
+<p>A second Gate detail: since 1 September 2026, according to a <a href="{G_TRADFI}" target="_blank" rel="noopener">Gate announcement</a>, its USDT-margined perpetuals on traditional assets such as stocks, metals and indices run on their own fee schedule, which also starts at {pct(G_MAKER)} / {pct(G_TAKER)} at VIP 0. If those are the contracts you trade, compare the TradFi schedules, not the crypto ones above.</p>
+<p class="src">Gate VIP tiers from <a href="{G_VIP}" target="_blank" rel="noopener">Gate Learn: Gate VIP trading fees and discounts</a> (last updated 4 Nov 2026, checked 26 Nov 2026); TradFi schedule checked 26 Nov 2026. BingX VIP wording from the <a href="{B_FEE}" target="_blank" rel="noopener">BingX fee schedule</a> (re-read 1 Dec 2026).</p>
+
+<h2>Funding and liquidation</h2>
+<p>Perpetual futures also carry funding, a payment between long and short holders that keeps the contract near the spot price. The two exchanges settle it at the same moments. BingX settles at 00:00, 08:00 and 16:00 UTC+8, which is 16:00, 00:00 and 08:00 UTC. Gate settles its 8-hour contracts at 00:00, 08:00 and 16:00 UTC. Only positions open at that moment pay or receive anything.</p>
+<p>The edges differ. BingX's fee schedule clamps the funding rate between −0.3% and 0.3% per settlement. Gate runs some contracts on a 4-hour cycle and says a contract can switch to hourly settlement when its rate hits the limit, so a position held through a volatile stretch can pay funding more often than three times a day. BingX's schedule says funding does not go to the exchange and Gate says it charges no fee on it, which also means no rebate applies to funding on either. Over several days the live funding rate can outweigh the fee gap; the <a href="how-funding-fees-work.html">funding fees guide</a> shows the arithmetic.</p>
+<p>On liquidation, BingX's fee page says a position is liquidated when the margin rate falls to the maintenance margin rate (0.5%) plus the taker fee rate. In other words, the cost of closing is already built into where liquidation sits. We did not confirm Gate's liquidation fee rule for this guide, so we leave it out rather than guess. Either way, the safer move is leverage low enough that one move cannot reach it. The <a href="futures-break-even-price.html">break-even guide</a> shows how fees shift the price you need to reach.</p>
+<p class="src">Funding and liquidation: <a href="{B_FEE}" target="_blank" rel="noopener">BingX fee schedule</a> (re-read 1 Dec 2026) and <a href="{G_FUND}" target="_blank" rel="noopener">Gate: Futures Funding Rate and Funding Fee Overview</a> (checked 26 Nov 2026).</p>
+
+<h2>So which one?</h2>
+<p>{"On fees alone, <b>" + cheaper28 + "</b> edges it: identical list prices, but a larger rebate share leaves " + cheaper28 + " " + s28(abs(fill28b - fill28g)) + " cheaper per " + s28(pos28) + " taker fill and " + s28(abs(month28[1][1] - month28[1][3])) + " cheaper in the middle row of the monthly table." if cheaper28 else "On fees alone the two are level after the rebates."} That is a modest gap, and it is fair to let other things decide.</p>
+<p>Check that the exchange serves your country and lists the contracts and order types you use. The rebate only works on a new account opened through a referral link, so if you are settled on {other28 if cheaper28 else "one of them"}, weigh the move against the saving. For each exchange in depth, read <a href="bingx-futures-fees.html">BingX futures fees explained</a> and <a href="gate-futures-fees.html">Gate futures fees explained</a>, see <a href="okx-vs-bingx-futures-fees.html">OKX vs BingX</a> and <a href="bitget-vs-gate-futures-fees.html">Bitget vs Gate</a>, or compare every venue in the <a href="../index.html#venues">exchange ranking</a>. The <a href="../tools/futures-fee-calculator.html">futures fee calculator</a> takes your own size and trade count.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Open a new account through our link</b><p><a href="{sign28g}" target="_blank" rel="sponsored nofollow noopener">Sign up to Gate ({rg28}% back)</a> or <a href="{sign28b}" target="_blank" rel="sponsored nofollow noopener">sign up to BingX ({rb28}% back)</a>. The referral is attached by the link, so there is no code to type. It only works for a new account, not one you already have.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, and complete identity verification if the exchange asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Gate website: click your avatar at the top right; the UID is the first row of Personal Information Overview. Gate app: tap your avatar at the top left, then the top of the page to open User Center. BingX website: hover over the profile icon at the top right; the UID is in the dropdown with a copy icon. BingX app: tap the Profile icon at the upper left; the UID is beside your avatar.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "Gate + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">UID steps from <a href="{G_UID}" target="_blank" rel="noopener">Gate: How to find my Gate UID</a> (checked 26 Nov 2026) and <a href="{B_UID}" target="_blank" rel="noopener">BingX's UID tutorial</a> (checked 27 Nov 2026). More: <a href="gate-uid.html">How to find your Gate UID</a> · <a href="bingx-uid.html">How to find your BingX UID</a> · <a href="../exchanges/gate.html">Gate referral page</a> · <a href="../exchanges/bingx.html">BingX referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">BingX and Gate each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs28 = [
+        ("Is BingX or Gate cheaper for futures trading?",
+         f"At list price they are the same: {pct(B_MAKER)} maker and {pct(B_TAKER)} taker on a standard BingX account and on Gate VIP 0. After {config['brand']}'s rebates ({rg28}% on Gate, {rb28}% on BingX), the effective taker rate is {p28(gn28_t)} on Gate and {p28(bn28_t)} on BingX, and maker is {p28(gn28_m)} against {p28(bn28_m)}. Rates from each exchange's own fee pages, checked late November and 1 December 2026."),
+        ("Do BingX and Gate settle funding at the same time?",
+         "Yes, for standard 8-hour contracts. BingX settles at 00:00, 08:00 and 16:00 UTC+8 (16:00, 00:00 and 08:00 UTC) and Gate at 00:00, 08:00 and 16:00 UTC. Gate runs some contracts on a 4-hour cycle and can switch a contract to hourly when its rate hits the limit. Funding is paid between traders, so no rebate applies to it."),
+        ("Does leverage change the fee on BingX or Gate?",
+         "Not the rate. Both charge the fee on the full position value, so more leverage on the same margin means a bigger position and a bigger fee in dollars. Gate's help centre states the fee applies regardless of leverage and is taken from the position margin."),
+    ]
+    out.append(dict(
+        slug="bingx-vs-gate-futures-fees",
+        venue=xg28 if cheaper28 != "BingX" else xb28,
+        title=f"BingX vs Gate Futures Fees 2026: Same List Price, Different Real Cost | {config['brand']}",
+        h1="BingX vs Gate: <em>the same price tag, until the rebate.</em>",
+        crumb="BingX vs Gate fees",
+        desc=(f"BingX vs Gate futures fees: both {pct(B_MAKER)} maker / {pct(B_TAKER)} taker at entry level. "
+              f"A month of trades in dollars, funding times, VIP and TradFi schedules, and rates after {rb28}% / {rg28}% rebates."),
+        lede=(f"BingX and Gate publish identical entry-level futures fees. After a {rg28}% rebate on Gate and {rb28}% on BingX, "
+              "one pulls slightly ahead. Here is the gap per trade, per month and per year."),
+        published="2026-12-05", modified="2026-12-05", checked="26 Nov – 1 Dec 2026",
+        keyword="bingx vs gate",
+        body=body28, faqs=faqs28, signup=sign28g if cheaper28 != "BingX" else sign28b,
+        side_big=p28(gn28_t if cheaper28 != "BingX" else bn28_t),
+        side_label=(f"Gate taker you effectively pay after the {rg28}% rebate (BingX: {p28(bn28_t)})" if cheaper28 != "BingX"
+                    else f"BingX taker you effectively pay after the {rb28}% rebate (Gate: {p28(gn28_t)})"),
+    ))
 
 
     return out
