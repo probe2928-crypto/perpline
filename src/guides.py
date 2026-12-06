@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -3483,6 +3483,143 @@ def _guides(V, pct, net, link, config, tg_dm):
         side_big=p30(cn30_t if cheap_side30 is xc30 else gn30_t),
         side_label=(f"BTCC taker you effectively pay after the {rc30}% rebate (Gate: {p30(gn30_t)}; Gate maker {p30(gn30_m)})" if cheap_side30 is xc30
                     else f"Gate taker you effectively pay after the {rg30}% rebate (BTCC: {p30(cn30_t)})"),
+    ))
+
+
+    # ---- Lowest crypto futures fees, six exchanges ranked after rebates (2026-12-06 저녁, 서이오) -------------------
+    # Target query: "lowest futures trading fees crypto" / "cheapest crypto futures exchange" (12/6 SERP: KuCoin blog lists,
+    #  thesource.com, crypto.news / beincrypto list posts, OKX Learn — all rank list prices; none ranks the cost after a rebate).
+    # No new numbers. Every rate is the one already verified on each exchange's own page, with the date we actually read it:
+    #  BTCC  VIP0 0.03/0.055, VIP1 0.025/0.05 (200 USDT value OR 500k futures 30d OR 100k spot 30d) — C_FEE checked 29 Nov 2026
+    #  OKX   Lv1 0.02/0.05 — OKX_CALC / OKX_RULES_US re-read 1 Dec 2026
+    #  Gate  VIP0 0.02/0.05 — G_FEES (updated 4 Nov 2026) re-read 1 Dec 2026
+    #  BingX 0.02/0.05 — B_FEE re-read 1 Dec 2026
+    #  Bitget standard 0.02/0.06 — FAQ_URL (updated 20 Aug 2026) checked 23 Nov 2026
+    #  Bitunix VIP0 0.02/0.06, VIP1 0.02/0.05 (1,000 USDT balance OR 1M futures 30d OR 100k spot 30d) — U_FEE checked 26 Nov 2026
+    # Official pages not re-opened on 12/6 (fetch blocked on recent runs), so the check dates above stay in the text.
+    # Prose below names winners; the asserts stop the build if VENUES change so the words can't go stale silently.
+    L_SRC = [  # slug, published maker, published taker, source url, source label, checked
+        ("btcc", C0_M, C0_T, C_FEE, "BTCC VIP fee table", "29 Nov 2026"),
+        ("okx", O_MAKER, O_TAKER, OKX_CALC, "OKX help centre: futures fee calculation", "1 Dec 2026"),
+        ("gate", G_MAKER, G_TAKER, G_FEES, "Gate Learn: Gate.com Fees Explained", "1 Dec 2026"),
+        ("bingx", B_MAKER, B_TAKER, B_FEE, "BingX perpetual futures fee schedule", "1 Dec 2026"),
+        ("bitget", MAKER, TAKER, FAQ_URL, "Bitget Trading Fees FAQ", "23 Nov 2026"),
+        ("bitunix", U_MAKER, U_TAKER, U_FEE, "Bitunix Fees 2026", "26 Nov 2026"),
+    ]
+    for s_, m_, t_, *_ in L_SRC:
+        assert (V[s_]["maker"], V[s_]["taker"]) == (m_, t_), f"{s_} fee in VENUES no longer matches the verified guide numbers"
+    def p31(x):
+        x = round(x, 4)
+        return pct(x) if x * 1000 == int(x * 1000) else (f"{x:.4f}".rstrip("0") + "%")
+    def s31(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    pos31, n31 = 10000, 20
+    L = []
+    for s_, m_, t_, url_, lab_, chk_ in L_SRC:
+        x_ = V[s_]; r_ = x_["rebate"]
+        nm_, nt_ = net(m_, r_), net(t_, r_)
+        cost = [pos31 * (nm_ * k + nt_ * (2 - k)) / 100 * n31 for k in (0, 1, 2)]
+        L.append(dict(v=x_, name=x_["name"], slug=s_, m=m_, t=t_, r=r_, nm=nm_, nt=nt_, url=url_, lab=lab_, chk=chk_,
+                      cost=cost, list_mm=pos31 * 2 * t_ / 100 * n31))
+    by_t = sorted(L, key=lambda e: (e["nt"], e["nm"]))
+    by_m = sorted(L, key=lambda e: (e["nm"], e["nt"]))
+    win = [min(L, key=lambda e: e["cost"][k]) for k in range(3)]
+    list_cheap = sorted(L, key=lambda e: (e["t"], e["m"]))
+    assert by_t[0]["slug"] == "btcc" and by_m[0]["slug"] == "bitunix", "ranking changed: rewrite the prose"
+    assert [w["slug"] for w in win] == ["btcc", "btcc", "bitunix"], "monthly winners changed: rewrite the prose"
+    assert list_cheap[-1]["slug"] in ("bitget", "bitunix") and L[0]["t"] > L[1]["t"], "list-price order changed: rewrite the prose"
+    e = {x["slug"]: x for x in L}
+    C1_M31, C1_T31 = 0.025, 0.05   # BTCC VIP 1 (C_FEE, checked 29 Nov 2026)
+    U1_M31, U1_T31 = 0.02, 0.05    # Bitunix VIP 1 (U_FEE, checked 26 Nov 2026)
+    c1n_m, c1n_t = net(C1_M31, e["btcc"]["r"]), net(C1_T31, e["btcc"]["r"])
+    u1n_m, u1n_t = net(U1_M31, e["bitunix"]["r"]), net(U1_T31, e["bitunix"]["r"])
+    assert c1n_t < e["btcc"]["nt"] and c1n_m >= e["bitunix"]["nm"] and c1n_m - e["bitunix"]["nm"] <= 0.00101 and u1n_t < e["gate"]["nt"], "VIP 1 comparison changed: rewrite the prose"
+    rank_rows = "".join(
+        f'<tr><td>{i + 1}. <a href="../exchanges/{x["slug"]}.html">{x["name"]}</a></td><td>{pct(x["m"])} / {pct(x["t"])}</td>'
+        f'<td>{x["r"]}%</td><td>{p31(x["nm"])}</td><td><b>{p31(x["nt"])}</b></td></tr>' for i, x in enumerate(by_t))
+    month_rows = "".join(
+        f'<tr><td>{x["name"]}</td><td>{s31(x["list_mm"])}</td><td>{s31(x["cost"][0])}</td><td>{s31(x["cost"][1])}</td><td>{s31(x["cost"][2])}</td></tr>'
+        for x in by_t)
+    src31 = " · ".join(f'<a href="{x["url"]}" target="_blank" rel="noopener">{x["lab"]}</a> (checked {x["chk"]})' for x in L)
+    sign31 = link(e["btcc"]["v"], "guide-lowest-fees")
+    sign31u = link(e["bitunix"]["v"], "guide-lowest-fees")
+    body31 = f"""
+<h2>The short version</h2>
+<p>Most "lowest fee" lists rank exchanges by the rate printed on the fee page. On that measure OKX, Gate and BingX tie at the top with <b>{pct(O_MAKER)} maker and {pct(O_TAKER)} taker</b>, Bitget and Bitunix charge {pct(MAKER)} / {pct(TAKER)}, and BTCC comes last on maker at {pct(C0_M)} / {pct(C0_T)} for a new account.</p>
+<p>That order is not what you pay if part of the fee comes back. Through {config['brand']}, each exchange returns a different share of your futures fees ({", ".join(f"{x['name']} {x['r']}%" for x in by_t)}). Once you apply it, the ranking turns over: <b>BTCC has the lowest market-order (taker) cost at {p31(e['btcc']['nt'])}</b>, and <b>Bitunix has the lowest limit-order (maker) cost at {p31(e['bitunix']['nm'])}</b>. The exchange with the cheapest list price is not the cheapest place to trade.</p>
+<p class="src">Fee sources, each with the date we read it: {src31}. Fee tables change; the rate in your logged-in order panel is the one that applies.</p>
+
+<h2>Six exchanges ranked by what a market order costs</h2>
+<p>The table sorts the six exchanges we work with by the taker rate after the rebate, because market orders, stop-losses and most fast exits are taker fills. These are the entry rates for a new account on USDT-margined perpetuals.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Exchange</th><th>Maker / taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>{rank_rows}</tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms. All six charge futures fees on the full position value, not on your margin.</p>
+<p>Two things stand out. The gap at the top is narrow: BTCC at {p31(e['btcc']['nt'])} and Gate at {p31(e['gate']['nt'])} are three-tenths of a basis point apart, which is {s31(pos31 * (e['gate']['nt'] - e['btcc']['nt']) / 100)} on a {s31(pos31)} order. The gap at the bottom is wider: Bitget's taker rate after a {e['bitget']['r']}% rebate is still {p31(e['bitget']['nt'])}, because it starts from {pct(TAKER)}. And on limit orders the order is different again, with Bitunix ({p31(e['bitunix']['nm'])}), Gate ({p31(e['gate']['nm'])}) and BingX ({p31(e['bingx']['nm'])}) ahead of BTCC, OKX and Bitget, which all land on {p31(e['btcc']['nm'])}.</p>
+
+<h2>One month, in dollars</h2>
+<p>Rates are hard to feel, so here is a single trader on each exchange. They open and close a {s31(pos31)} position {n31} times a month, about once each working day; {s31(1000)} of margin at 10x is one way to get there. That is {s31(pos31 * 2 * n31)} of volume. The first column is the list price with market orders both ways and no rebate. The other three are after the rebate, for three common ways of placing orders.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Exchange</th><th>List, market both ways</th><th>Market in, market out</th><th>Limit in, market out</th><th>Limit in, limit out</th></tr></thead>
+  <tbody>{month_rows}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, token discounts, promotions and VIP changes are not included. The table shows costs only and says nothing about whether the trades would make or lose money.</p>
+<p>Read down the column that matches how you actually trade. With market orders both ways, BTCC is cheapest at {s31(e['btcc']['cost'][0])} for the month against {s31(e['gate']['cost'][0])} on Gate and {s31(e['bitget']['cost'][0])} on Bitget. With a limit entry and a market exit, BTCC still edges Gate, {s31(e['btcc']['cost'][1])} to {s31(e['gate']['cost'][1])}. If both legs rest on the book as limit orders, Bitunix wins at {s31(e['bitunix']['cost'][2])}, with Gate at {s31(e['gate']['cost'][2])}.</p>
+<p>Be honest about which column is yours. Stop-losses, market take-profits and the quick exit when a trade turns are all taker fills, however patient the entry was. The <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders count as which, and the <a href="../tools/futures-fee-calculator.html">fee calculator</a> runs the same sums on your own size and trade count.</p>
+
+<h2>The cheap first VIP step on two of them</h2>
+<p>Two of the six have a first VIP tier that ordinary accounts can reach without heavy volume. Meeting any one condition is enough on each.</p>
+<ul>
+  <li><b>BTCC VIP 1</b>: an estimated account value of 200 USDT, or 500,000 USDT of futures volume in 30 days, or 100,000 USDT of spot volume in 30 days. The rate drops to {pct(C1_M31)} maker / {pct(C1_T31)} taker, which after the {e['btcc']['r']}% rebate is <b>{p31(c1n_m)} / {p31(c1n_t)}</b>. Levels refresh daily at 17:00 UTC.</li>
+  <li><b>Bitunix VIP 1</b>: a balance of 1,000 USDT, or 1,000,000 USDT of futures volume in 30 days, or 100,000 USDT of spot volume in 30 days. Taker drops to {pct(U1_T31)}, which after the {e['bitunix']['r']}% rebate is <b>{p31(u1n_t)}</b>, with maker staying at {p31(u1n_m)}.</li>
+</ul>
+<p>At VIP 1, BTCC's market-order cost falls further ahead of the field, and its limit-order cost of {p31(c1n_m)} is within a tenth of a basis point of Bitunix's {p31(e['bitunix']['nm'])}. Bitunix at VIP 1 overtakes Gate on market orders ({p31(u1n_t)} against {p31(e['gate']['nt'])}). OKX, Gate, BingX and Bitget also run VIP programmes, but their entry thresholds are set by volume or holdings we have not confirmed for every tier, so we do not quote them here. A balance kept on any exchange is exposed to that exchange; reach a tier only with money you would hold there anyway.</p>
+<p class="src">BTCC tiers from the <a href="{C_FEE}" target="_blank" rel="noopener">BTCC VIP fee table</a> (checked 29 Nov 2026). Bitunix tiers from <a href="{U_FEE}" target="_blank" rel="noopener">Bitunix Fees 2026</a> (page dated 7 Sep 2026, checked 26 Nov 2026).</p>
+
+<h2>What a fee ranking leaves out</h2>
+<p>Trading fees are the cost you can see before you click. Funding is the other one on perpetual futures: a payment between longs and shorts, usually every eight hours, that no rebate touches because the exchange passes it from trader to trader. For a position held for days, funding can outweigh every gap in the tables above. The <a href="how-funding-fees-work.html">funding fees guide</a> shows the arithmetic, and the <a href="futures-break-even-price.html">break-even guide</a> shows how fees move the price a trade needs to reach.</p>
+<p>Fees are also only one test. Check that the exchange serves your country, lists the contracts you trade, has deep enough order books that slippage does not eat the saving, and has an app you trust when a position moves fast. For head-to-head detail, see <a href="btcc-vs-gate-futures-fees.html">BTCC vs Gate</a>, <a href="bitunix-vs-gate-futures-fees.html">Bitunix vs Gate</a> and <a href="btcc-vs-bitunix-futures-fees.html">BTCC vs Bitunix</a>, or each exchange on its own: <a href="btcc-futures-fees.html">BTCC</a>, <a href="okx-futures-fees.html">OKX</a>, <a href="gate-futures-fees.html">Gate</a>, <a href="bingx-futures-fees.html">BingX</a>, <a href="bitget-futures-fees.html">Bitget</a>, <a href="bitunix-futures-fees.html">Bitunix</a>. All eleven exchanges we list are in the <a href="../index.html#venues">full ranking</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Open a new account through our link</b><p>For mostly market orders, <a href="{sign31}" target="_blank" rel="sponsored nofollow noopener">sign up to BTCC ({e['btcc']['r']}% back)</a>; for mostly limit orders, <a href="{sign31u}" target="_blank" rel="sponsored nofollow noopener">sign up to Bitunix ({e['bitunix']['r']}% back)</a>. Every other exchange has a sign-up button on its <a href="../index.html#venues">referral page</a>. The referral is attached by the link, so there is no code to type. It only works for a new account.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, and complete identity verification if the exchange asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Open your profile in the app or on the website; the UID is the account number shown there. Step-by-step guides: <a href="okx-uid.html">OKX</a> · <a href="gate-uid.html">Gate</a> · <a href="bingx-uid.html">BingX</a> · <a href="bitget-uid.html">Bitget</a>.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "BTCC + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Each exchange decides which countries it serves, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns referral commissions from these exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs31 = [
+        ("Which crypto exchange has the lowest futures fees?",
+         f"By list price, OKX, Gate and BingX tie at {pct(O_MAKER)} maker / {pct(O_TAKER)} taker for a new account. After {config['brand']}'s rebates, BTCC has the lowest taker cost of the six we compare ({p31(e['btcc']['nt'])}, from {pct(C0_T)} with {e['btcc']['r']}% back) and Bitunix the lowest maker cost ({p31(e['bitunix']['nm'])}, from {pct(U_MAKER)} with {e['bitunix']['r']}% back). Rates checked between 23 November and 1 December 2026 on each exchange's own page."),
+        ("Is a fee rebate better than a lower fee rate?",
+         f"It depends on the numbers, not the label. A {pct(C0_T)} taker rate with {e['btcc']['r']}% back costs {p31(e['btcc']['nt'])}, less than a {pct(O_TAKER)} rate with {e['okx']['r']}% back ({p31(e['okx']['nt'])}). Multiply the published rate by one minus the rebate share and compare the results. Either way, a rebate only lowers costs; it is not income and does not offset trading losses."),
+        ("Can I get the rebate on an exchange account I already have?",
+         f"No. The referral is attached when an account is created, so the {config['brand']} rebate applies only to a new account opened through our link. Funding payments are not rebated, only trading fees."),
+    ]
+    out.append(dict(
+        slug="lowest-futures-fees",
+        venue=e["btcc"]["v"],
+        title=f"Lowest Crypto Futures Fees 2026: 6 Exchanges Ranked After Rebates | {config['brand']}",
+        h1="The lowest futures fees <em>are not on the price list.</em>",
+        crumb="Lowest futures fees",
+        desc=(f"Lowest crypto futures fees in 2026, ranked after rebates: BTCC {p31(e['btcc']['nt'])} taker, Bitunix {p31(e['bitunix']['nm'])} maker. "
+              "Six exchanges compared per order and per month in dollars."),
+        lede=("OKX, Gate and BingX have the lowest list prices. Once a share of the fee comes back, BTCC is cheapest for market orders "
+              "and Bitunix for limit orders. Six exchanges, ranked by what you actually pay."),
+        published="2026-12-06", modified="2026-12-06", checked="23 Nov – 1 Dec 2026",
+        keyword="lowest futures trading fees crypto",
+        body=body31, faqs=faqs31, signup=sign31,
+        side_big=p31(e["btcc"]["nt"]),
+        side_label=f"BTCC taker you effectively pay after the {e['btcc']['r']}% rebate, the lowest of six (Bitunix maker: {p31(e['bitunix']['nm'])})",
     ))
 
 
