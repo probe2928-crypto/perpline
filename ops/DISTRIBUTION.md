@@ -59,6 +59,10 @@
 2026-12-05 | X @chainbrief_hq (Typefully 예약 12423002) | 예약 | - | 스레드 R BingX vs Gate 월 수수료 달러 비교 3트윗(12/9 10:13 KST, 가이드 bingx-vs-gate-futures-fees 신규) → 12/6 O(12343778)·12/7 P(12370490)·12/8 Q(12397507)·12/9 R 4일치 확보
 2026-12-05 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 1 계속 보관
 2026-12-05 | 숫자(Savri 7일, 11/28~12/3 완료일 6일 관측) | - | - | 방문 66·페이지뷰 95 · 가입 클릭 목표 3(11/28~12/5) · 페이백 신청 클릭 0 · 유입: aads 28·direct 26·perpline.tech 15·instagram 3·chainbrief.app 3·google 2·aihub 2·facebook 1·bitmedia 1 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가
+2026-12-06 10:13 | X @chainbrief_hq (Typefully 12343778, 스레드 O OKX vs Gate) | x.com/chainbrief_hq/status/2129383572700287297 | 확인 불가 | 게시됨 · 가이드 okx-vs-gate-futures-fees
+2026-12-06 | X @chainbrief_hq (Typefully 예약 12442163) | 예약 | - | 스레드 S BTCC vs Gate 월 수수료 달러 비교 3트윗(12/10 10:13 KST, 가이드 btcc-vs-gate-futures-fees) → 12/7 P(12370490)·12/8 Q(12397507)·12/9 R(12423002)·12/10 S 4일치 확보
+2026-12-06 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 1 계속 보관
+2026-12-06 | 숫자(Savri 7일, 11/29~12/4 완료일 6일 관측) | - | - | 방문 56·페이지뷰 76 · 가입 클릭 목표 3(11/29~12/6) · 페이백 신청 클릭 0 · 유입: direct 25·aads 24·perpline.tech 12·chainbrief.app 3·google 1·facebook 1·instagram 1·aihub 1 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가
 
 ## 대기 글 (브라우저 연결되면 채널당 하루 1건씩 게시)
 공통: 광고 문구·수익 약속·가격 예측 금지. 마지막 줄에만 링크. utm_source는 게시 채널명으로 교체.
