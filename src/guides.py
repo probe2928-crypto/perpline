@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -3351,6 +3351,138 @@ def _guides(V, pct, net, link, config, tg_dm):
         side_big=p29(gn29_t if cheap_side29 is xg29 else un29_t),
         side_label=(f"Gate taker you effectively pay after the {rg29}% rebate (Bitunix: {p29(un29_t)}; Bitunix maker {p29(un29_m)})" if cheap_side29 is xg29
                     else f"Bitunix taker you effectively pay after the {ru29}% rebate (Gate: {p29(gn29_t)})"),
+    ))
+
+
+    # ---- BTCC vs Gate futures fees (2026-12-06, 서이오) -------------------------------------------------------
+    # Target query: "btcc vs gate" / "gate io vs btcc" (12/6 SERP: a TradingView broker-compare stub, generic BTCC fee
+    #  reviews (tradersunion, bitdegree, fxempire) and CoinGecko listings — no page doing the dollar maths after rebates).
+    # Completes the six-venue comparison matrix (this was the last missing pair).
+    # No new numbers. Official pages not re-opened on 12/6 (fetch blocked on the previous three runs), so each fact keeps its date:
+    #  BTCC (C_FEE, checked 29 Nov 2026): VIP0 0.03/0.055, VIP1 0.025/0.05 (200 USDT value OR 500k futures 30d OR 100k spot 30d),
+    #   levels refresh 17:00 UTC daily; fee on full position value (C_ACAD, updated 23 Jul 2026); funding every 8h, exchange
+    #   keeps none (C_ACAD2, updated 3 Jun 2026). BTCC funding clock times not verified -> not stated.
+    #  Gate (G_FEES last updated 4 Nov 2026, re-read 1 Dec 2026): VIP0 0.02/0.05; G_CALC / G_FUND / G_VIP / G_TRADFI / G_UID
+    #   checked 26 Nov 2026 (see Gate block).
+    #  BTCC liquidation fee rule, Gate liquidation fee rule and Gate futures VIP rates not verified -> not stated.
+    xc30, xg30 = V["btcc"], V["gate"]
+    assert (xc30["maker"], xc30["taker"]) == (C0_M, C0_T), "BTCC fee in VENUES no longer matches the verified VIP 0 numbers"
+    assert (xg30["maker"], xg30["taker"]) == (G_MAKER, G_TAKER), "Gate fee in VENUES no longer matches the verified guide numbers"
+    C1_M30, C1_T30 = 0.025, 0.05  # BTCC VIP 1 (C_FEE, checked 29 Nov 2026)
+    rc30, rg30 = xc30["rebate"], xg30["rebate"]
+    sign30c, sign30g = link(xc30, "guide-btcc-vs-gate"), link(xg30, "guide-btcc-vs-gate")
+    def s30(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p30(x):
+        x = round(x, 4)
+        return pct(x) if x * 1000 == int(x * 1000) else (f"{x:.4f}".rstrip("0") + "%")
+    pos30, n30 = 10000, 20
+    def leg30(m, t, k): return m * k + t * (2 - k)  # k = maker legs in a round trip
+    cn30_t, cn30_m = net(C0_T, rc30), net(C0_M, rc30)
+    c1n30_t, c1n30_m = net(C1_T30, rc30), net(C1_M30, rc30)
+    gn30_t, gn30_m = net(G_TAKER, rg30), net(G_MAKER, rg30)
+    rows30, month30 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        c_ = pos30 * leg30(cn30_m, cn30_t, k) / 100 * n30
+        c1_ = pos30 * leg30(c1n30_m, c1n30_t, k) / 100 * n30
+        g_ = pos30 * leg30(gn30_m, gn30_t, k) / 100 * n30
+        month30.append((c_, g_, c1_))
+        lo = "Gate" if g_ < c_ - 1e-9 else ("BTCC" if c_ < g_ - 1e-9 else "Level")
+        rows30 += (f"<tr><td>{h}</td><td>{s30(c_)}</td><td>{s30(g_)}</td><td>{s30(c1_)}</td>"
+                   f"<td>{lo}{'' if lo == 'Level' else ' by ' + s30(abs(c_ - g_))}</td></tr>")
+    # BTCC's edge per taker fill and Gate's edge per maker fill, after rebates (VIP 0 vs VIP 0)
+    dt30, dm30 = gn30_t - cn30_t, cn30_m - gn30_m
+    maker_line30 = dt30 / (dt30 + dm30) if (dt30 > 0 and dm30 > 0) else None  # maker share above which Gate is cheaper
+    fill30c, fill30g = pos30 * cn30_t / 100, pos30 * gn30_t / 100
+    mfill30c, mfill30g = pos30 * cn30_m / 100, pos30 * gn30_m / 100
+    vip1_ok30 = c1n30_t <= gn30_t and c1n30_m <= gn30_m
+    body30 = f"""
+<h2>The short version</h2>
+<p>Look only at the published fee tables and Gate is the cheaper of the two. A new Gate account sits at VIP 0, which Gate lists at <b>{pct(G_MAKER)} maker and {pct(G_TAKER)} taker</b> on futures. A new BTCC account also starts at VIP 0, but BTCC's VIP 0 is <b>{pct(C0_M)} maker and {pct(C0_T)} taker</b>. Before any rebate, Gate is one basis point cheaper on a limit order and half a basis point cheaper on a market order.</p>
+<p>The rebates pull the two in opposite directions. Through {config['brand']}, {rc30}% of your BTCC futures fees and {rg30}% of your Gate futures fees come back in USDT every Monday. After that, BTCC is the cheaper place for a market order (<b>{p30(cn30_t)}</b> against {p30(gn30_t)}), while Gate stays cheaper for a resting limit order ({p30(gn30_m)} against {p30(cn30_m)}). {"The line between them is easy to remember: if more than " + f"{maker_line30 * 100:.0f}" + "% of your fills are limit orders that sit on the book, Gate costs less; below that, BTCC does." if maker_line30 else ""}</p>
+<p class="src">Sources: <a href="{C_FEE}" target="_blank" rel="noopener">BTCC VIP requirements and fee rates</a> (checked 29 Nov 2026) and <a href="{G_FEES}" target="_blank" rel="noopener">Gate Learn: Gate.com Fees Explained</a> (last updated 4 Nov 2026, read 1 Dec 2026). Each figure carries the date we actually read it. Fee tables change, so the rate in your logged-in order panel is the one that applies.</p>
+
+<h2>Fees side by side, before and after the rebate</h2>
+<p>Neither exchange charges on the margin you post. BTCC's academy works through a {s30(10000)} position opened at 20x with {s30(500)} of collateral and charges the fee on the full {s30(10000)}. Gate's help centre puts it as position value × fee rate, regardless of leverage, deducted from the position margin. Leverage changes how big a position your margin can open; it never changes the rate.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>BTCC (VIP 0)</td><td>{pct(C0_M)}</td><td>{pct(C0_T)}</td><td>{rc30}%</td><td>{p30(cn30_m)}</td><td>{p30(cn30_t)}</td></tr>
+    <tr><td>BTCC (VIP 1)</td><td>{pct(C1_M30)}</td><td>{pct(C1_T30)}</td><td>{rc30}%</td><td>{p30(c1n30_m)}</td><td>{p30(c1n30_t)}</td></tr>
+    <tr><td>Gate (VIP 0)</td><td>{pct(G_MAKER)}</td><td>{pct(G_TAKER)}</td><td>{rg30}%</td><td>{p30(gn30_m)}</td><td>{p30(gn30_t)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for each exchange. Fee basis: <a href="{C_ACAD}" target="_blank" rel="noopener">BTCC Academy</a> (updated 23 Jul 2026, checked 29 Nov 2026) and the <a href="{G_CALC}" target="_blank" rel="noopener">Gate help centre</a> (checked 26 Nov 2026).</p>
+<p>Put into dollars: a {s30(pos30)} market order costs {s30(fill30c)} on BTCC and {s30(fill30g)} on Gate once the rebates are paid. A {s30(pos30)} limit order that fills as a maker costs {s30(mfill30g)} on Gate and {s30(mfill30c)} on BTCC. Both gaps are small on a single fill. The useful question is how your fills split over a month.</p>
+
+<h2>Why BTCC's VIP 1 changes the answer</h2>
+<p>BTCC's VIP table has an unusually low first step. An account moves to VIP 1 when its estimated value reaches <b>200 USDT</b>, after 500,000 USDT of futures volume in 30 days, or after 100,000 USDT of spot volume in 30 days. Meeting any one is enough, and BTCC refreshes levels every day at 17:00 UTC. VIP 1 is {pct(C1_M30)} maker and {pct(C1_T30)} taker, the same taker rate as Gate's VIP 0 list price.</p>
+<p>After the {rc30}% rebate that is {p30(c1n30_m)} maker and {p30(c1n30_t)} taker. {"Set against Gate VIP 0 after its rebate, BTCC VIP 1 is level on limit orders and cheaper on market orders, so the order-mix question mostly goes away." if vip1_ok30 else "Against Gate VIP 0 after its rebate, the gap narrows but does not close on every order type."} Most people who fund a futures account at all keep more than 200 USDT on it, so for many readers the VIP 1 row, not the VIP 0 row, is the realistic BTCC price.</p>
+<p>Gate runs VIP tiers too, based on assets, average GT holdings over 14 days and 30-day trading volume; its VIP article lists VIP 1 at 2,000 USD of assets, 50 GT and 60,000 USD of volume. It does not say whether one or all three are needed, and we could not read Gate's futures VIP rates, so we do not quote a Gate VIP 1 rate here.</p>
+<p class="src">BTCC tiers from <a href="{C_FEE}" target="_blank" rel="noopener">BTCC's VIP fee table</a> (checked 29 Nov 2026). Gate tiers from <a href="{G_VIP}" target="_blank" rel="noopener">Gate Learn: Gate VIP trading fees and discounts</a> (last updated 4 Nov 2026, checked 26 Nov 2026). Any balance held on an exchange is exposed to that exchange; reach a tier only with money you would keep there anyway.</p>
+
+<h2>One month of trading on each</h2>
+<p>Take a trader who opens and closes a {s30(pos30)} position {n30} times a month, roughly once each working day; {s30(1000)} of margin at 10x is one way to get there. That is {s30(pos30 * 2 * n30)} of monthly volume. The table gives the net cost after each rebate for three common ways of placing orders.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>BTCC VIP 0</th><th>Gate VIP 0</th><th>BTCC VIP 1</th><th>Cheaper at VIP 0</th></tr></thead>
+  <tbody>{rows30}</tbody>
+</table></div>
+<p class="src">Net of {config['brand']}'s rebates ({rc30}% BTCC, {rg30}% Gate). Arithmetic on the rates above. Funding, slippage, GT discounts, promotions and VIP changes are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>Read it row by row. With market orders in and out, BTCC is {s30(abs(month30[0][0] - month30[0][1]))} cheaper for the month. With a limit order in and a market order out, which is how a lot of swing traders actually work, the gap shrinks to {s30(abs(month30[1][0] - month30[1][1]))}, still in BTCC's favour. With limit orders on both legs, Gate wins by {s30(abs(month30[2][0] - month30[2][1]))}. At VIP 1, BTCC comes out at {s30(month30[0][2])}, {s30(month30[1][2])} and {s30(month30[2][2])} on the three rows, cheaper or level with Gate on all of them.</p>
+<p>When you decide which row is yours, count honestly. Stop-losses, take-profits set as market orders and the quick exit when a trade turns against you are all taker fills, however patient you are on entry. The <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders count as which.</p>
+
+<h2>Funding is a separate cost</h2>
+<p>Perpetual futures also carry funding, a payment between long and short holders that keeps the contract close to the spot price. It is worked out on position value, and when the rate is positive, longs pay shorts.</p>
+<p>BTCC describes funding as a charge longs and shorts pay each other every eight hours, and says the exchange keeps none of it. Gate settles its 8-hour contracts at 00:00, 08:00 and 16:00 UTC, runs some contracts on a 4-hour cycle, and can switch a contract to hourly settlement when its rate reaches the limit. We did not confirm BTCC's settlement clock times, so we do not compare them here. On both exchanges funding moves from trader to trader, which is also why no rebate applies to it. For a position held across several funding times, the live rate can matter more than the fee gaps above; the <a href="how-funding-fees-work.html">funding fees guide</a> shows the arithmetic.</p>
+<p>We also did not confirm either exchange's liquidation fee rule for this guide, so it is left out rather than guessed. Keeping leverage low enough that one move cannot reach your liquidation price is the better protection on both. The <a href="futures-break-even-price.html">break-even guide</a> shows how fees shift the price a trade needs to reach.</p>
+<p class="src">Funding: <a href="{C_ACAD2}" target="_blank" rel="noopener">BTCC Academy: About BTCC fees</a> (updated 3 Jun 2026, checked 29 Nov 2026) and <a href="{G_FUND}" target="_blank" rel="noopener">Gate: Futures Funding Rate and Funding Fee Overview</a> (checked 26 Nov 2026).</p>
+
+<h2>So which one?</h2>
+<p>Without a rebate, Gate's entry rates are lower than BTCC's VIP 0 on both order types. With {config['brand']}'s rebates, BTCC is cheaper for market orders by {s30(fill30g - fill30c)} per {s30(pos30)} fill, and Gate is cheaper for resting limit orders by {s30(mfill30c - mfill30g)} per fill. If you would keep 200 USDT or more on BTCC anyway, its VIP 1 rate makes it the cheaper or equal choice on every row above.</p>
+<p>Fees are one test among several. BTCC is a futures-focused venue that has operated since 2011, and its VIP table rewards simply keeping a modest balance on the exchange. Gate says that, since 1 September 2026, its perpetuals on stocks, metals and indices use a <a href="{G_TRADFI}" target="_blank" rel="noopener">separate fee schedule</a>, so compare that schedule if those are the contracts you trade. Check that the exchange serves your country, lists what you trade and has an app you are comfortable with when a position moves fast. For each exchange in depth, read <a href="btcc-futures-fees.html">BTCC futures fees explained</a> and <a href="gate-futures-fees.html">Gate futures fees explained</a>, see <a href="btcc-vs-okx-futures-fees.html">BTCC vs OKX</a> and <a href="bitunix-vs-gate-futures-fees.html">Bitunix vs Gate</a>, or compare every venue in the <a href="../index.html#venues">exchange ranking</a>. The <a href="../tools/futures-fee-calculator.html">futures fee calculator</a> takes your own size and trade count.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Open a new account through our link</b><p><a href="{sign30c}" target="_blank" rel="sponsored nofollow noopener">Sign up to BTCC ({rc30}% back)</a> or <a href="{sign30g}" target="_blank" rel="sponsored nofollow noopener">sign up to Gate ({rg30}% back)</a>. The referral is attached by the link, so there is no code to type. It only works for a new account, not one you already have.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, and complete identity verification if the exchange asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Gate website: click your avatar at the top right; the UID is the first row of Personal Information Overview. Gate app: tap your avatar at the top left, then the top of the page to open User Center. BTCC: open your account profile in the app or on the website; the UID is the account number shown there.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "BTCC + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">Gate UID steps from <a href="{G_UID}" target="_blank" rel="noopener">Gate: How to find my Gate UID</a> (checked 26 Nov 2026). More: <a href="gate-uid.html">How to find your Gate UID</a> · <a href="../exchanges/btcc.html">BTCC referral page</a> · <a href="../exchanges/gate.html">Gate referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">BTCC and Gate each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs30 = [
+        ("Is BTCC or Gate cheaper for futures trading?",
+         f"At list price, Gate: {pct(G_MAKER)} maker / {pct(G_TAKER)} taker at VIP 0, against {pct(C0_M)} / {pct(C0_T)} at BTCC VIP 0. After {config['brand']}'s rebates ({rc30}% on BTCC, {rg30}% on Gate), taker is {p30(cn30_t)} on BTCC and {p30(gn30_t)} on Gate, while maker is {p30(gn30_m)} on Gate and {p30(cn30_m)} on BTCC. Mostly market orders favour BTCC; mostly resting limit orders favour Gate. BTCC table checked 29 November 2026, Gate read 1 December 2026."),
+        ("How do I get BTCC VIP 1 fees?",
+         f"BTCC's table lists three routes and any one is enough: an estimated account value of 200 USDT, 500,000 USDT of futures volume in 30 days, or 100,000 USDT of spot volume in 30 days. VIP 1 is {pct(C1_M30)} maker and {pct(C1_T30)} taker, which after a {rc30}% rebate is {p30(c1n30_m)} and {p30(c1n30_t)}. Levels refresh daily at 17:00 UTC."),
+        ("Can I get the rebate on a BTCC or Gate account I already have?",
+         f"No. The referral is attached when an account is created, so the {config['brand']} rebate applies only to a new account opened through our link. On that account, {rc30}% of your BTCC futures fees or {rg30}% of your Gate futures fees come back in USDT every Monday. Funding payments are not rebated."),
+    ]
+    cheap_side30 = xc30 if cn30_t <= gn30_t else xg30
+    out.append(dict(
+        slug="btcc-vs-gate-futures-fees",
+        venue=cheap_side30,
+        title=f"BTCC vs Gate Futures Fees 2026: Which Is Cheaper After Rebates? | {config['brand']}",
+        h1="BTCC vs Gate: <em>Gate wins the price list, the rebate splits the bill.</em>",
+        crumb="BTCC vs Gate fees",
+        desc=(f"BTCC vs Gate futures fees: BTCC VIP 0 {pct(C0_M)}/{pct(C0_T)} vs Gate VIP 0 {pct(G_MAKER)}/{pct(G_TAKER)}. "
+              f"After {rc30}% / {rg30}% rebates, BTCC wins on market orders, Gate on limit orders. A month in dollars."),
+        lede=(f"Gate is cheaper on paper. After a {rc30}% rebate on BTCC and {rg30}% on Gate, each exchange wins a different kind of order, "
+              "and BTCC's 200 USDT VIP 1 tier tips it further. Here is the cost per fill and per month."),
+        published="2026-12-06", modified="2026-12-06", checked="26 Nov – 1 Dec 2026",
+        keyword="btcc vs gate",
+        body=body30, faqs=faqs30, signup=link(cheap_side30, "guide-btcc-vs-gate"),
+        side_big=p30(cn30_t if cheap_side30 is xc30 else gn30_t),
+        side_label=(f"BTCC taker you effectively pay after the {rc30}% rebate (Gate: {p30(gn30_t)}; Gate maker {p30(gn30_m)})" if cheap_side30 is xc30
+                    else f"Gate taker you effectively pay after the {rg30}% rebate (BTCC: {p30(cn30_t)})"),
     ))
 
 
