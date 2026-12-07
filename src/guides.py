@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -3756,6 +3756,127 @@ def _guides(V, pct, net, link, config, tg_dm):
         body=body32, faqs=faqs32, signup=sign32,
         side_big=f"{2 * T_LIST * 20:.0f}%",
         side_label=f"Of your margin: one market-order round trip at 20× and {pct(T_LIST)} taker. After {cheap32['name']}'s {cheap32['r']}% rebate: {2 * cheap32['nt'] * 20:.2f}%",
+    ))
+
+    # ---- Bitunix sign-up, KYC and UID (2026-12-07, 서이오) -------------------------------------------------
+    # Target query: "bitunix sign up" / "how to register on bitunix" (SERP 12/7: tradingfinder registration/verification
+    # pages, cryptowinrate KYC page; no page that carries the reader on to UID + fee rebate).
+    # Read 2026-12-07 on Bitunix's own help centre:
+    #  U_REG_APP (id=113, "Last updated on 2026-11-17", verbatim): tap [Sign Up] in the middle of the page -> email or phone +
+    #    password, agree, [Sign Up] -> verification code, [Access Bitunix]. "After registering, complete identity verification
+    #    (KYC): Bitunix requires all users to complete it." If a friend's invitation link does not open: scan their QR code, or
+    #    register in the App and enter the invitation code. FAQ: "No. The invitation code is optional."
+    #  U_REG_WEB (id=114, 2026-05-13): [Sign Up] upper right -> email/phone + password -> code -> [Access Bitunix].
+    #  U_KYC (id=125, "Last updated on 2026-08-13", verbatim, app-based): profile icon -> profile/username area ->
+    #    Identity Verification -> Basic Verification -> Verify Now; "Valid government-issued ID, selfie holding your ID,
+    #    proof of address (Advanced Verification only)"; "usually completed within minutes to 24 hours".
+    #    App guide id=124 (dated 2026-11-13) words the menu path differently (avatar -> Security -> Identity Verification),
+    #    so the text says the label may differ. KYC tier withdrawal limits (id=126) were summary-only -> NOT stated.
+    #  U_GA (id=234, 2026-05-13): web profile icon top right -> Security -> Google Authenticator -> scan QR / 16-char key,
+    #    6-digit code; keep the backup key.
+    #  U_CS (id=196, "Last updated on 2026-08-06"): asks users to quote their UID in support e-mails; staff never ask for
+    #    passwords or 2FA codes. No Bitunix page found that shows where the UID is displayed -> said so in the text.
+    #  Fees: reuse U_FEE numbers (VIP 0 0.02/0.06, checked 26 Nov 2026).
+    HC = "https://www.bitunix.com/hub/helpcenter/article/"
+    U_REG_APP = HC + "how-to-register-an-account-on-bitunix-app?id=113"
+    U_REG_WEB = HC + "how-to-register-an-account-on-bitunix-web?id=114"
+    U_KYC = HC + "how-to-complete-identity-verification-kyc-on-bitunix-web?id=125"
+    U_KYC_APP = HC + "how-to-complete-identity-verification-kyc-on-bitunix-app?id=124"
+    U_GA = HC + "operation-guide-for-binding-google-authenticator-web?id=234"
+    U_CS = HC + "how-to-contact-bitunix-customer-service?id=196"
+    xu33 = V["bitunix"]
+    assert (xu33["maker"], xu33["taker"]) == (U_MAKER, U_TAKER), "Bitunix fee in VENUES no longer matches the verified guide numbers"
+    r33 = xu33["rebate"]
+    sign33 = link(xu33, "guide-bitunix-signup")
+    def s33(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    pos33, n33 = 5000, 20
+    rt33 = pos33 * U_TAKER / 100 * 2                       # market in, market out
+    mix33 = pos33 * (U_MAKER + U_TAKER) / 100               # limit in, market out
+    mo33, momix33 = rt33 * n33, mix33 * n33
+    body33 = f"""
+<h2>The short version</h2>
+<p>Opening a Bitunix account takes three screens: tap <b>Sign Up</b>, enter an email address or phone number with a password, then type the verification code Bitunix sends you and tap <b>Access Bitunix</b>. After that, Bitunix's own registration guide is direct about the next step: "Bitunix requires all users to complete" identity verification.</p>
+<p>The order matters more than the speed. A fee rebate only attaches to an account at the moment it is created, so the link you register through decides whether part of your futures fees ever comes back. This guide walks through registration on the app and the website, verification, two-factor security, where to look for your UID, and what {r33}% back on Bitunix fees is worth in dollars.</p>
+<p class="src">Sources: Bitunix Help Center, <a href="{U_REG_APP}" target="_blank" rel="noopener">How to Register an Account on Bitunix App</a> (last updated 17 Nov 2026) and <a href="{U_REG_WEB}" target="_blank" rel="noopener">How to Register an Account on Bitunix (Web)</a>, both read 7 Dec 2026. Screens and labels can change after an app update.</p>
+
+<h2>Before you start</h2>
+<ul>
+  <li><b>Check that Bitunix serves your country.</b> Exchanges set their own restricted regions. Read Bitunix's terms before you deposit anything. {config['brand']} is not for residents of the Republic of Korea or the United States.</li>
+  <li><b>Use a new email or phone number.</b> A rebate can only be attached to a brand-new account. If you already have a Bitunix account, it cannot be moved under a referral later.</li>
+  <li><b>Have your ID ready.</b> Verification asks for a government-issued ID and a live photo of you, so do it somewhere with good light and a working camera.</li>
+</ul>
+
+<h2>Step 1: register on the app or website</h2>
+<p>Open our <a href="{sign33}" target="_blank" rel="sponsored nofollow noopener">Bitunix sign-up link</a> on the device you want to use. The referral is carried by the link itself, so there is no code to type.</p>
+<ol class="gd-steps">
+  <li><div><b>Tap or click Sign Up</b><p>In the app the button sits in the middle of the page; on the website it is in the upper-right corner.</p></div></li>
+  <li><div><b>Enter your email or phone number and a password</b><p>For a phone number, pick your country code first. Tick the agreement box and press Sign Up again.</p></div></li>
+  <li><div><b>Enter the verification code</b><p>Bitunix sends a code by email or SMS. Type it in and press Access Bitunix to finish.</p></div></li>
+</ol>
+<p style="margin-top:20px">Bitunix's FAQ says an invitation code is optional, which is true: you can register without one. You just would not have a rebate attached. If our link does not open the sign-up page properly, stop before you register and message us on Telegram rather than signing up elsewhere, because a finished account cannot be linked afterwards.</p>
+
+<h2>Step 2: verify your identity</h2>
+<p>Bitunix's verification guide describes the flow from the profile menu: open your profile, choose <b>Identity Verification</b>, then <b>Basic Verification</b> and <b>Verify Now</b>. You fill in your personal details, photograph the front and back of your ID, and finish with a face check. A second Bitunix guide, updated in November, routes to the same screen through the Security menu, so the exact path can differ between app versions. Look for Identity Verification in either place.</p>
+<p>According to that guide, Bitunix asks for a "valid government-issued ID" and a selfie holding it, with proof of address needed only for Advanced Verification. It says reviews are "usually completed within minutes to 24 hours." Use the original document, not a scan or a screenshot of one.</p>
+<p>Bitunix's KYC pages tie withdrawals and other services to your verification level. We have not repeated its limits here because they are set by Bitunix and can change; your own account page shows the ones that apply to you.</p>
+<p class="src">Sources: <a href="{U_KYC}" target="_blank" rel="noopener">How to Complete KYC Verification on Bitunix</a> (last updated 13 Aug 2026) and the <a href="{U_KYC_APP}" target="_blank" rel="noopener">App KYC guide</a>, read 7 Dec 2026.</p>
+
+<h2>Step 3: turn on two-factor authentication</h2>
+<p>Do this before you deposit. On the website, click the profile icon at the top right and open <b>Security</b>, then link <b>Google Authenticator</b>: scan the QR code (or type the 16-character key) into your authenticator app and enter the 6-digit code it shows. Bitunix's guide tells you to store the backup key somewhere safe, because you need it to recover 2FA if you lose your phone. Write it down offline. Never paste it into a chat, ours included.</p>
+<p class="src">Source: <a href="{U_GA}" target="_blank" rel="noopener">Operation Guide for Binding Google Authenticator (Web)</a>, read 7 Dec 2026.</p>
+
+<h2>Step 4: find your UID</h2>
+<p>Your UID is the account number Bitunix uses to identify you. Bitunix's own customer service guide asks you to put it in the subject line of any support email, which tells you how central it is. What we could not find on Bitunix's help centre, as of 7 December 2026, is a page that shows exactly where the UID is displayed. Start with your profile (the avatar at the top left of the app, or the profile icon at the top right of the website), which is where account details are kept. If you cannot spot it, message us and we will help you locate it.</p>
+<p>The UID is safe to share with a rebate service. It identifies the account; it does not let anyone log in or move funds. Your password, 2FA codes, backup key and API keys are a different matter: Bitunix says its staff will never ask for them, and neither will we.</p>
+<p class="src">Source: <a href="{U_CS}" target="_blank" rel="noopener">How to Contact Bitunix Customer Service</a> (last updated 6 Aug 2026), read 7 Dec 2026.</p>
+
+<h2>Step 5: register the UID for the rebate</h2>
+<p>Send "Bitunix + your UID" to <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a> on Telegram. We check that the account sits under our referral and confirm within 24 hours. From then on, {r33}% of the futures trading fees you pay on Bitunix comes back in USDT every Monday. The minimum payout is 10 USDT; anything smaller rolls into the next week.</p>
+
+<h2>What {r33}% back is worth</h2>
+<p>A standard (VIP 0) Bitunix account pays {pct(U_MAKER)} maker and {pct(U_TAKER)} taker on perpetual futures, charged on the full position value each time an order fills. Here is a {s33(pos33)} position opened and closed {n33} times in a month:</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Per month</th><th>Market in, market out</th><th>Limit in, market out</th></tr></thead>
+  <tbody>
+    <tr><td>Fee per round trip</td><td>{s33(rt33)}</td><td>{s33(mix33)}</td></tr>
+    <tr><td>Fees paid to Bitunix ({n33} round trips)</td><td>{s33(mo33)}</td><td>{s33(momix33)}</td></tr>
+    <tr><td>{config['brand']} rebate ({r33}%)</td><td>+{s33(mo33 * r33 / 100)}</td><td>+{s33(momix33 * r33 / 100)}</td></tr>
+    <tr class="tot"><td>Net trading cost</td><td>{s33(mo33 * (1 - r33 / 100))}</td><td>{s33(momix33 * (1 - r33 / 100))}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">VIP 0 rates from <a href="{U_FEE}" target="_blank" rel="noopener">Bitunix's fee page</a>, checked 26 Nov 2026. Funding, slippage and VIP discounts are not included. This is arithmetic on costs, not a forecast of anyone's trading.</p>
+<p>In rate terms, the rebate brings the taker fee you effectively pay from {pct(U_TAKER)} to <b>{pct(net(U_TAKER, r33))}</b>, and maker from {pct(U_MAKER)} to {pct(net(U_MAKER, r33))}. Our <a href="bitunix-futures-fees.html">Bitunix futures fees guide</a> covers the VIP tiers and funding in detail, and the <a href="lowest-futures-fees.html">lowest futures fees ranking</a> shows how that compares with five other exchanges after rebates.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A rebate lowers your costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Bitunix decides which countries it serves, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns a referral commission from Bitunix and shares part of it with you as the rebate.</p>
+</div>
+"""
+    faqs33 = [
+        ("Do I need an invitation code to sign up on Bitunix?",
+         f"No. Bitunix's own FAQ says the invitation code is optional. But a fee rebate can only be attached when the account is created, so if you want {r33}% of your futures fees back through {config['brand']}, register through our link. The referral is carried by the link, so there is nothing to type."),
+        ("Is KYC required on Bitunix?",
+         "Bitunix's registration guide says it requires all users to complete identity verification after registering. Basic verification uses a government-issued ID and a live photo; Bitunix says reviews usually take from minutes to 24 hours. Proof of address is only needed for Advanced Verification."),
+        ("Can I add a referral to my existing Bitunix account?",
+         "No. A referral is fixed when the account is created, so an existing account cannot be moved under a rebate link afterwards. You would need to open a new account, using details Bitunix allows, through the referral link."),
+    ]
+    out.append(dict(
+        slug="bitunix-sign-up",
+        venue=xu33,
+        title=f"Bitunix Sign Up 2026: Register, Verify (KYC) and Claim a {r33}% Fee Rebate | {config['brand']}",
+        h1="Signing up on Bitunix, <em>in the order that keeps your rebate.</em>",
+        crumb="Bitunix sign-up guide",
+        desc=(f"How to sign up on Bitunix on the app or website, pass identity verification, set up 2FA, find your UID and get "
+              f"{r33}% of your futures fees back every week. Steps from Bitunix's own help centre."),
+        lede=("Three screens to register, one ID check, one security setting, then your UID. Here is each step as Bitunix describes it, "
+              f"and the one thing to get right first: the link you register through decides whether {r33}% of your fees comes back."),
+        published="2026-12-07", modified="2026-12-07", checked="7 Dec 2026 (sign-up steps) · 26 Nov 2026 (fees)",
+        keyword="bitunix sign up",
+        body=body33, faqs=faqs33, signup=sign33,
+        side_big=pct(net(U_TAKER, r33)), side_label=f"Bitunix VIP 0 taker you effectively pay after the {r33}% rebate (standard {pct(U_TAKER)})",
     ))
 
 
