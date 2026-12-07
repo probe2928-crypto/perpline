@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -3620,6 +3620,142 @@ def _guides(V, pct, net, link, config, tg_dm):
         body=body31, faqs=faqs31, signup=sign31,
         side_big=p31(e["btcc"]["nt"]),
         side_label=f"BTCC taker you effectively pay after the {e['btcc']['r']}% rebate, the lowest of six (Bitunix maker: {p31(e['bitunix']['nm'])})",
+    ))
+
+    # ---- Futures fees and leverage: what 2x-100x costs against your margin (2026-12-07, 서이오) -----------------
+    # Target query: "does leverage increase trading fees" / "crypto futures fees leverage" (12/7 SERP: crypto.news opinion,
+    #  Coinbase US derivatives help, cryptodaily, Binance blog, OKX Learn list — none tabulates fee as a share of margin by
+    #  leverage, and none shows it after a rebate). Existing guides only mention leverage in a sentence or FAQ.
+    # No new fee numbers. Rates and check dates are the L_SRC rows above (23 Nov – 1 Dec 2026).
+    # Fee basis, each from the exchange's own page (already cited elsewhere in this file):
+    #  OKX contract value x contracts x price x rate (OKX_CALC, 1 Dec) · Bitget order value x rate (Bitget fee calc guide, 3 Nov)
+    #  Bitunix trading amount x rate (U_FEE, 26 Nov) · Gate position value x rate regardless of leverage, from position margin
+    #  (G_CALC, 26 Nov) · BTCC fee on the whole position, $10,000 at 20x on $500 example (C_ACAD, checked 29 Nov)
+    #  BloFin commission = notional value x rate (BLOFIN_FEE_URL, re-read 7 Dec 2026 — example rates only, not used as BloFin's rate)
+    # Liquidation: OKX forced liquidation charged at current taker rate (OKX_RULES_US, 1 Dec); BingX liquidates at margin rate
+    #  <= 0.5% MMR + taker rate (B_FEE, 1 Dec). No exchange's maximum leverage is stated (not verified).
+    s32, p32 = s31, p31
+    marg32, n32 = 1000, 20
+    levs32 = [2, 5, 10, 20, 50, 100]
+    T_LIST = O_TAKER  # 0.05%: OKX, Gate, BingX entry taker (tied)
+    assert e["okx"]["t"] == e["gate"]["t"] == e["bingx"]["t"] == T_LIST
+    cheap32 = by_t[0]  # BTCC, asserted above
+    lev_rows32 = ""
+    for lv in levs32:
+        pos_ = marg32 * lv
+        rt_ = pos_ * 2 * T_LIST / 100
+        rtn_ = pos_ * 2 * cheap32["nt"] / 100
+        lev_rows32 += (f"<tr><td>{lv}×</td><td>{s32(pos_)}</td><td>{s32(rt_)}</td><td>{rt_ / marg32 * 100:.1f}%</td>"
+                       f"<td>{s32(rtn_)}</td><td>{rtn_ / marg32 * 100:.2f}%</td></tr>")
+    rt100 = marg32 * 100 * 2 * T_LIST / 100
+    rt10 = marg32 * 10 * 2 * T_LIST / 100
+    # same position, different margin
+    pos32 = 10000
+    same_rows32 = "".join(
+        f"<tr><td>{s32(pos32 / lv)} at {lv}×</td><td>{s32(pos32)}</td><td>{s32(pos32 * 2 * T_LIST / 100)}</td><td>{pos32 * 2 * T_LIST / 100 / (pos32 / lv) * 100:.1f}%</td></tr>"
+        for lv in (2, 10, 50))
+    # per-exchange at 20x on $1,000 margin, market in / market out, after rebate
+    lv20 = 20
+    ex_rows32 = "".join(
+        f'<tr><td><a href="../exchanges/{x["slug"]}.html">{x["name"]}</a></td><td>{pct(x["t"])}</td><td>{x["r"]}%</td>'
+        f'<td>{s32(marg32 * lv20 * 2 * x["t"] / 100)}</td><td><b>{s32(marg32 * lv20 * 2 * x["nt"] / 100)}</b></td>'
+        f'<td>{marg32 * lv20 * 2 * x["nt"] / 100 / marg32 * 100:.2f}%</td></tr>' for x in by_t)
+    month20_list = marg32 * lv20 * 2 * T_LIST / 100 * n32
+    month20_cheap = marg32 * lv20 * 2 * cheap32["nt"] / 100 * n32
+    month5_list = marg32 * 5 * 2 * T_LIST / 100 * n32
+    entry50 = 50 * T_LIST  # entry taker fee as % of margin at 50x
+    sign32 = link(cheap32["v"], "guide-leverage-fees")
+    body32 = f"""
+<h2>The short version</h2>
+<p>Leverage does not change the fee <i>rate</i>. It changes what the rate is charged on. Futures exchanges work the fee out on the full value of the position, so {s32(marg32)} of margin at 20× opens a {s32(marg32 * 20)} position, and every fill is charged on the {s32(marg32 * 20)}. The rate stays the same; the bill grows with the position.</p>
+<p>That has one consequence most traders feel before they can name it. Measured against the money you actually put in, fees scale in a straight line with leverage. At a {pct(T_LIST)} taker rate, a market-order round trip costs <b>{2 * T_LIST * 10:.0f}% of your margin at 10×</b> and <b>{2 * T_LIST * 100:.0f}% at 100×</b>, before the price has moved at all. This guide puts those numbers in one table, shows what a fee rebate does to them, and explains why the fee also eats into your distance to liquidation.</p>
+<p class="src">Rates used: the entry-level taker fees we checked on each exchange's own page between 23 November and 1 December 2026 (sources listed in our <a href="lowest-futures-fees.html">lowest futures fees ranking</a>). Your logged-in fee page always applies.</p>
+
+<h2>What the fee is charged on</h2>
+<p>Every exchange we cover says the same thing in its own words. OKX gives the formula as contract value × number of contracts × price × fee rate. Bitget's fee guide calls it order value × fee rate, Bitunix trading amount × fee rate, and BloFin's help centre commission = notional value × fee rate. Gate's help centre adds the part people miss: the fee is position value × fee rate <i>regardless of leverage</i>, and it is taken from the position margin. BTCC's academy uses an example close to the one below: a $10,000 position opened at 20× may need only $500 of collateral, but the fee is worked out on the whole $10,000.</p>
+<p>You pay it twice per trade, once when you open and once when you close. Open with a market order and you pay the taker rate; rest a limit order on the book and you usually pay the lower maker rate. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> covers which is which.</p>
+<p class="src">Sources: <a href="{OKX_CALC}" target="_blank" rel="noopener">OKX</a> (read 1 Dec 2026), <a href="https://www.bitget.com/academy/Fee-Structure-and-Fee-Calculations-on-Bitget" target="_blank" rel="noopener">Bitget</a> (3 Nov 2026), <a href="{U_FEE}" target="_blank" rel="noopener">Bitunix</a> (26 Nov 2026), <a href="{G_CALC}" target="_blank" rel="noopener">Gate</a> (26 Nov 2026), <a href="{C_ACAD}" target="_blank" rel="noopener">BTCC</a> (29 Nov 2026), <a href="{BLOFIN_FEE_URL}" target="_blank" rel="noopener">BloFin</a> (7 Dec 2026).</p>
+
+<h2>Fees as a share of your margin, 2× to 100×</h2>
+<p>Here is a trader with {s32(marg32)} of margin who opens and closes one position with market orders. The middle columns use a {pct(T_LIST)} taker rate, the entry rate at OKX, Gate and BingX. The last two use the lowest taker cost after a rebate among the six exchanges we compare: {cheap32['name']}'s {pct(cheap32['t'])}, with {cheap32['r']}% back through {config['brand']}, which leaves {p32(cheap32['nt'])}.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Leverage</th><th>Position</th><th>Round trip at {pct(T_LIST)}</th><th>Of margin</th><th>{cheap32['name']} after rebate</th><th>Of margin</th></tr></thead>
+  <tbody>{lev_rows32}</tbody>
+</table></div>
+<p class="src">Arithmetic: position × 2 fills × taker rate. Funding, slippage and VIP discounts not included. Leverage levels are illustrations; each exchange sets its own maximum per contract. This is a cost table, not a forecast.</p>
+<p>The rate never moved, yet the bill went from {s32(marg32 * 2 * 2 * T_LIST / 100)} to {s32(rt100)}. At 100×, one market-order round trip takes a tenth of the margin. A trader who does that {n32} times a month at 20× pays {s32(month20_list)} in fees on a {s32(marg32)} account at list price, or {s32(month20_cheap)} after the best rebate here. At 5× it would be {s32(month5_list)}.</p>
+
+<h2>Same position, different leverage: same fee</h2>
+<p>The flip side is worth knowing too. If the position size stays the same, leverage changes nothing about the fee in dollars. A {s32(pos32)} position costs the same whether you back it with a lot of margin or a little:</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Margin and leverage</th><th>Position</th><th>Round trip at {pct(T_LIST)}</th><th>Of margin</th></tr></thead>
+  <tbody>{same_rows32}</tbody>
+</table></div>
+<p>So "high leverage makes fees expensive" is only half right. What makes fees expensive is a large position relative to your money. Leverage is simply the thing that lets you open one. If you lower leverage but keep the position the same size by adding margin, the fee does not fall; your risk of liquidation does.</p>
+
+<h2>Why the fee also brings liquidation closer</h2>
+<p>With leverage, the distance between your entry and liquidation shrinks roughly in step with the leverage you pick. At 50×, a move of a little under 2% against you can end the position, and maintenance margin makes the real figure smaller still. Now put the opening fee next to that. A {pct(T_LIST)} taker fee at 50× is {entry50:.1f}% of your margin, paid before the trade has done anything.</p>
+<p>The exchanges build this in. Gate says the fee comes out of the position margin. BingX's fee schedule says a position is liquidated when the margin rate falls to the 0.5% maintenance margin rate plus the taker fee rate, so the cost of closing is reserved in advance. OKX says a forced liquidation is charged at the taker rate of your current level, on top of the loss. In every case, the higher the leverage, the bigger the share of a thin buffer that fees take. A rebate lowers the cost you end up paying, but it is paid back afterwards and does nothing to widen that buffer in the moment.</p>
+<p class="src">Liquidation rules: <a href="{B_FEE}" target="_blank" rel="noopener">BingX fee schedule</a> and <a href="{OKX_RULES_US}" target="_blank" rel="noopener">OKX trading fee rules</a> (both read 1 Dec 2026), <a href="{G_CALC}" target="_blank" rel="noopener">Gate futures fee calculation</a> (26 Nov 2026). Our <a href="futures-break-even-price.html">break-even guide</a> shows how fees move the price you need to reach.</p>
+
+<h2>The same 20× trade on six exchanges</h2>
+<p>Holding everything else equal, {s32(marg32)} of margin at {lv20}×, market in and market out, here is what one round trip costs on each exchange we compare, before and after {config['brand']}'s rebate. Sorted by the cost after rebate.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Exchange</th><th>Taker</th><th>Rebate</th><th>List cost</th><th>After rebate</th><th>Of margin</th></tr></thead>
+  <tbody>{ex_rows32}</tbody>
+</table></div>
+<p class="src">Entry-level taker rates checked 23 Nov – 1 Dec 2026 (BTCC and Bitunix at VIP 0). Effective cost = list cost × (1 − rebate share).</p>
+<p>The gap between the first and last rows is real money at this size, but notice that it is smaller than the gap between 5× and 20× in the first table. Choosing the position size is the biggest fee decision a futures trader makes. The exchange and the rebate come after.</p>
+
+<h2>Practical ways to keep leveraged fees down</h2>
+<ul>
+  <li><b>Size the position first, then pick leverage.</b> Decide how large a position your plan needs; leverage only decides how much margin backs it. Fees follow the position.</li>
+  <li><b>Check fees against margin, not just the rate.</b> Multiply the round-trip rate by your leverage. If the answer is several percent of your margin, the trade has to move a long way before it pays for itself.</li>
+  <li><b>Use limit orders where you can.</b> Maker rates are well below taker rates on every exchange above, and that saving scales with leverage too.</li>
+  <li><b>Trade less often.</b> Each round trip pays the fee twice. Fewer, better-planned trades cost less at any leverage. Our <a href="crypto-scalping-fees.html">scalping fees guide</a> shows how fast frequent trading adds up.</li>
+  <li><b>Watch funding.</b> Funding is also charged on the full position value, so it scales with leverage the same way. See <a href="how-funding-fees-work.html">how funding fees work</a>.</li>
+  <li><b>Get part of the fee back.</b> A <a href="how-fee-rebates-work.html">fee rebate</a> returns a share of every fee you pay. It does not change the risk, only the cost.</li>
+</ul>
+<p>To run your own numbers, put your position size and trade count into the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Pick an exchange and open a new account through our link</b><p>For the lowest taker cost in the table above, <a href="{sign32}" target="_blank" rel="sponsored nofollow noopener">sign up to {cheap32['name']} ({cheap32['r']}% back)</a>, or choose any exchange from the <a href="../index.html#venues">full ranking</a>. The referral is attached by the link, so there is no code to type. It only works for a new account.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, and complete identity verification if the exchange asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>It is the account number shown on your profile in the app or on the website. Step-by-step pages: <a href="okx-uid.html">OKX</a> · <a href="bitget-uid.html">Bitget</a> · <a href="bingx-uid.html">BingX</a> · <a href="gate-uid.html">Gate</a>.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "{cheap32['name']} + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly, and higher leverage brings liquidation closer. You can lose your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Each exchange decides which countries it serves and what leverage it offers there, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns referral commissions from these exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs32 = [
+        ("Does leverage increase trading fees in crypto futures?",
+         f"Not the rate. Exchanges charge the fee on the full position value, so higher leverage lets the same margin open a bigger position, and the fee on that position is bigger. At a {pct(T_LIST)} taker rate, a market-order round trip costs {2 * T_LIST * 10:.0f}% of your margin at 10x and {2 * T_LIST * 100:.0f}% at 100x."),
+        ("Are futures fees charged on margin or on position size?",
+         "On position size. OKX, Bitget, Bitunix, Gate, BTCC and BloFin all describe the fee as the position (or order, or notional) value times the fee rate. Gate adds that this applies regardless of leverage and that the fee is taken from the position margin."),
+        ("Does a fee rebate change my liquidation price?",
+         f"No. You pay the normal fee when you trade and the rebate is paid back afterwards, every Monday in USDT for {config['brand']}. It lowers what the trade finally costs you but does not add margin to an open position, so it does not move liquidation."),
+    ]
+    out.append(dict(
+        slug="futures-fees-leverage",
+        venue=cheap32["v"],
+        title=f"Futures Fees and Leverage: What 10x, 20x and 100x Cost Your Margin | {config['brand']}",
+        h1="Leverage doesn't change the fee rate. <em>It changes what the rate costs you.</em>",
+        crumb="Futures fees and leverage",
+        desc=(f"Does leverage increase futures fees? The rate stays the same, but a round trip costs {2 * T_LIST * 10:.0f}% of margin at 10x "
+              f"and {2 * T_LIST * 100:.0f}% at 100x. Tables for 2x–100x, six exchanges, and after rebates."),
+        lede=("Exchanges charge futures fees on the full position, not your margin. So the rate never moves, but the share of your money it takes "
+              "rises in step with leverage, and so does the bite it takes out of your distance to liquidation."),
+        published="2026-12-07", modified="2026-12-07", checked="23 Nov – 7 Dec 2026",
+        keyword="does leverage increase trading fees",
+        body=body32, faqs=faqs32, signup=sign32,
+        side_big=f"{2 * T_LIST * 20:.0f}%",
+        side_label=f"Of your margin: one market-order round trip at 20× and {pct(T_LIST)} taker. After {cheap32['name']}'s {cheap32['r']}% rebate: {2 * cheap32['nt'] * 20:.2f}%",
     ))
 
 
