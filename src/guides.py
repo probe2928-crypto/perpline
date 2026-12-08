@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -4006,6 +4006,131 @@ def _guides(V, pct, net, link, config, tg_dm):
         side_big=pct(net(C0_T, r34)), side_label=f"BTCC VIP 0 taker you effectively pay after the {r34}% rebate (standard {pct(C0_T)})",
     ))
 
+    # ---- BingX sign-up, KYC and UID (2026-12-08 PM, 서이오) ------------------------------------------------
+    # Target query: "bingx sign up" / "how to register on bingx" (SERP 12/8: intercom.help referral-spam articles, coda.io
+    # copies, sites.google pages, issuu, tradingfinder; no page that carries the reader on to UID + fee rebate).
+    # Read 2026-12-08 on BingX's own support centre:
+    #  X_REG ("BingX Tutorial | How to Download and Sign Up on BingX", articles/4571018132121, dated 2022-03-02):
+    #    app = avatar icon top left -> "Sign Up" -> method, phone or email, password -> "Sign Up";
+    #    web = bingx.com/register -> method, phone or email, password, tick "I have read and agree to the Customer Agreement
+    #    and Privacy Policy" -> "Sign Up"; then the code sent to that email/phone. Password: "8-30 characters long and contain
+    #    both number and letter". "If you're referred by our user, please get the referral code before signing up. Once signed
+    #    up, the referral relationship will not be changed." Field position / optional-ness NOT stated -> not claimed.
+    #  X_BEG ("Beginner's Guide: From Registration to Trading", articles/4413828224025, dated 2022-01-04): "Didn't receive an
+    #    OTP?" link; Security Center -> Fund Password (6 digits, deposits/withdrawals/trades); Google Authenticator "Link".
+    #  X_PHONE (articles/11257208461583, 2023-05-24): email sign-ups must link a phone number before P2P; changing/removing
+    #    a phone needs two of phone/email/Google Authenticator; withdrawals blocked 24h after such a change.
+    #  X_KYC (articles/11257111274383, 2022-03-02, table mentions 2024-06-13): Unverified = no deposit, trading or fiat,
+    #    24h withdrawal max 20,000 USDT; Advanced = unlimited deposit, 24h withdrawal max 5,000,000 USDT, trading, fiat,
+    #    Launchpad. Web: profile icon -> Identity Verification -> Individual Verification -> Verify Now (Advanced card).
+    #    App: avatar -> Identity Verification -> Verify Now. Document + selfie ("a picture of yourself holding your document"
+    #    on web). Photos bright and clear, all corners visible.
+    #  X_KYCFAQ (articles/31029908285721, 2024-04-10): advanced verification "takes 2 to 10 minutes"; unlisted country =
+    #    verification not supported there; KYC can fail if the document is used on another account.
+    #  Third-party sign-up, anti-phishing code, one-account rule: not on these pages -> not claimed.
+    #  UID: reuse B_UID (checked 2026-11-27). Fees: reuse B_FEE (0.02/0.05, checked 25 Nov, re-read 1 Dec 2026).
+    XS = "https://bingx.com/en/support/articles/"
+    X_REG, X_BEG, X_PHONE = XS + "4571018132121", XS + "4413828224025", XS + "11257208461583"
+    X_KYC, X_KYCFAQ = XS + "11257111274383", XS + "31029908285721"
+    xb35 = V["bingx"]
+    assert (xb35["maker"], xb35["taker"]) == (B_MAKER, B_TAKER), "BingX fee in VENUES no longer matches the verified guide numbers"
+    r35 = xb35["rebate"]
+    sign35 = link(xb35, "guide-bingx-signup")
+    def s35(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    pos35, n35 = 5000, 20
+    habits35 = [("Market in, market out", B_TAKER * 2), ("Limit in, market out", B_MAKER + B_TAKER), ("Limit in, limit out", B_MAKER * 2)]
+    rows35 = "".join(
+        f"<tr><td>{h}</td><td>{s35(pos35 * rt / 100)}</td><td>{s35(pos35 * rt / 100 * n35)}</td>"
+        f"<td>+{s35(pos35 * rt / 100 * n35 * r35 / 100)}</td><td>{s35(pos35 * rt / 100 * n35 * (1 - r35 / 100))}</td></tr>"
+        for h, rt in habits35)
+    mid35 = pos35 * (B_MAKER + B_TAKER) / 100 * n35
+    body35 = f"""
+<h2>The short version</h2>
+<p>Opening a BingX account takes a phone number or an email address, a password and a one-time code. On the website you start at the sign-up page; in the app you tap the avatar icon in the top-left corner and then <b>Sign Up</b>. After that comes identity verification, which BingX says usually takes two to ten minutes, and without which a new account cannot deposit or trade.</p>
+<p>The step that decides what you pay in fees for as long as you keep the account happens before any of that. BingX's own sign-up tutorial puts it plainly: get the referral code before signing up, because "once signed up, the referral relationship will not be changed." Register through a rebate link and {r35}% of the futures fees you pay on BingX comes back to you every week. Register without one and that account can never have it. Below is each step as BingX's help centre describes it, then what {r35}% back is worth in dollars.</p>
+<p class="src">Sources: BingX Support, <a href="{X_REG}" target="_blank" rel="noopener">How to Download and Sign Up on BingX</a> and <a href="{X_BEG}" target="_blank" rel="noopener">Beginner's Guide: From Registration to Trading</a>, read 8 Dec 2026. Both tutorials were first published in 2022, so a button may have moved since; the order of the steps is what matters.</p>
+
+<h2>Before you start</h2>
+<ul>
+  <li><b>Check that BingX serves where you live.</b> Its KYC FAQ says that if your country or region is not in the verification list, BingX does not currently support identity verification there, and an unverified account cannot deposit or trade. Read BingX's terms first. {config['brand']} is not for residents of the Republic of Korea or the United States.</li>
+  <li><b>Decide on email or phone.</b> Both work. If you register with an email, BingX asks you to link a phone number before you can use P2P trading, so you may want both on the account anyway.</li>
+  <li><b>Have an ID document ready.</b> Verification asks for an ID card, passport or similar document and a selfie, and the same document cannot be used to verify another account.</li>
+</ul>
+
+<h2>Step 1: create the account</h2>
+<p>Open our <a href="{sign35}" target="_blank" rel="sponsored nofollow noopener">BingX sign-up link</a> on the device you will trade on. The referral travels with the link, so there is nothing to copy or type.</p>
+<ol class="gd-steps">
+  <li><div><b>Open the sign-up screen</b><p>On the website the link takes you to the registration page. In the app, tap the avatar icon in the top-left corner, then Sign Up.</p></div></li>
+  <li><div><b>Choose phone or email and enter it</b><p>For a phone number, pick the right country code first. The code in the next step goes to whatever you enter here.</p></div></li>
+  <li><div><b>Set a password</b><p>BingX requires 8 to 30 characters with both a number and a letter. Treat that as the minimum; a long password you use nowhere else is better.</p></div></li>
+  <li><div><b>Accept the terms and press Sign Up</b><p>On the website, tick the box confirming you have read the Customer Agreement and Privacy Policy before pressing Sign Up.</p></div></li>
+  <li><div><b>Enter the verification code</b><p>BingX sends a code to the email or phone you used. If it does not arrive, check your spam folder and use the "Didn't receive an OTP?" link.</p></div></li>
+</ol>
+<p style="margin-top:20px">If the sign-up form you reach shows an empty referral or invitation field, stop before you finish and message us on Telegram. BingX's own wording is that the referral relationship will not change after sign-up, so there is no fixing it later.</p>
+
+<h2>Step 2: verify your identity</h2>
+<p>On BingX this is not optional for a futures trader. The verification table in BingX's KYC tutorial lists an unverified account as unable to deposit, trade or use fiat services, with a 24-hour withdrawal limit of 20,000 USDT. Advanced verification removes the deposit limit, raises the 24-hour withdrawal limit to 5,000,000 USDT and opens trading, fiat and Launchpad.</p>
+<ol class="gd-steps">
+  <li><div><b>Find Identity Verification</b><p>Website: click the profile icon, then Identity Verification, then Individual Verification, and press Verify Now on the Advanced Verification card. App: tap your avatar, then Identity Verification, then Verify Now.</p></div></li>
+  <li><div><b>Choose the issuing country and document type</b><p>Then photograph the document. BingX asks for bright, clear photos with all four corners of the document visible.</p></div></li>
+  <li><div><b>Take the selfie</b><p>In the app this is a selfie; on the website BingX asks for a picture of you holding the document. The details must match the document you uploaded.</p></div></li>
+</ol>
+<p style="margin-top:20px">BingX's FAQ says advanced verification takes 2 to 10 minutes; if it is still pending after that, contact BingX's online support. Your verified details cannot be edited afterwards unless legal information such as your name or nationality changes.</p>
+<p class="src">Sources: <a href="{X_KYC}" target="_blank" rel="noopener">How to Complete KYC or Identity Verification</a> and <a href="{X_KYCFAQ}" target="_blank" rel="noopener">FAQs on Individual Identity Verification (KYC)</a>, read 8 Dec 2026.</p>
+
+<h2>Step 3: lock the account down</h2>
+<p>BingX's beginner guide points to two settings in the <b>Security Center</b>. The first is the <b>fund password</b>, a separate six-digit password used for deposits, withdrawals and trades. The second is <b>Google Authenticator</b>: press Link next to it and follow the prompts. When the authenticator shows a backup key during setup, write it down offline, because you will need it if you lose your phone.</p>
+<p>Do this before your first deposit rather than after. BingX's phone-number article also explains that changing or removing a phone number needs at least two of your phone, email and authenticator, and that withdrawals are paused for 24 hours after such a change. Setting everything up once, early, avoids that wait later.</p>
+<p class="src">Sources: <a href="{X_BEG}" target="_blank" rel="noopener">Beginner's Guide: From Registration to Trading</a> and <a href="{X_PHONE}" target="_blank" rel="noopener">How to Link/Update/Remove Your Phone Number</a>, read 8 Dec 2026.</p>
+
+<h2>Step 4: copy your UID</h2>
+<p>Your UID is the number that identifies the account. On the website, hover over the <b>profile icon in the top-right corner</b>; the UID is in the dropdown with a copy icon beside it. In the app, tap the <b>Profile icon in the upper-left corner</b>; the UID is next to your avatar. Our <a href="bingx-uid.html">BingX UID guide</a> goes through both routes step by step and covers what is safe to share.</p>
+<p>A UID cannot be used to log in, trade or withdraw. Your password, fund password, verification codes, authenticator backup key and API keys are a different matter: nobody at {config['brand']} will ever ask for them.</p>
+<p class="src">Source: <a href="{B_UID}" target="_blank" rel="noopener">BingX Tutorial: How to Find My UID?</a>, checked 27 Nov 2026.</p>
+
+<h2>Step 5: register the UID for the rebate</h2>
+<p>Send "BingX + your UID" to <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a> on Telegram. We check that the account sits under our referral and confirm within 24 hours. From then on, {r35}% of the futures trading fees you pay on BingX is paid back in USDT every Monday. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p>
+
+<h2>What {r35}% back is worth</h2>
+<p>BingX's fee schedule lists {pct(B_MAKER)} for maker orders and {pct(B_TAKER)} for taker orders on perpetual futures for standard accounts. The fee is charged on the full position value each time an order fills, so once to open and once to close. Here is a {s35(pos35)} position opened and closed {n35} times in a month, under three order habits:</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Per round trip</th><th>Fees for {n35}</th><th>Rebate {r35}%</th><th>Net cost</th></tr></thead>
+  <tbody>{rows35}</tbody>
+</table></div>
+<p class="src">Rates from <a href="{B_FEE}" target="_blank" rel="noopener">BingX: Perpetual Futures | Fee Schedule</a>, checked 25 Nov and re-read 1 Dec 2026. Funding, slippage and VIP discounts are not included. This is arithmetic on costs, not a forecast of anyone's results.</p>
+<p>Most traders sit in the middle row: a limit order to get in, a market order or a triggered stop to get out. On that habit, {s35(mid35)} of monthly fees returns {s35(mid35 * r35 / 100)}. In rate terms, the rebate takes the taker fee you effectively pay from {pct(B_TAKER)} to <b>{pct(net(B_TAKER, r35))}</b>, and maker from {pct(B_MAKER)} to {pct(net(B_MAKER, r35))}. Our <a href="bingx-futures-fees.html">BingX futures fees guide</a> covers funding and liquidation costs, and the <a href="lowest-futures-fees.html">lowest futures fees ranking</a> sets BingX against five other exchanges after rebates. The <a href="../exchanges/bingx.html">BingX rebate page</a> has the full terms.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money fast, up to your whole margin. A rebate lowers what you pay in fees; it does not make a losing strategy profitable, and it is not income. Use low leverage while you learn, and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">BingX decides which countries it serves, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of anywhere the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns a referral commission from BingX and passes part of it to you as the rebate.</p>
+</div>
+"""
+    faqs35 = [
+        ("Do I need a referral code to sign up on BingX?",
+         f"You can register without one, but BingX's sign-up tutorial says to get the referral code before signing up because the referral relationship will not change afterwards. If you want {r35}% of your futures fees back through {config['brand']}, register through our link, which carries the referral for you."),
+        ("Do I have to complete KYC on BingX?",
+         "In practice, yes, if you want to trade. BingX's KYC tutorial lists unverified accounts as unable to deposit, trade or use fiat services. Advanced verification uses an ID document plus a selfie, and BingX's FAQ says it usually takes 2 to 10 minutes."),
+        ("Can I add a referral to a BingX account I already have?",
+         f"No. BingX says the referral relationship will not be changed once you have signed up, so an existing account cannot be moved under {config['brand']}'s referral. The rebate works only on a new account opened through our link."),
+    ]
+    out.append(dict(
+        slug="bingx-sign-up",
+        venue=xb35,
+        title=f"BingX Sign Up 2026: Register, Pass KYC and Get {r35}% of Your Fees Back | {config['brand']}",
+        h1="Signing up on BingX, <em>before the referral locks.</em>",
+        crumb="BingX sign-up guide",
+        desc=(f"How to sign up on BingX by email or phone, pass identity verification, set up a fund password and 2FA, find your UID "
+              f"and claim {r35}% of your futures fees back each week. Steps from BingX's own help centre."),
+        lede=("A phone number or email, a password and a one-time code open the account; an ID and a selfie let it trade. "
+              f"Here is each step as BingX describes it, and why the referral has to be right before you press Sign Up."),
+        published="2026-12-08", modified="2026-12-08", checked="8 Dec 2026 (sign-up steps) · 1 Dec 2026 (fees)",
+        keyword="bingx sign up",
+        body=body35, faqs=faqs35, signup=sign35,
+        side_big=pct(net(B_TAKER, r35)), side_label=f"BingX taker you effectively pay after the {r35}% rebate (standard {pct(B_TAKER)})",
+    ))
 
     return out
 
