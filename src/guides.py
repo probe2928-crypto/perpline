@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -3877,6 +3877,133 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="bitunix sign up",
         body=body33, faqs=faqs33, signup=sign33,
         side_big=pct(net(U_TAKER, r33)), side_label=f"Bitunix VIP 0 taker you effectively pay after the {r33}% rebate (standard {pct(U_TAKER)})",
+    ))
+
+    # ---- BTCC sign-up, KYC and UID (2026-12-08, 서이오) -----------------------------------------------------
+    # Target query: "btcc sign up" / "how to register on btcc" (SERP 12/8: intercom.help referral-spam articles,
+    # chat.together.ai pages, cryptowinrate KYC page; no page that carries the reader on to UID + fee rebate).
+    # Read 2026-12-07/08 on BTCC's own site:
+    #  C_REG_AC (academy "How to Register an Account on BTCC", "Last updated: 2026-04-10"): [Register] top right -> email +
+    #    "make a secure password" (or Google / Apple / MetaMask) -> "Referral Code" box if you have one -> [Next] + CAPTCHA ->
+    #    four-digit code by email -> choose country or region of residency -> [Next]. Calls ID step Level 1, selfie Level 2.
+    #  C_REG_SC (support "How to Register a BTCC Account?", "Updated on July 2, 2025"): app -> [Login] on home page ->
+    #    mobile number (country code) or email; each email or mobile number can register only one account;
+    #    "If you have an invitation code during registration, please enter it as well." (coupon amount on that page NOT used)
+    #  C_REG_3P (support, "Updated on August 18, 2026"): Google, Apple or Telegram; "If you have a referral code, make sure it
+    #    is entered correctly before authorizing your third-party account."; "BTCC will never ask for your wallet's seed
+    #    phrase or private key."
+    #  C_KYC (support "What Is KYC Verification", no date): "strongly recommended" (not stated as mandatory); identity
+    #    document then facial verification; passport, national ID, driver's licence or residence permit, valid + readable;
+    #    review "usually just take several seconds", >5 min -> Live Chat; unlocks higher deposit/withdrawal limits and more
+    #    campaigns; live trading not restricted by verification level. App: top-left of Home -> Account Settings ->
+    #    Identity Verification -> Start verification.
+    #  C_SEC (support "How to secure your BTCC account", no date): bind mobile + email, enable Google Authentication,
+    #    withdrawal verification asks a code every withdrawal; app: top-left icon -> Security Settings.
+    #  The Google Authenticator article body did not load -> no 2FA steps quoted. No BTCC page found that says where the UID
+    #    is displayed -> said so in the text. Fees: reuse C_FEE numbers (VIP0 0.03/0.055, VIP1 0.025/0.05, checked 29 Nov 2026).
+    SC = "https://www.btcc.com/en-US/support-center/detail/"
+    C_REG_AC = "https://www.btcc.com/en-US/academy/btcc-guide/how-to-register-an-account-on-btcc"
+    C_REG_SC = SC + "12136179899033"
+    C_REG_3P = SC + "12133844259353"
+    C_KYC = SC + "16402715792665"
+    C_SEC = SC + "12318011925017"
+    assert (xc["maker"], xc["taker"]) == (C0_M, C0_T), "BTCC fee in VENUES no longer matches the verified guide numbers"
+    r34 = xc["rebate"]
+    sign34 = link(xc, "guide-btcc-signup")
+    def s34(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    pos34, n34 = 5000, 20
+    rt34 = pos34 * C0_T / 100 * 2                 # market in, market out, VIP 0
+    mix34 = pos34 * (C0_M + C0_T) / 100           # limit in, market out, VIP 0
+    rt34v1 = pos34 * 0.05 / 100 * 2               # market in, market out, VIP 1
+    mo34, momix34, mo34v1 = rt34 * n34, mix34 * n34, rt34v1 * n34
+    body34 = f"""
+<h2>The short version</h2>
+<p>A BTCC account needs an email address or phone number, a password, a verification code and your country of residence. On the website that is two short screens; on the app it starts from the <b>Login</b> button on the home page. Identity verification comes next, and BTCC says it usually takes seconds.</p>
+<p>What decides your trading costs for the life of the account happens on the first screen, not the last. A fee rebate is attached when the account is created, through the referral the sign-up form carries. Register through a rebate link and {r34}% of the futures fees you pay on BTCC comes back to you every week. Register without one and that option is gone for that account. This guide covers each step as BTCC's own help pages describe it, then shows what {r34}% back is worth in dollars.</p>
+<p class="src">Sources: BTCC Academy, <a href="{C_REG_AC}" target="_blank" rel="noopener">How to Register an Account on BTCC</a> (last updated 10 Apr 2026), and BTCC Support, <a href="{C_REG_SC}" target="_blank" rel="noopener">How to Register a BTCC Account?</a> (updated 2 Jul 2025), read 7–8 Dec 2026. Button names can change after an update.</p>
+
+<h2>Before you start</h2>
+<ul>
+  <li><b>Check that BTCC serves where you live.</b> The sign-up form asks for your country or region of residency, and exchanges set their own restricted regions. Read BTCC's terms first. {config['brand']} is not for residents of the Republic of Korea or the United States.</li>
+  <li><b>Pick the email or phone number you will keep.</b> BTCC's support page says each email address or mobile number can register only one account, and a referral cannot be added to an account that already exists.</li>
+  <li><b>Keep an ID document nearby.</b> Verification asks for a passport, national ID, driver's licence or residence permit, plus a face scan.</li>
+</ul>
+
+<h2>Step 1: create the account</h2>
+<p>Open our <a href="{sign34}" target="_blank" rel="sponsored nofollow noopener">BTCC sign-up link</a> on the device you plan to use. The referral travels with the link.</p>
+<ol class="gd-steps">
+  <li><div><b>Click Register</b><p>On the website it is in the top-right corner. In the app, tap Login on the home page to reach the login and registration screen.</p></div></li>
+  <li><div><b>Enter your email (or phone number) and a password</b><p>For a phone number, choose the right country code first. BTCC's guide only says to make the password secure, so use a long one you do not use anywhere else.</p></div></li>
+  <li><div><b>Check the Referral Code box, then press Next</b><p>The form has a field labelled Referral Code. Make sure it is filled before you continue, then complete the CAPTCHA.</p></div></li>
+  <li><div><b>Type the verification code</b><p>BTCC emails a four-digit code. If it does not arrive, check your spam folder and use the "Didn't receive the code?" option.</p></div></li>
+  <li><div><b>Choose your country or region of residency</b><p>Pick where you actually live, press Next, and the account is open.</p></div></li>
+</ol>
+<p style="margin-top:20px">If the Referral Code box is empty when you reach it, stop there and message us on Telegram instead of finishing. Once the account exists, it cannot be put under a referral afterwards.</p>
+
+<h3>Signing up with Google, Apple or Telegram</h3>
+<p>BTCC also lets you register with a Google, Apple or Telegram account from the bottom of the sign-up page. Its help article, updated in August 2026, gives one warning that matters here: "If you have a referral code, make sure it is entered correctly before authorizing your third-party account." After you authorise, BTCC may ask you to confirm details, pass a security check or link an email or phone number. The same article adds that BTCC will never ask for your wallet's seed phrase or private key.</p>
+<p class="src">Source: <a href="{C_REG_3P}" target="_blank" rel="noopener">How to Register or Login to BTCC With a Third-Party Account</a> (updated 18 Aug 2026), read 8 Dec 2026.</p>
+
+<h2>Step 2: verify your identity</h2>
+<p>BTCC's KYC article does not call verification mandatory; it says you are "strongly recommended" to complete it. In practice it is worth doing straight away, because the same page lists higher deposit and withdrawal limits and access to more campaigns as the benefits. Trading itself is not restricted by your verification level, according to that page.</p>
+<p>In the app, tap the icon at the top left of the home screen, open <b>Account Settings</b>, then <b>Identity Verification</b>, and press <b>Start verification</b>. There are two parts: an identity document first, then a face check. The document must be valid and clearly readable, and your face has to match the photo on it. BTCC says the review usually takes "several seconds"; if it is still pending after five minutes, it points you to Live Chat. BTCC's registration guide refers to the two parts as Level 1 and Level 2, so you may see either wording.</p>
+<p class="src">Source: <a href="{C_KYC}" target="_blank" rel="noopener">What Is KYC Verification and How Do I Complete It?</a>, read 8 Dec 2026.</p>
+
+<h2>Step 3: lock the account down</h2>
+<p>BTCC's security article recommends binding both a mobile number and an email address to the account and switching on Google Authentication. It also describes <b>withdrawal verification</b>, which asks for a code every time you withdraw. Turn all of these on before your first deposit; in the app they sit under the top-left icon, in <b>Security Settings</b>. When your authenticator app shows a backup key during setup, write it down offline. You will need it if you lose your phone.</p>
+<p class="src">Source: <a href="{C_SEC}" target="_blank" rel="noopener">How to secure your BTCC account</a>, read 8 Dec 2026.</p>
+
+<h2>Step 4: find your UID</h2>
+<p>Your UID is the number that identifies your BTCC account. We could not find a BTCC help page that states where it is displayed, as of 8 December 2026, so we will not guess at a menu path. The place to start is the same top-left icon that leads to Account Settings, since that is where BTCC keeps your account details. If you cannot find it, send us a message and we will help.</p>
+<p>A UID is safe to share with a rebate service: it identifies the account but cannot be used to log in or move funds. Your password, verification codes, authenticator backup key and API keys are different. Nobody at {config['brand']} will ask for them.</p>
+
+<h2>Step 5: register the UID for the rebate</h2>
+<p>Send "BTCC + your UID" to <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a> on Telegram. We check that the account sits under our referral and confirm within 24 hours. After that, {r34}% of the futures trading fees you pay on BTCC is paid back in USDT every Monday. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p>
+
+<h2>What {r34}% back is worth</h2>
+<p>A new BTCC account is on VIP 0, which costs {pct(C0_M)} maker and {pct(C0_T)} taker on USDT-margined perpetual futures, charged on the full position value at each fill. BTCC moves an account to VIP 1 ({pct(0.025)} maker, {pct(0.05)} taker) once its estimated total value reaches 200 USDT. Here is a {s34(pos34)} position opened and closed {n34} times in a month:</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Per month</th><th>VIP 0, market in and out</th><th>VIP 0, limit in, market out</th><th>VIP 1, market in and out</th></tr></thead>
+  <tbody>
+    <tr><td>Fee per round trip</td><td>{s34(rt34)}</td><td>{s34(mix34)}</td><td>{s34(rt34v1)}</td></tr>
+    <tr><td>Fees paid to BTCC ({n34} round trips)</td><td>{s34(mo34)}</td><td>{s34(momix34)}</td><td>{s34(mo34v1)}</td></tr>
+    <tr><td>{config['brand']} rebate ({r34}%)</td><td>+{s34(mo34 * r34 / 100)}</td><td>+{s34(momix34 * r34 / 100)}</td><td>+{s34(mo34v1 * r34 / 100)}</td></tr>
+    <tr class="tot"><td>Net trading cost</td><td>{s34(mo34 * (1 - r34 / 100))}</td><td>{s34(momix34 * (1 - r34 / 100))}</td><td>{s34(mo34v1 * (1 - r34 / 100))}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Rates from <a href="{C_FEE}" target="_blank" rel="noopener">BTCC's fee page</a>, checked 29 Nov 2026. Funding, slippage and promotions are not included. This is arithmetic on costs, not a forecast of anyone's results.</p>
+<p>In rate terms, the rebate takes the VIP 0 taker fee you effectively pay from {pct(C0_T)} to <b>{pct(net(C0_T, r34))}</b>, and maker from {pct(C0_M)} to {pct(net(C0_M, r34))}. Our <a href="btcc-futures-fees.html">BTCC futures fees guide</a> goes through every VIP tier, and the <a href="lowest-futures-fees.html">lowest futures fees ranking</a> compares BTCC with five other exchanges after rebates. The <a href="../exchanges/btcc.html">BTCC rebate page</a> has the full terms.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money fast, up to your whole margin. A rebate lowers what you pay in fees; it does not make a losing strategy profitable, and it is not income. Use low leverage while you learn, and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">BTCC decides which countries it serves, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of anywhere the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns a referral commission from BTCC and passes part of it to you as the rebate.</p>
+</div>
+"""
+    faqs34 = [
+        ("Do I need a referral code to sign up on BTCC?",
+         f"No, BTCC lets you register without one; its own guides say to enter a code only if you have one. A fee rebate, though, can only be attached while the account is being created. If you want {r34}% of your futures fees back through {config['brand']}, register through our link and check that the Referral Code box is filled before you press Next."),
+        ("Is KYC required on BTCC?",
+         "BTCC's KYC article says you are strongly recommended to complete identity verification, and lists higher deposit and withdrawal limits and access to more campaigns as the benefits. It uses an ID document (passport, national ID, driver's licence or residence permit) plus a face scan, and BTCC says the review usually takes seconds."),
+        ("Can I add a referral to my existing BTCC account?",
+         "No. A referral is fixed when an account is created, and BTCC allows one account per email address or mobile number. To get a rebate you would need a new account, opened through the referral link with an email or phone number not already registered."),
+    ]
+    out.append(dict(
+        slug="btcc-sign-up",
+        venue=xc,
+        title=f"BTCC Sign Up 2026: Register, Verify and Get {r34}% of Your Fees Back | {config['brand']}",
+        h1="Signing up on BTCC, <em>with the rebate attached from day one.</em>",
+        crumb="BTCC sign-up guide",
+        desc=(f"How to sign up on BTCC by email, phone, Google, Apple or Telegram, finish identity verification, secure the account "
+              f"and claim {r34}% of your futures fees back each week. Steps from BTCC's own help pages."),
+        lede=("Email or phone, a password, a four-digit code and your country: that is the whole form. Here is each step as BTCC describes it, "
+              f"and the one box to check before you press Next if you want {r34}% of your fees back."),
+        published="2026-12-08", modified="2026-12-08", checked="7–8 Dec 2026 (sign-up steps) · 29 Nov 2026 (fees)",
+        keyword="btcc sign up",
+        body=body34, faqs=faqs34, signup=sign34,
+        side_big=pct(net(C0_T, r34)), side_label=f"BTCC VIP 0 taker you effectively pay after the {r34}% rebate (standard {pct(C0_T)})",
     ))
 
 
