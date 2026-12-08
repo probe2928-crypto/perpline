@@ -68,6 +68,11 @@
 2026-12-07 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 1 계속 보관
 2026-12-07 | 숫자(Savri 7일) | - | - | 방문 62(유입 합계) · 가입 클릭 목표 2(11/30~12/7) · 페이백 신청 클릭 0 · 유입: direct 25·aads 21·perpline.tech 11·chainbrief.app 2·facebook 1·instagram 1·aihub 1 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · Savri 통계는 12/30까지
 
+2026-12-08 10:13 | X @chainbrief_hq (Typefully 12397507, 스레드 Q Bitget vs BTCC) | x.com/chainbrief_hq/status/2130108348238529009 | 확인 불가 | 게시됨 · 가이드 bitget-vs-btcc-futures-fees
+2026-12-08 | X @chainbrief_hq (Typefully 예약 12495385) | 예약 | - | 스레드 U BTCC vs Bitunix 월 수수료 달러 비교 3트윗(12/12 10:13 KST, 가이드 btcc-vs-bitunix-futures-fees) → 12/9 R(12423002)·12/10 S(12442163)·12/11 T(12465580)·12/12 U 4일치 확보
+2026-12-08 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 1 계속 보관
+2026-12-08 | 숫자(Savri 7일, 12/1~12/6 완료일 6일 관측) | - | - | 방문자 41·페이지뷰 54 · 가입 클릭 목표 누적 6(11/11~, 7일치만 분리 확인 불가, 12/7 기록과 같아 신규 없음) · 유입: direct 25·aads 14·perpline.tech 8·facebook 1·instagram 1·chainbrief.app 1 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · Savri 통계는 12/30까지
+
 ## 대기 글 (브라우저 연결되면 채널당 하루 1건씩 게시)
 공통: 광고 문구·수익 약속·가격 예측 금지. 마지막 줄에만 링크. utm_source는 게시 채널명으로 교체.
 
