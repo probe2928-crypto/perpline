@@ -73,6 +73,11 @@
 2026-12-08 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 1 계속 보관
 2026-12-08 | 숫자(Savri 7일, 12/1~12/6 완료일 6일 관측) | - | - | 방문자 41·페이지뷰 54 · 가입 클릭 목표 누적 6(11/11~, 7일치만 분리 확인 불가, 12/7 기록과 같아 신규 없음) · 유입: direct 25·aads 14·perpline.tech 8·facebook 1·instagram 1·chainbrief.app 1 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · Savri 통계는 12/30까지
 
+2026-12-09 10:13 | X @chainbrief_hq (Typefully 12423002, 스레드 R BingX vs Gate) | x.com/chainbrief_hq/status/2130470736070595017 | 확인 불가 | 게시됨 · 가이드 bingx-vs-gate-futures-fees
+2026-12-09 | X @chainbrief_hq (Typefully 예약 12521672) | 예약 | - | 스레드 V OKX vs BingX 월 수수료 달러 비교 3트윗(12/13 10:13 KST, 가이드 okx-vs-bingx-futures-fees) → 12/10 S(12442163)·12/11 T(12465580)·12/12 U(12495385)·12/13 V 4일치 확보
+2026-12-09 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 1 계속 보관
+2026-12-09 | 숫자(Savri 7일, 12/2~12/7 완료일 6일 관측) | - | - | 방문 28·페이지뷰 37 · 가입 클릭 목표 누적 6(11/11~, 7일치만 분리 확인 불가, 신규 확인 안 됨) · 유입: direct 16·aads 12·perpline.tech 7 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · Savri 통계는 12/30까지
+
 ## 대기 글 (브라우저 연결되면 채널당 하루 1건씩 게시)
 공통: 광고 문구·수익 약속·가격 예측 금지. 마지막 줄에만 링크. utm_source는 게시 채널명으로 교체.
 
