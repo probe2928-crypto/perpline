@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -4132,6 +4132,132 @@ def _guides(V, pct, net, link, config, tg_dm):
         side_big=pct(net(B_TAKER, r35)), side_label=f"BingX taker you effectively pay after the {r35}% rebate (standard {pct(B_TAKER)})",
     ))
 
+
+    # ---- Bitget sign-up, KYC and UID (2026-12-09, 서이오) ----------------------------------------------------
+    # Target query: "bitget sign up" / "how to register on bitget" (SERP 12/9: intercom.help referral-spam articles,
+    # blog.udn referral posts, kimi/together.ai share pages, issuu, coinbureau/coinotag; none carries the reader on to UID + rebate).
+    # Read 2026-12-09 on Bitget's own pages:
+    #  BG_REGW (Support "How to Register a Bitget Account? - Website Guide", articles/12560603808241, dated 2024-04-16):
+    #    Sign Up top right -> Email or Mobile -> "Enter a referral code (optional)" -> tick User Agreement + Privacy Policy -> Next;
+    #    or Google, Telegram or Wallet. Password 8-32 chars, >=1 number, >=1 uppercase, >=1 special char -> Next -> captcha
+    #    puzzle -> 6-digit code by email/phone -> Sign Up. Then Security -> enable 2FA (recommended).
+    #    FAQ: choose email or phone at registration, link both later; registration free; "No documents are needed to register."
+    #  BG_REGA (Support "... - Mobile App Guide", articles/12560603808267, dated 2024-04-16): Get Started -> Sign Up -> Email/Mobile,
+    #    password (same rules), referral code (optional), agree -> Create account -> 6-digit code by email/SMS -> Submit.
+    #  BG_ACAD (Academy "Bitget New User Registration Guide (2025)", dated 2025-01-10): options email, phone, Google, Apple,
+    #    Telegram, Web3 wallet; code valid 10 minutes; "all users are required to complete the KYC process"; account created
+    #    from the moment the code is entered. Welcome-pack banner amounts NOT used (no terms on the page).
+    #  BG_KYCW (Support KYC website guide, articles/12560603808921, dated 2024-04-29): profile icon top right -> Identity
+    #    Verification -> Verify under Individual Verification; residence + issuing country, ID type ("Accepted ID types may vary
+    #    based on your country"), full name, photos via phone QR, facial verification (plain white background, no hats/glasses);
+    #    "processing typically taking 1 business day", status "Under Review", email result.
+    #  BG_KYCA (Support KYC app guide, articles/12560603809092, dated 2024-04-30): Verify on homepage or account centre ->
+    #    [Unverified] -> Verify under Individual Verification; same steps; 1 business day.
+    #  Not stated on these pages -> not claimed: changing a referral after sign-up, unverified-account limits, restricted
+    #  countries, one-account rule. UID: UID_URL (dated 30 Jan 2026, checked 19/23 Nov). Fees: MAKER/TAKER 0.02/0.06 (FAQ_URL,
+    #  checked 3 Nov and 23 Nov 2026; FAQ fetch failed 12/9 -> not re-read, stated in text).
+    BGS = "https://www.bitget.com/support/articles/"
+    BG_REGW, BG_REGA = BGS + "12560603808241", BGS + "12560603808267"
+    BG_KYCW, BG_KYCA = BGS + "12560603808921", BGS + "12560603809092"
+    BG_ACAD = "https://www.bitget.com/academy/bitget-registration-guide"
+    gb36 = V["bitget"]
+    assert (gb36["maker"], gb36["taker"]) == (MAKER, TAKER), "Bitget fee in VENUES no longer matches the verified guide numbers"
+    r36 = gb36["rebate"]
+    sign36 = link(gb36, "guide-bitget-signup")
+    def s36(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    pos36, n36 = 5000, 20
+    habits36 = [("Market in, market out", TAKER * 2), ("Limit in, market out", MAKER + TAKER), ("Limit in, limit out", MAKER * 2)]
+    rows36 = "".join(
+        f"<tr><td>{h}</td><td>{s36(pos36 * rt / 100)}</td><td>{s36(pos36 * rt / 100 * n36)}</td>"
+        f"<td>+{s36(pos36 * rt / 100 * n36 * r36 / 100)}</td><td>{s36(pos36 * rt / 100 * n36 * (1 - r36 / 100))}</td></tr>"
+        for h, rt in habits36)
+    mid36 = pos36 * (MAKER + TAKER) / 100 * n36
+    body36 = f"""
+<h2>The short version</h2>
+<p>A Bitget account needs an email address or a phone number, a password and a six-digit code. On the website you click <b>Sign Up</b> in the top-right corner; in the app you tap <b>Get Started</b>, then <b>Sign Up</b>. Bitget's own FAQ says registration is free and that no documents are needed to register. Documents come next: Bitget's registration guide says all users are required to complete identity verification, and its support pages put the usual review time at about one business day.</p>
+<p>The one field that changes what you pay afterwards is easy to skip. Bitget's sign-up form has a referral code box marked optional, sitting just above the terms checkbox. Open the form through a rebate link and {r36}% of the futures fees you pay on Bitget comes back to you every week. Bitget's help pages describe that box only on the sign-up form, and none of them shows a way to add a referral to an account afterwards, so it is worth getting right the first time. Below is each step as Bitget's help centre describes it, then what {r36}% back is worth in dollars.</p>
+<p class="src">Sources: Bitget Support, <a href="{BG_REGW}" target="_blank" rel="noopener">How to Register a Bitget Account? (Website Guide)</a> and <a href="{BG_REGA}" target="_blank" rel="noopener">(Mobile App Guide)</a>, both dated 16 Apr 2024, and Bitget Academy, <a href="{BG_ACAD}" target="_blank" rel="noopener">New User Registration Guide</a>, dated 10 Jan 2025. All read 9 Dec 2026. Bitget moves buttons from time to time; the order of the steps is what matters.</p>
+
+<h2>Before you start</h2>
+<ul>
+  <li><b>Check that Bitget serves where you live.</b> Verification starts by asking for your country or region of residence, and the ID types on offer depend on it. Bitget decides which countries it serves, so read its terms first. {config['brand']} is not for residents of the Republic of Korea or the United States.</li>
+  <li><b>Pick email or phone.</b> Bitget's FAQ says you choose one of the two when you register and can link the other later for security. Phone sign-ups pick the country code from a drop-down first.</li>
+  <li><b>Have an ID and a phone camera ready.</b> Verification needs clear, uncropped photos of your document and a face scan. On the website Bitget hands this part to your phone with a QR code.</li>
+</ul>
+
+<h2>Step 1: create the account</h2>
+<p>Open our <a href="{sign36}" target="_blank" rel="sponsored nofollow noopener">Bitget sign-up link</a> on the device you plan to trade on. The referral travels with the link.</p>
+<ol class="gd-steps">
+  <li><div><b>Open the sign-up form</b><p>Website: the Sign Up button sits in the top-right corner. App: tap Get Started on the welcome screen, then Sign Up. Bitget's guide asks you to check the address bar first, because phishing copies of exchange sites are common.</p></div></li>
+  <li><div><b>Choose Email or Mobile</b><p>Enter the address or number. On the website, the mobile field takes the number without the country code.</p></div></li>
+  <li><div><b>Check the referral code box</b><p>Bitget labels it "Enter a referral code (optional)". If you came through our link it should already be filled. If it is empty, stop and message us on Telegram before you go on.</p></div></li>
+  <li><div><b>Set a password and accept the terms</b><p>Bitget requires 8 to 32 characters with at least one number, one uppercase letter and one special character. Tick the User Agreement and Privacy Policy box, then press Next (Create account in the app).</p></div></li>
+  <li><div><b>Pass the puzzle and enter the code</b><p>On the website a captcha puzzle comes first. Bitget then sends a six-digit code to your email or phone; its academy guide says the code is valid for ten minutes. Enter it and press Sign Up (Submit in the app). The account exists from that moment.</p></div></li>
+</ol>
+<p style="margin-top:20px">You can also register with a Google or Telegram account or a crypto wallet, and the academy guide adds Apple. Whichever you use, look for the referral code field before you finish.</p>
+
+<h2>Step 2: verify your identity</h2>
+<p>Bitget's registration guide says all users are required to complete the KYC process, and its verification guide describes verification as what enables deposits, withdrawals and trading. Bitget's pages do not spell out what an unverified account is still allowed to do, so plan on verifying before your first deposit.</p>
+<ol class="gd-steps">
+  <li><div><b>Find Identity Verification</b><p>Website: click the profile icon in the top-right corner, choose Identity Verification, then Verify under Individual Verification. App: tap Verify on the home screen, or open the account centre and tap Unverified.</p></div></li>
+  <li><div><b>Choose your countries and ID type</b><p>Pick your country or region of residence and the country that issued your document, then the ID type. Bitget notes that accepted ID types vary by country. Enter your full name exactly as it appears on the document.</p></div></li>
+  <li><div><b>Upload the document</b><p>Bitget asks for clear photos that are not cropped. On the website you scan a QR code and take them with your phone.</p></div></li>
+  <li><div><b>Do the face check</b><p>Bitget's tips: a plain white background, and no hats, glasses or other accessories.</p></div></li>
+</ol>
+<p style="margin-top:20px">The status then shows Under Review. Bitget's support pages say processing typically takes one business day, with the result sent by email; if it takes longer, contact Bitget support.</p>
+<p class="src">Sources: <a href="{BG_KYCW}" target="_blank" rel="noopener">How to Complete KYC for My Bitget Account? (Website Guide)</a>, dated 29 Apr 2024, and <a href="{BG_KYCA}" target="_blank" rel="noopener">(Mobile App Guide)</a>, dated 30 Apr 2024, read 9 Dec 2026.</p>
+
+<h2>Step 3: turn on two-factor authentication</h2>
+<p>Both of Bitget's registration guides end the same way: log in, open the <b>Security</b> tab in your profile settings and enable two-factor authentication. Do it before you deposit. If your authenticator app shows a backup key during setup, write it down somewhere offline, because you will need it if you lose your phone.</p>
+
+<h2>Step 4: copy your UID</h2>
+<p>Your UID is the number Bitget assigns to the account at sign-up. On the website, hover over the <b>profile icon in the top-right corner</b>. In the app, tap the <b>profile icon at the top left</b> of the Home page, then <b>Profile</b>. Tap or click the number to copy it. Our <a href="bitget-uid.html">Bitget UID guide</a> covers both routes and what is safe to share.</p>
+<p>A UID cannot be used to log in, trade or withdraw. Your password, verification codes, 2FA backup key and API keys are another matter: nobody at {config['brand']} will ever ask for them.</p>
+<p class="src">Source: <a href="{UID_URL}" target="_blank" rel="noopener">How to Check Your Bitget Account UID</a> (Bitget Support Center, dated 30 Jan 2026), checked 23 Nov 2026.</p>
+
+<h2>Step 5: register the UID for the rebate</h2>
+<p>Send "Bitget + your UID" to <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a> on Telegram. We check that the account sits under our referral and confirm within 24 hours. From then on, {r36}% of the futures trading fees you pay on Bitget is paid back in USDT every Monday. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p>
+
+<h2>What {r36}% back is worth</h2>
+<p>Bitget's trading fees FAQ lists {pct(MAKER)} for maker orders and {pct(TAKER)} for taker orders on futures for standard accounts. The fee is charged on the full position value each time an order fills, once to open and once to close. Here is a {s36(pos36)} position opened and closed {n36} times in a month, under three order habits:</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Per round trip</th><th>Fees for {n36}</th><th>Rebate {r36}%</th><th>Net cost</th></tr></thead>
+  <tbody>{rows36}</tbody>
+</table></div>
+<p class="src">Rates from the <a href="{FAQ_URL}" target="_blank" rel="noopener">Bitget Trading Fees FAQ</a>, checked 3 Nov and 23 Nov 2026. Funding, slippage, VIP tiers and any BGB discount are not included. This is arithmetic on costs, not a forecast of anyone's results. The rate in your own account always applies.</p>
+<p>Most traders sit in the middle row: a limit order to get in, a market order or a triggered stop to get out. On that habit, {s36(mid36)} of monthly fees returns {s36(mid36 * r36 / 100)}. In rate terms, the rebate takes the taker fee you effectively pay from {pct(TAKER)} to <b>{pct(net(TAKER, r36))}</b>, and maker from {pct(MAKER)} to {pct(net(MAKER, r36))}. Our <a href="bitget-futures-fees.html">Bitget futures fees guide</a> covers funding and VIP levels, and the <a href="lowest-futures-fees.html">lowest futures fees ranking</a> sets Bitget against five other exchanges after rebates. The <a href="../exchanges/bitget.html">Bitget rebate page</a> has the full terms.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money fast, up to your whole margin. A rebate lowers what you pay in fees; it does not make a losing strategy profitable, and it is not income. Use low leverage while you learn, and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Bitget decides which countries it serves, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of anywhere the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns a referral commission from Bitget and passes part of it to you as the rebate.</p>
+</div>
+"""
+    faqs36 = [
+        ("Is the referral code required to sign up on Bitget?",
+         f"No. Bitget's sign-up form labels the referral code field as optional. But it only appears on the sign-up form, so if you want {r36}% of your futures fees back through {config['brand']}, register through our link, which fills it in for you."),
+        ("Do I need to verify my identity on Bitget?",
+         "Registering needs no documents, according to Bitget's FAQ. Its registration guide then says all users are required to complete KYC, which uses an ID document and a face check. Bitget's support pages say the review typically takes one business day."),
+        ("Can I add a referral to a Bitget account I already have?",
+         f"Bitget's help pages only show the referral code field on the sign-up form and describe no way to add one later. The {config['brand']} rebate therefore works on a new account opened through our link."),
+    ]
+    out.append(dict(
+        slug="bitget-sign-up",
+        venue=gb36,
+        title=f"Bitget Sign Up 2026: Register, Verify and Get {r36}% of Your Fees Back | {config['brand']}",
+        h1="Signing up on Bitget, <em>with the referral box filled in.</em>",
+        crumb="Bitget sign-up guide",
+        desc=(f"How to sign up on Bitget by email, phone, Google or Telegram, pass identity verification, turn on 2FA, find your UID "
+              f"and claim {r36}% of your futures fees back each week. Steps from Bitget's own help centre."),
+        lede=("Email or phone, a password and a six-digit code open the account; an ID and a face check let it trade. "
+              "Here is each step as Bitget describes it, and the optional box worth checking before you press Next."),
+        published="2026-12-09", modified="2026-12-09", checked="9 Dec 2026 (sign-up steps) · 23 Nov 2026 (fees)",
+        keyword="bitget sign up",
+        body=body36, faqs=faqs36, signup=sign36,
+        side_big=pct(net(TAKER, r36)), side_label=f"Bitget taker you effectively pay after the {r36}% rebate (standard {pct(TAKER)})",
+    ))
     return out
 
 
