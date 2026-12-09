@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -4257,6 +4257,137 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="bitget sign up",
         body=body36, faqs=faqs36, signup=sign36,
         side_big=pct(net(TAKER, r36)), side_label=f"Bitget taker you effectively pay after the {r36}% rebate (standard {pct(TAKER)})",
+    ))
+
+    # ---- OKX sign-up, verification and UID (2026-12-09, 서이오) ----------------------------------------------------
+    # Target query: "okx sign up" / "how to register on okx" (SERP 12/9: OKX's own help pages, coinbureau, tradingfinder,
+    # intercom.help referral-spam article, sites.google/hashnode/kimi/udn copies; none carries the reader on to UID + rebate).
+    # Read 2026-12-09 on OKX's own help centre (served as stored copies):
+    #  OK_REG (en-ar "How do I sign up for an OKX account?", published 8 Nov 2024, updated 11 Aug 2026): need a personal mobile
+    #    number AND an email, both bound; at least 18; ID verification required after registration. App: Sign up -> Country/region
+    #    + tick Terms of Service, Risk and Compliance Disclosure, Privacy Notice -> Create account -> Email + "Referral code
+    #    (optional)" -> Sign up -> email code -> phone with country code -> Next (web: Verify now) -> phone code.
+    #    "A referral code is optional during sign-up." Referral relationships "confirmed only through referral codes".
+    #    "Each phone number and email address can be used to register only one OKX account."; one ID document -> one account.
+    #    If a referral link fails: sign up in the app and enter the code manually.
+    #  OK_REG2 (en-gb "How do I register an account on OKX?", published 23 May 2024, updated 12 Oct 2026): Sign up -> Country/region
+    #    where you "currently and ordinarily reside" (not nationality) -> Next -> email + referral code (if any) -> six-digit email
+    #    code, 10 minutes -> phone -> Verify now -> six-digit SMS code, 10 minutes -> password (numbers, letters, symbols, lower and
+    #    upper case; no length stated) -> verification. Country missing from list = not supported, do not pick another country.
+    #  OK_REF (Referral Program FAQ, published 9 Sep 2026, updated 17 Sep 2026): expand "Referral code (optional)"; "the referral
+    #    code must be applied before sign-up is completed; it can't be added afterwards"; relationship usually can't be added or
+    #    changed after registration; don't create a new account; multiple accounts violate programme rules.
+    #  OK_KYC (Beginner's guide to identity verification, published 25 Sep 2023, updated 25 Aug 2026): app User center > Profile >
+    #    Identity Verification; web Profile > Verification; government-issued ID, selfie compared with ID, address proof from last
+    #    3 months where asked; one ID per account; name/ID changes only via support; 24h withdrawal limit tied to fee tier.
+    #    Review time only on the EU page (24h) -> not used (different entity). SSN (EU page) not used. Unverified-account limits
+    #    differ between pages -> only "verify before you deposit" is said.
+    #  2FA set-up steps not on these pages -> only general advice. UID: OKX_UID (updated 25 Aug 2026, checked 20 Nov 2026).
+    #  Fees: O_MAKER/O_TAKER 0.02/0.05 Lv1 (OKX_CALC, checked 20 Nov, re-read 1 Dec 2026).
+    OKH = "https://www.okx.com/"
+    OK_REG = OKH + "en-ar/help/okx-account-registration-guide"
+    OK_REG2 = OKH + "en-gb/help/how-to-register-an-account-on-okx"
+    OK_REF = OKH + "en-us/help/okx-referral-program-faq"
+    OK_KYC = OKH + "en-us/help/a-beginner-guide-to-identity-verification"
+    ok37 = V["okx"]
+    assert (ok37["maker"], ok37["taker"]) == (O_MAKER, O_TAKER), "OKX fee in VENUES no longer matches the verified guide numbers"
+    r37 = ok37["rebate"]
+    sign37 = link(ok37, "guide-okx-signup")
+    def s37(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    pos37, n37 = 5000, 20
+    habits37 = [("Market in, market out", O_TAKER * 2), ("Limit in, market out", O_MAKER + O_TAKER), ("Limit in, limit out", O_MAKER * 2)]
+    rows37 = "".join(
+        f"<tr><td>{h}</td><td>{s37(pos37 * rt / 100)}</td><td>{s37(pos37 * rt / 100 * n37)}</td>"
+        f"<td>+{s37(pos37 * rt / 100 * n37 * r37 / 100)}</td><td>{s37(pos37 * rt / 100 * n37 * (1 - r37 / 100))}</td></tr>"
+        for h, rt in habits37)
+    mid37 = pos37 * (O_MAKER + O_TAKER) / 100 * n37
+    body37 = f"""
+<h2>The short version</h2>
+<p>OKX asks for more at the door than most exchanges. You pick the country you live in, then give an email address <i>and</i> a mobile number, confirm a six-digit code for each, and set a password. OKX's help centre says both contact details must be bound during registration, that you must be at least 18, and that identity verification follows once the account exists.</p>
+<p>The step that decides what you pay later sits in the middle and is easy to scroll past: a collapsed field called <b>Referral code (optional)</b> under the email box. OKX's referral FAQ is blunt about timing. The code "must be applied before sign-up is completed; it can't be added afterwards." Open the form through a rebate link and {r37}% of the futures fees you pay on OKX comes back to you every week. Below is each step as OKX's help centre describes it, then what {r37}% back is worth in dollars.</p>
+<p class="src">Sources: OKX help centre, <a href="{OK_REG}" target="_blank" rel="noopener">How do I sign up for an OKX account?</a> (updated 11 Aug 2026) and <a href="{OK_REG2}" target="_blank" rel="noopener">How do I register an account on OKX?</a> (updated 12 Oct 2026), read 9 Dec 2026. OKX runs regional entities and moves buttons from time to time; the order of the steps is what matters.</p>
+
+<h2>Before you start</h2>
+<ul>
+  <li><b>Check that OKX serves where you live.</b> OKX asks for the country where you "currently and ordinarily reside", not your nationality. Its help page says that if your country is missing from the list, sign-up is not supported there, and you must not pick another country to get around it. {config['brand']} is not for residents of the Republic of Korea or the United States.</li>
+  <li><b>Have both an email and a phone ready.</b> Each must be able to receive codes. OKX says each email address and each phone number can register only one OKX account.</li>
+  <li><b>Keep an ID nearby.</b> Verification comes straight after sign-up and needs a government-issued ID and a selfie. OKX also notes that one ID document can be linked to only one OKX account.</li>
+</ul>
+
+<h2>Step 1: create the account</h2>
+<p>Open our <a href="{sign37}" target="_blank" rel="sponsored nofollow noopener">OKX sign-up link</a> on the device you plan to trade on. The referral travels with the link.</p>
+<ol class="gd-steps">
+  <li><div><b>Press Sign up and choose your country</b><p>Pick your country or region of residence, tick the box accepting OKX's Terms of Service, Risk and Compliance Disclosure and Privacy Notice, then continue (Create account in the app, Next on the website).</p></div></li>
+  <li><div><b>Enter your email and open the referral field</b><p>Type your email address. Below it, expand <b>Referral code (optional)</b>. If you came through our link it should already hold our code. If it is empty, stop and message us on Telegram before you press Sign up.</p></div></li>
+  <li><div><b>Confirm the email code</b><p>OKX sends a six-digit code to your inbox. Its guide gives you ten minutes to enter it.</p></div></li>
+  <li><div><b>Add your phone number</b><p>Choose the country code, enter the number and press Verify now (Next in the app). Another six-digit code arrives by text, again valid for ten minutes.</p></div></li>
+  <li><div><b>Set a password</b><p>OKX asks for a mix of numbers, letters, symbols, and upper and lower case. Use one you do not use anywhere else.</p></div></li>
+</ol>
+<p style="margin-top:20px">OKX's own troubleshooting tip is worth knowing: if a referral link does not carry the code through, sign up in the OKX app and type the code into the referral field by hand. Ask us on Telegram for the code if you need it.</p>
+
+<h2>Step 2: verify your identity</h2>
+<p>OKX's registration guide says ID verification is required after registration. You reach it from <b>Profile &gt; Verification</b> on the website, or <b>User center &gt; Profile &gt; Identity Verification</b> in the app.</p>
+<ol class="gd-steps">
+  <li><div><b>Enter your details</b><p>Country of residence, full name and the other fields the form shows for your region. Enter your name exactly as it appears on the document; OKX says name and ID changes later have to go through customer support.</p></div></li>
+  <li><div><b>Upload a government-issued ID</b><p>OKX's beginner guide notes that some document types, such as a voter's card, may not be accepted depending on the country.</p></div></li>
+  <li><div><b>Take the selfie</b><p>OKX compares it with your ID photo.</p></div></li>
+  <li><div><b>Prove your address if asked</b><p>Where OKX requires it, the document must be recent: a utility bill, bank statement or similar from the last three months, or an ID that shows your current address.</p></div></li>
+</ol>
+<p style="margin-top:20px">OKX's pages describe what unverified accounts can do differently depending on the region, so the safe plan is simple: finish verification before your first deposit.</p>
+<p class="src">Source: <a href="{OK_KYC}" target="_blank" rel="noopener">A beginner's guide to identity verification</a> (OKX help centre, updated 25 Aug 2026), read 9 Dec 2026.</p>
+
+<h2>Step 3: secure the account</h2>
+<p>Before any money goes in, turn on two-factor authentication in your security settings and store any backup key offline. Exchange phishing sites copy sign-up pages closely, so bookmark the real OKX address instead of following links in messages or ads.</p>
+
+<h2>Step 4: copy your UID</h2>
+<p>Your UID is the user ID number OKX attaches to the account. On the website, hover over the profile option at the top of the page, or open <b>Profile &gt; Personal info</b> and use the copy button. In the app, open the menu, go to <b>User Center</b> and copy the UID from the Profile section. Our <a href="okx-uid.html">OKX UID guide</a> walks through both routes and what is safe to share.</p>
+<p>A UID cannot be used to log in, trade or withdraw. Your password, verification codes, 2FA backup key and API keys are another matter: nobody at {config['brand']} will ever ask for them.</p>
+<p class="src">Source: <a href="{OKX_UID}" target="_blank" rel="noopener">How do I find my user ID (UID)?</a> (OKX help centre, updated 25 Aug 2026), checked 20 Nov 2026.</p>
+
+<h2>Step 5: register the UID for the rebate</h2>
+<p>Send "OKX + your UID" to <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a> on Telegram. We check that the account sits under our referral and confirm within 24 hours. From then on, {r37}% of the futures trading fees you pay on OKX is paid back in USDT every Monday. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p>
+<p>One thing we cannot fix: OKX's referral FAQ says a referral relationship usually can't be added or changed once registration is complete, and that registering multiple accounts breaks its programme rules. If you already have an OKX account without our code, do not open a second one to get the rebate; look at one of the <a href="lowest-futures-fees.html">other exchanges we cover</a> instead.</p>
+<p class="src">Source: <a href="{OK_REF}" target="_blank" rel="noopener">OKX Referral Program FAQ</a> (updated 17 Sep 2026), read 9 Dec 2026.</p>
+
+<h2>What {r37}% back is worth</h2>
+<p>At OKX's entry fee level (Lv1), perpetual and expiry futures cost {pct(O_MAKER)} for maker orders and {pct(O_TAKER)} for taker orders. The fee is charged on the full position value each time an order fills, once to open and once to close. Here is a {s37(pos37)} position opened and closed {n37} times in a month, under three order habits:</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Per round trip</th><th>Fees for {n37}</th><th>Rebate {r37}%</th><th>Net cost</th></tr></thead>
+  <tbody>{rows37}</tbody>
+</table></div>
+<p class="src">Rates from <a href="{OKX_CALC}" target="_blank" rel="noopener">How are futures trading fees calculated on OKX?</a> (updated 26 Aug 2026), checked 20 Nov and 1 Dec 2026. Funding, slippage and VIP tiers are not included. This is arithmetic on costs, not a forecast of anyone's results. The rate on your own logged-in fee page always applies.</p>
+<p>Most traders sit in the middle row: a limit order to get in, a market order or a triggered stop to get out. On that habit, {s37(mid37)} of monthly fees returns {s37(mid37 * r37 / 100)}. In rate terms, the rebate takes the taker fee you effectively pay from {pct(O_TAKER)} to <b>{pct(net(O_TAKER, r37))}</b>, and maker from {pct(O_MAKER)} to {pct(net(O_MAKER, r37))}. Our <a href="okx-futures-fees.html">OKX futures fees guide</a> covers funding and VIP levels, the <a href="lowest-futures-fees.html">lowest futures fees ranking</a> sets OKX against five other exchanges after rebates, and the <a href="../exchanges/okx.html">OKX rebate page</a> has the full terms.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money fast, up to your whole margin. A rebate lowers what you pay in fees; it does not make a losing strategy profitable, and it is not income. Use low leverage while you learn, and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">OKX decides which countries it serves and runs separate regional entities, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of anywhere the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns a referral commission from OKX and passes part of it to you as the rebate.</p>
+</div>
+"""
+    faqs37 = [
+        ("Is a referral code required to sign up on OKX?",
+         f"No. OKX labels the field 'Referral code (optional)' and says leaving it blank does not affect registration. But its referral FAQ says the code must be applied before sign-up is completed, so if you want {r37}% of your futures fees back through {config['brand']}, register through our link, which fills it in for you."),
+        ("Do I need both an email and a phone number for OKX?",
+         "Yes. OKX's registration guides say both a phone number and an email address must be bound during registration, and each can be used for only one OKX account. You confirm each with a six-digit code, which OKX says is valid for ten minutes."),
+        ("Can I add a referral code to my existing OKX account?",
+         f"Usually not. OKX's referral FAQ says the code can't be added after sign-up and that a referral relationship usually can't be added or changed once registration is complete. It also says registering multiple accounts violates its rules, so the {config['brand']} rebate only works on a new account opened through our link."),
+    ]
+    out.append(dict(
+        slug="okx-sign-up",
+        venue=ok37,
+        title=f"OKX Sign Up 2026: Register, Verify and Get {r37}% of Your Fees Back | {config['brand']}",
+        h1="Signing up on OKX, <em>before the referral field closes.</em>",
+        crumb="OKX sign-up guide",
+        desc=(f"How to sign up on OKX with email and phone, pass identity verification, find your UID and claim {r37}% of "
+              f"your futures fees back each week. Steps from OKX's own help centre, and why the referral code can't be added later."),
+        lede=("Country, email, phone, two six-digit codes and a password open the account; an ID and a selfie let it trade. "
+              "Here is each step as OKX describes it, and the collapsed field you can only fill in once."),
+        published="2026-12-09", modified="2026-12-09", checked="9 Dec 2026 (sign-up steps) · 1 Dec 2026 (fees)",
+        keyword="okx sign up",
+        body=body37, faqs=faqs37, signup=sign37,
+        side_big=pct(net(O_TAKER, r37)), side_label=f"OKX taker you effectively pay after the {r37}% rebate (standard {pct(O_TAKER)})",
     ))
     return out
 
