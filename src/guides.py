@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -4513,6 +4513,121 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="gate.io sign up",
         body=body38, faqs=faqs38, signup=sign38,
         side_big=pct(net(G_TAKER, r38)), side_label=f"Gate taker you effectively pay after the {r38}% rebate (standard {pct(G_TAKER)})",
+    ))
+    # ---- Bitget stock perps fees (2026-12-10, 서이오) --------------------------------------------
+    # Verified 2026-12-10 on Bitget's own pages:
+    #  SP_FAQ  "Bitget Stock Perps FAQ" (support centre, 2026-01-09): maker 0.02% / taker 0.06%, "similar to regular
+    #          USDT-M perpetual futures"; funding every 8h for most, 4h for a few; 24/7 trading; mark price from order-book EMA
+    #          while US markets are closed, prices may gap at the open; most up to 20x, AAPL/AMZN/GOOGL/META up to 100x;
+    #          400+ stock perps; VIP tiers, promotions and BGB give discounts; beginners 5x-10x suggested.
+    #  SP_UEX  "How to Trade Tokenized Stocks and Stock Perps With USDT on Bitget UEX" (2026-06-29): perps 0.02/0.06,
+    #          tokenized spot stocks 0.1% maker and taker, funding every 8h.
+    #  SP_CMP  Academy "Stock Perps vs. Crypto Futures" (2026-03-09): "maker fees can be 0% ... with many limited-time perks".
+    #  Funding caps differ between pages (1% vs 0.5%) and leverage limits differ between pages -> not stated as one number.
+    bs = V["bitget"]
+    SP_MAKER, SP_TAKER = 0.02, 0.06
+    assert (bs["maker"], bs["taker"]) == (SP_MAKER, SP_TAKER), "Bitget fee in VENUES no longer matches the verified stock-perp numbers"
+    rs = bs["rebate"]
+    SP_FAQ = "https://www.bitget.com/support/articles/12560603847596"
+    SP_UEX = "https://www.bitget.com/support/articles/12560603887612"
+    SP_CMP = "https://www.bitget.com/academy/stock-futures-vs-crypto-futures"
+    SP_GUIDE = "https://www.bitget.com/support/articles/12560603847519"
+    sgn = link(bs, "guide-bitget-stock-perps")
+    def usd_s(x): return f"${x:,.2f}"
+    sp_pos = 5000
+    sp_t, sp_m = sp_pos * SP_TAKER / 100, sp_pos * SP_MAKER / 100
+    sp_rt_t, sp_rt_mix, sp_rt_m = sp_t * 2, sp_m + sp_t, sp_m * 2
+    sp_n = 20
+    rows_s = [("Market in, market out", sp_rt_t), ("Limit in, market out", sp_rt_mix), ("Limit in, limit out", sp_rt_m)]
+    tbl_s = "".join(
+        f"<tr><td>{lbl}</td><td>{usd_s(rt)}</td><td>{usd_s(rt * sp_n)}</td><td>+{usd_s(rt * sp_n * rs / 100)}</td><td>{usd_s(rt * sp_n * (1 - rs / 100))}</td></tr>"
+        for lbl, rt in rows_s)
+    lev_margin = 500
+    body39 = f"""
+<h2>The short version</h2>
+<p>Bitget's stock perpetuals, the USDT-margined contracts that track shares such as Nvidia, Tesla or Apple, cost <b>{pct(SP_MAKER)} for maker orders and {pct(SP_TAKER)} for taker orders</b> on a standard account. That is the rate printed in Bitget's own stock perps FAQ, and Bitget says the fees are similar to those of its regular USDT-M crypto perpetuals. We checked it on 10 December 2026, together with a second Bitget help article from June 2026 that lists the same two numbers.</p>
+<p>So the headline answer is short. The interesting part is what that rate means once you add leverage, round trips and funding, and how stock perps differ from buying tokenized shares on Bitget's spot market, which is priced differently. This guide works through each in dollars.</p>
+<p class="src">Sources: <a href="{SP_FAQ}" target="_blank" rel="noopener">Bitget Stock Perps FAQ</a> (Bitget support centre, dated 9 Jan 2026) and <a href="{SP_UEX}" target="_blank" rel="noopener">How to trade tokenized stocks and stock perps with USDT</a> (dated 29 Jun 2026), both checked 10 Dec 2026. The rate on the contract page in your logged-in account always takes precedence.</p>
+
+<h2>Three Bitget stock products, three prices</h2>
+<p>Searches for "Bitget stock fees" mix up products that Bitget prices separately. The table puts them side by side.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Product</th><th>What you hold</th><th>Maker</th><th>Taker</th></tr></thead>
+  <tbody>
+    <tr><td>Stock perps (USDT-M futures)</td><td>A leveraged contract on the share price, settled in USDT</td><td>{pct(SP_MAKER)}</td><td>{pct(SP_TAKER)}</td></tr>
+    <tr><td>Tokenized stocks (spot)</td><td>A token that tracks the share, no leverage</td><td>0.1%</td><td>0.1%</td></tr>
+    <tr><td>Crypto USDT-M perps</td><td>A leveraged contract on a coin</td><td>{pct(SP_MAKER)}</td><td>{pct(SP_TAKER)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Stock perp and tokenized stock rates from Bitget's <a href="{SP_UEX}" target="_blank" rel="noopener">USDT stocks guide</a>; crypto perp rate from our <a href="bitget-futures-fees.html">Bitget futures fees guide</a>. All standard, non-VIP rates, checked 10 Dec 2026.</p>
+<p>The perp rate looks far cheaper than spot, but the comparison is not like for like. The futures fee is charged on the full position value, leverage included, while the spot fee is charged on what you actually buy. Open a ${sp_pos:,} stock perp with ${lev_margin:,} of margin at 10x and you pay fees on ${sp_pos:,}, not on ${lev_margin:,}. Our guide to <a href="futures-fees-leverage.html">futures fees and leverage</a> shows how quickly that adds up as a share of margin.</p>
+
+<h2>What a month of stock perp trading costs</h2>
+<p>Take a trader who opens and closes a ${sp_pos:,} stock perp position {sp_n} times a month. A taker fill costs ${sp_pos:,} × {pct(SP_TAKER)} = <b>{usd_s(sp_t)}</b>; a maker fill costs ${sp_pos:,} × {pct(SP_MAKER)} = <b>{usd_s(sp_m)}</b>. You pay once to open and once to close, so the order type on each leg decides the bill.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Per round trip</th><th>{sp_n} trips / month</th><th>{rs}% rebate</th><th>Net cost</th></tr></thead>
+  <tbody>{tbl_s}</tbody>
+</table></div>
+<p class="src">Standard rates {pct(SP_MAKER)} / {pct(SP_TAKER)} from Bitget's stock perps FAQ, checked 10 Dec 2026. Funding, VIP and BGB discounts are not included. This is arithmetic on an example, not a forecast of anyone's trading.</p>
+<p>The spread between the first and last row is the whole argument for limit orders. A trader who rests limit orders on both legs pays a third of what a market-order trader pays for the same volume. Stop-losses usually fill as taker orders, so in practice most people land somewhere in the middle row.</p>
+
+<h2>Funding, weekends and the US market close</h2>
+<p>A stock perp has no expiry, so, like a crypto perp, it uses funding payments to stay close to the underlying price. Bitget's FAQ says funding is settled between longs and shorts every eight hours for most stock perps and every four hours for a few. Depending on which side of the market you are on, you pay it or receive it. It goes from trader to trader, so no trading fee is charged on it and no rebate applies to it. Our <a href="how-funding-fees-work.html">funding fees guide</a> explains the mechanics with numbers.</p>
+<p>The bigger difference from crypto is the clock. Bitget says its stock perps trade 24/7, all year, but the shares behind them do not. While US markets are closed, Bitget's FAQ says the mark price is calculated from order-book quotes using an exponential moving average, liquidity and volatility may differ, and prices may gap up or down when the market reopens. A position held over a weekend or an earnings release can therefore move a long way in one step, and a stop order may fill well away from where you set it. That is a risk point, not a fee point, but it changes what a trade really costs.</p>
+<p>Bitget's pages also give different maximum funding rates and leverage limits depending on the article and the contract. The FAQ says most stock perps support up to 20x and a few, such as AAPL, AMZN, GOOGL and META, up to 100x, and it suggests beginners start at 5x to 10x. Check the contract page for the limits that apply to the share you want to trade.</p>
+<p class="src">Source: <a href="{SP_FAQ}" target="_blank" rel="noopener">Bitget Stock Perps FAQ</a> and <a href="{SP_GUIDE}" target="_blank" rel="noopener">Bitget Stock Perps: A Complete Guide</a>, checked 10 Dec 2026.</p>
+
+<h2>What about "zero maker fee" headlines?</h2>
+<p>You may have read that Bitget charges nothing to makers on stock perps. Bitget has promoted stock perps with limited-time offers, and one of its own academy pages says maker fees "can be 0%" with "many limited-time perks". Those are promotions with their own terms and end dates, not the standard rate. Bitget's FAQ, its support guide and its 2026 stock perps trading guide all list {pct(SP_MAKER)} / {pct(SP_TAKER)}, and that is the rate to plan with. If a promotion is live when you trade, the contract page will show the lower number.</p>
+<p class="src">Source: <a href="{SP_CMP}" target="_blank" rel="noopener">Bitget Stock Perps vs. Crypto Futures</a> (Bitget Academy, dated 9 Mar 2026), checked 10 Dec 2026.</p>
+
+<h2>Ways to pay less on Bitget stock perps</h2>
+<ul>
+  <li><b>Rest limit orders.</b> Entering and exiting as a maker cuts each leg from {pct(SP_TAKER)} to {pct(SP_MAKER)}.</li>
+  <li><b>Keep leverage modest.</b> Leverage does not change the rate, but it raises the position value the rate is charged on, so the same margin carries a bigger fee bill.</li>
+  <li><b>Check VIP and BGB.</b> Bitget's FAQ says VIP tiers, certain promotions and paying fees in BGB give discounted rates. Read the live thresholds on Bitget's fee schedule.</li>
+  <li><b>Get part of the fee back.</b> Through {config['brand']}, {rs}% of the Bitget futures fees on an account opened through our link is paid back to you in USDT every Monday. Stock perps are USDT-M futures on Bitget, but rebates are paid on the fees that appear in our Bitget partner report, so if stock perps will be most of your volume, send us your UID first and we will confirm they show up before you rely on it.</li>
+</ul>
+<p>If you trade stock contracts on more than one venue, note that Gate also prices its perpetuals on stocks, metals and indices on a separate schedule; our <a href="gate-futures-fees.html">Gate futures fees guide</a> covers it. To compare crypto perp costs across all venues, use the <a href="../index.html#venues">exchange ranking</a> or the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the {rs}% rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Open a new Bitget account through our link</b><p>Use the sign-up button on this page. The referral is attached by the link, so there is no code to type. It only works for a new account. Our <a href="bitget-sign-up.html">Bitget sign-up guide</a> walks through each screen.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Set a strong password and two-factor authentication. Bitget's FAQ lists identity verification as the first step before trading stock perps.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Open your profile in the Bitget app or website; the UID is the account number shown there. See <a href="bitget-uid.html">how to find your Bitget UID</a> if you cannot spot it.</p></div></li>
+  <li><div><b>Send "Bitget + your UID" on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>. We confirm within 24 hours. Never send your password, 2FA codes or API keys.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>The rebate for the previous week arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p style="margin-top:20px">More on the account itself is on our <a href="../exchanges/bitget.html">Bitget referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Stock perps are leveraged derivatives, not shares. You do not own the stock, receive no shareholder rights, and can lose your whole margin quickly, including on price gaps when the US market reopens. Start with low leverage and only trade money you can afford to lose. A fee rebate lowers your costs; it does not make a losing strategy profitable.</p>
+  <p style="margin-top:12px">Bitget decides which countries and products it serves, and stock perps may not be available everywhere, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any share price, and {config['brand']} earns a referral commission, part of which it shares with you as the rebate.</p>
+</div>
+"""
+    faqs39 = [
+        ("What are Bitget's stock perps fees?",
+         f"On a standard account, Bitget stock perpetuals cost {pct(SP_MAKER)} for maker orders and {pct(SP_TAKER)} for taker orders, the same as its regular USDT-M crypto perpetuals, according to Bitget's stock perps FAQ (checked 10 December 2026). Tokenized stocks on spot are priced separately at 0.1%. VIP tiers, BGB and promotions can lower the rate, and the rate on your contract page applies."),
+        ("Do Bitget stock perps charge funding fees?",
+         "Yes. Bitget says funding is settled between longs and shorts every eight hours for most stock perps and every four hours for a few. You pay or receive it depending on your side. Funding goes between traders, not to the exchange, so no rebate applies to it."),
+        ("Can I get a rebate on Bitget stock perps fees?",
+         f"Bitget lists stock perps as USDT-M futures, and through {config['brand']} {rs}% of the Bitget futures fees on an account opened through our link is paid back weekly in USDT. Rebates follow the fees shown in our Bitget partner report, so if stock perps will be most of your volume, send us your UID first and we will confirm they are counted."),
+    ]
+    out.append(dict(
+        slug="bitget-stock-perps-fees",
+        venue=bs,
+        title=f"Bitget Stock Perps Fees 2026: Maker, Taker, Funding & a {rs}% Rebate | {config['brand']}",
+        h1="Bitget stock perps fees, <em>worked out in dollars.</em>",
+        crumb="Bitget stock perps fees",
+        desc=(f"Bitget stock perps cost {pct(SP_MAKER)} maker / {pct(SP_TAKER)} taker, tokenized stocks 0.1%. A month of trades in dollars, "
+              f"funding and weekend gaps, zero-fee promos explained, and a {rs}% rebate."),
+        lede=(f"Contracts on Nvidia, Tesla or Apple cost the same {pct(SP_MAKER)} / {pct(SP_TAKER)} as Bitget's crypto perps. "
+              "Here is what that means per trade and per month, how funding and the US market close change the picture, and where the zero-fee headlines come from."),
+        published="2026-12-10", modified="2026-12-10", checked="10 Dec 2026",
+        keyword="bitget stock perps fees",
+        body=body39, faqs=faqs39, signup=sgn,
+        side_big=pct(net(SP_TAKER, rs)), side_label=f"Bitget taker you effectively pay after the {rs}% rebate (standard {pct(SP_TAKER)})",
     ))
     return out
 
