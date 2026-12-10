@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -4388,6 +4388,131 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="okx sign up",
         body=body37, faqs=faqs37, signup=sign37,
         side_big=pct(net(O_TAKER, r37)), side_label=f"OKX taker you effectively pay after the {r37}% rebate (standard {pct(O_TAKER)})",
+    ))
+
+    # ---- Gate sign-up, verification and UID (2026-12-10, 서이오) ---------------------------------------------------
+    # Target query: "gate.io sign up" / "gate sign up" / "how to register on gate.io" (SERP 12/10: intercom.help referral-spam
+    #   articles, sites.google, together.ai/flux.ai shares, vocus, tradingfinder, Gate's own help pages; none carries the reader
+    #   on to UID + rebate). "gate sign up" alone is ambiguous (government 'GATE' portals), so the title says Gate.io too.
+    # Read 2026-12-10 on Gate's own help centre:
+    #  GT_REGW (Web, dated 26 Jan 2026): Register (top right) -> Country/Region of Residence + accept User Agreement and Privacy
+    #    Policy -> email or phone -> Next -> verification code -> Next -> set login password -> Confirm. FAQ: "Each email address
+    #    or phone number can only be used to register one Gate account." Recommends 2FA right after first login.
+    #  GT_REGA (App, dated 2 Sep 2021): Sign up (upper left) -> same flow; "The verification code is valid for 15 minutes";
+    #    recommends a strong password with letters, numbers and symbols; region info must be accurate.
+    #  No Gate page read mentions a referral/invitation code field, Google/Apple/Telegram sign-up, password length or code length
+    #    -> none claimed. Gate US page (en-us/45215) not used (US entity, out of scope).
+    #  GT_KYCW (Web KYC, dated 16 Feb 2020): avatar top right -> Identification -> Verify Now; Residence, Nationality, ID type must
+    #    match document; phone QR / webcam / gesture-photo fallback; passport, ID card or driver's licence; address proof optional
+    #    (utility bill or bank statement) and raises withdrawal limits; review "usually within a few minutes", up to 1 business day.
+    #  GT_KYCA (App KYC, dated 16 Oct 2021): avatar top left -> Profile -> KYC (Identity Verification) -> Verify Now; unverified
+    #    accounts cannot deposit or withdraw crypto or trade fiat; manual review up to 24-48 hours.
+    #  GT_KYCF (KYC FAQ, Chinese, dated 6 Apr 2020): under-18s not eligible for verification; physical document photos only
+    #    (no scans/screenshots/edits), JPG/PNG <= 4 MB, document within validity. Review times differ by page -> quoted as range.
+    #  UID: G_UID (checked 30 Nov 2026). Fees: G_MAKER/G_TAKER 0.02/0.05 VIP 0 (G_FEES, checked 26 Nov 2026).
+    GT_REGW = "https://www.gate.com/help/guide/register_install/49476"
+    GT_REGA = "https://www.gate.com/help/guide/register_install/22296"
+    GT_KYCW = "https://www.gate.com/help/guide/security-settings/17293/how-to-complete-identity-verification-on-gate-web"
+    GT_KYCA = "https://www.gate.com/help/guide/security-settings/23118/how-to-perform-identity-verification-on-gate-app"
+    GT_KYCF = "https://www.gate.com/help/guide/security-settings/17399/about-identity-verification-kyc-procedures"
+    gt38 = V["gate"]
+    assert (gt38["maker"], gt38["taker"]) == (G_MAKER, G_TAKER), "Gate fee in VENUES no longer matches the verified guide numbers"
+    r38 = gt38["rebate"]
+    sign38 = link(gt38, "guide-gate-signup")
+    def s38(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    pos38, n38 = 5000, 20
+    habits38 = [("Market in, market out", G_TAKER * 2), ("Limit in, market out", G_MAKER + G_TAKER), ("Limit in, limit out", G_MAKER * 2)]
+    rows38 = "".join(
+        f"<tr><td>{h}</td><td>{s38(pos38 * rt / 100)}</td><td>{s38(pos38 * rt / 100 * n38)}</td>"
+        f"<td>+{s38(pos38 * rt / 100 * n38 * r38 / 100)}</td><td>{s38(pos38 * rt / 100 * n38 * (1 - r38 / 100))}</td></tr>"
+        for h, rt in habits38)
+    mid38 = pos38 * (G_MAKER + G_TAKER) / 100 * n38
+    body38 = f"""
+<h2>The short version</h2>
+<p>Opening a Gate account (the exchange still widely known by its old name, Gate.io) is one of the shorter sign-ups among the big futures venues. You pick the country you live in, accept the user agreement, give an email address <i>or</i> a phone number, type in the code Gate sends, and set a password. Gate's help centre lists five steps for the website and the same five for the app.</p>
+<p>Trading comes a step later. Gate's app guide says an account without identity verification has limited functions and cannot deposit or withdraw crypto, so in practice you will verify with an ID and a face scan before you fund anything. The part that decides what you pay in fees happens earlier still: the account is tied to whoever referred it at the moment it is created. Open the form through a rebate link and {r38}% of the futures fees you pay on Gate comes back to you every week. Below is each step as Gate's help centre describes it, then what {r38}% back is worth in dollars.</p>
+<p class="src">Sources: Gate Help Center, <a href="{GT_REGW}" target="_blank" rel="noopener">How to Register and Log In to Your Account on Gate (Web Version)</a> (dated 26 Jan 2026) and <a href="{GT_REGA}" target="_blank" rel="noopener">How to Register an Account on Gate (App Version)</a> (dated 2 Sep 2021), read 10 Dec 2026. Gate runs regional sites and moves buttons from time to time; the order of the steps is what matters.</p>
+
+<h2>Before you start</h2>
+<ul>
+  <li><b>Check that Gate serves where you live.</b> The first screen asks for your country or region of residence, and Gate's app guide says that information must be accurate. Pick where you actually live, not where it would be convenient to say you live. {config['brand']} is not for residents of the Republic of Korea or the United States.</li>
+  <li><b>Use an email or phone you will keep.</b> Gate's web guide says each email address or phone number can register only one Gate account, and the same contact is where your login and withdrawal codes will go.</li>
+  <li><b>Keep a valid ID nearby.</b> Verification asks for a passport, national ID card or driver's licence that is still in date, photographed as the physical document. Gate's KYC FAQ says users under 18 are not eligible for verification.</li>
+</ul>
+
+<h2>Step 1: create the account</h2>
+<p>Open our <a href="{sign38}" target="_blank" rel="sponsored nofollow noopener">Gate sign-up link</a> on the device you plan to trade on. The referral travels with the link, so there is nothing to type.</p>
+<ol class="gd-steps">
+  <li><div><b>Press Register</b><p>On the website it sits in the upper-right corner (the help page calls it Register). In the app, tap Sign up in the upper-left corner.</p></div></li>
+  <li><div><b>Choose your country and accept the terms</b><p>Select your Country/Region of Residence, tick the box accepting Gate's User Agreement and Privacy Policy, then press the button to start creating the account.</p></div></li>
+  <li><div><b>Enter an email or a phone number</b><p>Choose one, type it in and press Next. If the form also shows a referral or invitation code field, check that it is filled in before you go on; if you came through our link and it is empty, message us on Telegram first.</p></div></li>
+  <li><div><b>Enter the verification code</b><p>Gate sends a code to the email or phone you chose. Its app guide says the code is valid for 15 minutes; if nothing arrives, check spam and use the Resend button.</p></div></li>
+  <li><div><b>Set your login password and confirm</b><p>Gate recommends a strong password with letters, numbers and symbols. Use one you do not use anywhere else, then press Confirm. The account now exists.</p></div></li>
+</ol>
+<p style="margin-top:20px">Gate's help pages describe no way to attach a referral to an account after this point. If the referral matters to you, it has to be right on this screen.</p>
+
+<h2>Step 2: verify your identity</h2>
+<p>On the website, click the <b>avatar in the upper-right corner</b>, choose <b>Identification</b>, then <b>Verify Now</b>. In the app, tap the <b>profile icon in the upper-left corner</b>, then <b>Profile &gt; KYC (Identity Verification) &gt; Verify Now</b>.</p>
+<ol class="gd-steps">
+  <li><div><b>Enter residence, nationality and ID type</b><p>Gate says these must match your document exactly. Do not use someone else's document.</p></div></li>
+  <li><div><b>Photograph the document</b><p>Use the physical passport, ID card or driver's licence. Gate's FAQ says copies, scans, screenshots and edited images are not accepted, and uploads must be JPG or PNG, no larger than 4 MB, clear and without glare.</p></div></li>
+  <li><div><b>Do the face check</b><p>On the website you can scan a QR code and finish on your phone, or use the computer's camera. If face recognition keeps failing, the web flow offers a gesture photo instead.</p></div></li>
+  <li><div><b>Check the name and number, then submit</b><p>Address verification is optional. Gate says adding a utility bill or bank statement raises your account privileges and withdrawal limits.</p></div></li>
+</ol>
+<p style="margin-top:20px">How long the review takes depends on which Gate page you read. The web guide says usually a few minutes and up to one business day; the app guide says a manual review can take 24 to 48 hours. Plan for the longer figure and verify before you need to move money.</p>
+<p class="src">Sources: <a href="{GT_KYCW}" target="_blank" rel="noopener">How to Complete Identity Verification on Gate (Web)</a>, <a href="{GT_KYCA}" target="_blank" rel="noopener">How to Perform Identity Verification on Gate (App)</a> and <a href="{GT_KYCF}" target="_blank" rel="noopener">Gate's KYC FAQ</a>, read 10 Dec 2026.</p>
+
+<h2>Step 3: secure the account</h2>
+<p>Gate's own web guide recommends enabling two-factor authentication right after your first login. Do it before any money goes in, and store any backup key offline rather than in a photo on your phone. Exchange phishing pages copy sign-up screens closely, so bookmark the real Gate address instead of following links in messages or ads.</p>
+
+<h2>Step 4: copy your UID</h2>
+<p>Your UID is the number Gate assigns to the account when it is created. On the website, click the <b>avatar in the top-right corner</b>; the UID is the first row of the Personal Information Overview. In the app, tap the <b>avatar in the top-left corner</b>, tap the top of your personal page, and the UID is on the <b>User Center</b> page. Our <a href="gate-uid.html">Gate UID guide</a> covers both routes and what is safe to share.</p>
+<p>A UID cannot be used to log in, trade or withdraw. Your password, verification codes, 2FA backup key and API keys are another matter: nobody at {config['brand']} will ever ask for them.</p>
+<p class="src">Source: <a href="{G_UID}" target="_blank" rel="noopener">How to Find my Gate UID</a> (Gate Help Center, dated 13 Mar 2025), checked 30 Nov 2026.</p>
+
+<h2>Step 5: register the UID for the rebate</h2>
+<p>Send "Gate + your UID" to <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a> on Telegram. We check that the account sits under our referral and confirm within 24 hours. From then on, {r38}% of the futures trading fees you pay on Gate is paid back in USDT every Monday. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p>
+<p>If you already have a Gate account opened without our link, it is not in our referral report and we cannot move it across. Gate's web guide also says one email or phone number can register only one account, so do not try to work around it; look at one of the <a href="lowest-futures-fees.html">other exchanges we cover</a> instead.</p>
+
+<h2>What {r38}% back is worth</h2>
+<p>At VIP 0, where every new account starts, Gate charges {pct(G_MAKER)} for maker orders and {pct(G_TAKER)} for taker orders on USDT-margined perpetual futures. The fee is charged on the full position value each time an order fills, once to open and once to close. Here is a {s38(pos38)} position opened and closed {n38} times in a month, under three order habits:</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Per round trip</th><th>Fees for {n38}</th><th>Rebate {r38}%</th><th>Net cost</th></tr></thead>
+  <tbody>{rows38}</tbody>
+</table></div>
+<p class="src">Rates from <a href="{G_FEES}" target="_blank" rel="noopener">Gate Learn: Gate.com Fees Explained</a> (last updated 4 Nov 2026), checked 26 Nov 2026. Funding, slippage, GT payment discounts and VIP tiers are not included. This is arithmetic on costs, not a forecast of anyone's results. The rate in your own order panel always applies.</p>
+<p>Most traders sit in the middle row: a limit order to get in, a market order or a triggered stop to get out. On that habit, {s38(mid38)} of monthly fees returns {s38(mid38 * r38 / 100)}. In rate terms, the rebate takes the taker fee you effectively pay from {pct(G_TAKER)} to <b>{pct(net(G_TAKER, r38))}</b>, and maker from {pct(G_MAKER)} to {pct(net(G_MAKER, r38))}. Our <a href="gate-futures-fees.html">Gate futures fees guide</a> covers funding and VIP levels, the <a href="okx-vs-gate-futures-fees.html">OKX vs Gate comparison</a> sets it against an exchange with the same headline rate, and the <a href="../exchanges/gate.html">Gate rebate page</a> has the full terms.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money fast, up to your whole margin. A rebate lowers what you pay in fees; it does not make a losing strategy profitable, and it is not income. Use low leverage while you learn, and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Gate decides which countries it serves and runs separate regional entities, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of anywhere the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns a referral commission from Gate and passes part of it to you as the rebate.</p>
+</div>
+"""
+    faqs38 = [
+        ("Is Gate the same exchange as Gate.io?",
+         "Yes. The exchange now runs at gate.com and calls itself Gate, but many people still search for it as Gate.io. The sign-up steps on this page come from the help centre at gate.com."),
+        ("Do I need to verify my identity on Gate?",
+         "You can create the account with just an email or phone number and a password. Gate's app guide then says unverified accounts have limited functions and cannot deposit or withdraw crypto or trade fiat. Verification uses a passport, ID card or driver's licence plus a face check, and Gate's pages put the review anywhere from a few minutes to 48 hours."),
+        ("Can I add a referral to a Gate account I already have?",
+         f"Gate's help pages describe no way to add one after registration, and the referral is recorded when the account is created. Gate also says each email or phone number can register only one account, so the {config['brand']} rebate works on a new account opened through our link."),
+    ]
+    out.append(dict(
+        slug="gate-sign-up",
+        venue=gt38,
+        title=f"Gate.io Sign Up 2026: Register, Verify and Get {r38}% of Your Fees Back | {config['brand']}",
+        h1="Signing up on Gate, <em>with the referral attached from the start.</em>",
+        crumb="Gate sign-up guide",
+        desc=(f"How to sign up on Gate (Gate.io) by email or phone, pass identity verification, turn on 2FA, find your UID "
+              f"and claim {r38}% of your futures fees back each week. Steps from Gate's own help centre."),
+        lede=("Country, email or phone, one code and a password open the account; an ID and a face check let it move money. "
+              "Here is each step as Gate describes it, and why the referral has to be in place before you press Confirm."),
+        published="2026-12-10", modified="2026-12-10", checked="10 Dec 2026 (sign-up steps) · 26 Nov 2026 (fees)",
+        keyword="gate.io sign up",
+        body=body38, faqs=faqs38, signup=sign38,
+        side_big=pct(net(G_TAKER, r38)), side_label=f"Gate taker you effectively pay after the {r38}% rebate (standard {pct(G_TAKER)})",
     ))
     return out
 
