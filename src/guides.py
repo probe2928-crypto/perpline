@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -4731,6 +4731,116 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="orangex fees",
         body=body40, faqs=faqs40, signup=oxs,
         side_big=pct(net(OX_TAKER, ro)), side_label=f"OrangeX taker you effectively pay after the {ro}% rebate (at the {pct(OX_TAKER)} rate)",
+    ))
+    # ---- Binance futures fees (2026-12-11, 서이오) --------------------------------------------
+    # Verified 2026-12-11 on Binance's own support pages:
+    #  BN_FEES "Binance Futures Fee Structure & Fee Calculations" (updated 2026-05-01): rates vary by VIP level (live table
+    #          at fee/futureFee, which we could not read); worked example labelled hypothetical for a Regular User 0.02% maker /
+    #          0.05% taker: buy 1 BTC BTCUSDT market @10,104 -> 5.052 USDT, sell limit @11,104 -> 2.2208 USDT.
+    #          BNB pays fees -> 10% discount on standard fees for USDS-M futures (BNB must sit in the USDS-M futures wallet).
+    #  BN_WHAT "What Fees are Generated in Binance Futures Trading?" (updated 2026-01-05): commission = notional x rate on every
+    #          executed order; funding 8h (00/08/16 UTC) or 4h schedules, only positions held at settlement, no service fee;
+    #          insurance clearance fee on forced liquidation.
+    #  BN_FUND "Introduction to Binance Futures Funding Rates" (updated 2026-03-06): default 8h at 00/08/16 UTC, interest 0.01% per
+    #          8h interval, close before the time = no funding, Binance takes no fee; since 2025-05-02 a contract whose last
+    #          funding hit the cap/floor moves to 1h settlement; since 2026-01-02 it returns to 4h after 16 cycles at |rate|<=0.025%.
+    #  -> VENUES 0.02/0.05 matches the official example; the live schedule itself is unread, so the text says so.
+    bn = V["binance"]
+    BN_MAKER, BN_TAKER, BN_BNB = 0.02, 0.05, 10
+    assert (bn["maker"], bn["taker"]) == (BN_MAKER, BN_TAKER), "Binance fee in VENUES no longer matches the verified numbers"
+    rbn = bn["rebate"]
+    BN_FEES = "https://www.binance.com/en/support/faq/detail/360033544231"
+    BN_WHAT = "https://www.binance.com/en/support/faq/detail/98488a516eb84e3eb34605683dffd554"
+    BN_FUND = "https://www.binance.com/en/support/faq/detail/360033525031"
+    BN_TABLE = "https://www.binance.com/en/fee/futureFee"
+    bns = link(bn, "guide-binance-fees")
+    def usd_b(x): return f"${x:,.2f}"
+    bn_pos, bn_n = 5000, 20
+    bn_m, bn_t = bn_pos * BN_MAKER / 100, bn_pos * BN_TAKER / 100
+    bnb = 1 - BN_BNB / 100
+    rows_b = [("Market in, market out", bn_t * 2), ("Limit in, market out", bn_m + bn_t), ("Limit in, limit out", bn_m * 2)]
+    tbl_b = "".join(
+        f"<tr><td>{lbl}</td><td>{usd_b(rt)}</td><td>{usd_b(rt * bn_n)}</td><td>{usd_b(rt * bn_n * bnb)}</td>"
+        f"<td><b>{usd_b(rt * bn_n * bnb * (1 - rbn / 100))}</b></td></tr>" for lbl, rt in rows_b)
+    bn_fund = bn_pos * 0.01 / 100
+    t_bnb = BN_TAKER * bnb
+    m_bnb = BN_MAKER * bnb
+    def p3(x): return f"{x:.4f}".rstrip("0").rstrip(".") + "%"
+    body41 = f"""
+<h2>The short version</h2>
+<p>On Binance USDⓈ-M perpetuals, a regular account (no VIP level) is priced at <b>{pct(BN_MAKER)} for maker orders</b> and <b>{pct(BN_TAKER)} for taker orders</b>. Those are the rates Binance uses for a "Regular User" in the worked example on its own fee-calculation page, which it updated in May 2026. Binance labels the example rates as hypothetical and keeps the live schedule on a separate fee-rate page that loads by script and showed us no numbers, so treat the order panel in your account as the final word.</p>
+<p>Two things can bring the bill down. Paying fees in BNB takes <b>{BN_BNB}% off</b> standard USDⓈ-M futures fees, which puts the taker rate at {p3(t_bnb)}. And on an account opened through {config['brand']}, <b>{rbn}% of the fees you pay</b> comes back in USDT every Monday. Stack both and a taker fill costs you an effective {p3(t_bnb * (1 - rbn / 100))}.</p>
+<p class="src">Sources: <a href="{BN_FEES}" target="_blank" rel="noopener">Binance Futures Fee Structure &amp; Fee Calculations</a> (updated 1 May 2026) and <a href="{BN_WHAT}" target="_blank" rel="noopener">What Fees are Generated in Binance Futures Trading?</a> (updated 5 Jan 2026), both checked 11 Dec 2026. Live table: <a href="{BN_TABLE}" target="_blank" rel="noopener">Binance futures fee rates</a>.</p>
+
+<h2>How Binance works out a futures fee</h2>
+<p>Binance's help centre spells out the formula as <i>commission fee = notional value × fee rate</i>, where notional value on USDⓈ-M contracts is the number of contracts times the trade price. The fee is charged every time an order executes, so a trade costs you once on the way in and again on the way out. Margin and leverage are not in the formula at all. A 20x position pays the same fee as an unlevered position of the same size, which means it pays twenty times as much relative to the margin you put up. Our guide to <a href="futures-fees-leverage.html">futures fees and leverage</a> works through what that does to small accounts.</p>
+<p>Binance's own example is a useful sanity check. A regular user buys 1 BTC of the BTCUSDT perpetual with a market order at 10,104 USDT and pays a taker fee of 10,104 × 0.05% = 5.052 USDT. They later sell the same 1 BTC with a limit order at 11,104 USDT and pay a maker fee of 11,104 × 0.02% = 2.2208 USDT. Notice that the exit fee is based on the exit price, not the entry price: the bigger the position becomes, the more it costs to close.</p>
+<p class="src">Source: <a href="{BN_FEES}" target="_blank" rel="noopener">Binance Futures Fee Structure &amp; Fee Calculations</a>, checked 11 Dec 2026.</p>
+
+<h2>A month of trading in dollars</h2>
+<p>Take a trader who opens and closes a ${bn_pos:,} position {bn_n} times a month. At the regular rates, a maker fill costs {usd_b(bn_m)} and a taker fill costs {usd_b(bn_t)}. The table shows the monthly bill for three order habits: at the standard rate, with the BNB discount, and with the BNB discount plus the {rbn}% rebate.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Per round trip</th><th>{bn_n} trips, standard</th><th>Paid in BNB (−{BN_BNB}%)</th><th>BNB + {rbn}% back</th></tr></thead>
+  <tbody>{tbl_b}</tbody>
+</table></div>
+<p class="src">Maker {pct(BN_MAKER)} / taker {pct(BN_TAKER)} (Binance's regular-user example rates) and the {BN_BNB}% BNB discount, from the pages above, checked 11 Dec 2026. Funding and VIP discounts left out. This is arithmetic on an example, not a forecast of anyone's results.</p>
+<p>The order habit is the biggest lever here. Moving both legs from market to limit orders cuts the standard bill from {usd_b(bn_t * 2 * bn_n)} to {usd_b(bn_m * 2 * bn_n)}. The rebate is the second lever, and it works whatever order type you use, which matters because stop-losses and liquidations nearly always fill as taker. If you are not sure what makes an order maker or taker on Binance, our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> covers it.</p>
+
+<h2>The BNB discount, and its catch</h2>
+<p>Binance gives a {BN_BNB}% discount on standard USDⓈ-M futures fees when they are paid in BNB. The catch is where the BNB sits. According to Binance, the BNB has to be in your USDⓈ-M futures account, and the balance has to cover the fee. If it does not, the fee is taken in USDT at the full rate. So it is worth keeping a small BNB buffer in the futures wallet rather than in spot.</p>
+<p>The discount and the {config['brand']} rebate do not compete. The rebate is a share of whatever fee you actually paid, so with BNB switched on you get {rbn}% of the already-discounted fee back. Holding BNB does expose you to its price, which can move against you, so weigh the saving against that rather than buying BNB just for the discount.</p>
+
+<h2>Funding on Binance</h2>
+<p>Perpetuals have no expiry date, so longs and shorts swap funding payments to keep the contract close to the spot price. Binance's default schedule is every eight hours, at 00:00, 08:00 and 16:00 UTC, and some contracts settle every four hours. You only pay or receive funding if you hold a position at the settlement time; close before it and nothing changes hands. Binance says it takes no fee from these transfers, and because the money goes from trader to trader, no rebate applies to it.</p>
+<p>The amount is the position's notional value at the mark price times the funding rate. Binance's default interest component is 0.01% per eight-hour interval, so at that rate a ${bn_pos:,} position would pay or receive {usd_b(bn_fund)} per settlement. Real rates move with the market. One Binance-specific rule to know: since May 2025, a USDⓈ-M contract whose last funding hit its cap or floor switches to hourly settlement, and since January 2026 it returns to every four hours once the rate has stayed small for 16 cycles in a row. In a stretched market, that means funding can hit a held position far more often than three times a day. Our <a href="how-funding-fees-work.html">funding fees guide</a> covers the mechanics.</p>
+<p class="src">Source: <a href="{BN_FUND}" target="_blank" rel="noopener">Introduction to Binance Futures Funding Rates</a> (updated 6 Mar 2026), checked 11 Dec 2026.</p>
+
+<h2>Other costs worth knowing</h2>
+<ul>
+  <li><b>Liquidation.</b> Binance lists a third fee type, the insurance clearance fee, which is taken when a position is forcibly liquidated. It is one more reason to keep leverage low enough that liquidation stays a distant possibility.</li>
+  <li><b>VIP tiers.</b> Binance says fees vary by VIP level. Higher tiers pay less, but the schedule is on the live fee page, so check your own tier there.</li>
+</ul>
+<p>To see how Binance compares with the other venues we list, use the <a href="../index.html#venues">exchange ranking</a> sorted by fee after rebate, or put your own volume into the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>. <a href="lowest-futures-fees.html">Lowest crypto futures fees, ranked</a> lays the main exchanges side by side, and <a href="okx-futures-fees.html">OKX futures fees explained</a> covers the venue with the same headline rates.</p>
+
+<h2>How to sign up and claim the {rbn}% rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that Binance serves your country</b><p>Binance does not operate everywhere, and some countries have their own local entity with different rules. Read its terms for where you live before you open an account.</p></div></li>
+  <li><div><b>Open a new Binance account through our link</b><p>Use the sign-up button on this page. The referral ID is already in the link, so there is nothing to type. Rebates only work for an account created through the link, not for an existing one.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Set a strong, unique password, turn on two-factor authentication and complete the identity check Binance asks for before you deposit.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Your UID is the user ID shown in your Binance account profile. If you cannot find it, message us and we will point you to it.</p></div></li>
+  <li><div><b>Send "Binance + your UID" on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>. We confirm the account is linked within 24 hours. Never send your password, 2FA codes or API keys to anyone, including us.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>The rebate on the previous week's futures fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p style="margin-top:20px">Account details, availability notes and the full FAQ are on our <a href="../exchanges/binance.html">Binance referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Perpetual futures are leveraged and you can lose your entire margin quickly, sometimes in a single move. High leverage makes liquidation more likely, not less. Start small, use stop-losses knowing they can slip, and only trade money you can afford to lose. A fee rebate lowers your trading costs; it does not make a losing strategy profitable.</p>
+  <p style="margin-top:12px">Binance decides which countries it serves, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price, and {config['brand']} earns a referral commission, part of which it shares with you as the rebate.</p>
+</div>
+"""
+    faqs41 = [
+        ("What are Binance futures fees for a regular user?",
+         f"Binance's fee-calculation page uses {pct(BN_MAKER)} maker and {pct(BN_TAKER)} taker for a regular (non-VIP) user on USDⓈ-M futures (checked 11 December 2026). Binance labels these example rates and keeps the live schedule on its fee-rate page, so the rate shown in your account is the one that applies. Paying fees in BNB takes {BN_BNB}% off."),
+        ("How is the Binance futures fee calculated?",
+         f"Commission fee = notional value × fee rate, charged on every executed order, so you pay when you open and again when you close. A ${bn_pos:,} position costs {usd_b(bn_m)} per maker fill and {usd_b(bn_t)} per taker fill at the regular rates. Funding is separate, by default every 8 hours at 00:00, 08:00 and 16:00 UTC."),
+        ("Can I get a rebate on Binance futures fees?",
+         f"Yes, for a new account opened through the {config['brand']} link. {rbn}% of the futures fees you pay is returned in USDT every Monday after you send your UID on Telegram, and it works alongside the BNB discount. Funding payments are between traders and are not rebated."),
+    ]
+    out.append(dict(
+        slug="binance-futures-fees",
+        venue=bn,
+        title=f"Binance Futures Fees 2026: Maker, Taker, BNB Discount & {rbn}% Rebate | {config['brand']}",
+        h1="Binance futures fees, <em>and how to pay less.</em>",
+        crumb="Binance futures fees",
+        desc=(f"Binance USDⓈ-M futures: {pct(BN_MAKER)} maker, {pct(BN_TAKER)} taker for regular users, {BN_BNB}% off in BNB. "
+              f"Fee formula, a month of trades in dollars, funding rules and a {rbn}% rebate."),
+        lede=("Binance's headline futures fees are simple. What you actually pay depends on order type, whether BNB covers the fee, "
+              "how often funding hits and whether part of it comes back. We worked through each in dollars."),
+        published="2026-12-11", modified="2026-12-11", checked="11 Dec 2026",
+        keyword="binance futures fees",
+        body=body41, faqs=faqs41, signup=bns,
+        side_big=p3(net(BN_TAKER, rbn)), side_label=f"Binance taker you effectively pay after the {rbn}% rebate (standard {pct(BN_TAKER)})",
     ))
     return out
 
