@@ -29,6 +29,10 @@ CONFIG = {
 # rebate = % of the trading fees the user paid that Perpline returns
 # code = referral code shown on the page (None = applied through the link only)
 VENUES = [
+    dict(slug="binance",  name="Binance",  maker=0.02, taker=0.05, rebate=50, code=None,
+         ref="https://www.binance.com/register?ref=15579951",
+         note="Regular-user rate. The largest crypto futures market by volume.",
+         about="Binance runs the largest crypto futures market by trading volume, with USDT-margined and coin-margined perpetuals in one account. A regular user pays 0.02% maker and 0.05% taker (10% less when fees are paid in BNB), and our 50% rebate brings the taker fee you actually pay down to 0.025%. Binance is not available in every country, so check that it serves your region before you sign up."),
     dict(slug="btcc",     name="BTCC",     maker=0.03, taker=0.055, rebate=60, code="DDHOR6",
          ref="https://partner.btcc.com/kr/c/DDHOR6",
          note="VIP 0 rate (0.05% taker from 200 USDT). Running since 2011.",
@@ -1688,7 +1692,7 @@ def growth_kit():
 
 NETWORK = ('<script src="https://chainbrief.app/network.js" data-site="perpline" defer></script>'
            # Binance partner banner + rotating exchange popup (skips /ko/ pages by itself) — assets/partner/promo.js
-           '<script src="https://perpline.tech/assets/partner/promo.js?v=1" data-site="perpline" data-lang="en" defer></script>')
+           '<script src="https://perpline.tech/assets/partner/promo.js?v=2" data-site="perpline" data-lang="en" defer></script>')
 AUTH = f'<script src="{CONFIG["domain"]}/auth-config.js" defer></script>'  # 회원 로그인 — auth-config.js 에 키가 없으면 아무것도 안 함
 # sign-up draw (off unless event/event-config.js says enabled — the config file alone loads, ~1 KB)
 EVENT = '<script src="' + CONFIG["domain"].split("github.io", 1)[-1] + '/event/event-config.js" defer></script>'

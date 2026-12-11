@@ -66,6 +66,16 @@
    "page": "https://perpline.tech/exchanges/deepcoin.html"
   },
   {
+   "slug": "binance",
+   "name": "Binance",
+   "rebate": 50,
+   "maker": 0.02,
+   "taker": 0.05,
+   "ref": "https://www.binance.com/register?ref=15579951",
+   "logo": "https://perpline.tech/assets/logos/binance.png",
+   "page": "https://perpline.tech/exchanges/binance.html"
+  },
+  {
    "slug": "gate",
    "name": "Gate",
    "rebate": 50,
