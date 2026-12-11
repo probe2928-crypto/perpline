@@ -131,7 +131,7 @@
   /* ================= Perpline ================= */
   var CG = 'https://coin-images.coingecko.com/markets/images/';
   var ROT = [
-    { s: 'binance', n: 'Binance', href: REF },
+    { s: 'binance', n: 'Binance', r: 50, href: REF },
     { s: 'btcc', n: 'BTCC', r: 60, href: 'https://partner.btcc.com/kr/c/DDHOR6', img: CG + '12/large/BTCC-LogoOnly_200x200.png' },
     { s: 'blofin', n: 'BloFin', r: 55, href: 'https://blofin.com/register?breferral_code=9mqzvd', img: CG + '1645/large/blofin_logo.jpeg' },
     { s: 'bitunix', n: 'Bitunix', r: 55, href: 'https://www.bitunix.com/register?vipCode=Lbya', img: CG + '1185/large/APP_icon_1024.png' },
@@ -152,7 +152,7 @@
     var venues = document.getElementById('venues');
     var isHome = !!venues;
     var strip = h('<div class="bnp bnp-pl"><div class="bnp-strip" data-place="bn_pl_strip"><div class="yl"><small>Featured exchange</small><img class="bn" src="' + BN + '" alt="Binance" width="200"><span class="on"><img src="' + plIcon + '" alt="">On Perpline</span></div>'
-      + '<div class="mid"><h3>Trade futures on Binance — <span>open your account through Perpline.</span></h3><div class="chips"><span>Spot + futures</span><span>Welcome rewards for new users</span><span>One of the largest exchanges by volume</span></div></div>'
+      + '<div class="mid"><h3>Binance futures — <span>get 50% of your fees back.</span></h3><div class="chips"><span>0.02% maker · 0.05% taker</span><span>You pay 0.025% after rebate</span><span>Paid every Monday in USDT</span></div></div>'
       + '<div class="act">' + link(REF, 'bnp-cta', 'Open Binance account →', 'bn_pl_strip') + '<span class="bnp-fine">Not available in all regions · Trading involves risk</span></div></div></div>');
     if (venues) venues.parentNode.insertBefore(strip, venues);
     else { var m = document.querySelector('main'); if (m && /\/(exchanges|guides)\//.test(path)) m.appendChild(strip); }
@@ -165,8 +165,8 @@
       ls(K, String(n));
       var isBn = ex.s === 'binance';
       var logo = isBn ? '<img class="bn" src="' + BN + '" alt="Binance">' : '<img class="ex" src="' + ex.img + '" alt=""><b>' + ex.n + '</b>';
-      var t = isBn ? 'New to Binance? Open your account <span>through Perpline</span>.' : ex.n + ': get up to <span>' + ex.r + '% of your fees back</span>.';
-      var pts = isBn ? ['Spot and futures in one account', 'Unlock welcome rewards by completing tasks in the Rewards Hub', 'Compare rebates across 11 more exchanges on Perpline']
+      var t = isBn ? 'Open Binance through Perpline and get <span>50% of your fees back</span>.' : ex.n + ': get up to <span>' + ex.r + '% of your fees back</span>.';
+      var pts = isBn ? ['Rebate paid every Monday in USDT', 'Spot and futures in one account', 'New users can unlock welcome rewards in the Rewards Hub']
         : ['Rebate paid every Monday in USDT', 'Sign up through Perpline, then send us your UID on Telegram', 'Same exchange fees — the rebate is on top'];
       var more = isBn ? '<a href="' + root() + '#venues" data-x="more">Compare exchanges</a>' : '<a href="' + root() + 'exchanges/' + ex.s + '.html">Read the ' + esc(ex.n) + ' review</a>';
       popup('<div class="bnp-pop"><button class="cl" data-x="x" aria-label="Close">×</button><div class="hd"><span class="tg"><img src="' + plIcon + '" alt="">Perpline · Exchange spotlight</span><h4>' + (isBn ? 'Featured: Binance' : 'Featured: ' + esc(ex.n)) + '</h4></div><div class="bd"><div class="lg">' + logo + '</div><p class="t">' + t + '</p><ul>' + pts.map(function (p) { return '<li>' + p + '</li>'; }).join('') + '</ul>'

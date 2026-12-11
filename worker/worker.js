@@ -13,6 +13,7 @@
 // Settings > Triggers: Cron "0 0 * * *"  (09:00 KST daily summary)
 
 const REFS = {
+  "binance": "https://www.binance.com/register?ref=15579951",
   "btcc": "https://partner.btcc.com/kr/c/DDHOR6",
   "okx": "https://www.okx.com/join/96335797",
   "gate": "https://www.gate.com/share/vfffufhw",
