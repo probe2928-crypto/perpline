@@ -159,9 +159,10 @@
 
     // 2) rotating popup — one featured exchange per 3-day slot, shown once per slot
     var n = slot(), ex = ROT[n % ROT.length], K = 'pl_spot_pop';
-    if (adClean() || ls(K) === String(n)) return;
+    var force = /[?&]showpop=1/.test(location.search);
+    if (!force && (adClean() || ls(K) === String(n))) return;
     setTimeout(function () {
-      if (document.getElementById('gBar') && !document.getElementById('gBar').hidden) return;  // don't stack on the rebate bar
+      if (!force && document.getElementById('gBar') && !document.getElementById('gBar').hidden) return;  // don't stack on the rebate bar
       ls(K, String(n));
       var isBn = ex.s === 'binance';
       var logo = isBn ? '<img class="bn" src="' + BN + '" alt="Binance">' : '<img class="ex" src="' + ex.img + '" alt=""><b>' + ex.n + '</b>';
