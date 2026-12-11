@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -4628,6 +4628,109 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="bitget stock perps fees",
         body=body39, faqs=faqs39, signup=sgn,
         side_big=pct(net(SP_TAKER, rs)), side_label=f"Bitget taker you effectively pay after the {rs}% rebate (standard {pct(SP_TAKER)})",
+    ))
+    # ---- OrangeX futures fees (2026-12-11, 서이오) --------------------------------------------
+    # Verified 2026-12-11 on OrangeX's own pages:
+    #  OX_GUIDE "USDT-M Futures Trading on OrangeX.com: Complete Guide" (updated 2026/09/16): maker 0.02% / taker 0.05%,
+    #           fees on notional value, VIP discounts (no table), funding every 8h, "up to 200x on select pairs".
+    #  OX_OVER  "Fee Structures on OrangeX.com" (updated 2026/09/16): perpetual 0.02% / 0.06%, spot 0.10/0.10, copy trading 0.06/0.06.
+    #           -> the two 2026/09/16 pages disagree on taker (0.05 vs 0.06): both shown, VENUES value (0.05) kept.
+    #  OX_CALC  "Futures Fee Structure & Fee Calculations" (support, updated 2023-08-30): 0.02/0.05, fee = notional x rate,
+    #           10 BTC @ 40,000 -> maker 80 USDT, taker 200 USDT.
+    #  OX_FUND  "Introduction to OrangeX.com Futures Funding Rates" (updated 2026/09/16): 00:00/08:00/16:00 UTC, only positions
+    #           open at that time, OrangeX takes no fee, amount = mark price x size x rate, cap/floor +-0.75%, BTCUSDT example 125x.
+    #  The fee-rates page itself (agreement/fee-rates) loads numbers by script and showed none to us.
+    ox = V["orangex"]
+    OX_MAKER, OX_TAKER, OX_TAKER_ALT = 0.02, 0.05, 0.06
+    assert (ox["maker"], ox["taker"]) == (OX_MAKER, OX_TAKER), "OrangeX fee in VENUES no longer matches the verified numbers"
+    ro = ox["rebate"]
+    OX_GUIDE = "https://www.orangex.com/support/faq/articles/1766-usdt-m-futures-trading-complete-guide"
+    OX_OVER = "https://www.orangex.com/support/3/articles/371-fee-structure-overview-371"
+    OX_CALC = "https://support.orangex.com/hc/en-us/articles/16774208296727-Futures-Fee-Structure-Fee-Calculations"
+    OX_FUND = "https://www.orangex.com/support/help/articles/394-introduction-to-orangex-futures-funding-rates"
+    OX_RATES = "https://www.orangex.com/agreement/fee-rates"
+    oxs = link(ox, "guide-orangex-fees")
+    def usd_o(x): return f"${x:,.2f}"
+    ox_pos, ox_n = 5000, 20
+    ox_m = ox_pos * OX_MAKER / 100
+    ox_t, ox_t2 = ox_pos * OX_TAKER / 100, ox_pos * OX_TAKER_ALT / 100
+    rows_o = [("Market in, market out", ox_t * 2, ox_t2 * 2), ("Limit in, market out", ox_m + ox_t, ox_m + ox_t2), ("Limit in, limit out", ox_m * 2, ox_m * 2)]
+    def _cell(rt): return f"{usd_o(rt * ox_n)} → <b>{usd_o(rt * ox_n * (1 - ro / 100))}</b>"
+    tbl_o = "".join(f"<tr><td>{lbl}</td><td>{usd_o(a)}</td><td>{_cell(a)}</td><td>{_cell(b)}</td></tr>" for lbl, a, b in rows_o)
+    ox_fund_rate = 0.01
+    ox_fund = ox_pos * ox_fund_rate / 100
+    body40 = f"""
+<h2>The short version</h2>
+<p>OrangeX charges <b>{pct(OX_MAKER)} for maker orders</b> on its USDT-margined perpetual futures. For taker orders, OrangeX's own help centre gives two numbers: its USDT-M futures guide says <b>{pct(OX_TAKER)}</b>, while its fee-structure overview, updated on the same day in September 2026, lists <b>{pct(OX_TAKER_ALT)}</b>. We read both on 11 December 2026. The fee-rate page itself fills its table by script and showed us no numbers, so we cannot tell you which of the two is current.</p>
+<p>Rather than pick one, this guide works every example at both rates. The difference is one cent per $100 traded, which sounds tiny until you multiply it by a month of market orders. Whichever applies, the figure shown on the order panel and in your fee history after logging in is the one you pay.</p>
+<p class="src">Sources: <a href="{OX_GUIDE}" target="_blank" rel="noopener">USDT-M Futures Trading on OrangeX.com: Complete Guide</a> and <a href="{OX_OVER}" target="_blank" rel="noopener">Fee Structures on OrangeX.com</a>, both marked updated 16 Sep 2026, checked 11 Dec 2026. Live table: <a href="{OX_RATES}" target="_blank" rel="noopener">OrangeX fee rates</a>.</p>
+
+<h2>How OrangeX works out a futures fee</h2>
+<p>The formula is the standard one. OrangeX's support article on fee calculations puts it as <i>transaction fee = notional value × fee rate</i>, where notional value is the fill price times the amount bought or sold. Margin and leverage do not enter the formula, which is why a 20x position pays twenty times the fee of the same margin used unlevered. Our guide to <a href="futures-fees-leverage.html">futures fees and leverage</a> shows how fast that grows as a share of margin.</p>
+<p>OrangeX's own worked example uses 10 BTC of the BTC/USDT perpetual at 40,000 USDT, a notional of 400,000 USDT. Filled as a maker, the fee is 80 USDT; filled as a taker at {pct(OX_TAKER)}, it is 200 USDT. At {pct(OX_TAKER_ALT)} the same taker fill would cost 240 USDT. The fee is charged on each fill, so a trade costs you once on the way in and again on the way out.</p>
+<p class="src">Source: <a href="{OX_CALC}" target="_blank" rel="noopener">Futures Fee Structure &amp; Fee Calculations</a> (OrangeX support, updated 30 Aug 2023), checked 11 Dec 2026.</p>
+
+<h2>A month of trading, at both taker rates</h2>
+<p>Take a trader who opens and closes a ${ox_pos:,} position {ox_n} times a month. A maker fill costs {usd_o(ox_m)}. A taker fill costs {usd_o(ox_t)} at {pct(OX_TAKER)} or {usd_o(ox_t2)} at {pct(OX_TAKER_ALT)}. The table shows the monthly bill for three order habits, before and after the {ro}% rebate.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Per round trip (at {pct(OX_TAKER)})</th><th>{ox_n} trips, taker {pct(OX_TAKER)}: fee → after {ro}% back</th><th>{ox_n} trips, taker {pct(OX_TAKER_ALT)}: fee → after {ro}% back</th></tr></thead>
+  <tbody>{tbl_o}</tbody>
+</table></div>
+<p class="src">Maker {pct(OX_MAKER)}, taker {pct(OX_TAKER)} or {pct(OX_TAKER_ALT)} from the two OrangeX pages above, checked 11 Dec 2026. Funding and any VIP discount are left out. This is arithmetic on an example, not a forecast of anyone's results.</p>
+<p>Two things stand out. First, the order type matters more than the taker dispute: moving both legs to limit orders cuts the bill by more than half under either rate. Second, the rebate halves whatever you pay, so a market-order trader at the higher rate still ends up paying less than a non-rebated trader who uses limit orders on one leg. If you are unsure what makes an order maker or taker, our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> covers it, including why stop-losses usually fill as taker.</p>
+
+<h2>Funding on OrangeX</h2>
+<p>Perpetuals have no expiry, so they use funding payments between longs and shorts to stay near the spot price. OrangeX's funding article says payments happen every eight hours, at 00:00, 08:00 and 16:00 UTC, and only for positions that are open at that moment. Close before the timestamp and you neither pay nor receive. The amount is the position's value at the mark price times the funding rate, and OrangeX says it takes no fee from these transfers.</p>
+<p>At a funding rate of {pct(ox_fund_rate)}, which is the default interest component OrangeX uses per interval, a ${ox_pos:,} position pays or receives {usd_o(ox_fund)} each time, depending on which side is paying. The rate moves with the market, and OrangeX caps it at 0.75% either way per interval, so in a stretched market a held position can cost far more than its trading fees. Because funding goes from trader to trader rather than to the exchange, no rebate applies to it. Our <a href="how-funding-fees-work.html">funding fees guide</a> explains the mechanics in more detail.</p>
+<p class="src">Source: <a href="{OX_FUND}" target="_blank" rel="noopener">Introduction to OrangeX.com Futures Funding Rates</a> (updated 16 Sep 2026), checked 11 Dec 2026.</p>
+
+<h2>Other things that change your OrangeX cost</h2>
+<ul>
+  <li><b>Leverage limits.</b> OrangeX's futures guide says leverage goes "up to 200x on select pairs", while the BTCUSDT example in its funding article uses 125x. Check the contract you trade. Higher leverage does not change the fee rate, but it does put more notional on the same margin.</li>
+  <li><b>VIP tiers.</b> The futures guide says higher volumes unlock VIP discounts but gives no table, and the live fee page did not load for us. Treat any VIP rate as something to confirm in your account.</li>
+  <li><b>Copy trading is priced separately.</b> OrangeX's overview lists copy trading at {pct(OX_TAKER_ALT)} for both maker and taker, and spot at 0.10% / 0.10%. The numbers in this guide are for perpetual futures only.</li>
+  <li><b>A rebate on top.</b> Through {config['brand']}, {ro}% of the OrangeX futures fees on an account opened through our link is paid back in USDT every Monday. That brings the taker fee you effectively pay to {pct(net(OX_TAKER, ro))} at {pct(OX_TAKER)}, or {pct(net(OX_TAKER_ALT, ro))} at {pct(OX_TAKER_ALT)}, and the maker fee to {pct(net(OX_MAKER, ro))}. <a href="how-fee-rebates-work.html">How fee rebates work</a> explains where the money comes from.</li>
+</ul>
+<p>To see how OrangeX sits against the other venues we list, use the <a href="../index.html#venues">exchange ranking</a> sorted by fee after rebate, or plug your own volume into the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>. For a broader view, <a href="lowest-futures-fees.html">lowest crypto futures fees, ranked</a> covers six exchanges in the same format as this page.</p>
+
+<h2>How to sign up and claim the {ro}% rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Open a new OrangeX account through our link</b><p>Use the sign-up button on this page. The invitation code is already in the link, so there is nothing to type. Rebates only work for an account created through the link, not for an existing one.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Set a strong, unique password and turn on two-factor authentication. Complete any identity checks OrangeX asks for before you deposit.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Your UID is the account ID shown in your OrangeX profile. If you cannot find it, message us and we will point you to it.</p></div></li>
+  <li><div><b>Send "OrangeX + your UID" on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>. We confirm the account is linked within 24 hours. Never send your password, 2FA codes or API keys to anyone, including us.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>The rebate on the previous week's futures fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p style="margin-top:20px">Account details, availability notes and the full FAQ are on our <a href="../exchanges/orangex.html">OrangeX referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Perpetual futures are leveraged and you can lose your entire margin quickly, sometimes in a single move. High leverage makes liquidation more likely, not less. Start small, use stop-losses knowing they can slip, and only trade money you can afford to lose. A fee rebate lowers your trading costs; it does not make a losing strategy profitable.</p>
+  <p style="margin-top:12px">OrangeX decides which countries it serves, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price, and {config['brand']} earns a referral commission, part of which it shares with you as the rebate.</p>
+</div>
+"""
+    faqs40 = [
+        ("What are OrangeX futures fees?",
+         f"OrangeX charges {pct(OX_MAKER)} for maker orders on USDT-M perpetuals. Its help centre gives the taker fee as {pct(OX_TAKER)} in the futures trading guide and {pct(OX_TAKER_ALT)} in the fee-structure overview, both updated 16 September 2026 (checked 11 December 2026). The rate shown in your logged-in account is the one that applies."),
+        ("How is the OrangeX futures fee calculated?",
+         f"Fee = notional value × fee rate, charged on each fill, so you pay when you open and again when you close. A ${ox_pos:,} position costs {usd_o(ox_m)} per maker fill and {usd_o(ox_t)} or {usd_o(ox_t2)} per taker fill, depending on which taker rate applies. Funding is separate, every 8 hours at 00:00, 08:00 and 16:00 UTC."),
+        ("Can I get a rebate on OrangeX trading fees?",
+         f"Yes, for a new account opened through the {config['brand']} link. {ro}% of your OrangeX futures fees is paid back in USDT every Monday after you send your UID on Telegram. Funding payments are between traders and are not rebated."),
+    ]
+    out.append(dict(
+        slug="orangex-futures-fees",
+        venue=ox,
+        title=f"OrangeX Futures Fees 2026: Maker, Taker, Funding & a {ro}% Rebate | {config['brand']}",
+        h1="OrangeX futures fees, <em>at both published rates.</em>",
+        crumb="OrangeX futures fees",
+        desc=(f"OrangeX perpetuals: {pct(OX_MAKER)} maker, taker listed as {pct(OX_TAKER)} or {pct(OX_TAKER_ALT)} on its own pages. "
+              f"Fee formula, a month of trades in dollars, funding times and a {ro}% rebate."),
+        lede=(f"OrangeX's help centre lists two different taker fees for the same perpetuals. "
+              "We checked both, worked out what each costs per trade and per month, and added how funding and the rebate change the bill."),
+        published="2026-12-11", modified="2026-12-11", checked="11 Dec 2026",
+        keyword="orangex fees",
+        body=body40, faqs=faqs40, signup=oxs,
+        side_big=pct(net(OX_TAKER, ro)), side_label=f"OrangeX taker you effectively pay after the {ro}% rebate (at the {pct(OX_TAKER)} rate)",
     ))
     return out
 
