@@ -152,7 +152,7 @@
     var venues = document.getElementById('venues');
     var isHome = !!venues;
     var strip = h('<div class="bnp bnp-pl"><div class="bnp-strip" data-place="bn_pl_strip"><div class="yl"><small>Featured exchange</small><img class="bn" src="' + BN + '" alt="Binance" width="200"><span class="on"><img src="' + plIcon + '" alt="">On Perpline</span></div>'
-      + '<div class="mid"><h3>Binance futures — <span>get 50% of your fees back.</span></h3><div class="chips"><span>0.02% maker · 0.05% taker</span><span>You pay 0.025% after rebate</span><span>Paid every Monday in USDT</span></div></div>'
+      + '<div class="mid"><h3>Binance futures — <span>get 50% of your fees back.</span></h3><div class="chips"><span>0.02% maker · 0.05% taker</span><span>New users: up to $19,800 in vouchers</span><span>Paid every Monday in USDT</span></div></div>'
       + '<div class="act">' + link(REF, 'bnp-cta', 'Open Binance account →', 'bn_pl_strip') + '<span class="bnp-fine">Not available in all regions · Trading involves risk</span></div></div></div>');
     if (venues) venues.parentNode.insertBefore(strip, venues);
     else { var m = document.querySelector('main'); if (m && /\/(exchanges|guides)\//.test(path)) m.appendChild(strip); }
@@ -167,7 +167,7 @@
       var isBn = ex.s === 'binance';
       var logo = isBn ? '<img class="bn" src="' + BN + '" alt="Binance">' : '<img class="ex" src="' + ex.img + '" alt=""><b>' + ex.n + '</b>';
       var t = isBn ? 'Open Binance through Perpline and get <span>50% of your fees back</span>.' : ex.n + ': get up to <span>' + ex.r + '% of your fees back</span>.';
-      var pts = isBn ? ['Rebate paid every Monday in USDT', 'Spot and futures in one account', 'New users can unlock welcome rewards in the Rewards Hub']
+      var pts = isBn ? ['Rebate paid every Monday in USDT', 'New users can unlock up to $19,800 in reward vouchers', 'Spot and futures in one account']
         : ['Rebate paid every Monday in USDT', 'Sign up through Perpline, then send us your UID on Telegram', 'Same exchange fees — the rebate is on top'];
       var more = isBn ? '<a href="' + root() + '#venues" data-x="more">Compare exchanges</a>' : '<a href="' + root() + 'exchanges/' + ex.s + '.html">Read the ' + esc(ex.n) + ' review</a>';
       popup('<div class="bnp-pop"><button class="cl" data-x="x" aria-label="Close">×</button><div class="hd"><span class="tg"><img src="' + plIcon + '" alt="">Perpline · Exchange spotlight</span><h4>' + (isBn ? 'Featured: Binance' : 'Featured: ' + esc(ex.n)) + '</h4></div><div class="bd"><div class="lg">' + logo + '</div><p class="t">' + t + '</p><ul>' + pts.map(function (p) { return '<li>' + p + '</li>'; }).join('') + '</ul>'
