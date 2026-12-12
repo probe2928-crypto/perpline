@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -4841,6 +4841,125 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="binance futures fees",
         body=body41, faqs=faqs41, signup=bns,
         side_big=p3(net(BN_TAKER, rbn)), side_label=f"Binance taker you effectively pay after the {rbn}% rebate (standard {pct(BN_TAKER)})",
+    ))
+    # ---- BloFin futures fees (2026-12-12, 서이오) ---------------------------------------------
+    # Verified 2026-12-12 on BloFin's own pages (read from outside Korea):
+    #  BF_FEES  blofin.com/en/fees (no date shown): futures Regular 0.0200% maker / 0.0600% taker (<10M 30d futures vol AND
+    #           <1M spot AND <50k assets); VIP1 0.0060/0.0500 (>=10M or >=1M spot or >=50k assets); VIP2 0.0040/0.0450 (25M/2M/500k);
+    #           VIP3 0.0020/0.0425 (50M/4M/1M); VIP4 0.0010/0.0400 (200M/6M/2M); VIP5 0.0000/0.0350 (500M/8M/3M). Highest tier met
+    #           applies; VIP levels updated daily 1:00 UTC; sub-accounts share the main account's rate.
+    #  BF_CALC  FAQ "How are Futures Transaction Fees Calculated?" (dated 15 Jul 2026): fee = position notional x rate,
+    #           notional = contract value x contracts x avg price; 0.001 BTC x 2,000 x 20,000 = 40,000 USDT x 0.06% = 24 USDT;
+    #           leverage does not change the fee; charged on open and on close.
+    #  BF_ACAD  Academy "BloFin fee structure" (05/26/2026): funding 3x/day 00:00, 08:00, 16:00 UTC+8, goes between traders not to
+    #           BloFin, none if closed before settlement; example 0.01%; deposits free, withdrawal fee per asset/network.
+    #  -> VENUES 0.02/0.06 matches the official schedule.
+    bf = V["blofin"]
+    BF_MAKER, BF_TAKER = 0.02, 0.06
+    assert (bf["maker"], bf["taker"]) == (BF_MAKER, BF_TAKER), "BloFin fee in VENUES no longer matches the verified numbers"
+    rbf = bf["rebate"]
+    BF_FEES = "https://blofin.com/en/fees"
+    BF_CALC = "https://blofin.com/en/support/FAQ/Futures-Trading/8205830348687-How-are-Futures-Transaction-Fees-Calculated"
+    BF_ACAD = "https://blofin.com/en/academy/education/blofin-fee-structure/"
+    bfs = link(bf, "guide-blofin-fees")
+    def usd_f(x): return f"${x:,.2f}"
+    def p4(x): return f"{x:.4f}".rstrip("0").rstrip(".") + "%"
+    bf_pos, bf_n = 5000, 20
+    bf_m, bf_t = bf_pos * BF_MAKER / 100, bf_pos * BF_TAKER / 100
+    keep = 1 - rbf / 100
+    rows_f = [("Market in, market out", bf_t * 2), ("Limit in, market out", bf_m + bf_t), ("Limit in, limit out", bf_m * 2)]
+    tbl_f = "".join(
+        f"<tr><td>{lbl}</td><td>{usd_f(rt)}</td><td>{usd_f(rt * bf_n)}</td><td><b>{usd_f(rt * bf_n * keep)}</b></td></tr>"
+        for lbl, rt in rows_f)
+    BF_VIP = [("Regular", 0.02, 0.06, "Below 10M futures, 1M spot and 50K assets"),
+              ("VIP 1", 0.006, 0.05, "10M futures, or 1M spot, or 50K assets"),
+              ("VIP 2", 0.004, 0.045, "25M futures, or 2M spot, or 500K assets"),
+              ("VIP 3", 0.002, 0.0425, "50M futures, or 4M spot, or 1M assets"),
+              ("VIP 4", 0.001, 0.04, "200M futures, or 6M spot, or 2M assets"),
+              ("VIP 5", 0.0, 0.035, "500M futures, or 8M spot, or 3M assets")]
+    tbl_vip = "".join(f"<tr><td>{n}</td><td>{p4(m)}</td><td>{p4(t)}</td><td>{q}</td></tr>" for n, m, t, q in BF_VIP)
+    bf_vol = bf_pos * 2 * bf_n
+    bf_fund = bf_pos * 0.01 / 100
+    body42 = f"""
+<h2>The short version</h2>
+<p>BloFin's published fee schedule puts a regular account on its USDT perpetuals at <b>{pct(BF_MAKER)} for maker orders</b> and <b>{pct(BF_TAKER)} for taker orders</b>. Cheaper rates exist, but the first VIP tier starts at 10 million USDT of futures volume in 30 days, so most retail traders will pay the regular rate for as long as they trade there.</p>
+<p>The lever that does not depend on volume is a rebate. On a BloFin account opened through {config['brand']}, <b>{rbf}% of the futures fees you pay</b> comes back in USDT every Monday. That brings an effective taker fee of {p4(net(BF_TAKER, rbf))} and an effective maker fee of {p4(net(BF_MAKER, rbf))}. For comparison, the taker rate on BloFin's top tier, VIP 5, is {p4(0.035)}.</p>
+<p class="src">Sources: <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin Fee Schedule</a> and <a href="{BF_CALC}" target="_blank" rel="noopener">How are Futures Transaction Fees Calculated?</a> (dated 15 Jul 2026), both checked 12 Dec 2026. The rate shown on your own order panel is the one that applies.</p>
+
+<h2>How BloFin calculates a futures fee</h2>
+<p>BloFin's help centre gives the formula in two steps. First, <i>position notional = contract value × number of contracts × average execution price</i>. Then, <i>trading fee = position notional × fee rate</i>. The fee is charged when the position opens and again when it closes, and BloFin states plainly that leverage does not change it. A 25x position and an unlevered one of the same size pay exactly the same dollar fee, but the 25x trader pays it on a much smaller margin. If that sounds abstract, our guide to <a href="futures-fees-leverage.html">futures fees and leverage</a> shows what it does to a small account.</p>
+<p>BloFin's own worked example: a market order for 2,000 contracts of a contract worth 0.001 BTC, filled at an average of 20,000 USDT. The notional is 0.001 × 2,000 × 20,000 = 40,000 USDT, and at the {pct(BF_TAKER)} taker rate the fee is 24 USDT. Had the same order rested on the book as a limit order and filled as maker, it would have cost 8 USDT. The exit is priced the same way, on the notional at the exit price.</p>
+<p class="src">Source: <a href="{BF_CALC}" target="_blank" rel="noopener">How are Futures Transaction Fees Calculated?</a>, checked 12 Dec 2026.</p>
+
+<h2>A month of trading in dollars</h2>
+<p>Picture a trader who opens and closes a ${bf_pos:,} position {bf_n} times a month. At the regular rates, a maker fill costs {usd_f(bf_m)} and a taker fill costs {usd_f(bf_t)}. Here is the monthly bill for three order habits, before and after the {rbf}% rebate.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Per round trip</th><th>{bf_n} trips, standard</th><th>After {rbf}% back</th></tr></thead>
+  <tbody>{tbl_f}</tbody>
+</table></div>
+<p class="src">Regular-tier maker {pct(BF_MAKER)} / taker {pct(BF_TAKER)} from the <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin Fee Schedule</a>, checked 12 Dec 2026. Funding left out. This is arithmetic on a hypothetical pattern, not a forecast of anyone's results.</p>
+<p>Two things stand out. Switching both legs from market to limit orders cuts the standard bill by two thirds, because BloFin's taker rate is three times its maker rate. And the rebate applies to whatever fee you actually paid, which matters because stop-losses and liquidations usually fill as taker however careful you are with entries. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains what decides which side of the fee you land on.</p>
+
+<h2>BloFin's VIP tiers, and who actually reaches them</h2>
+<p>BloFin sets its tier from three measures: 30-day futures volume, 30-day spot volume and assets held, all in USDT. You qualify for a VIP tier by meeting any one of them, and if you meet different tiers on different measures, BloFin gives you the highest. Levels are refreshed daily at 01:00 UTC, and sub-accounts share the main account's rate.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Tier</th><th>Maker</th><th>Taker</th><th>To qualify (USDT, any one)</th></tr></thead>
+  <tbody>{tbl_vip}</tbody>
+</table></div>
+<p class="src">Source: <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin Fee Schedule</a>, checked 12 Dec 2026. VIP 4 and VIP 5 list lower volume thresholds for non-API trading; see the page for those.</p>
+<p>Put the trader above against that table. Twenty round trips of ${bf_pos:,} is about ${bf_vol:,} of futures volume a month, roughly a fiftieth of what VIP 1 asks. Reaching the tier through assets means holding 50,000 USDT on the exchange, which is its own kind of risk. For most people the regular rate is the real rate, and a rebate is the practical way to lower it.</p>
+
+<h2>Funding on BloFin</h2>
+<p>Perpetual contracts never expire, so longs and shorts pay each other a funding fee to keep the contract price near the spot price. BloFin's own fee article says funding settles three times a day, at 00:00, 08:00 and 16:00 UTC+8 (16:00, 00:00 and 08:00 UTC), and that the money passes between traders rather than going to BloFin. Hold no position at a settlement time and you neither pay nor receive anything.</p>
+<p>The amount is the position's notional value times the funding rate. At a rate of 0.01%, the figure BloFin uses in its example, a ${bf_pos:,} position would pay or receive {usd_f(bf_fund)} per settlement. Real rates move with the market and can be much larger when positioning is one-sided. Because funding is not a trading fee, no rebate applies to it. Our <a href="how-funding-fees-work.html">funding fees guide</a> covers the mechanics.</p>
+<p class="src">Source: <a href="{BF_ACAD}" target="_blank" rel="noopener">BloFin Academy: How much does it cost to trade on BloFin?</a> (26 May 2026), checked 12 Dec 2026.</p>
+
+<h2>Other costs worth knowing</h2>
+<ul>
+  <li><b>Deposits and withdrawals.</b> BloFin says crypto deposits are free. Withdrawals carry a fee that depends on the asset and network, shown on the confirmation screen before you send.</li>
+  <li><b>Spread and slippage.</b> These never appear on the fee schedule, but a market order in a thin book can cost more than the fee itself. Limit orders avoid both.</li>
+</ul>
+<p>To see where BloFin sits among the venues we list, use the <a href="../index.html#venues">exchange ranking</a> sorted by fee after rebate, or try your own numbers in the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>. <a href="lowest-futures-fees.html">Lowest crypto futures fees, ranked</a> puts the main exchanges side by side, and <a href="bitunix-futures-fees.html">Bitunix futures fees explained</a> covers another venue with the same {pct(BF_MAKER)} / {pct(BF_TAKER)} headline rates.</p>
+
+<h2>How to sign up and claim the {rbf}% rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that BloFin serves your country</b><p>BloFin decides where it operates. Read its terms for your country of residence before you open an account.</p></div></li>
+  <li><div><b>Open a new BloFin account through our link</b><p>Use the sign-up button on this page. The referral is already in the link, so there is no code to type. The rebate only works on an account created through the link, not on an existing one.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Use a strong, unique password, switch on two-factor authentication and complete any identity check BloFin asks for.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Open your BloFin profile. Your UID is the account number shown there.</p></div></li>
+  <li><div><b>Send "BloFin + your UID" on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>. We confirm the account is linked within 24 hours. Never send your password, 2FA codes or API keys to anyone, including us.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>The rebate on the previous week's futures fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p style="margin-top:20px">Account details, availability notes and the full FAQ are on our <a href="../exchanges/blofin.html">BloFin referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Perpetual futures are leveraged and you can lose your entire margin quickly, sometimes in a single move. Higher leverage makes liquidation more likely. Start small, use stop-losses knowing they can slip, and only trade money you can afford to lose. A fee rebate lowers your trading costs; it does not make a losing strategy profitable.</p>
+  <p style="margin-top:12px">BloFin decides which countries it serves, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price, and {config['brand']} earns a referral commission, part of which it shares with you as the rebate.</p>
+</div>
+"""
+    faqs42 = [
+        ("What are BloFin futures fees?",
+         f"BloFin's fee schedule lists {pct(BF_MAKER)} maker and {pct(BF_TAKER)} taker for a regular account on its perpetual futures (checked 12 December 2026). VIP tiers go down to {p4(0.0)} maker and {p4(0.035)} taker, but VIP 1 starts at 10 million USDT of 30-day futures volume, 1 million of spot volume or 50,000 USDT in assets."),
+        ("How is the BloFin futures fee calculated?",
+         f"Trading fee = position notional × fee rate, where notional = contract value × number of contracts × average price. It is charged on opening and on closing, and leverage does not change it. A ${bf_pos:,} position costs {usd_f(bf_m)} per maker fill and {usd_f(bf_t)} per taker fill at the regular rates."),
+        ("Can I get a rebate on BloFin trading fees?",
+         f"Yes, on a new account opened through the {config['brand']} link. {rbf}% of the futures fees you pay comes back in USDT every Monday after you send your UID on Telegram, which puts the effective taker fee at {p4(net(BF_TAKER, rbf))}. Funding payments go between traders and are not rebated."),
+    ]
+    out.append(dict(
+        slug="blofin-futures-fees",
+        venue=bf,
+        title=f"BloFin Fees 2026: Futures Maker, Taker, VIP Tiers & {rbf}% Rebate | {config['brand']}",
+        h1="BloFin futures fees, <em>worked out in dollars.</em>",
+        crumb="BloFin futures fees",
+        desc=(f"BloFin perpetuals: {pct(BF_MAKER)} maker, {pct(BF_TAKER)} taker for regular accounts. Fee formula, VIP tiers, "
+              f"a month of trades in dollars, funding times and a {rbf}% weekly rebate."),
+        lede=("BloFin's futures fees are easy to state and easy to underestimate. We took its published schedule, "
+              "ran a month of trades through it, and checked what the VIP tiers and a rebate really change."),
+        published="2026-12-12", modified="2026-12-12", checked="12 Dec 2026",
+        keyword="blofin fees",
+        body=body42, faqs=faqs42, signup=bfs,
+        side_big=p4(net(BF_TAKER, rbf)), side_label=f"BloFin taker you effectively pay after the {rbf}% rebate (standard {pct(BF_TAKER)})",
     ))
     return out
 
