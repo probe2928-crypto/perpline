@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -4960,6 +4960,127 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="blofin fees",
         body=body42, faqs=faqs42, signup=bfs,
         side_big=p4(net(BF_TAKER, rbf)), side_label=f"BloFin taker you effectively pay after the {rbf}% rebate (standard {pct(BF_TAKER)})",
+    ))
+    # ---- Deepcoin futures fees (2026-12-12, 서이오) -------------------------------------------
+    # Verified 2026-12-12 on Deepcoin's own pages:
+    #  DC_CALC  helpcenter/article/114 "USDT contract trading fee calculation" (Update Time 2026-09-03): "Contract trading fee rate:
+    #           taker 0.06%, maker 0.02%"; Fee = Contract Size x Contract Quantity x Fee Rate x Transaction Price; BTCUSDT size
+    #           0.001 BTC; market buy 100 contracts at 18,000 -> 0.001*100*18000*0.06% = 1.08 USDT; order reserves the opening fee,
+    #           remainder refunded after full fill; maker and taker fees are both positive (no maker rebate).
+    #  DC_PRO   /ps/en/pro: PRO level by 30-day contract volume (fee table is script-rendered, no numbers read), KYC required,
+    #           any one criterion sets the level for all pairs, window T-31 01:00 to T-1 01:00 UTC+8, updated 01:00 UTC+8 daily,
+    #           application review usually within 3 business days.
+    #  DC_SPOT  helpcenter/article/115 (Update Time 2026-04-06): spot 0.1% taker / 0.1% maker.
+    #  DC_FUND  API docs "Get Funding Rate": settlement interval is set per pair (examples 28,800 s = 8 h and 14,400 s = 4 h).
+    #  DC_PHISH helpcenter/article/111 (2026-04-06): avatar -> Security Settings -> Anti-Phishing Code (up to 20 digits/letters).
+    #  -> VENUES corrected from 0.04/0.06 (CoinGecko) to the official 0.02/0.06 the same day.
+    dc = V["deepcoin"]
+    DC_MAKER, DC_TAKER = 0.02, 0.06
+    assert (dc["maker"], dc["taker"]) == (DC_MAKER, DC_TAKER), "Deepcoin fee in VENUES no longer matches the verified numbers"
+    rdc = dc["rebate"]
+    DC_CALC = "https://www.deepcoin.com/ps/en/helpcenter/article/114"
+    DC_PRO = "https://www.deepcoin.com/ps/en/pro"
+    DC_SPOT = "https://www.deepcoin.com/ps/en/helpcenter/article/115"
+    DC_FUND = "https://www.deepcoin.com/docs/DeepCoinTrade/fundingRate"
+    DC_PHISH = "https://www.deepcoin.com/ps/en/helpcenter/article/111"
+    dcs = link(dc, "guide-deepcoin-fees")
+    def usd_d(x): return f"${x:,.2f}"
+    def p4d(x): return f"{x:.4f}".rstrip("0").rstrip(".") + "%"
+    dc_pos, dc_n = 5000, 20
+    dc_m, dc_t = dc_pos * DC_MAKER / 100, dc_pos * DC_TAKER / 100
+    keep_d = 1 - rdc / 100
+    rows_d = [("Market in, market out", dc_t * 2), ("Limit in, market out", dc_m + dc_t), ("Limit in, limit out", dc_m * 2)]
+    tbl_d = "".join(
+        f"<tr><td>{lbl}</td><td>{usd_d(rt)}</td><td>{usd_d(rt * dc_n)}</td><td><b>{usd_d(rt * dc_n * keep_d)}</b></td></tr>"
+        for lbl, rt in rows_d)
+    ex_notional = 0.001 * 100 * 18000
+    ex_t, ex_m = ex_notional * DC_TAKER / 100, ex_notional * DC_MAKER / 100
+    assert round(ex_t, 2) == 1.08, "Deepcoin's own worked example no longer adds up"
+    dc_vol = dc_pos * 2 * dc_n
+    dc_save = (dc_t * 2 - dc_m * 2) * dc_n
+    body43 = f"""
+<h2>The short version</h2>
+<p>Deepcoin's help centre lists one headline rate for its USDT-margined perpetual contracts: <b>{pct(DC_MAKER)} for maker orders</b> and <b>{pct(DC_TAKER)} for taker orders</b>. Both are charges. There is no negative maker fee, so even an order that adds liquidity to the book costs you something.</p>
+<p>Lower rates exist through Deepcoin's PRO programme, but that requires identity verification and an application, and the level is set by your 30-day contract volume. For a typical retail account the headline rate is the rate. The part you can change on day one is the rebate: on a Deepcoin account opened through {config['brand']}, <b>{rdc}% of the futures fees you pay</b> comes back in USDT every Monday, which puts the effective taker fee at {p4d(net(DC_TAKER, rdc))} and the effective maker fee at {p4d(net(DC_MAKER, rdc))}.</p>
+<p class="src">Source: <a href="{DC_CALC}" target="_blank" rel="noopener">Deepcoin Help Center: USDT contract trading fee calculation</a> (updated 3 Sep 2026), checked 12 Dec 2026. Some third-party review sites still quote a higher maker fee for Deepcoin; we go by the exchange's own page, and the rate on your order panel is the one that applies.</p>
+
+<h2>How Deepcoin works out a futures fee</h2>
+<p>Deepcoin quotes positions in contracts rather than coins, so its formula has four parts: <i>fee = contract size × number of contracts × fee rate × fill price</i>. Contract size is how much of the coin one contract represents. On BTCUSDT, Deepcoin puts it at 0.001 BTC.</p>
+<p>The help centre's own example: a market order to buy 100 BTCUSDT contracts that fills at 18,000 USDT. That position is worth 0.001 × 100 × 18,000 = {ex_notional:,.0f} USDT, and at the {pct(DC_TAKER)} taker rate the fee is {ex_t:.2f} USDT. Had the same order rested on the book and filled as a maker, it would have cost {ex_m:.2f} USDT. The exit is charged the same way, on the value at the exit price.</p>
+<p>One detail catches people out. When you place an order, Deepcoin sets aside the opening fee on top of your margin, and it reserves it at the taker rate. If the order fills as a maker, or fills at a better price, the unused part is released back to your available balance once the order has fully filled. So a margin calculation that leaves nothing spare can make an order fail even though the fee you finally pay is lower.</p>
+<p>Leverage does not enter the formula. Deepcoin's margin rule divides the same position value by your leverage, so a 20x position uses a twentieth of the margin but pays the full fee on the full position. Our guide to <a href="futures-fees-leverage.html">futures fees and leverage</a> shows how quickly that eats into a small account.</p>
+<p class="src">Source: <a href="{DC_CALC}" target="_blank" rel="noopener">USDT contract trading fee calculation</a>, checked 12 Dec 2026.</p>
+
+<h2>A month of trading in dollars</h2>
+<p>Take a trader who opens and closes a ${dc_pos:,} position {dc_n} times a month. At the headline rates, each maker fill costs {usd_d(dc_m)} and each taker fill costs {usd_d(dc_t)}. Here is the monthly bill for three order habits, before and after the {rdc}% rebate.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Per round trip</th><th>{dc_n} trips, standard</th><th>After {rdc}% back</th></tr></thead>
+  <tbody>{tbl_d}</tbody>
+</table></div>
+<p class="src">Maker {pct(DC_MAKER)} / taker {pct(DC_TAKER)} from <a href="{DC_CALC}" target="_blank" rel="noopener">Deepcoin's fee article</a>, checked 12 Dec 2026. Funding left out. This is arithmetic on a hypothetical pattern, not a forecast of anyone's results.</p>
+<p>Because Deepcoin's taker rate is three times its maker rate, order type is the biggest lever you control. Moving both legs from market to limit orders saves {usd_d(dc_save)} a month on this pattern before any rebate. In practice not every exit can be a limit order: stop-losses and liquidations usually fill as taker. The rebate is paid on whatever fee you actually paid, so it covers those fills too. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which side of the fee an order lands on.</p>
+
+<h2>Deepcoin PRO: the volume route to lower fees</h2>
+<p>Deepcoin's lower rates sit behind a programme it calls PRO. According to its PRO page:</p>
+<ul>
+  <li>Only verified (KYC) accounts can apply, and the application asks for supporting material such as a VIP-level screenshot from another exchange or proof of assets or volume. Review usually takes up to three business days.</li>
+  <li>The level is based on 30-day contract trading volume, counted from 01:00 on day T-31 to 01:00 on day T-1 (UTC+8), and updated daily at 01:00 UTC+8. Once you meet a criterion, the level and its fee rates apply across all trading pairs.</li>
+  <li>Deepcoin can adjust a PRO level if trading activity triggers its risk controls, and reserves the right to change fees and benefits.</li>
+</ul>
+<p>The PRO fee table itself loads inside the page and did not show any figures when we checked, so we have not printed tier rates here. Ask Deepcoin's PRO team for the current table if your volume is in that range. For scale, the trader above does about ${dc_vol:,} of contract volume a month. Programmes like this are usually aimed at much larger accounts, which is why a rebate tends to be the practical discount for everyone else.</p>
+<p class="src">Source: <a href="{DC_PRO}" target="_blank" rel="noopener">Deepcoin PRO</a>, checked 12 Dec 2026.</p>
+
+<h2>Funding on Deepcoin</h2>
+<p>Perpetual contracts have no expiry date, so longs and shorts pay each other a periodic funding fee that keeps the contract price close to the spot price. The payment is the position's value times the funding rate at settlement. If you hold no position at that moment, you pay and receive nothing.</p>
+<p>Deepcoin sets the funding interval pair by pair. Its API documentation shows both an eight-hour interval (28,800 seconds) and a four-hour one (14,400 seconds) in its examples, so check the countdown on the contract page of the pair you trade. A four-hour pair settles six times a day instead of three. At an illustrative rate of 0.01%, a ${dc_pos:,} position pays or receives {usd_d(dc_pos * 0.0001)} per settlement; real rates move with the market and can be far larger when positioning is lopsided. Funding is not a trading fee, so no rebate applies to it. Our <a href="how-funding-fees-work.html">funding fees guide</a> covers the mechanics.</p>
+<p class="src">Source: <a href="{DC_FUND}" target="_blank" rel="noopener">Deepcoin API: Get Funding Rate</a>, checked 12 Dec 2026.</p>
+
+<h2>Other costs worth knowing</h2>
+<ul>
+  <li><b>Spot trading.</b> Deepcoin's spot fee is a flat 0.1% for both maker and taker, charged in the asset you receive. Unfilled orders cost nothing (<a href="{DC_SPOT}" target="_blank" rel="noopener">source</a>, updated 6 Apr 2026). The rebate on this page applies to futures fees.</li>
+  <li><b>Spread and slippage.</b> They never appear on a fee schedule, but a market order in a thin book can cost more than the fee itself, especially on smaller coins. Limit orders avoid both.</li>
+</ul>
+<p>Deepcoin's {pct(DC_MAKER)} / {pct(DC_TAKER)} headline matches <a href="blofin-futures-fees.html">BloFin</a> and <a href="bitunix-futures-fees.html">Bitunix</a>. To see where it sits among every venue we list, sort the <a href="../index.html#venues">exchange ranking</a> by fee after rebate, read <a href="lowest-futures-fees.html">lowest crypto futures fees, ranked</a>, or run your own numbers through the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the {rdc}% rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that Deepcoin serves your country</b><p>Deepcoin decides where it operates. Read its terms for your country of residence before you open an account.</p></div></li>
+  <li><div><b>Open a new Deepcoin account through our link</b><p>Use the sign-up button on this page. The referral is built into the link, so there is no code to type. The rebate only works on an account created through the link, not on one you already have.</p></div></li>
+  <li><div><b>Secure the account</b><p>Use a strong, unique password and two-factor authentication. Deepcoin also lets you set an anti-phishing code under avatar → Security Settings; every genuine Deepcoin email then carries it (<a href="{DC_PHISH}" target="_blank" rel="noopener">how to set it</a>). Complete identity verification if Deepcoin asks for it.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Your UID is your Deepcoin account number. Deepcoin's help centre explains where to find it under Account Settings, in the article "How to view my UID / invitation link".</p></div></li>
+  <li><div><b>Send "Deepcoin + your UID" on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>. We confirm the account is linked within 24 hours. Never send your password, 2FA codes or API keys to anyone, including us.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>The rebate on the previous week's futures fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p style="margin-top:20px">Account details, availability notes and the full FAQ are on our <a href="../exchanges/deepcoin.html">Deepcoin referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Perpetual futures are leveraged and you can lose your entire margin quickly, sometimes in a single move. Higher leverage makes liquidation more likely. Start small, use stop-losses knowing they can slip, and only trade money you can afford to lose. A fee rebate lowers your trading costs; it does not make a losing strategy profitable.</p>
+  <p style="margin-top:12px">Deepcoin decides which countries it serves, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price, and {config['brand']} earns a referral commission, part of which it shares with you as the rebate.</p>
+</div>
+"""
+    faqs43 = [
+        ("What are Deepcoin futures fees?",
+         f"Deepcoin's help centre lists {pct(DC_MAKER)} maker and {pct(DC_TAKER)} taker for its USDT-margined perpetual contracts (page updated 3 September 2026, checked 12 December 2026). Both are charges; there is no negative maker fee. Lower rates are available through Deepcoin PRO, which requires KYC and is based on 30-day contract volume."),
+        ("How is the Deepcoin futures fee calculated?",
+         f"Fee = contract size × number of contracts × fee rate × fill price. Deepcoin's own example: 100 BTCUSDT contracts of 0.001 BTC filled at 18,000 USDT cost {ex_t:.2f} USDT as a taker. Leverage does not change the fee, and it is charged on both the opening and the closing trade."),
+        ("Can I get a rebate on Deepcoin trading fees?",
+         f"Yes, on a new account opened through the {config['brand']} link. {rdc}% of the futures fees you pay comes back in USDT every Monday after you send your UID on Telegram, which puts the effective taker fee at {p4d(net(DC_TAKER, rdc))}. Funding payments pass between traders and are not rebated."),
+    ]
+    out.append(dict(
+        slug="deepcoin-futures-fees",
+        venue=dc,
+        title=f"Deepcoin Fees 2026: Futures Maker, Taker, Funding & {rdc}% Rebate | {config['brand']}",
+        h1="Deepcoin futures fees, <em>worked out in dollars.</em>",
+        crumb="Deepcoin futures fees",
+        desc=(f"Deepcoin USDT perpetuals: {pct(DC_MAKER)} maker, {pct(DC_TAKER)} taker. The fee formula with Deepcoin's own example, "
+              f"a month of trades in dollars, PRO tiers, funding and a {rdc}% weekly rebate."),
+        lede=("Deepcoin's futures fee is quoted in contracts, reserved at the taker rate and charged on both legs. "
+              "We took its own fee article, ran a month of trades through it and checked what a rebate changes."),
+        published="2026-12-12", modified="2026-12-12", checked="12 Dec 2026",
+        keyword="deepcoin fees",
+        body=body43, faqs=faqs43, signup=dcs,
+        side_big=p4d(net(DC_TAKER, rdc)), side_label=f"Deepcoin taker you effectively pay after the {rdc}% rebate (standard {pct(DC_TAKER)})",
     ))
     return out
 

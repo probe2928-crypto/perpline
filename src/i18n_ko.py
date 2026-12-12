@@ -196,8 +196,8 @@ EXACT.update({
         "Bitunix는 무기한 선물에 메이커 0.02%, 테이커 0.06%를 받아요. 55% 페이백을 받으면 실제 테이커가 0.027%로, 목록의 어떤 기본 요율보다 싸져요.",
     "BloFin charges 0.02% maker and 0.06% taker on perpetuals. With a 55% rebate, your effective taker fee falls to 0.027%.":
         "BloFin은 무기한 선물에 메이커 0.02%, 테이커 0.06%를 받아요. 55% 페이백을 받으면 실제 테이커는 0.027%로 떨어져요.",
-    "Deepcoin's maker fee of 0.04% is higher than most venues here, so it suits traders who mainly use market orders. A 55% rebate cuts the taker fee you pay to 0.027%.":
-        "Deepcoin은 메이커 수수료 0.04%로 다른 곳보다 높아서, 주로 시장가를 쓰는 트레이더에게 맞아요. 55% 페이백으로 실제 테이커는 0.027%가 돼요.",
+    "Deepcoin charges 0.02% maker and 0.06% taker on USDT perpetuals. With a 55% rebate, your effective taker fee falls to 0.027%.":
+        "Deepcoin USDT 무기한 수수료는 메이커 0.02%, 테이커 0.06%예요. 55% 페이백을 받으면 실제 테이커는 0.027%가 돼요.",
     "Biconomy lists perpetuals on crypto as well as gold and US stock tickers. We could not verify its current published futures fee, so check the fee page after you sign up.":
         "Biconomy는 코인뿐 아니라 금, 미국 주식 종목 무기한 선물도 상장해요. 현재 공시된 선물 수수료를 확인하지 못했으니, 가입 후 수수료 페이지를 확인하세요.",
     "Crypfine is the newest venue on our list. We could not verify its current published futures fee, so check the fee schedule on the site before trading.":

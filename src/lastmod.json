@@ -1,242 +1,246 @@
 {
  "alphax.html": [
-  "2015489fb1cf4ada",
+  "b24ccecb5b091ca2",
   "2026-12-12"
  ],
  "exchanges/biconomy.html": [
-  "eaf5105418fe7a91",
+  "81689bba161caef5",
   "2026-12-12"
  ],
  "exchanges/binance.html": [
-  "55b085e864b8da7b",
+  "97779540c13a1ed3",
   "2026-12-12"
  ],
  "exchanges/bingx.html": [
-  "710dac7e10b3f07e",
+  "2b5c046ab3ed1269",
   "2026-12-12"
  ],
  "exchanges/bitget.html": [
-  "a2177ccf03f24909",
+  "c408cd9fc18f24ca",
   "2026-12-12"
  ],
  "exchanges/bitunix.html": [
-  "8129e14525c13869",
+  "9e23a36da5caadc2",
   "2026-12-12"
  ],
  "exchanges/blofin.html": [
-  "365d704a7b543d17",
+  "d3ea195ede68e6d4",
   "2026-12-12"
  ],
  "exchanges/btcc.html": [
-  "eec758af289376d1",
+  "7daac01d19a101dd",
   "2026-12-12"
  ],
  "exchanges/crypfine.html": [
-  "afa7a083dbbd4e13",
+  "7084502876501621",
   "2026-12-12"
  ],
  "exchanges/deepcoin.html": [
-  "dd2bd086cc2d9946",
+  "3e360e779133c74b",
   "2026-12-12"
  ],
  "exchanges/gate.html": [
-  "a59b901cdc736d42",
+  "79e2aa366596cf1e",
   "2026-12-12"
  ],
  "exchanges/okx.html": [
-  "7ee0cc63f4a5f9e4",
+  "ffacc3c5b39f85fa",
   "2026-12-12"
  ],
  "exchanges/orangex.html": [
-  "570c4cd0125dc9f2",
+  "0badfd206b821a24",
   "2026-12-12"
  ],
  "guides/binance-futures-fees.html": [
-  "e74c8746f50ded31",
+  "df569cc9cedaebe4",
   "2026-12-12"
  ],
  "guides/bingx-futures-fees.html": [
-  "4087330234aaa794",
+  "15427117d9cf9c28",
   "2026-12-12"
  ],
  "guides/bingx-sign-up.html": [
-  "44c15b970d7bef4d",
+  "a7afa259c739701e",
   "2026-12-12"
  ],
  "guides/bingx-uid.html": [
-  "7ac7897caca3e902",
+  "24dbe7f615907b3f",
   "2026-12-12"
  ],
  "guides/bingx-vs-bitget-futures-fees.html": [
-  "6a53b5d6b2d70971",
+  "4e37c72cab203f6b",
   "2026-12-12"
  ],
  "guides/bingx-vs-gate-futures-fees.html": [
-  "3a6e30b55cccee60",
+  "c06f721e07dd6a93",
   "2026-12-12"
  ],
  "guides/bitget-futures-fees.html": [
-  "a2736461811d42e0",
+  "00dc8de21ffabb1e",
   "2026-12-12"
  ],
  "guides/bitget-sign-up.html": [
-  "bd372d4fd07319d4",
+  "0f492113fad9c078",
   "2026-12-12"
  ],
  "guides/bitget-stock-perps-fees.html": [
-  "c2a005cc79d01fde",
+  "19b0ef7fb818b669",
   "2026-12-12"
  ],
  "guides/bitget-uid.html": [
-  "846c999db761d70f",
+  "20faff89e1c0cdf0",
   "2026-12-12"
  ],
  "guides/bitget-vs-bitunix-futures-fees.html": [
-  "5503b45fe63f2ef1",
+  "971b30dbcfa31e6c",
   "2026-12-12"
  ],
  "guides/bitget-vs-btcc-futures-fees.html": [
-  "058d3893fa5e4861",
+  "f8e0be544d46e59b",
   "2026-12-12"
  ],
  "guides/bitget-vs-gate-futures-fees.html": [
-  "c318e5c0932aebf3",
+  "0b35779508b8008a",
   "2026-12-12"
  ],
  "guides/bitunix-futures-fees.html": [
-  "2257f6773103a26d",
+  "603d4ed0415a3ad8",
   "2026-12-12"
  ],
  "guides/bitunix-sign-up.html": [
-  "11135d2a8793e44b",
+  "6b6d69f1eff07884",
   "2026-12-12"
  ],
  "guides/bitunix-vs-bingx-futures-fees.html": [
-  "c459d739ff32d6e2",
+  "828721e3b7ef0484",
   "2026-12-12"
  ],
  "guides/bitunix-vs-gate-futures-fees.html": [
-  "f584aabde9bd96a4",
+  "311b0761f81a7ffc",
   "2026-12-12"
  ],
  "guides/blofin-futures-fees.html": [
-  "56d4e86685bd5a7a",
+  "2241657aa5f758b1",
   "2026-12-12"
  ],
  "guides/btcc-futures-fees.html": [
-  "3bef4a0a0c53a3a3",
+  "9ded06d1d14691c6",
   "2026-12-12"
  ],
  "guides/btcc-sign-up.html": [
-  "360decd7a386bb52",
+  "2de5c5fb69b61df4",
   "2026-12-12"
  ],
  "guides/btcc-vs-bingx-futures-fees.html": [
-  "0a7693ff9ff4d26f",
+  "a745b5db93e3c860",
   "2026-12-12"
  ],
  "guides/btcc-vs-bitunix-futures-fees.html": [
-  "4044abc8615343af",
+  "10ca7cbe047a7284",
   "2026-12-12"
  ],
  "guides/btcc-vs-gate-futures-fees.html": [
-  "4f9fb8a51761bde7",
+  "62d8ec6c9db91732",
   "2026-12-12"
  ],
  "guides/btcc-vs-okx-futures-fees.html": [
-  "c0657305a217416a",
+  "a5dd7746af7b4ac8",
   "2026-12-12"
  ],
  "guides/crypto-scalping-fees.html": [
-  "dba26e40ef122e0f",
+  "d5a714a665ba6b91",
+  "2026-12-12"
+ ],
+ "guides/deepcoin-futures-fees.html": [
+  "ec99f970c350d5a7",
   "2026-12-12"
  ],
  "guides/futures-break-even-price.html": [
-  "d0270c53a166e98f",
+  "6e894a48c1a5b3a9",
   "2026-12-12"
  ],
  "guides/futures-fees-leverage.html": [
-  "4b532a7e510de946",
+  "f3e07b4104c23d55",
   "2026-12-12"
  ],
  "guides/gate-futures-fees.html": [
-  "a266182472f82b1a",
+  "deca16e09bfde02e",
   "2026-12-12"
  ],
  "guides/gate-sign-up.html": [
-  "9d0812b876a11e84",
+  "ffe3ca946e6dd3ce",
   "2026-12-12"
  ],
  "guides/gate-uid.html": [
-  "b84fd288c513c9bd",
+  "9a5b96c4acd4b779",
   "2026-12-12"
  ],
  "guides/how-fee-rebates-work.html": [
-  "b516bccebf0f110f",
+  "854e4780d12f0907",
   "2026-12-12"
  ],
  "guides/how-funding-fees-work.html": [
-  "640040c5ac6a1b78",
+  "41b7d53d63f0d2b5",
   "2026-12-12"
  ],
  "guides/index.html": [
-  "21a95e2596623263",
+  "36678a5091d1d412",
   "2026-12-12"
  ],
  "guides/lowest-futures-fees.html": [
-  "640c5a28f8e57248",
+  "e8c7f1a434fdc096",
   "2026-12-12"
  ],
  "guides/maker-vs-taker-fees.html": [
-  "df7c16bf62460823",
+  "5d3b86aec81d8006",
   "2026-12-12"
  ],
  "guides/okx-futures-fees.html": [
-  "032d0b7f2ad56922",
+  "71368dedb660ce25",
   "2026-12-12"
  ],
  "guides/okx-sign-up.html": [
-  "d091213a420c21c7",
+  "e6901a3da2802f50",
   "2026-12-12"
  ],
  "guides/okx-uid.html": [
-  "26a3886b312472d8",
+  "f8ef74201549c3c5",
   "2026-12-12"
  ],
  "guides/okx-vs-bingx-futures-fees.html": [
-  "30a0ac2d6412d41c",
+  "1e4eddfe283b3b07",
   "2026-12-12"
  ],
  "guides/okx-vs-bitget-futures-fees.html": [
-  "8ed69be444fa5da8",
+  "b8fab781cfc656ba",
   "2026-12-12"
  ],
  "guides/okx-vs-bitunix-futures-fees.html": [
-  "c24555cb5349b81e",
+  "dc3c4d7155148e56",
   "2026-12-12"
  ],
  "guides/okx-vs-gate-futures-fees.html": [
-  "e3cc34714b547f96",
+  "95371c5062b5a319",
   "2026-12-12"
  ],
  "guides/orangex-futures-fees.html": [
-  "a3e5134e43691d5e",
+  "e67c6858f667edf7",
   "2026-12-12"
  ],
  "index.html": [
-  "21f524af2aa04c3f",
+  "4484cc2b3806b3fb",
   "2026-12-12"
  ],
  "partners.html": [
-  "9fb715b731f010b3",
+  "71fa292547000b25",
   "2026-12-12"
  ],
  "privacy.html": [
-  "636adc2d8c23dfcc",
+  "6fc3f1f7f86b9f1d",
   "2026-12-12"
  ],
  "projects.html": [
-  "f5e2114ead94d0de",
+  "eaa2d276319e58e4",
   "2026-12-12"
  ],
  "promos/alphax.html": [
@@ -244,15 +248,15 @@
   "2026-11-16"
  ],
  "returns.html": [
-  "aade841439a43ec8",
+  "eb2a4f675358dfc8",
   "2026-12-12"
  ],
  "terms.html": [
-  "bc9d0b87872f0a6d",
+  "a3009b7e2c734c6d",
   "2026-12-12"
  ],
  "tools/futures-fee-calculator.html": [
-  "52ecfb37b92b3781",
+  "0e89f71934baf6ed",
   "2026-12-12"
  ]
 }

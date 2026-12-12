@@ -21,6 +21,8 @@ CONFIG = {
     # BingX 0.02/0.05(공식 수수료표)·Bitunix 0.02/0.06(CryptoDaily 2026-06)·Deepcoin 0.04/0.06(CoinGecko) = 기존 값과 같음.
     # BTCC: 2026-11-29 공식 VIP표 확인 → VIP0 0.03/0.055로 수정(11/30). 못 한 것:
     # OrangeX·BloFin(한국에서 공식 페이지 451 차단) → 기존 값 유지, 파트너 매니저 확인 필요.
+    # 2026-12-12 Deepcoin 공식 도움말 'USDT contract trading fee calculation'(2026-09-03 갱신): taker 0.06%·maker 0.02%
+    #   → CoinGecko 기준 0.04/0.06을 0.02/0.06으로 수정(서이오). 레퍼럴 링크·페이백 55% 그대로.
     "bm_conversion_id": "6ae072e08c8ba13fe33ec70b",  # Bitmedia conversion "Exchange sign-up click" (empty = off)
     "bm_event": "signupclick",
     "edition": "Édition No. 01 · Octobre 2026",
@@ -65,10 +67,10 @@ VENUES = [
          ref="https://blofin.com/register?breferral_code=9mqzvd",
          note="Standard 0.02% / 0.06% perpetual rate.",
          about="BloFin charges 0.02% maker and 0.06% taker on perpetuals. With a 55% rebate, your effective taker fee falls to 0.027%."),
-    dict(slug="deepcoin", name="Deepcoin", maker=0.04, taker=0.06, rebate=55, code=None,
+    dict(slug="deepcoin", name="Deepcoin", maker=0.02, taker=0.06, rebate=55, code=None,
          ref="https://s.deepcoin.com/jdhaafj",
-         note="Higher maker fee than most; better suited to market orders.",
-         about="Deepcoin's maker fee of 0.04% is higher than most venues here, so it suits traders who mainly use market orders. A 55% rebate cuts the taker fee you pay to 0.027%."),
+         note="Standard 0.02% / 0.06% perpetual rate.",
+         about="Deepcoin charges 0.02% maker and 0.06% taker on USDT perpetuals. With a 55% rebate, your effective taker fee falls to 0.027%."),
     dict(slug="biconomy", name="Biconomy", maker=None, taker=None, rebate=60, code="W999H2024",
          ref="https://www.biconomy.com/sign-up?r_user_id=W999H2024",
          note="Lists crypto, gold and stock perpetuals.",
