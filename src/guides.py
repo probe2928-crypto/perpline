@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -5081,6 +5081,126 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="deepcoin fees",
         body=body43, faqs=faqs43, signup=dcs,
         side_big=p4d(net(DC_TAKER, rdc)), side_label=f"Deepcoin taker you effectively pay after the {rdc}% rebate (standard {pct(DC_TAKER)})",
+    ))
+    # ---- BloFin sign-up (2026-12-13, 서이오) ------------------------------------------------
+    # Verified 2026-12-13 on BloFin's own pages:
+    #  BS_ACAD  Academy "How to Create a BloFin Account: Sign Up in a Few Minutes" (dated 11/12/2026): web "Sign up" top right,
+    #           Email or Phone Number tab (country code first for phone); password 8-32 chars mixing numbers, letters, symbols,
+    #           upper/lower case; "Referral code (optional)" expands on web form, app "add a referral code if you have one";
+    #           tick Terms of service / Privacy Policy / Risk Disclosure; 6-digit code, "works for five minutes", 30-second resend
+    #           countdown, SMS "wait 15 minutes"; Continue with Google / Apple; app "Sign up/Log in" -> "Create an account" -> Confirm.
+    #           Referral can be added later "only if your account doesn't already have an inviter" (Account & Security > My Referrer).
+    #           Security: avatar -> "Account & Security", level "1 out of 4"; phone or Google Authenticator; anti-phishing code.
+    #           UID "sits under your username" (web, Account & Security); app: tap the BloFin logo on the home screen.
+    #           One account per person under Terms of Use; restricted locations incl. the United States; 18+.
+    #           Welcome rewards "up to 5,000 USDT" + 14-day Futures Bonus challenge, bonuses are margin not cash -> mentioned
+    #           only as "BloFin advertises", with terms.
+    #  BS_KYC   FAQ "How to Complete Identity Verification on BloFin?" (March 6, 2026): avatar -> Identification -> Verify Now;
+    #           ID card, Passport, Residence permit, Driver's license + selfie; Lv0 Basic 20,000 USDT/24h withdrawal,
+    #           Lv1 1,000,000, Lv2 (address proof) 2,000,000; futures and leverage "No limit" at every level; no review time stated.
+    #  Fees: reuse BF_MAKER/BF_TAKER (blofin.com/en/fees, checked 12 Dec 2026).
+    BS_ACAD = "https://blofin.com/en/academy/guides/blofin-account/create-a-blofin-account"
+    BS_KYC = "https://blofin.com/en/support/FAQ/Account-Functions/8178099418127-How-to-Complete-Identity-Verification-on-BloFin"
+    BS_KYC_LV = [("Basic (Lv 0)", "None beyond sign-up", 20_000), ("Personal information (Lv 1)", "ID document + selfie", 1_000_000),
+                 ("Address proof (Lv 2)", "Proof of address", 2_000_000)]
+    tbl_kyc = "".join(f"<tr><td>{n}</td><td>{d}</td><td>{w:,} USDT</td></tr>" for n, d, w in BS_KYC_LV)
+    sign44 = link(bf, "guide-blofin-signup")
+    pos44, n44 = 5000, 20
+    rt44 = pos44 * BF_TAKER / 100 * 2
+    mix44 = pos44 * (BF_MAKER + BF_TAKER) / 100
+    mo44, momix44 = rt44 * n44, mix44 * n44
+    body44 = f"""
+<h2>The short version</h2>
+<p>A BloFin account takes about as long as it takes to find your phone: choose email or phone number, set a password, type the six-digit code BloFin sends you, and you are in. Google and Apple sign-in work too. What deserves more care than the form is the order of things around it. The referral, identity check and two-factor security all have a right moment, and getting the referral wrong is the one mistake that is hard to undo.</p>
+<p>This guide follows BloFin's own help pages step by step, then shows what {rbf}% of your futures fees back is worth in dollars on a standard account.</p>
+<p class="src">Sources: BloFin Academy, <a href="{BS_ACAD}" target="_blank" rel="noopener">How to Create a BloFin Account</a> (page dated 11/12/2026), and BloFin FAQ, <a href="{BS_KYC}" target="_blank" rel="noopener">How to Complete Identity Verification on BloFin</a> (dated 6 Mar 2026), both read 13 Dec 2026. Labels can change after an app update.</p>
+
+<h2>Before you start</h2>
+<ul>
+  <li><b>Check that BloFin serves you.</b> BloFin's terms bar people who live in restricted locations, and its site names the United States as one of them. You must be at least 18. {config['brand']} is not for residents of the Republic of Korea or the United States either.</li>
+  <li><b>One person, one account.</b> BloFin's guide says its Terms of Use allow each person to keep one account at a time, and a second sign-up with another email breaks them. If you need separate pots for different strategies, BloFin offers sub-accounts inside the main account instead.</li>
+  <li><b>Have an ID nearby.</b> You can register without one, but you will want it for the higher withdrawal limits covered in step 3.</li>
+</ul>
+
+<h2>Step 1: register on the website or app</h2>
+<p>Open our <a href="{sign44}" target="_blank" rel="sponsored nofollow noopener">BloFin sign-up link</a> on the device you plan to use. The referral travels with the link, so there is nothing to copy or type.</p>
+<ol class="gd-steps">
+  <li><div><b>Click Sign up</b><p>On the website it sits at the top right of the homepage. In the app, tap <b>Sign up/Log in</b> to reach the "Create an account" page.</p></div></li>
+  <li><div><b>Pick Email or Phone Number</b><p>For a phone number, choose your country code first. Or use "Continue with Google" or "Continue with Apple" below the form.</p></div></li>
+  <li><div><b>Set a password</b><p>BloFin asks for 8 to 32 characters that mix numbers, letters, symbols and upper and lower case. Use one you do not use anywhere else.</p></div></li>
+  <li><div><b>Leave the referral field as the link filled it</b><p>The web form has an expandable "Referral code (optional)" line. Opened through our link, the referral is already attached, so you do not need to touch it.</p></div></li>
+  <li><div><b>Accept the terms and enter the code</b><p>Tick the box for BloFin's Terms of Service, Privacy Policy and Risk Disclosure Statement, press Sign up, then type the six-digit code. BloFin says the code works for five minutes; a resend button unlocks after 30 seconds. If an SMS does not arrive, BloFin suggests waiting 15 minutes before trying again.</p></div></li>
+</ol>
+
+<h2>Can you add a referral after signing up?</h2>
+<p>BloFin is more flexible here than most exchanges. Its guide says a referral code can still be added after registration, but only if the account does not already have an inviter, and points to <b>Account &amp; Security → My Referrer</b> to check. Two practical points follow. If you signed up through someone else's link, that inviter is fixed. And if you are unsure whether your existing account is eligible, message us on Telegram before you trade on it, so we can confirm whether it will show up in our BloFin partner report. A new account opened through our link is the case we can confirm with certainty.</p>
+
+<h2>Step 2: secure the account before you deposit</h2>
+<p>Hover over the avatar at the top right and open <b>Account &amp; Security</b>. A new account starts at security level 1 out of 4, which tells you there is work left. BloFin's guide names two settings to add:</p>
+<ul>
+  <li><b>Two-factor authentication</b> by phone number or Google Authenticator. An authenticator app is the stronger choice, since it does not depend on your mobile carrier. Keep its backup key offline.</li>
+  <li><b>An anti-phishing code</b>, a short phrase of your own that BloFin prints in every genuine email it sends. A message claiming to be BloFin without it is not from BloFin.</li>
+</ul>
+
+<h2>Step 3: verify your identity (and what changes if you don't)</h2>
+<p>From the avatar menu choose <b>Identification</b>, then <b>Verify Now</b> under personal information verification. BloFin accepts four document types: ID card, passport, residence permit and driver's license. You select the issuing country, photograph the document and finish with a selfie. BloFin's app says the form takes about two minutes; the FAQ does not give a review time.</p>
+<p>What makes BloFin's FAQ useful is its level table. Futures trading and maximum leverage are listed as "No limit" at every level, including the default one. What verification changes is how much you can withdraw in 24 hours:</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Level</th><th>What you provide</th><th>24h withdrawal limit</th></tr></thead>
+  <tbody>{tbl_kyc}</tbody>
+</table></div>
+<p class="src">Source: <a href="{BS_KYC}" target="_blank" rel="noopener">How to Complete Identity Verification on BloFin</a>, read 13 Dec 2026. BloFin's account guide adds that KYC is needed for full withdrawal limits and "certain features", so check your own account page for what applies to you.</p>
+<p>Our advice is to verify before you deposit anything meaningful. Discovering a withdrawal limit on the day you want your money out is the worst time to start an identity check.</p>
+
+<h2>Step 4: find your UID</h2>
+<p>On the website, open <b>Account &amp; Security</b> from the avatar menu; BloFin's guide says the UID sits under your username (new usernames start with "Blofin_"). In the app, tap the BloFin logo on the home screen. The UID is an account number. It lets us match your account in our partner report, but it cannot be used to log in or move funds.</p>
+
+<h2>Step 5: register the UID for your rebate</h2>
+<p>Send "BloFin + your UID" to <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a> on Telegram. We confirm the account is linked within 24 hours. After that, {rbf}% of the futures trading fees you pay on BloFin comes back in USDT every Monday. The minimum payout is 10 USDT; smaller amounts roll into the next week. Never send a password, 2FA code, backup key or API key to anyone, including us.</p>
+
+<h2>What {rbf}% back is worth</h2>
+<p>BloFin's fee schedule lists {pct(BF_MAKER)} maker and {pct(BF_TAKER)} taker on perpetual futures for a regular account, charged on the full position value each time an order fills. Here is a ${pos44:,} position opened and closed {n44} times in a month:</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Per month</th><th>Market in, market out</th><th>Limit in, market out</th></tr></thead>
+  <tbody>
+    <tr><td>Fee per round trip</td><td>{usd_f(rt44)}</td><td>{usd_f(mix44)}</td></tr>
+    <tr><td>Fees paid to BloFin ({n44} round trips)</td><td>{usd_f(mo44)}</td><td>{usd_f(momix44)}</td></tr>
+    <tr><td>{config['brand']} rebate ({rbf}%)</td><td>+{usd_f(mo44 * rbf / 100)}</td><td>+{usd_f(momix44 * rbf / 100)}</td></tr>
+    <tr class="tot"><td>Net trading cost</td><td>{usd_f(mo44 * keep)}</td><td>{usd_f(momix44 * keep)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Regular-tier rates from <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin's fee schedule</a>, checked 12 Dec 2026. Funding, slippage and VIP discounts are not included. This is arithmetic on costs, not a forecast of anyone's trading.</p>
+<p>In rate terms the rebate takes the taker fee you effectively pay from {pct(BF_TAKER)} to <b>{p4(net(BF_TAKER, rbf))}</b>. Our <a href="blofin-futures-fees.html">BloFin futures fees guide</a> covers the VIP tiers, the fee formula and funding times, and the <a href="lowest-futures-fees.html">lowest futures fees ranking</a> puts BloFin next to the other exchanges we list.</p>
+<p>BloFin also advertises welcome rewards for new users, including futures bonuses tied to deposit and trading tasks in the first days after sign-up. Its guide is clear that futures bonuses work as trading margin, not withdrawable cash, and its own terms apply. Treat them as a separate promotion from BloFin; our rebate is paid in USDT on the fees you actually pay.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Perpetual futures are leveraged, and BloFin lets even an unverified account use high leverage. That makes it easy to lose your whole margin in one move. Start small, keep leverage low and only trade money you can afford to lose. A fee rebate lowers your costs; it does not make a losing strategy profitable, and it is not income.</p>
+  <p style="margin-top:12px">BloFin decides which countries it serves, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns a referral commission from BloFin and shares part of it with you as the rebate.</p>
+</div>
+"""
+    faqs44 = [
+        ("Do I need a referral code to sign up on BloFin?",
+         f"No. BloFin's sign-up form marks the referral code as optional. But the {config['brand']} rebate needs the account to sit under our referral, so register through our link; the referral is carried by the link and there is nothing to type. Then send your UID on Telegram."),
+        ("Can I add a referral code to an existing BloFin account?",
+         "BloFin's guide says a referral can be added after registration only if the account does not already have an inviter, and you can check under Account & Security > My Referrer. If your account already has an inviter, it cannot be changed. Message us before trading if you are unsure whether your account qualifies."),
+        ("Is KYC required on BloFin?",
+         "Not to register or to trade futures: BloFin's verification FAQ lists futures trading and leverage as unlimited at the default Basic level. Verification raises the 24-hour withdrawal limit from 20,000 USDT (Basic) to 1,000,000 USDT (ID and selfie) and 2,000,000 USDT (proof of address), and BloFin says some features need it."),
+    ]
+    out.append(dict(
+        slug="blofin-sign-up",
+        venue=bf,
+        title=f"BloFin Sign Up 2026: Register, Verify (KYC) and Get {rbf}% of Your Fees Back | {config['brand']}",
+        h1="Signing up on BloFin, <em>with the referral in the right place.</em>",
+        crumb="BloFin sign-up guide",
+        desc=(f"How to sign up on BloFin by email, phone, Google or Apple, add 2FA, verify your ID, find your UID and get "
+              f"{rbf}% of your futures fees back weekly. Steps and KYC limits from BloFin's own pages."),
+        lede=("One form, one six-digit code, then three settings that each have a right moment. Here is every step as BloFin describes it, "
+              "what verification really changes, and when a referral can still be added."),
+        published="2026-12-13", modified="2026-12-13", checked="13 Dec 2026 (sign-up steps) · 12 Dec 2026 (fees)",
+        keyword="blofin sign up",
+        body=body44, faqs=faqs44, signup=sign44,
+        side_big=p4(net(BF_TAKER, rbf)), side_label=f"BloFin taker you effectively pay after the {rbf}% rebate (standard {pct(BF_TAKER)})",
     ))
     return out
 
