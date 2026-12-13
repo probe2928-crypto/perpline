@@ -99,6 +99,10 @@
 2026-12-12 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 1 계속 보관
 2026-12-12 | 숫자(Savri 7일, 12/5~12/10 완료일 6일 관측) | - | - | 방문 32·페이지뷰 33·이탈 31 · 가입 클릭 목표 30일 누적 8(12/11 기록 6 대비 +2, 7일치만 분리 확인 불가) · 페이백 신청 클릭 누적 1 · 유입(referrer): direct 29·aads 3·perpline.tech 1 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · Savri 통계는 12/30까지
 
+2026-12-13 | X @chainbrief_hq (Typefully 예약 12521672·12548627·12551115·12576913·12604611·12604612) | 예약 보류 | - | 12월 Typefully 한도 소진(remaining 0, 리셋 1/1)이라 본부가 12/12 14:40 V·W·X·Y·Z·U 6건을 2027-01-02~01-07 10:13 KST로 옮김(ORDERS 12/12 '새 예약 금지'). 12/13 V 게시 안 됨 · 새 예약 만들지 않음(만들면 error). 12/14~12/16 예약 0건 — 세준이 Typefully 플랜 한도를 올리면 그날 바로 채움
+2026-12-13 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 글 4 신규 저장
+2026-12-13 | 숫자(Savri 7일, 12/6~12/11 완료일 6일 관측) | - | - | 방문 37·페이지뷰 59·이탈 35 · 가입 클릭 목표 7일 2·페이백 신청 클릭 1 · 유입(referrer): direct 37·perpline.tech 2 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · Savri 통계는 12/30까지
+
 ## 대기 글 (브라우저 연결되면 채널당 하루 1건씩 게시)
 공통 규칙(12/10 추가): 예약 전 모든 트윗을 URL=23자로 환산해 280자 이하인지 검사한다(S·M 3번 트윗이 284·초과로 실패한 전례). 링크·면책 든 마지막 트윗이 가장 길어지기 쉬우니 275자 안쪽으로 쓴다.
 공통: 광고 문구·수익 약속·가격 예측 금지. 마지막 줄에만 링크. utm_source는 게시 채널명으로 교체.
@@ -140,3 +144,17 @@ Check the live funding rate on your exchange before holding overnight.
 
 Not available in South Korea or the US. Leveraged trading can lose all your margin.
 How funding works: https://perpline.tech/guides/how-funding-fees-work.html?utm_source=x
+
+### 대기 4 — X / 텔레그램용 (가이드: lowest-futures-fees) · 12/13 작성
+A 30-second check on your own futures fees: divide total fees paid last month by total volume traded. That's your effective rate.
+
+Example: $90 in fees on $200,000 of volume = 0.045%.
+
+(2/3)
+Compare it with your exchange's list rates (example: 0.02% maker / 0.05% taker). Close to the taker rate means you mostly take liquidity. Closer to the maker rate means limit orders are doing the work.
+
+(3/3)
+A rebate changes the net. At an example 40% rebate, that $90 becomes $54 (0.027%). Funding is separate.
+
+Not available in South Korea or the US. Leveraged trading can lose all your margin.
+https://perpline.tech/guides/lowest-futures-fees.html?utm_source=x
