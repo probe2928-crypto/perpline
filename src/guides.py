@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -5201,6 +5201,118 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="blofin sign up",
         body=body44, faqs=faqs44, signup=sign44,
         side_big=p4(net(BF_TAKER, rbf)), side_label=f"BloFin taker you effectively pay after the {rbf}% rebate (standard {pct(BF_TAKER)})",
+    ))
+    # ---- BloFin vs Bitget futures fees (2026-12-13, 서이오) ------------------------------------------
+    # Target query: "blofin vs bitget" / "bitget vs blofin" (12/13 SERP: iseoptions, airdropalert, cryptofeediscount, cryptowinrate,
+    #  madeonsol, sourceforge, bitdegree stubs — none doing the dollar maths after rebates).
+    # No new numbers. 12/13 re-read of both official pages was blocked (fetch permission), so each fact keeps its check date:
+    #  BloFin (blofin.com/en/fees, BF_CALC, BF_ACAD checked 12 Dec 2026): Regular 0.02/0.06, VIP1 0.006/0.05 at 10M futures OR 1M
+    #   spot OR 50K assets, fee = notional x rate, leverage does not change it, funding 00/08/16 UTC+8, deposits free.
+    #   UID under username in Account & Security (BS_ACAD, checked 13 Dec 2026).
+    #  Bitget (FAQ 12560603892734, updated 20 Aug 2026, checked 23 Nov 2026): standard futures 0.02/0.06, spot 0.1/0.1,
+    #   VIP by volume/assets/BGB, funding every 8 hours; UID steps (12560603808647, checked 19/23 Nov 2026).
+    #  Bitget VIP rates and both liquidation rules not verified -> not stated.
+    xf45, xg45 = V["blofin"], V["bitget"]
+    assert (xf45["maker"], xf45["taker"]) == (BF_MAKER, BF_TAKER), "BloFin fee in VENUES no longer matches the verified numbers"
+    assert (xg45["maker"], xg45["taker"]) == (MAKER, TAKER) == (0.02, 0.06), "Bitget fee in VENUES no longer matches the verified numbers"
+    rf45, rg45 = xf45["rebate"], xg45["rebate"]
+    assert rf45 > rg45, "rebate order changed: rewrite the prose (BloFin assumed higher)"
+    BG45_FAQ = "https://www.bitget.com/support/articles/12560603892734"
+    BG45_UID = "https://www.bitget.com/support/articles/12560603808647"
+    sign45f, sign45g = link(xf45, "guide-blofin-vs-bitget"), link(xg45, "guide-blofin-vs-bitget")
+    def s45(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    pos45, n45 = 5000, 20
+    fn_m, fn_t = net(BF_MAKER, rf45), net(BF_TAKER, rf45)
+    gn_m, gn_t = net(MAKER, rg45), net(TAKER, rg45)
+    rows45, diff45 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        lst = pos45 * (BF_MAKER * k + BF_TAKER * (2 - k)) / 100 * n45
+        f_, g_ = lst * (1 - rf45 / 100), lst * (1 - rg45 / 100)
+        diff45.append(g_ - f_)
+        rows45 += f"<tr><td>{h}</td><td>{s45(lst)}</td><td>{s45(g_)}</td><td><b>{s45(f_)}</b></td><td>{s45(g_ - f_)}</td></tr>"
+    yr45 = diff45[1] * 12
+    vol45 = pos45 * 2 * n45
+    body45 = f"""
+<h2>The short version</h2>
+<p>On paper, BloFin and Bitget charge exactly the same for perpetual futures. A regular BloFin account and a standard Bitget account both pay <b>{pct(MAKER)} for maker orders and {pct(TAKER)} for taker orders</b> on USDT-margined perpetuals. Both work the fee out on the full position value, both charge it on the way in and on the way out, and on both the taker rate is three times the maker rate. If you compare the two on their published fee pages alone, there is nothing to choose between them.</p>
+<p>The difference shows up after a rebate. Through {config['brand']}, {rf45}% of your BloFin futures fees and {rg45}% of your Bitget futures fees come back in USDT every Monday. That puts the taker rate you effectively pay at <b>{p4(fn_t)} on BloFin</b> against <b>{p4(gn_t)} on Bitget</b>, and the maker rate at {p4(fn_m)} against {p4(gn_m)}. Same list price, so the larger rebate wins on every fill.</p>
+<p class="src">Sources: <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin Fee Schedule</a> (checked 12 Dec 2026) and <a href="{BG45_FAQ}" target="_blank" rel="noopener">Bitget Trading Fees FAQ</a> (updated 20 Aug 2026, checked 23 Nov 2026). We could not re-open either page on 13 Dec 2026, so each figure carries the date we actually read it. The rate in your own logged-in order panel always takes precedence.</p>
+
+<h2>Fees side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>BloFin (Regular)</td><td>{pct(BF_MAKER)}</td><td>{pct(BF_TAKER)}</td><td>{rf45}%</td><td>{p4(fn_m)}</td><td>{p4(fn_t)}</td></tr>
+    <tr><td>Bitget (standard)</td><td>{pct(MAKER)}</td><td>{pct(TAKER)}</td><td>{rg45}%</td><td>{p4(gn_m)}</td><td>{p4(gn_t)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links.</p>
+<p>The fee basis is the same on both venues. BloFin's help centre writes it as <i>position notional × fee rate</i>, where notional is contract value × number of contracts × average fill price, and states that leverage does not change the fee. Bitget's fee guide puts it as order value × fee rate. In practice that means a {s45(250)} margin at 20x is a {s45(pos45)} position, and every fill is charged on {s45(pos45)}: {s45(pos45 * TAKER / 100)} for a taker fill and {s45(pos45 * MAKER / 100)} for a maker fill, on either exchange, before any rebate. Our guide to <a href="futures-fees-leverage.html">futures fees and leverage</a> shows what that does to a small account.</p>
+<p class="src">Fee basis: <a href="{BF_CALC}" target="_blank" rel="noopener">BloFin: How are Futures Transaction Fees Calculated?</a> (dated 15 Jul 2026, checked 12 Dec 2026).</p>
+
+<h2>One month of trading on each</h2>
+<p>A gap of {p4(gn_t - fn_t)} per taker fill is hard to feel, so here is a month. Take a trader who opens and closes a {s45(pos45)} position {n45} times, roughly once every working day. That is {s45(vol45)} of futures volume, far below where either exchange starts handing out VIP rates, so both accounts stay at their entry rates.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>List price (both)</th><th>Bitget after {rg45}%</th><th>BloFin after {rf45}%</th><th>BloFin saves</th></tr></thead>
+  <tbody>{rows45}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, VIP or token discounts and promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>The middle row is how most people actually trade: a resting limit order to get in, then a market order or a triggered stop to get out. On that habit BloFin works out {s45(diff45[1])} a month cheaper, or about {s45(yr45)} over a year, purely because of the rebate share. Notice, though, that the gap between the top and bottom rows on either exchange is bigger than the gap between the exchanges. Moving from market orders to limit orders saves more than moving venue. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders land on which side of the fee, including when a limit order still fills as taker.</p>
+
+<h2>VIP tiers: where the two schedules part ways</h2>
+<p>BloFin publishes its whole ladder. The first step, VIP 1, cuts the rate to {p4(0.006)} maker and {p4(0.05)} taker, and you reach it with any one of 10 million USDT of 30-day futures volume, 1 million USDT of spot volume or 50,000 USDT held on the exchange. Levels refresh daily at 01:00 UTC. For the trader above that is roughly fifty times their monthly volume, and the asset route means parking 50,000 USDT on a single exchange, which is a risk of its own. It is also worth seeing that the rebated Regular taker rate, {p4(fn_t)}, is already lower than BloFin's VIP 1 taker rate.</p>
+<p>Bitget says its VIP levels depend on trading volume, assets or holdings of its BGB token, and that holding BGB can bring further discounts. We have not quoted a Bitget VIP rate here because we did not read a current futures tier table on Bitget's own pages. If you already trade at VIP size, compare your actual tier on each exchange rather than the entry rates in this guide.</p>
+<p class="src">BloFin tiers from the <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin Fee Schedule</a> (checked 12 Dec 2026). Bitget VIP basis from the <a href="{BG45_FAQ}" target="_blank" rel="noopener">Bitget Trading Fees FAQ</a> (checked 23 Nov 2026).</p>
+
+<h2>Funding is separate on both</h2>
+<p>Perpetuals also carry funding, a payment between long and short holders that keeps the contract price near spot. It is your position value times the live funding rate, and it passes from trader to trader rather than to the exchange, so no rebate applies to it on either venue. BloFin settles at 00:00, 08:00 and 16:00 UTC+8 (16:00, 00:00 and 08:00 UTC). Bitget's FAQ says funding is exchanged every eight hours. At an illustrative rate of 0.01%, a {s45(pos45)} position pays or receives {s45(pos45 * 0.0001)} per settlement; real rates can be far larger when the market leans one way. For a position held over several days, the live rate on the contract page can matter more than the fee gap above. The <a href="how-funding-fees-work.html">funding fees guide</a> covers the mechanics. We did not confirm either exchange's liquidation fee rule for this guide, so we leave it out rather than guess.</p>
+<p class="src">Funding: <a href="{BF_ACAD}" target="_blank" rel="noopener">BloFin Academy: BloFin fee structure</a> (26 May 2026, checked 12 Dec 2026) and the <a href="{BG45_FAQ}" target="_blank" rel="noopener">Bitget Trading Fees FAQ</a> (checked 23 Nov 2026).</p>
+
+<h2>So which one?</h2>
+<p>On fees alone, BloFin. With identical list prices and a {rf45}% against {rg45}% rebate, it costs less on every maker fill and every taker fill: {s45(pos45 * (gn_t - fn_t) / 100)} less per {s45(pos45)} taker fill.</p>
+<p>Fees are not the whole decision. Bitget has a larger product range, including copy trading and <a href="bitget-stock-perps-fees.html">stock perpetuals</a>, and some traders will value that over a few dollars a month. Check that the exchange serves your country, lists the contracts you trade and supports the order types you rely on. If you already have an account you are happy with, remember a rebate only works on a new account opened through a referral link. For each venue in depth, read the <a href="blofin-futures-fees.html">BloFin futures fees guide</a> and the <a href="bitget-futures-fees.html">Bitget futures fees guide</a>, or see <a href="bitget-vs-bitunix-futures-fees.html">Bitget vs Bitunix</a>, which shares the same {pct(TAKER)} headline taker rate. To compare every venue we list, use the <a href="../index.html#venues">exchange ranking</a> or put your own numbers into the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>BloFin and Bitget each decide where they operate. Read their terms for your country of residence first.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign45f}" target="_blank" rel="sponsored nofollow noopener">Sign up to BloFin ({rf45}% back)</a> or <a href="{sign45g}" target="_blank" rel="sponsored nofollow noopener">sign up to Bitget ({rg45}% back)</a>. The referral is carried by the link, so there is nothing to type. It only works for a new account, not one you already have. Step-by-step help: <a href="blofin-sign-up.html">BloFin sign-up guide</a> · <a href="bitget-sign-up.html">Bitget sign-up guide</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication and complete identity verification if the exchange asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>BloFin website: open Account &amp; Security from the avatar menu; the UID sits under your username. BloFin app: tap the BloFin logo on the home screen. Bitget website: hover over the profile icon at the top right and click the UID to copy it. Bitget app: tap the profile icon at the top left of the Home page, then Profile.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "BloFin + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">UID steps from <a href="{BS_ACAD}" target="_blank" rel="noopener">BloFin Academy: How to create a BloFin account</a> (checked 13 Dec 2026) and <a href="{BG45_UID}" target="_blank" rel="noopener">Bitget: How to check your Bitget account UID</a> (checked 23 Nov 2026). More: <a href="../exchanges/blofin.html">BloFin referral page</a> · <a href="../exchanges/bitget.html">Bitget referral page</a> · <a href="bitget-uid.html">How to find your Bitget UID</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">BloFin and Bitget each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs45 = [
+        ("Is BloFin or Bitget cheaper for futures trading?",
+         f"At list price they are the same: {pct(MAKER)} maker and {pct(TAKER)} taker on a regular BloFin account and a standard Bitget account. After {config['brand']}'s rebates ({rf45}% on BloFin, {rg45}% on Bitget), the effective taker rate is {p4(fn_t)} on BloFin and {p4(gn_t)} on Bitget, and maker is {p4(fn_m)} against {p4(gn_m)}. Rates from each exchange's own fee pages, checked 23 November and 12 December 2026."),
+        ("Does leverage change the fee on BloFin or Bitget?",
+         "Not the rate. Both charge the fee on the full position value, so more leverage on the same margin means a bigger position and a bigger fee in dollars. BloFin's help centre states that leverage does not change the fee for a given position."),
+        ("Does the rebate cover funding fees on BloFin or Bitget?",
+         "No. Funding passes between long and short holders, three times a day on BloFin and every 8 hours on Bitget, and it is not a fee paid to the exchange. Only trading fees are rebated."),
+    ]
+    out.append(dict(
+        slug="blofin-vs-bitget-futures-fees",
+        venue=xf45,
+        title=f"BloFin vs Bitget Futures Fees 2026: Same List Price, Different Real Cost | {config['brand']}",
+        h1="BloFin vs Bitget: <em>the same price tag, a different bill.</em>",
+        crumb="BloFin vs Bitget fees",
+        desc=(f"BloFin vs Bitget futures fees: both {pct(MAKER)} maker / {pct(TAKER)} taker. A month of trades in dollars, VIP tiers, "
+              f"funding, and the rate you pay after {rf45}% / {rg45}% rebates."),
+        lede=(f"Both exchanges charge {pct(MAKER)} to make and {pct(TAKER)} to take. With a {rf45}% rebate on BloFin and {rg45}% on Bitget, "
+              "one of them ends up cheaper on every fill. Here is the gap per trade and per month."),
+        published="2026-12-13", modified="2026-12-13", checked="23 Nov – 12 Dec 2026",
+        keyword="blofin vs bitget",
+        body=body45, faqs=faqs45, signup=sign45f,
+        side_big=p4(fn_t), side_label=f"BloFin taker you effectively pay after the {rf45}% rebate (Bitget: {p4(gn_t)})",
     ))
     return out
 
