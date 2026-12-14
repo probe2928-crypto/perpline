@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -5313,6 +5313,124 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="blofin vs bitget",
         body=body45, faqs=faqs45, signup=sign45f,
         side_big=p4(fn_t), side_label=f"BloFin taker you effectively pay after the {rf45}% rebate (Bitget: {p4(gn_t)})",
+    ))
+    # ---- Binance vs OKX futures fees (2026-12-14, 서이오) ---------------------------------------------
+    # Target query: "binance vs okx fees" / "okx vs binance futures fees" (12/14 SERP: OKX Learn "crypto futures fees compared"
+    #  in a dozen locales + cryptoslate overview; no page doing the dollar maths after a rebate).
+    # No new numbers. 12/14 re-read of the official pages was blocked (fetch permission), so each fact keeps its check date:
+    #  Binance (BN_FEES updated 2026-05-01, BN_WHAT 2026-01-05, BN_FUND 2026-03-06, all checked 11 Dec 2026): Regular User example
+    #   0.02/0.05, BNB -10% on standard USDS-M fees (BNB in the USDS-M futures wallet), commission = notional x rate on every fill,
+    #   funding default 8h 00/08/16 UTC (some 4h), cap/floor -> 1h since 2025-05-02, back to 4h after 16 calm cycles since 2026-01-02,
+    #   interest 0.01%/8h, no Binance fee on funding; insurance clearance fee on liquidation. Live tier table unread.
+    #  OKX (OKX_CALC updated 2026-08-26, OKX_RULES_US 2026-09-09, OKX_VIPN 2026-03-24, OKX_FUND 2026-10-28, read 1 Dec 2026):
+    #   Lv1 0.02/0.05, fee = contract value x contracts x price x rate, liquidation charged at taker rate, VIP by assets OR 30-day
+    #   volume (best applies), Regular volume trigger < 5,000,000 USD, funding default 8h 00/08/16 UTC (1/2/4h possible), interest
+    #   0.01%, no service fee. UID steps OKX_UID (checked 20 Nov 2026). OKB discounts and VIP rates not verified -> not stated.
+    xb46, xo46 = V["binance"], V["okx"]
+    assert (xb46["maker"], xb46["taker"]) == (BN_MAKER, BN_TAKER) == (O_MAKER, O_TAKER), "Binance/OKX fee in VENUES no longer matches the verified numbers"
+    rb46, ro46 = xb46["rebate"], xo46["rebate"]
+    assert rb46 > ro46, "rebate order changed: rewrite the prose (Binance assumed higher)"
+    sign46b, sign46o = link(xb46, "guide-binance-vs-okx"), link(xo46, "guide-binance-vs-okx")
+    def s46(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p46(x): return f"{x:.4f}".rstrip("0").rstrip(".") + "%"
+    pos46, n46 = 5000, 20
+    bn_m46, bn_t46 = net(BN_MAKER, rb46), net(BN_TAKER, rb46)
+    ok_m46, ok_t46 = net(O_MAKER, ro46), net(O_TAKER, ro46)
+    bnb46 = 1 - BN_BNB / 100
+    rows46, diff46 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        lst = pos46 * (BN_MAKER * k + BN_TAKER * (2 - k)) / 100 * n46
+        o_, b_ = lst * (1 - ro46 / 100), lst * (1 - rb46 / 100)
+        bb_ = lst * bnb46 * (1 - rb46 / 100)
+        diff46.append(o_ - b_)
+        rows46 += f"<tr><td>{h}</td><td>{s46(lst)}</td><td>{s46(o_)}</td><td><b>{s46(b_)}</b></td><td>{s46(bb_)}</td></tr>"
+    yr46 = diff46[1] * 12
+    vol46 = pos46 * 2 * n46
+    body46 = f"""
+<h2>The short version</h2>
+<p>Binance and OKX publish the same entry-level price for perpetual futures. A regular Binance account and an OKX account at fee level Lv1 both pay <b>{pct(BN_MAKER)} for maker orders and {pct(BN_TAKER)} for taker orders</b>. Both charge the fee on the full position value, on the way in and again on the way out. Compare the two fee pages and there is nothing between them.</p>
+<p>Two things split them. Binance takes {BN_BNB}% off standard USDⓈ-M futures fees paid in BNB, and OKX has no equivalent that we have confirmed. And through {config['brand']}, {rb46}% of your Binance futures fees and {ro46}% of your OKX futures fees come back in USDT every Monday. That puts the taker rate you effectively pay at <b>{p46(bn_t46)} on Binance</b> against <b>{p46(ok_t46)} on OKX</b>, and the maker rate at {p46(bn_m46)} against {p46(ok_m46)}, before any BNB discount.</p>
+<p class="src">Sources: <a href="{BN_FEES}" target="_blank" rel="noopener">Binance Futures Fee Structure &amp; Fee Calculations</a> (updated 1 May 2026, checked 11 Dec 2026) and <a href="{OKX_CALC}" target="_blank" rel="noopener">OKX: How are futures trading fees calculated?</a> (updated 26 Aug 2026, read 1 Dec 2026). We could not re-open either page on 14 Dec 2026, so each figure carries the date we actually read it. Binance labels its rates as an example and keeps the live table on a separate <a href="{BN_TABLE}" target="_blank" rel="noopener">fee-rate page</a>; the rate in your own order panel always wins.</p>
+
+<h2>Fees side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>Binance (regular)</td><td>{pct(BN_MAKER)}</td><td>{pct(BN_TAKER)}</td><td>{rb46}%</td><td>{p46(bn_m46)}</td><td>{p46(bn_t46)}</td></tr>
+    <tr><td>Binance, fees in BNB</td><td>{p46(BN_MAKER * bnb46)}</td><td>{p46(BN_TAKER * bnb46)}</td><td>{rb46}%</td><td>{p46(BN_MAKER * bnb46 * (1 - rb46 / 100))}</td><td>{p46(BN_TAKER * bnb46 * (1 - rb46 / 100))}</td></tr>
+    <tr><td>OKX (Lv1)</td><td>{pct(O_MAKER)}</td><td>{pct(O_TAKER)}</td><td>{ro46}%</td><td>{p46(ok_m46)}</td><td>{p46(ok_t46)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links. The rebate is a share of the fee you actually paid, so with BNB switched on it is {rb46}% of the discounted fee.</p>
+<p>The way each exchange arrives at a fee is the same in substance. Binance writes it as <i>notional value × fee rate</i>. OKX writes it as contract value × number of contracts × price × fee rate, which is the same position value spelled out. Leverage is in neither formula. A {s46(250)} margin at 20x is a {s46(pos46)} position, and every fill is charged on {s46(pos46)}: {s46(pos46 * BN_TAKER / 100)} for a taker fill and {s46(pos46 * BN_MAKER / 100)} for a maker fill on either venue, before any discount. Our guide to <a href="futures-fees-leverage.html">futures fees and leverage</a> shows what that does to a small account.</p>
+
+<h2>One month of trading on each</h2>
+<p>Take a trader who opens and closes a {s46(pos46)} position {n46} times a month, about once every working day. That is {s46(vol46)} of futures volume, well inside the entry tier on both exchanges. OKX, for example, keeps an account at the Regular level below 5,000,000 USD of 30-day volume unless its assets qualify it for more.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>List price (both)</th><th>OKX after {ro46}%</th><th>Binance after {rb46}%</th><th>Binance, BNB + {rb46}%</th></tr></thead>
+  <tbody>{rows46}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, VIP tiers and other promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>The middle row is how most people trade: a resting limit order to get in, then a market order or a triggered stop to get out. On that habit Binance works out {s46(diff46[1])} a month cheaper than OKX from the rebate share alone, about {s46(yr46)} over a year. Paying in BNB widens the gap a little more, but holding BNB means holding a coin whose price moves, so it is not free money. And look down each column: switching from market to limit orders saves more than switching exchange. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains when a limit order still fills as taker.</p>
+
+<h2>The BNB discount, in practice</h2>
+<p>Binance applies the {BN_BNB}% discount when the BNB sits in your USDⓈ-M futures wallet and covers the fee. If it does not, the fee is taken in USDT at the full rate. Keep a small buffer there rather than in your spot wallet if you use it. We have not confirmed a matching OKB discount on OKX futures, so we have left it out; if you hold OKB, check OKX's fee page for your account.</p>
+
+<h2>VIP tiers</h2>
+<p>OKX sets your level from either your assets on the exchange or your 30-day trading volume, and the better of the two applies. Binance says its futures fees vary by VIP level but keeps the current table on a page that loads by script and showed us no numbers, so we have not quoted any tier rates for either exchange. If you already trade at VIP size, compare the tier you actually hold on each venue, not the entry rates here.</p>
+<p class="src">OKX VIP rules from the <a href="{OKX_RULES_US}" target="_blank" rel="noopener">OKX Trading Fee Rules FAQ</a> (updated 9 Sep 2026) and the <a href="{OKX_VIPN}" target="_blank" rel="noopener">VIP threshold notice</a> (24 Mar 2026), read 1 Dec 2026.</p>
+
+<h2>Funding and liquidation</h2>
+<p>Funding is the payment that passes between long and short holders to keep a perpetual near the spot price. On both exchanges the default is every eight hours at 00:00, 08:00 and 16:00 UTC, the default interest component is 0.01% per interval, and the exchange takes no cut. You only pay or receive it if you hold a position at the settlement time. Because the money goes from trader to trader, no rebate applies to it on either venue. At an illustrative 0.01%, a {s46(pos46)} position pays or receives {s46(pos46 * 0.0001)} per settlement; real rates can be far larger when the market leans one way.</p>
+<p>The intervals can change. OKX says a contract can settle every one, two or four hours. Binance runs some contracts every four hours, moves a contract to hourly settlement when its last funding hit the cap or floor, and moves it back to four hours after 16 calm cycles. For a position held over days, the live funding rate on the contract page can matter more than the fee gap above. See <a href="how-funding-fees-work.html">how funding fees work</a>.</p>
+<p>Liquidation is costed differently. OKX charges a forced liquidation at the current taker rate. Binance takes an insurance clearance fee on a forced liquidation. Either way, liquidation is the most expensive way to leave a trade.</p>
+<p class="src">Funding: <a href="{BN_FUND}" target="_blank" rel="noopener">Introduction to Binance Futures Funding Rates</a> (updated 6 Mar 2026, checked 11 Dec 2026) and <a href="{OKX_FUND}" target="_blank" rel="noopener">OKX perpetual funding fee mechanism</a> (updated 28 Oct 2026, read 1 Dec 2026). Liquidation: <a href="{BN_WHAT}" target="_blank" rel="noopener">What Fees are Generated in Binance Futures Trading?</a> (checked 11 Dec 2026) and the <a href="{OKX_RULES_US}" target="_blank" rel="noopener">OKX Trading Fee Rules FAQ</a> (read 1 Dec 2026).</p>
+
+<h2>So which one?</h2>
+<p>On fees alone, Binance. With identical entry rates and a {rb46}% against {ro46}% rebate, it costs {s46(pos46 * (ok_t46 - bn_t46) / 100)} less per {s46(pos46)} taker fill and {s46(pos46 * (ok_m46 - bn_m46) / 100)} less per maker fill, and the BNB option adds a little on top.</p>
+<p>Fees are rarely the whole decision. Both exchanges run separate regional entities with their own rules, so check which one serves the country you live in, whether it lists the contracts you trade, and whether you are happy holding funds there. If you already have an account you like on one of them, remember a rebate only works on a new account opened through a referral link. For each venue in depth, read the <a href="binance-futures-fees.html">Binance futures fees guide</a> and the <a href="okx-futures-fees.html">OKX futures fees guide</a>, or see <a href="okx-vs-bitget-futures-fees.html">OKX vs Bitget</a>. To compare every venue we list, use the <a href="../index.html#venues">exchange ranking</a> or the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>Binance and OKX each decide where they operate, and some countries have a local entity with different rules. Read their terms for your country of residence first.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign46b}" target="_blank" rel="sponsored nofollow noopener">Sign up to Binance ({rb46}% back)</a> or <a href="{sign46o}" target="_blank" rel="sponsored nofollow noopener">sign up to OKX ({ro46}% back)</a>. The referral is carried by the link, so there is nothing to type. It only works for a new account. Step-by-step help for OKX: <a href="okx-sign-up.html">OKX sign-up guide</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication and complete the identity check the exchange asks for before you deposit.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Binance: the user ID shown in your account profile; message us if you cannot find it. OKX website: hover over the profile option, or open Profile &gt; Personal info and use the copy button. OKX app: open the menu to reach the User Center; the UID is in the Profile section.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "Binance + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">OKX UID steps from <a href="{OKX_UID}" target="_blank" rel="noopener">How do I find my user ID (UID)?</a> (checked 20 Nov 2026). More: <a href="../exchanges/binance.html">Binance referral page</a> · <a href="../exchanges/okx.html">OKX referral page</a> · <a href="okx-uid.html">How to find your OKX UID</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Binance and OKX each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs46 = [
+        ("Is Binance or OKX cheaper for futures trading?",
+         f"At the entry level they charge the same: {pct(BN_MAKER)} maker and {pct(BN_TAKER)} taker for a regular Binance account and an OKX Lv1 account. After {config['brand']}'s rebates ({rb46}% on Binance, {ro46}% on OKX) the effective taker rate is {p46(bn_t46)} on Binance and {p46(ok_t46)} on OKX, and paying Binance fees in BNB takes a further {BN_BNB}% off. Rates from each exchange's own help pages, read 1 and 11 December 2026."),
+        ("Does leverage change futures fees on Binance or OKX?",
+         "Not the rate. Both charge the fee on the full position value, so more leverage on the same margin means a bigger position and a bigger fee in dollars, paid on opening and again on closing."),
+        ("Does the rebate cover funding fees on Binance or OKX?",
+         "No. Funding passes between long and short holders, by default every 8 hours on both exchanges, and neither exchange takes a fee from it. Only trading fees are rebated."),
+    ]
+    out.append(dict(
+        slug="binance-vs-okx-futures-fees",
+        venue=xb46,
+        title=f"Binance vs OKX Futures Fees 2026: Same Rates, Different Real Cost | {config['brand']}",
+        h1="Binance vs OKX: <em>one price list, two different bills.</em>",
+        crumb="Binance vs OKX fees",
+        desc=(f"Binance vs OKX futures fees: both {pct(BN_MAKER)} maker / {pct(BN_TAKER)} taker at entry level. BNB discount, "
+              f"a month of trades in dollars, funding, and the rate after {rb46}% / {ro46}% rebates."),
+        lede=(f"Both exchanges charge {pct(BN_MAKER)} to make and {pct(BN_TAKER)} to take. A BNB discount and a {rb46}% versus {ro46}% rebate "
+              "decide which one is cheaper in practice. Here is the gap per fill and per month."),
+        published="2026-12-14", modified="2026-12-14", checked="1 – 11 Dec 2026",
+        keyword="binance vs okx",
+        body=body46, faqs=faqs46, signup=sign46b,
+        side_big=p46(bn_t46), side_label=f"Binance taker you effectively pay after the {rb46}% rebate (OKX: {p46(ok_t46)})",
     ))
     return out
 
