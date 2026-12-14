@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -5431,6 +5431,121 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="binance vs okx",
         body=body46, faqs=faqs46, signup=sign46b,
         side_big=p46(bn_t46), side_label=f"Binance taker you effectively pay after the {rb46}% rebate (OKX: {p46(ok_t46)})",
+    ))
+    # ---- BloFin vs OKX futures fees (2026-12-14, 서이오) ----------------------------------------------
+    # Target query: "blofin vs okx" / "okx vs blofin fees" (12/14 SERP: airdropalert, iseoptions, cryptowinrate, madeonsol,
+    #  bitdegree stubs + BloFin's own academy comparison — none doing the dollar maths after a rebate).
+    # No new numbers. 12/14 re-read of the official pages was blocked (fetch permission), so each fact keeps its check date:
+    #  BloFin (BF_FEES, BF_CALC, BF_ACAD checked 12 Dec 2026): Regular 0.02/0.06, VIP1 0.006/0.05 at 10M futures OR 1M spot OR
+    #   50K assets, refresh 01:00 UTC, fee = notional x rate, leverage does not change it, funding 00/08/16 UTC+8 (=16/00/08 UTC).
+    #   UID under username in Account & Security, app: tap BloFin logo (BS_ACAD, checked 13 Dec 2026).
+    #  OKX (OKX_CALC updated 2026-08-26, OKX_RULES_US 2026-09-09, OKX_VIPN 2026-03-24, OKX_FUND 2026-10-28, read 1 Dec 2026):
+    #   Lv1 0.02/0.05, liquidation at taker rate, VIP by assets OR 30-day volume (better applies), Regular below 5,000,000 USD,
+    #   funding default 8h 00/08/16 UTC (1/2/4h possible), no service fee. UID steps OKX_UID (checked 20 Nov 2026).
+    #  OKX VIP rates, OKB discount and BloFin liquidation rule not verified -> not stated.
+    xf47, xo47 = V["blofin"], V["okx"]
+    assert (xf47["maker"], xf47["taker"]) == (BF_MAKER, BF_TAKER) == (0.02, 0.06), "BloFin fee in VENUES no longer matches the verified numbers"
+    assert (xo47["maker"], xo47["taker"]) == (O_MAKER, O_TAKER) == (0.02, 0.05), "OKX fee in VENUES no longer matches the verified numbers"
+    rf47, ro47 = xf47["rebate"], xo47["rebate"]
+    fn_m47, fn_t47 = net(BF_MAKER, rf47), net(BF_TAKER, rf47)
+    on_m47, on_t47 = net(O_MAKER, ro47), net(O_TAKER, ro47)
+    assert fn_t47 < on_t47 and fn_m47 < on_m47, "after-rebate order changed: rewrite the prose (BloFin assumed cheaper on both sides)"
+    sign47f, sign47o = link(xf47, "guide-blofin-vs-okx"), link(xo47, "guide-blofin-vs-okx")
+    def s47(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p47(x): return f"{x:.4f}".rstrip("0").rstrip(".") + "%"
+    pos47, n47 = 5000, 20
+    rows47, diff47 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        lf = pos47 * (BF_MAKER * k + BF_TAKER * (2 - k)) / 100 * n47
+        lo = pos47 * (O_MAKER * k + O_TAKER * (2 - k)) / 100 * n47
+        f_, o_ = lf * (1 - rf47 / 100), lo * (1 - ro47 / 100)
+        diff47.append(o_ - f_)
+        rows47 += f"<tr><td>{h}</td><td>{s47(lf)} / {s47(lo)}</td><td>{s47(o_)}</td><td><b>{s47(f_)}</b></td><td>{s47(o_ - f_)}</td></tr>"
+    assert all(d > 0 for d in diff47), "monthly winner changed: rewrite the prose"
+    yr47 = diff47[1] * 12
+    vol47 = pos47 * 2 * n47
+    body47 = f"""
+<h2>The short version</h2>
+<p>Read the two fee pages side by side and OKX looks like the cheaper place to trade perpetual futures. Both charge <b>{pct(O_MAKER)} for maker orders</b> at entry level, but an OKX account at fee level Lv1 pays <b>{pct(O_TAKER)} as a taker</b>, while a regular BloFin account pays <b>{pct(BF_TAKER)}</b>. On a market order, OKX's list price is a sixth lower.</p>
+<p>A rebate turns that around. Through {config['brand']}, {rf47}% of your BloFin futures fees and {ro47}% of your OKX futures fees come back in USDT every Monday. After that, the taker rate you effectively pay is <b>{p47(fn_t47)} on BloFin</b> against <b>{p47(on_t47)} on OKX</b>, and the maker rate is {p47(fn_m47)} against {p47(on_m47)}. The exchange with the higher sticker price ends up with the smaller bill on both sides of the order book.</p>
+<p class="src">Sources: <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin Fee Schedule</a> (checked 12 Dec 2026) and <a href="{OKX_CALC}" target="_blank" rel="noopener">OKX: How are futures trading fees calculated?</a> (updated 26 Aug 2026, read 1 Dec 2026). We could not re-open either page on 14 Dec 2026, so each figure carries the date we actually read it. The rate in your own logged-in order panel always takes precedence.</p>
+
+<h2>Fees side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>BloFin (Regular)</td><td>{pct(BF_MAKER)}</td><td>{pct(BF_TAKER)}</td><td>{rf47}%</td><td>{p47(fn_m47)}</td><td>{p47(fn_t47)}</td></tr>
+    <tr><td>OKX (Lv1)</td><td>{pct(O_MAKER)}</td><td>{pct(O_TAKER)}</td><td>{ro47}%</td><td>{p47(on_m47)}</td><td>{p47(on_t47)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links.</p>
+<p>Both exchanges work the fee out the same way. BloFin's help centre writes it as <i>position notional × fee rate</i> and states that leverage does not change the fee. OKX writes it as contract value × number of contracts × price × fee rate, which is the same position value spelled out. So a {s47(250)} margin at 20x is a {s47(pos47)} position, and each fill is charged on {s47(pos47)}. Before any rebate a taker fill costs {s47(pos47 * BF_TAKER / 100)} on BloFin and {s47(pos47 * O_TAKER / 100)} on OKX; a maker fill costs {s47(pos47 * O_MAKER / 100)} on either. You pay on the way in and again on the way out. Our guide to <a href="futures-fees-leverage.html">futures fees and leverage</a> shows what that does to a small account.</p>
+<p class="src">Fee basis: <a href="{BF_CALC}" target="_blank" rel="noopener">BloFin: How are Futures Transaction Fees Calculated?</a> (dated 15 Jul 2026, checked 12 Dec 2026) and <a href="{OKX_CALC}" target="_blank" rel="noopener">OKX help centre</a> (read 1 Dec 2026).</p>
+
+<h2>One month of trading on each</h2>
+<p>Per-fill differences of a few thousandths of a percent are hard to feel, so here is a month. Take a trader who opens and closes a {s47(pos47)} position {n47} times, roughly once every working day. That is {s47(vol47)} of futures volume. OKX keeps an account at its Regular level below 5,000,000 USD of 30-day volume unless its assets qualify it for more, and BloFin's first VIP step needs 10 million USDT, so both accounts stay at entry rates.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>List price (BloFin / OKX)</th><th>OKX after {ro47}%</th><th>BloFin after {rf47}%</th><th>BloFin saves</th></tr></thead>
+  <tbody>{rows47}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, VIP or token discounts and promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>Before the rebate, OKX is cheaper on every habit that uses market orders. After it, BloFin is cheaper on all three. On the middle row, which is how most people trade (a resting limit order in, a market order or triggered stop out), BloFin works out {s47(diff47[1])} a month cheaper, or about {s47(yr47)} over a year at that pace. That is not a fortune. Notice that the gap between the top and bottom rows on either exchange is far bigger than the gap between the exchanges: moving from market to limit orders saves more than moving venue. The <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders land on which side, including when a limit order still fills as taker.</p>
+
+<h2>VIP tiers and discounts</h2>
+<p>BloFin publishes its whole ladder. VIP 1 cuts the futures rate to {p47(0.006)} maker and {p47(0.05)} taker, and you reach it with any one of 10 million USDT of 30-day futures volume, 1 million USDT of spot volume or 50,000 USDT held on the exchange. Levels refresh daily at 01:00 UTC. Even that first VIP taker rate is above the rebated Regular rate of {p47(fn_t47)}, so for most traders the rebate does more than the tier.</p>
+<p>OKX sets your level from either your assets on the exchange or your 30-day trading volume, whichever gives the better tier. We have not quoted OKX VIP rates or any OKB discount here, because we did not confirm a current futures table on OKX's own pages. If you already trade at VIP size, compare the tier you actually hold on each exchange rather than the entry rates in this guide.</p>
+<p class="src">BloFin tiers from the <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin Fee Schedule</a> (checked 12 Dec 2026). OKX VIP rules from the <a href="{OKX_RULES_US}" target="_blank" rel="noopener">OKX Trading Fee Rules FAQ</a> (updated 9 Sep 2026) and the <a href="{OKX_VIPN}" target="_blank" rel="noopener">VIP threshold notice</a> (24 Mar 2026), read 1 Dec 2026.</p>
+
+<h2>Funding and liquidation</h2>
+<p>Perpetuals also carry funding, a payment between long and short holders that keeps the contract near spot. It is your position value times the live funding rate and it passes from trader to trader, not to the exchange, so no rebate applies to it on either venue. The default timing happens to line up. BloFin settles at 00:00, 08:00 and 16:00 UTC+8, which is 16:00, 00:00 and 08:00 UTC. OKX settles every eight hours at 00:00, 08:00 and 16:00 UTC by default, and says a contract can switch to one, two or four hours. At an illustrative rate of 0.01%, a {s47(pos47)} position pays or receives {s47(pos47 * 0.0001)} per settlement; real rates can be far larger when the market leans one way. See <a href="how-funding-fees-work.html">how funding fees work</a>.</p>
+<p>OKX charges a forced liquidation at your current taker rate. We did not confirm BloFin's liquidation fee rule for this guide, so we leave it out rather than guess. On either exchange, being liquidated is the most expensive way to leave a trade.</p>
+<p class="src">Funding: <a href="{BF_ACAD}" target="_blank" rel="noopener">BloFin Academy: BloFin fee structure</a> (checked 12 Dec 2026) and <a href="{OKX_FUND}" target="_blank" rel="noopener">OKX perpetual funding fee mechanism</a> (updated 28 Oct 2026, read 1 Dec 2026). Liquidation: <a href="{OKX_RULES_US}" target="_blank" rel="noopener">OKX Trading Fee Rules FAQ</a> (read 1 Dec 2026).</p>
+
+<h2>So which one?</h2>
+<p>Without a rebate, OKX: its {pct(O_TAKER)} taker rate beats BloFin's {pct(BF_TAKER)} and the maker rates are equal. With {config['brand']}'s rebates, BloFin: {p47(fn_t47)} against {p47(on_t47)} as a taker and {p47(fn_m47)} against {p47(on_m47)} as a maker, or {s47(pos47 * (on_t47 - fn_t47) / 100)} less per {s47(pos47)} taker fill.</p>
+<p>Fees are rarely the whole decision. OKX runs separate regional entities with their own rules, so the OKX you can open depends on where you live. Check which one serves your country, lists the contracts you trade and supports the order types you rely on, and think about how much you are comfortable holding on any single exchange. A rebate only works on a new account opened through a referral link, so it will not help an account you already have. For each venue in depth, read the <a href="blofin-futures-fees.html">BloFin futures fees guide</a> and the <a href="okx-futures-fees.html">OKX futures fees guide</a>, or see <a href="blofin-vs-bitget-futures-fees.html">BloFin vs Bitget</a> and <a href="binance-vs-okx-futures-fees.html">Binance vs OKX</a>. To compare every venue we list, use the <a href="../index.html#venues">exchange ranking</a> or the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>BloFin and OKX each decide where they operate, and OKX has local entities with different rules. Read their terms for your country of residence first.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign47f}" target="_blank" rel="sponsored nofollow noopener">Sign up to BloFin ({rf47}% back)</a> or <a href="{sign47o}" target="_blank" rel="sponsored nofollow noopener">sign up to OKX ({ro47}% back)</a>. The referral is carried by the link, so there is nothing to type. It only works for a new account. Step-by-step help: <a href="blofin-sign-up.html">BloFin sign-up guide</a> · <a href="okx-sign-up.html">OKX sign-up guide</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication and complete identity verification if the exchange asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>BloFin website: open Account &amp; Security from the avatar menu; the UID sits under your username. BloFin app: tap the BloFin logo on the home screen. OKX website: hover over the profile option, or open Profile &gt; Personal info and use the copy button. OKX app: open the menu to reach the User Center; the UID is in the Profile section.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "OKX + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">UID steps from <a href="{BS_ACAD}" target="_blank" rel="noopener">BloFin Academy: How to create a BloFin account</a> (checked 13 Dec 2026) and <a href="{OKX_UID}" target="_blank" rel="noopener">OKX: How do I find my user ID (UID)?</a> (checked 20 Nov 2026). More: <a href="../exchanges/blofin.html">BloFin referral page</a> · <a href="../exchanges/okx.html">OKX referral page</a> · <a href="okx-uid.html">How to find your OKX UID</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">BloFin and OKX each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs47 = [
+        ("Is BloFin or OKX cheaper for futures trading?",
+         f"At list price OKX is cheaper for takers: {pct(O_TAKER)} on an OKX Lv1 account against {pct(BF_TAKER)} on a regular BloFin account, with maker at {pct(O_MAKER)} on both. After {config['brand']}'s rebates ({rf47}% on BloFin, {ro47}% on OKX) BloFin comes out cheaper: {p47(fn_t47)} against {p47(on_t47)} as a taker and {p47(fn_m47)} against {p47(on_m47)} as a maker. Rates from each exchange's own pages, read 1 and 12 December 2026."),
+        ("Does leverage change the fee on BloFin or OKX?",
+         "Not the rate. Both charge the fee on the full position value, so more leverage on the same margin means a bigger position and a bigger fee in dollars. BloFin's help centre states that leverage does not change the fee for a given position."),
+        ("Does the rebate cover funding fees on BloFin or OKX?",
+         "No. Funding passes between long and short holders, by default three times a day on both exchanges, and it is not a fee paid to the exchange. Only trading fees are rebated."),
+    ]
+    out.append(dict(
+        slug="blofin-vs-okx-futures-fees",
+        venue=xf47,
+        title=f"BloFin vs OKX Futures Fees 2026: Which Is Cheaper After Rebates? | {config['brand']}",
+        h1="BloFin vs OKX: <em>the higher price tag, the smaller bill.</em>",
+        crumb="BloFin vs OKX fees",
+        desc=(f"BloFin vs OKX futures fees: {pct(BF_TAKER)} vs {pct(O_TAKER)} taker, {pct(O_MAKER)} maker on both. A month of trades in dollars, "
+              f"VIP tiers, funding, and the rate after {rf47}% / {ro47}% rebates."),
+        lede=(f"OKX lists a lower taker fee than BloFin. Add a {rf47}% rebate on BloFin and {ro47}% on OKX and the order flips. "
+              "Here is the gap per fill and per month, with every rate sourced."),
+        published="2026-12-14", modified="2026-12-14", checked="20 Nov – 13 Dec 2026",
+        keyword="blofin vs okx",
+        body=body47, faqs=faqs47, signup=sign47f,
+        side_big=p47(fn_t47), side_label=f"BloFin taker you effectively pay after the {rf47}% rebate (OKX: {p47(on_t47)})",
     ))
     return out
 
