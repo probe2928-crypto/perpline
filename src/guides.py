@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -5671,6 +5671,127 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="blofin vs bitunix",
         body=body48, faqs=faqs48, signup=sign48f,
         side_big=p48(e_t48), side_label=f"Taker you effectively pay on BloFin or Bitunix after the {r48}% rebate (Bitunix VIP 1: {p48(e1_t48)})",
+    ))
+    # ---- Binance vs Bitget futures fees (2026-12-15, 서이오) ------------------------------------------
+    # Target query: "binance vs bitget" / "bitget vs binance fees" (12/15 SERP: cryptoslate, coinbureau, traderssecondbrain,
+    #  dev.to, iseoptions, tradersunion, cryptofeediscount, OKX Learn — reviews and feature lists, none doing the dollar maths
+    #  after a rebate). Both venues carry Perpline referrals.
+    # No new numbers. 12/15 re-read of both official pages was blocked (fetch permission), so each fact keeps its check date:
+    #  Binance (BN_FEES updated 2026-05-01, BN_WHAT 2026-01-05, BN_FUND 2026-03-06, all checked 11 Dec 2026): Regular User example
+    #   0.02/0.05, BNB -10% on standard USDS-M fees (BNB in the USDS-M futures wallet), commission = notional x rate on every fill,
+    #   funding default 8h 00/08/16 UTC (some 4h), cap/floor -> 1h, interest 0.01%/8h, no Binance fee on funding,
+    #   insurance clearance fee on liquidation. Live tier table unread.
+    #  Bitget (FAQ 12560603892734 updated 2026-08-20, checked 3 & 23 Nov 2026): standard futures 0.02/0.06, VIP by volume/assets/BGB,
+    #   funding every 8 hours; fee = order value x rate (academy fee guide, checked 3 Nov 2026); UID steps (12560603808647,
+    #   checked 23 Nov 2026). Bitget VIP rates, BGB discount size and liquidation rule not verified -> not stated.
+    xb49, xg49 = V["binance"], V["bitget"]
+    assert (xb49["maker"], xb49["taker"]) == (BN_MAKER, BN_TAKER) == (0.02, 0.05), "Binance fee in VENUES no longer matches the verified numbers"
+    assert (xg49["maker"], xg49["taker"]) == (MAKER, TAKER) == (0.02, 0.06), "Bitget fee in VENUES no longer matches the verified numbers"
+    rb49, rg49 = xb49["rebate"], xg49["rebate"]
+    bn_m49, bn_t49 = net(BN_MAKER, rb49), net(BN_TAKER, rb49)
+    bg_m49, bg_t49 = net(MAKER, rg49), net(TAKER, rg49)
+    assert bn_t49 < bg_t49 and bn_m49 < bg_m49, "after-rebate order changed: rewrite the prose (Binance assumed cheaper on both sides)"
+    BG49_FAQ = "https://www.bitget.com/support/articles/12560603892734"
+    BG49_UID = "https://www.bitget.com/support/articles/12560603808647"
+    BG49_CALC = "https://www.bitget.com/academy/Fee-Structure-and-Fee-Calculations-on-Bitget"
+    sign49b, sign49g = link(xb49, "guide-binance-vs-bitget"), link(xg49, "guide-binance-vs-bitget")
+    def s49(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p49(x): return f"{x:.4f}".rstrip("0").rstrip(".") + "%"
+    pos49, n49 = 5000, 20
+    bnb49 = 1 - BN_BNB / 100
+    rows49, diff49 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        lb = pos49 * (BN_MAKER * k + BN_TAKER * (2 - k)) / 100 * n49
+        lg = pos49 * (MAKER * k + TAKER * (2 - k)) / 100 * n49
+        b_, g_ = lb * (1 - rb49 / 100), lg * (1 - rg49 / 100)
+        diff49.append(g_ - b_)
+        rows49 += f"<tr><td>{h}</td><td>{s49(lb)} / {s49(lg)}</td><td>{s49(g_)}</td><td><b>{s49(b_)}</b></td><td>{s49(g_ - b_)}</td></tr>"
+    assert all(d > 0 for d in diff49), "monthly winner changed: rewrite the prose"
+    yr49 = diff49[1] * 12
+    vol49 = pos49 * 2 * n49
+    body49 = f"""
+<h2>The short version</h2>
+<p>Binance and Bitget charge the same to make liquidity on perpetual futures and different amounts to take it. A regular Binance account pays <b>{pct(BN_MAKER)} maker and {pct(BN_TAKER)} taker</b>. A standard Bitget account pays <b>{pct(MAKER)} maker and {pct(TAKER)} taker</b>. So on list price alone, every market order, stop-loss and fast exit costs a fifth more on Bitget.</p>
+<p>A rebate does not close that gap. Through {config['brand']}, {rb49}% of your Binance futures fees and {rg49}% of your Bitget futures fees come back in USDT every Monday. After that, the taker rate you effectively pay is <b>{p49(bn_t49)} on Binance</b> against <b>{p49(bg_t49)} on Bitget</b>, and the maker rate is {p49(bn_m49)} against {p49(bg_m49)}. Binance is cheaper before the rebate and cheaper after it, and its BNB discount can take a little more off.</p>
+<p class="src">Sources: <a href="{BN_FEES}" target="_blank" rel="noopener">Binance Futures Fee Structure &amp; Fee Calculations</a> (updated 1 May 2026, checked 11 Dec 2026) and the <a href="{BG49_FAQ}" target="_blank" rel="noopener">Bitget Trading Fees FAQ</a> (updated 20 Aug 2026, checked 23 Nov 2026). We could not re-open either page on 15 Dec 2026, so each figure carries the date we actually read it. Binance labels its rates as an example and keeps the live table on a separate <a href="{BN_TABLE}" target="_blank" rel="noopener">fee-rate page</a>. The rate in your own logged-in order panel always wins.</p>
+
+<h2>Fees side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>Binance (regular)</td><td>{pct(BN_MAKER)}</td><td>{pct(BN_TAKER)}</td><td>{rb49}%</td><td>{p49(bn_m49)}</td><td>{p49(bn_t49)}</td></tr>
+    <tr><td>Binance, fees in BNB</td><td>{p49(BN_MAKER * bnb49)}</td><td>{p49(BN_TAKER * bnb49)}</td><td>{rb49}%</td><td>{p49(BN_MAKER * bnb49 * (1 - rb49 / 100))}</td><td>{p49(BN_TAKER * bnb49 * (1 - rb49 / 100))}</td></tr>
+    <tr><td>Bitget (standard)</td><td>{pct(MAKER)}</td><td>{pct(TAKER)}</td><td>{rg49}%</td><td>{p49(bg_m49)}</td><td>{p49(bg_t49)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links. The rebate is a share of the fee you actually paid, so with BNB switched on it is {rb49}% of the discounted fee.</p>
+<p>The fee itself is worked out the same way on both exchanges. Binance's help centre writes it as <i>notional value × fee rate</i>, charged every time an order executes. Bitget's fee guide puts it as order value × fee rate. Leverage appears in neither. A {s49(250)} margin at 20x opens a {s49(pos49)} position, and each fill is charged on the full {s49(pos49)}: before any rebate, a taker fill costs {s49(pos49 * BN_TAKER / 100)} on Binance and {s49(pos49 * TAKER / 100)} on Bitget, and a maker fill costs {s49(pos49 * MAKER / 100)} on either. You pay once to open and again to close. Our guide to <a href="futures-fees-leverage.html">futures fees and leverage</a> shows what that means for a small account.</p>
+<p class="src">Fee basis: <a href="{BN_WHAT}" target="_blank" rel="noopener">What Fees are Generated in Binance Futures Trading?</a> (checked 11 Dec 2026) and <a href="{BG49_CALC}" target="_blank" rel="noopener">Bitget: Fee Structure and Fee Calculations</a> (checked 3 Nov 2026).</p>
+
+<h2>One month of trading on each</h2>
+<p>A gap of a hundredth of a percent is hard to picture, so here is a month. Take a trader who opens and closes a {s49(pos49)} position {n49} times, roughly once every working day. That is {s49(vol49)} of futures volume, which stays at the entry rate on both exchanges for most retail accounts.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>List price (Binance / Bitget)</th><th>Bitget after {rg49}%</th><th>Binance after {rb49}%</th><th>Binance saves</th></tr></thead>
+  <tbody>{rows49}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above, without the BNB discount. Funding, slippage, VIP tiers and promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>The middle row is how most people trade: a resting limit order to get in, then a market order or a triggered stop to get out. On that habit Binance works out {s49(diff49[1])} a month cheaper, or about {s49(yr49)} over a year at the same pace. Traders who use market orders on both legs see the biggest gap, because that is where Bitget's higher taker rate bites twice. Read down either column, though, and you will see that switching from market to limit orders saves more than switching exchange. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders land on which side, including when a limit order still fills as taker.</p>
+
+<h2>Token discounts and VIP tiers</h2>
+<p>Binance takes {BN_BNB}% off standard USDⓈ-M futures fees when they are paid in BNB. The BNB has to sit in your USDⓈ-M futures wallet and cover the fee; if it does not, the fee is charged in USDT at the full rate. Holding BNB means holding a coin whose price moves, so weigh that against a saving of a few cents per fill.</p>
+<p>Bitget says its VIP levels depend on trading volume, assets or holdings of its BGB token, and that BGB can bring further discounts. We have not quoted a size for that discount, or any Bitget VIP rate, because we did not read a current futures tier table on Bitget's own pages. Binance also says its fees vary by VIP level, but its live table loads by script and showed us no numbers. If you already trade at VIP size, compare the tier you actually hold on each exchange rather than the entry rates here.</p>
+<p class="src">BNB discount: <a href="{BN_FEES}" target="_blank" rel="noopener">Binance fee page</a> (checked 11 Dec 2026). Bitget VIP basis: <a href="{BG49_FAQ}" target="_blank" rel="noopener">Bitget Trading Fees FAQ</a> (checked 23 Nov 2026).</p>
+
+<h2>Funding and liquidation</h2>
+<p>Perpetuals also carry funding, the payment between long and short holders that keeps the contract near the spot price. It is your position value times the live funding rate, and it passes from trader to trader rather than to the exchange, so no rebate applies to it on either venue. Binance's default schedule is every eight hours at 00:00, 08:00 and 16:00 UTC, with some contracts every four hours, and a contract whose last funding hit its cap or floor moves to hourly settlement until things calm down. Bitget's FAQ says funding is exchanged every eight hours. At an illustrative rate of 0.01%, a {s49(pos49)} position pays or receives {s49(pos49 * 0.0001)} per settlement; real rates can be much larger when the market leans one way. For a position held over several days, the live rate on the contract page can matter more than the fee gap above. See <a href="how-funding-fees-work.html">how funding fees work</a>.</p>
+<p>On liquidation, Binance takes an insurance clearance fee from a forcibly closed position. We did not confirm Bitget's liquidation fee rule for this guide, so we leave it out rather than guess. On either exchange, being liquidated is the most expensive way to leave a trade.</p>
+<p class="src">Funding: <a href="{BN_FUND}" target="_blank" rel="noopener">Introduction to Binance Futures Funding Rates</a> (updated 6 Mar 2026, checked 11 Dec 2026) and the <a href="{BG49_FAQ}" target="_blank" rel="noopener">Bitget Trading Fees FAQ</a> (checked 23 Nov 2026). Liquidation: <a href="{BN_WHAT}" target="_blank" rel="noopener">Binance help centre</a> (checked 11 Dec 2026).</p>
+
+<h2>So which one?</h2>
+<p>On fees alone, Binance. It has the lower taker rate at list price and the larger rebate through {config['brand']}, so it costs {s49(pos49 * (bg_t49 - bn_t49) / 100)} less per {s49(pos49)} taker fill and {s49(pos49 * (bg_m49 - bn_m49) / 100)} less per maker fill, before the BNB option.</p>
+<p>Fees are rarely the whole decision, and the amounts here are small next to a single bad trade. Bitget has its own reasons to exist, including copy trading and <a href="bitget-stock-perps-fees.html">stock perpetuals</a>, and some traders will value those over a few dollars a month. Both exchanges decide where they operate, and Binance runs local entities in some countries with their own rules, so check which one serves the country you live in and lists the contracts you trade. A rebate only works on a new account opened through a referral link, so it will not help an account you already have. For each venue in depth, read the <a href="binance-futures-fees.html">Binance futures fees guide</a> and the <a href="bitget-futures-fees.html">Bitget futures fees guide</a>, or see <a href="binance-vs-okx-futures-fees.html">Binance vs OKX</a> and <a href="okx-vs-bitget-futures-fees.html">OKX vs Bitget</a>. To compare every venue we list, use the <a href="../index.html#venues">exchange ranking</a> or the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>Binance and Bitget each decide where they operate, and some countries have a local entity with different rules. Read their terms for your country of residence first.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign49b}" target="_blank" rel="sponsored nofollow noopener">Sign up to Binance ({rb49}% back)</a> or <a href="{sign49g}" target="_blank" rel="sponsored nofollow noopener">sign up to Bitget ({rg49}% back)</a>. The referral is carried by the link, so there is nothing to type. It only works for a new account. Step-by-step help for Bitget: <a href="bitget-sign-up.html">Bitget sign-up guide</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication and complete the identity check the exchange asks for before you deposit.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Binance: the user ID shown in your account profile; message us if you cannot find it. Bitget website: hover over the profile icon at the top right and click the UID to copy it. Bitget app: tap the profile icon at the top left of the Home page, then Profile.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "Bitget + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">Bitget UID steps from <a href="{BG49_UID}" target="_blank" rel="noopener">How to check your Bitget account UID</a> (checked 23 Nov 2026). More: <a href="../exchanges/binance.html">Binance referral page</a> · <a href="../exchanges/bitget.html">Bitget referral page</a> · <a href="bitget-uid.html">How to find your Bitget UID</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Binance and Bitget each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs49 = [
+        ("Is Binance or Bitget cheaper for futures trading?",
+         f"Binance, at list price and after rebates. A regular Binance account pays {pct(BN_MAKER)} maker and {pct(BN_TAKER)} taker; a standard Bitget account pays {pct(MAKER)} maker and {pct(TAKER)} taker. After {config['brand']}'s rebates ({rb49}% on Binance, {rg49}% on Bitget) the effective taker rate is {p49(bn_t49)} against {p49(bg_t49)}, and maker is {p49(bn_m49)} against {p49(bg_m49)}. Rates from each exchange's own pages, checked 23 November and 11 December 2026."),
+        ("Does leverage change futures fees on Binance or Bitget?",
+         "Not the rate. Both charge the fee on the full position value, so more leverage on the same margin means a bigger position and a bigger fee in dollars, paid on opening and again on closing."),
+        ("Does the rebate cover funding fees on Binance or Bitget?",
+         "No. Funding passes between long and short holders, by default every 8 hours on both exchanges, and it is not a fee paid to the exchange. Only trading fees are rebated."),
+    ]
+    out.append(dict(
+        slug="binance-vs-bitget-futures-fees",
+        venue=xb49,
+        title=f"Binance vs Bitget Futures Fees 2026: Which Is Cheaper After Rebates? | {config['brand']}",
+        h1="Binance vs Bitget: <em>cheaper on the price list, cheaper after it.</em>",
+        crumb="Binance vs Bitget fees",
+        desc=(f"Binance vs Bitget futures fees: {pct(BN_MAKER)}/{pct(BN_TAKER)} against {pct(MAKER)}/{pct(TAKER)}. "
+              f"A month of trades in dollars, BNB and BGB, funding, and the rate after {rb49}% / {rg49}% rebates."),
+        lede=(f"Same maker rate, a fifth more for takers on Bitget, and a {rb49}% versus {rg49}% rebate on top. "
+              "Here is what that gap is worth per fill and per month, with every rate sourced."),
+        published="2026-12-15", modified="2026-12-15", checked="23 Nov – 11 Dec 2026",
+        keyword="binance vs bitget",
+        body=body49, faqs=faqs49, signup=sign49b,
+        side_big=p49(bn_t49), side_label=f"Binance taker you effectively pay after the {rb49}% rebate (Bitget: {p49(bg_t49)})",
     ))
     return out
 
