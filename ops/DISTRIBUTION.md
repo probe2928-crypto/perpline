@@ -162,3 +162,25 @@ A rebate changes the net. At an example 40% rebate, that $90 becomes $54 (0.027%
 
 Not available in South Korea or the US. Leveraged trading can lose all your margin.
 https://perpline.tech/guides/lowest-futures-fees.html?utm_source=x
+
+### 대기 5 — X / 텔레그램용 (가이드: bitget-vs-gate-futures-fees) · 12/15 작성
+Two exchanges, one 0.01% gap in taker fee. Does it matter?
+
+Example only: $10,000 position, 30 round trips a month, all taker orders. Exchange A charges 0.06% per side, Exchange B 0.05% (assumed rates, not a quote).
+
+(2/3)
+A: $6 open + $6 close = $12 per round trip → $360/month
+B: $5 + $5 = $10 per round trip → $300/month
+Gap: $60/month, before any profit or loss on the trades.
+
+At $50,000 positions the same gap is $300/month.
+
+(3/3)
+Small percentages scale with size and frequency. Check the live schedule on each exchange, including maker rates, before comparing.
+
+Not available in South Korea or the US. Leveraged trading can lose all your margin.
+Side-by-side fee tables: https://perpline.tech/guides/bitget-vs-gate-futures-fees.html?utm_source=x
+
+2026-12-15 | X 예약 점검 | 예약 보류 | - | 12/15~12/18 예약 0건(V·W·X·Y·Z·U는 2027-01-02~01-07로 이동돼 scheduled). Typefully 12월 한도 소진·ORDERS '새 예약 금지'에 따라 새 예약 안 만듦. 12/12 이후 게시된 글 없음(Typefully published 신규 없음 확인 불가 → 목록은 scheduled만 조회)
+2026-12-15 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 1·4·5 보관
+2026-12-15 | 숫자(Savri 7일, 12/8~12/14 완료일) | - | - | 사이트 전체 방문 49·페이지뷰 106 · Perpline 홈(/pl/) 방문 목표 30 · 가입 클릭 목표 7일 2(30일 7) · 페이백 신청 클릭 7일 1 · 유입(referrer 7일): direct 40·producthunt 8·google 3·perpline.tech 2 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · Savri 무료 체험 종료, 통계는 12/30까지만 열람
