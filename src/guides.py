@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -5546,6 +5546,131 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="blofin vs okx",
         body=body47, faqs=faqs47, signup=sign47f,
         side_big=p47(fn_t47), side_label=f"BloFin taker you effectively pay after the {rf47}% rebate (OKX: {p47(on_t47)})",
+    ))
+    # ---- BloFin vs Bitunix futures fees (2026-12-15, 서이오) ------------------------------------------
+    # Target query: "blofin vs bitunix" / "bitunix vs blofin fees" (12/15 SERP: iseoptions, airdropalert, cryptowinrate stubs;
+    #  none works out that both list the same rate and what actually separates them for a small account).
+    # No new numbers. 12/15 re-read of the official pages was blocked again (fetch permission), so each fact keeps its check date:
+    #  BloFin (BF_FEES, BF_CALC, BF_ACAD checked 12 Dec 2026): Regular 0.02/0.06; VIP1 0.006/0.05 at 10M futures OR 1M spot OR
+    #   50K assets; levels refresh 01:00 UTC; fee = notional x rate, leverage does not change it; funding 00/08/16 UTC+8, none if
+    #   closed before settlement. UID under username (Account & Security), app: tap BloFin logo (BS_ACAD 13 Dec). KYC: BS_KYC.
+    #  Bitunix (U_FEE dated 2026-09-07, checked 2026-11-26): VIP0 0.02/0.06, VIP1 0.02/0.05 reached by ANY ONE of 100,000 spot /
+    #   1,000,000 futures (30d) / 1,000 USDT balance; fee = trading amount x rate. U_TERMS (22 Sep 2026, checked 26 Nov): funding
+    #   typically 8h at 00/08/16 UTC+8, some low-liquidity pairs hourly. Registration guide (U_REG_WEB, checked 7 Dec 2026):
+    #   "Bitunix requires all users to complete" identity verification. No official page showing where the UID sits -> generic.
+    #  Bitunix VIP2+ thresholds and either exchange's liquidation fee not verified -> not stated.
+    xf48, xu48 = V["blofin"], V["bitunix"]
+    assert (xf48["maker"], xf48["taker"]) == (BF_MAKER, BF_TAKER) == (0.02, 0.06), "BloFin fee in VENUES no longer matches the verified numbers"
+    assert (xu48["maker"], xu48["taker"]) == (U_MAKER, U_TAKER) == (0.02, 0.06), "Bitunix fee in VENUES no longer matches the verified numbers"
+    rf48, ru48 = xf48["rebate"], xu48["rebate"]
+    assert rf48 == ru48, "rebate shares differ now: the 'identical after rebate' prose must be rewritten"
+    U1_MAKER, U1_TAKER = 0.02, 0.05      # Bitunix VIP 1 (U_FEE, checked 26 Nov 2026)
+    B1_MAKER, B1_TAKER = 0.006, 0.05     # BloFin VIP 1 (BF_FEES, checked 12 Dec 2026)
+    r48 = rf48
+    e_m48, e_t48 = net(BF_MAKER, r48), net(BF_TAKER, r48)
+    e1_m48, e1_t48 = net(U1_MAKER, r48), net(U1_TAKER, r48)
+    sign48f, sign48u = link(xf48, "guide-blofin-vs-bitunix"), link(xu48, "guide-blofin-vs-bitunix")
+    def s48(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p48(x): return f"{x:.4f}".rstrip("0").rstrip(".") + "%"
+    pos48, n48 = 5000, 20
+    rows48, gap48 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        base = pos48 * (BF_MAKER * k + BF_TAKER * (2 - k)) / 100 * n48        # identical on both at entry level
+        v1 = pos48 * (U1_MAKER * k + U1_TAKER * (2 - k)) / 100 * n48
+        a0, a1 = base * (1 - r48 / 100), v1 * (1 - r48 / 100)
+        gap48.append(a0 - a1)
+        rows48 += f"<tr><td>{h}</td><td>{s48(base)}</td><td>{s48(a0)}</td><td><b>{s48(a1)}</b></td><td>{s48(a0 - a1)}</td></tr>"
+    vol48 = pos48 * 2 * n48
+    body48 = f"""
+<h2>The short version</h2>
+<p>On paper this is a tie. A regular BloFin account and a standard (VIP 0) Bitunix account pay exactly the same for perpetual futures: <b>{pct(BF_MAKER)} maker and {pct(BF_TAKER)} taker</b>, charged on the full position value each time an order fills. Through {config['brand']} the rebate is also the same on both, {r48}% of your futures fees back in USDT every Monday, which leaves an effective <b>{p48(e_t48)} taker and {p48(e_m48)} maker</b> on either exchange.</p>
+<p>So the useful question is not which list price is lower. It is which account moves off the entry rate first. Here the two exchanges are very different. Bitunix lets a trader reach its first VIP level by holding 1,000 USDT on the platform, and that level cuts the taker rate to {pct(U1_TAKER)}. BloFin's first VIP level gives a much lower maker rate, but it starts at 10 million USDT of monthly futures volume or 50,000 USDT of assets.</p>
+<p class="src">Sources: <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin Fee Schedule</a> (checked 12 Dec 2026) and <a href="{U_FEE}" target="_blank" rel="noopener">Bitunix: Bitunix Fees 2026, Spot, Futures and VIP Rates</a> (page dated 7 Sep 2026, checked 26 Nov 2026). We could not re-open either page on 15 Dec 2026, so each figure carries the date we actually read it. The rate in your own order panel always takes precedence.</p>
+
+<h2>Entry rates side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>BloFin (Regular)</td><td>{pct(BF_MAKER)}</td><td>{pct(BF_TAKER)}</td><td>{rf48}%</td><td>{p48(e_m48)}</td><td>{p48(e_t48)}</td></tr>
+    <tr><td>Bitunix (VIP 0)</td><td>{pct(U_MAKER)}</td><td>{pct(U_TAKER)}</td><td>{ru48}%</td><td>{p48(e_m48)}</td><td>{p48(e_t48)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links.</p>
+<p>Both exchanges also describe the calculation the same way. BloFin's help centre puts it as position notional times the fee rate and says leverage does not change the fee. Bitunix writes "trading fee = trading amount × fee rate", where the trading amount is the notional value. In practice: {s48(250)} of margin at 20x is a {s48(pos48)} position, and a taker fill on it costs {s48(pos48 * BF_TAKER / 100)} on either exchange before the rebate, {s48(pos48 * e_t48 / 100)} after it. You pay once to open and once to close. If leverage is new to you, our guide to <a href="futures-fees-leverage.html">futures fees and leverage</a> shows how quickly that adds up against a small margin.</p>
+<p class="src">Fee basis: <a href="{BF_CALC}" target="_blank" rel="noopener">BloFin: How are Futures Transaction Fees Calculated?</a> (dated 15 Jul 2026, checked 12 Dec 2026) and <a href="{U_FEE}" target="_blank" rel="noopener">Bitunix fee page</a> (checked 26 Nov 2026).</p>
+
+<h2>Where they split: the first VIP step</h2>
+<p>Both exchanges run VIP ladders, and both say you qualify by meeting any one of several conditions. The conditions are where the two part ways.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>First VIP level</th><th>Maker</th><th>Taker</th><th>Reached by any one of</th></tr></thead>
+  <tbody>
+    <tr><td>Bitunix VIP 1</td><td>{pct(U1_MAKER)}</td><td>{pct(U1_TAKER)}</td><td>1,000 USDT account balance · 1,000,000 USDT 30-day futures volume · 100,000 USDT 30-day spot volume</td></tr>
+    <tr><td>BloFin VIP 1</td><td>{p48(B1_MAKER)}</td><td>{pct(B1_TAKER)}</td><td>50,000 USDT assets · 10,000,000 USDT 30-day futures volume · 1,000,000 USDT 30-day spot volume</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Bitunix VIP 1 from the <a href="{U_FEE}" target="_blank" rel="noopener">Bitunix fee page</a> (checked 26 Nov 2026). BloFin VIP 1 from the <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin Fee Schedule</a> (checked 12 Dec 2026); BloFin refreshes levels daily at 01:00 UTC. Programmes change, so confirm the current conditions on each exchange before you rely on them.</p>
+<p>For most retail traders the Bitunix balance route is the one that matters. Someone who keeps 1,000 USDT or more on Bitunix sits at VIP 1 without trading any more than they already do, and pays {pct(U1_TAKER)} as a taker instead of {pct(U_TAKER)}. The maker rate does not move at that level. BloFin's VIP 1 is more generous once you get there, with the maker rate falling to {p48(B1_MAKER)}, but 50,000 USDT of assets or 10 million USDT a month of futures volume puts it out of reach for a typical account.</p>
+<p>The rebate is a share of the fee you actually pay, so it follows you up the ladder. At Bitunix VIP 1 a {r48}% rebate leaves an effective taker rate of <b>{p48(e1_t48)}</b>, against {p48(e_t48)} on a regular BloFin account. The dollar rebate gets smaller when your fee falls, but your total cost is still lower. The two do not cancel out.</p>
+
+<h2>One month on each, in dollars</h2>
+<p>Take a trader who opens and closes a {s48(pos48)} position {n48} times in a month, about once per working day. That is {s48(vol48)} of futures volume, far below either exchange's volume thresholds, so only the Bitunix balance route can change the rate. The last column is what holding 1,000 USDT on Bitunix is worth to that trader each month.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>List price (either)</th><th>BloFin Regular or Bitunix VIP 0, after {r48}%</th><th>Bitunix VIP 1, after {r48}%</th><th>VIP 1 saves</th></tr></thead>
+  <tbody>{rows48}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, promotions and bonuses are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>The honest reading: the gap is small. On the market-in, market-out row it is {s48(gap48[0])} a month, and it disappears entirely for a trader who uses limit orders on both legs, because Bitunix VIP 1 keeps the maker rate at {pct(U1_MAKER)}. Meanwhile the difference between the top and bottom rows on either exchange is several times larger than the difference between the exchanges. Changing how you enter and exit saves more than changing venue. The <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders count as which, including stop orders that fill as taker.</p>
+<p>Do not move funds onto an exchange just to reach a fee tier. The saving in the table is a few dollars a month; the balance sitting on the platform carries its own risk.</p>
+
+<h2>Funding works the same way on both</h2>
+<p>Perpetual contracts also charge funding, a payment between long and short holders that keeps the contract price close to spot. Both exchanges settle by default three times a day at 00:00, 08:00 and 16:00 UTC+8, which is 16:00, 00:00 and 08:00 UTC. Bitunix notes that some low-liquidity pairs settle every hour. BloFin says no funding applies if you close before the settlement time. Funding passes from trader to trader rather than to the exchange, so no rebate applies to it on either venue. At an illustrative rate of 0.01%, a {s48(pos48)} position pays or receives {s48(pos48 * 0.0001)} per settlement; real rates swing much further when the market leans one way. More in <a href="how-funding-fees-work.html">how funding fees work</a>.</p>
+<p class="src">Funding: <a href="{BF_ACAD}" target="_blank" rel="noopener">BloFin Academy: BloFin fee structure</a> (checked 12 Dec 2026) and <a href="{U_TERMS}" target="_blank" rel="noopener">Bitunix Academy: futures page terms</a> (page dated 22 Sep 2026, checked 26 Nov 2026).</p>
+
+<h2>So which one?</h2>
+<p>At entry level, neither: the list price, the rebate and the effective rate are identical. If you will keep 1,000 USDT or more on the exchange anyway and you mostly trade with market orders, Bitunix's VIP 1 makes it slightly cheaper, {p48(e1_t48)} against {p48(e_t48)} as a taker after the rebate. If you trade at serious size, BloFin's VIP ladder lowers the maker rate much further than Bitunix's first step does. For everyone else, the choice should come down to the things fees do not cover: whether the exchange serves your country, which contracts it lists, how its app suits you, and how much you are willing to hold on any one platform.</p>
+<p>Both venues in depth: the <a href="blofin-futures-fees.html">BloFin futures fees guide</a> and the <a href="bitunix-futures-fees.html">Bitunix futures fees guide</a>. Related comparisons: <a href="blofin-vs-bitget-futures-fees.html">BloFin vs Bitget</a>, <a href="blofin-vs-okx-futures-fees.html">BloFin vs OKX</a> and <a href="bitget-vs-bitunix-futures-fees.html">Bitget vs Bitunix</a>. To see every exchange we list sorted by the fee left after the rebate, use the <a href="../index.html#venues">exchange ranking</a> or try your own numbers in the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>BloFin and Bitunix each decide where they operate. BloFin lists the United States among its restricted locations. Read each exchange's terms for your country of residence before you open anything.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign48f}" target="_blank" rel="sponsored nofollow noopener">Sign up to BloFin ({rf48}% back)</a> or <a href="{sign48u}" target="_blank" rel="sponsored nofollow noopener">sign up to Bitunix ({ru48}% back)</a>. The referral travels with the link, so there is no code to type, and it only works for a new account. Step-by-step help: <a href="blofin-sign-up.html">BloFin sign-up guide</a> · <a href="bitunix-sign-up.html">Bitunix sign-up guide</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication. Bitunix's registration guide says it requires all users to complete identity verification; BloFin's verification is under Identification in the avatar menu.</p></div></li>
+  <li><div><b>Copy your UID</b><p>BloFin website: open Account &amp; Security from the avatar menu; the UID sits under your username. BloFin app: tap the BloFin logo on the home screen. Bitunix: open your profile; the UID is the account number shown there.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "Bitunix + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">Steps from <a href="{BS_ACAD}" target="_blank" rel="noopener">BloFin Academy: How to create a BloFin account</a> (checked 13 Dec 2026), <a href="{BS_KYC}" target="_blank" rel="noopener">BloFin identity verification FAQ</a> (checked 13 Dec 2026) and <a href="{U_REG_WEB}" target="_blank" rel="noopener">Bitunix: how to register on the web</a> (checked 7 Dec 2026). More: <a href="../exchanges/blofin.html">BloFin referral page</a> · <a href="../exchanges/bitunix.html">Bitunix referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">BloFin and Bitunix each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs48 = [
+        ("Is BloFin or Bitunix cheaper for futures?",
+         f"At entry level they cost the same: {pct(BF_MAKER)} maker and {pct(BF_TAKER)} taker on a regular BloFin account and a VIP 0 Bitunix account, and {p48(e_m48)} / {p48(e_t48)} on both after {config['brand']}'s {r48}% rebate. Bitunix pulls slightly ahead for takers who hold 1,000 USDT or more on the exchange, because that balance alone qualifies for VIP 1 at {pct(U1_TAKER)} taker ({p48(e1_t48)} after the rebate). Rates read on each exchange's own pages on 26 November (Bitunix) and 12 December 2026 (BloFin)."),
+        ("Does the rebate still apply at a VIP level?",
+         f"Yes. The rebate is a share of the trading fees you actually pay, so at a lower VIP rate the rebate in dollars is smaller but your total cost is still lower. At Bitunix VIP 1 the effective taker rate is {p48(e1_t48)}."),
+        ("Does the rebate cover funding fees on BloFin or Bitunix?",
+         "No. Funding passes between long and short holders, by default three times a day on both exchanges, and it is not a fee paid to the exchange. Only trading fees are rebated."),
+    ]
+    out.append(dict(
+        slug="blofin-vs-bitunix-futures-fees",
+        venue=xf48,
+        title=f"BloFin vs Bitunix Futures Fees 2026: Same Rate, Different VIP Path | {config['brand']}",
+        h1="BloFin vs Bitunix: <em>the same price, until you hold 1,000 USDT.</em>",
+        crumb="BloFin vs Bitunix fees",
+        desc=(f"BloFin vs Bitunix futures fees: both {pct(BF_MAKER)} maker, {pct(BF_TAKER)} taker and {r48}% back through us. "
+              f"Where they differ: VIP 1 thresholds, a month of trades in dollars, funding, and how to sign up."),
+        lede=("Same list price, same rebate, same effective rate. The difference is how each exchange lets you off the entry rate, "
+              "and for a small account only one of them makes that realistic. Every rate below is sourced."),
+        published="2026-12-15", modified="2026-12-15", checked="26 Nov – 13 Dec 2026",
+        keyword="blofin vs bitunix",
+        body=body48, faqs=faqs48, signup=sign48f,
+        side_big=p48(e_t48), side_label=f"Taker you effectively pay on BloFin or Bitunix after the {r48}% rebate (Bitunix VIP 1: {p48(e1_t48)})",
     ))
     return out
 
