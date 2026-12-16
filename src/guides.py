@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -5922,6 +5922,125 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="blofin vs binance",
         body=body50, faqs=faqs50, signup=sign50b,
         side_big=p50(bn_t50), side_label=f"Binance taker you effectively pay after the {rb50}% rebate (BloFin: {p50(bf_t50)}; BloFin wins on maker fills)",
+    ))
+
+    # ---- Binance vs BingX futures fees (2026-12-16 PM, 서이오) ----------------------------------------------
+    # Target query: "binance vs bingx" / "bingx vs binance fees" (SERP 12/16: TradingView broker compare, BingX's own Learn
+    #  article, cryptowinrate, nftevening, tradingbrokers, madeonsol — none works the numbers after a fee rebate).
+    # No new numbers. 12/16 re-reads of both official fee pages were blocked (fetch permission), so each fact keeps its check date:
+    #  Binance (BN_FEES upd 2026-05-01, BN_WHAT, BN_FUND upd 2026-03-06, all checked 11 Dec 2026): Regular 0.02/0.05, BNB -10%
+    #   on standard USDS-M fees (BNB in USDS-M futures wallet), fee = notional x rate per fill, funding 00/08/16 UTC by default
+    #   (some 4h, 1h after cap/floor), insurance clearance fee on liquidation. Live tier table unread -> no VIP numbers.
+    #  BingX (B_FEE checked 25 Nov, re-read 1 Dec 2026): 0.02/0.05, VIP discount mentioned without a table, funding
+    #   00/08/16 UTC+8 (= 16/00/08 UTC), rate clamped -0.3%..0.3%, liquidation when margin rate <= MMR 0.5% + taker fee rate.
+    #   Sign-up (X_REG, read 8 Dec): web bingx.com/register, phone or email, password 8-30 chars with number and letter, tick
+    #   Customer Agreement, code; referral relationship cannot be changed after sign-up. KYC (X_KYC, read 8 Dec): unverified =
+    #   no deposit/trading/fiat. UID (B_UID, checked 27 Nov): web hover profile icon top right; app tap Profile icon upper left.
+    xb51, xx51 = V["binance"], V["bingx"]
+    assert (xb51["maker"], xb51["taker"]) == (BN_MAKER, BN_TAKER) == (0.02, 0.05), "Binance fee in VENUES no longer matches the verified numbers"
+    assert (xx51["maker"], xx51["taker"]) == (B_MAKER, B_TAKER) == (0.02, 0.05), "BingX fee in VENUES no longer matches the verified numbers"
+    rb51, rx51 = xb51["rebate"], xx51["rebate"]
+    assert rb51 > rx51, "rebate order changed: rewrite the prose (Binance rebate larger than BingX)"
+    bn_m51, bn_t51 = net(BN_MAKER, rb51), net(BN_TAKER, rb51)
+    bx_m51, bx_t51 = net(B_MAKER, rx51), net(B_TAKER, rx51)
+    bnb51 = 1 - BN_BNB / 100
+    bq_m51, bq_t51 = BN_MAKER * bnb51 * (1 - rb51 / 100), BN_TAKER * bnb51 * (1 - rb51 / 100)
+    sign51b, sign51x = link(xb51, "guide-binance-vs-bingx"), link(xx51, "guide-binance-vs-bingx")
+    def s51(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p51(x): return f"{x:.4f}".rstrip("0").rstrip(".") + "%"
+    pos51, n51 = 5000, 20
+    rows51, diff51 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        lst = pos51 * (BN_MAKER * k + BN_TAKER * (2 - k)) / 100 * n51  # same list price on both
+        b_, x_ = lst * (1 - rb51 / 100), lst * (1 - rx51 / 100)
+        diff51.append(x_ - b_)
+        rows51 += f"<tr><td>{h}</td><td>{s51(lst)}</td><td><b>{s51(b_)}</b></td><td>{s51(x_)}</td><td>{s51(x_ - b_)}</td></tr>"
+    assert all(d > 0 for d in diff51)
+    vol51 = pos51 * 2 * n51
+    gap_pts51 = rb51 - rx51
+    body51 = f"""
+<h2>The short version</h2>
+<p>On the price list, Binance and BingX are the same exchange. A regular Binance account pays <b>{pct(BN_MAKER)} maker and {pct(BN_TAKER)} taker</b> on perpetual futures. BingX's fee schedule lists <b>{pct(B_MAKER)} maker and {pct(B_TAKER)} taker</b>. Not a basis point apart.</p>
+<p>So the only fee difference a new account will notice is the rebate. Through {config['brand']}, {rb51}% of your Binance futures fees and {rx51}% of your BingX futures fees come back in USDT every Monday. That leaves <b>{p51(bn_t51)} per taker fill on Binance</b> against <b>{p51(bx_t51)} on BingX</b>, and {p51(bn_m51)} against {p51(bx_m51)} per maker fill. Binance is a little cheaper on both sides, and its BNB discount can take a little more off. The gap is small enough that the rest of this guide is mostly about what else should decide it.</p>
+<p class="src">Sources: <a href="{BN_FEES}" target="_blank" rel="noopener">Binance Futures Fee Structure &amp; Fee Calculations</a> (updated 1 May 2026, checked 11 Dec 2026) and <a href="{B_FEE}" target="_blank" rel="noopener">BingX: Perpetual Futures | Fee Schedule</a> (checked 25 Nov 2026, re-read 1 Dec 2026). We could not re-open either page on 16 Dec 2026, so each figure carries the date we actually read it. Binance labels its rates as an example for a regular user and keeps the live table on a separate <a href="{BN_TABLE}" target="_blank" rel="noopener">fee-rate page</a>. The rate in your own logged-in order panel always wins.</p>
+
+<h2>Fees side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>Binance (regular)</td><td>{pct(BN_MAKER)}</td><td>{pct(BN_TAKER)}</td><td>{rb51}%</td><td>{p51(bn_m51)}</td><td>{p51(bn_t51)}</td></tr>
+    <tr><td>Binance, fees in BNB</td><td>{p51(BN_MAKER * bnb51)}</td><td>{p51(BN_TAKER * bnb51)}</td><td>{rb51}%</td><td>{p51(bq_m51)}</td><td>{p51(bq_t51)}</td></tr>
+    <tr><td>BingX (standard)</td><td>{pct(B_MAKER)}</td><td>{pct(B_TAKER)}</td><td>{rx51}%</td><td>{p51(bx_m51)}</td><td>{p51(bx_t51)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links. The rebate is a share of the fee you actually paid, so with BNB switched on it is {rb51}% of the discounted fee.</p>
+<p>Both exchanges charge the rate on the full position value, when you open and again when you close. Leverage changes how much margin you put up, not the fee. {s51(250)} of margin at 20x is a {s51(pos51)} position, and a taker fill on it costs {s51(pos51 * BN_TAKER / 100)} on either exchange before the rebate, a maker fill {s51(pos51 * BN_MAKER / 100)}. After the rebate that taker fill is {s51(pos51 * bn_t51 / 100)} on Binance and {s51(pos51 * bx_t51 / 100)} on BingX. More in <a href="futures-fees-leverage.html">futures fees and leverage</a>.</p>
+<p class="src">Fee basis: <a href="{BN_WHAT}" target="_blank" rel="noopener">What Fees are Generated in Binance Futures Trading?</a> (checked 11 Dec 2026) and the <a href="{B_FEE}" target="_blank" rel="noopener">BingX fee schedule</a> (checked 25 Nov 2026).</p>
+
+<h2>One month of trading on each</h2>
+<p>Take a trader who opens and closes a {s51(pos51)} position {n51} times a month, about once per working day. That is {s51(vol51)} of volume, an ordinary retail month, not a VIP one.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>List price (both)</th><th>Binance after {rb51}%</th><th>BingX after {rx51}%</th><th>Binance cheaper by</th></tr></thead>
+  <tbody>{rows51}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above, without the BNB discount. Funding, slippage, VIP tiers and promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>Read it honestly: a {gap_pts51}-percentage-point difference in rebate share is worth {s51(diff51[2])} to {s51(diff51[0])} a month at this size. That is real money over a year ({s51(diff51[1] * 12)} for the middle row) but it is not a reason on its own to leave an exchange you already know. The bigger lever sits inside each column. Going from market orders on both legs to limit orders on both legs saves {s51(pos51 * (BN_TAKER - BN_MAKER) / 100 * 2 * n51 * (1 - rb51 / 100))} a month on Binance and {s51(pos51 * (B_TAKER - B_MAKER) / 100 * 2 * n51 * (1 - rx51 / 100))} on BingX, several times the gap between the two. The <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders land on which side.</p>
+
+<h2>BNB, VIP tiers and other discounts</h2>
+<p>Binance takes {BN_BNB}% off standard USDⓈ-M futures fees when they are paid in BNB. The BNB has to sit in your USDⓈ-M futures wallet and cover the fee; if it doesn't, the fee is charged in USDT at the full rate. With BNB on and the rebate applied, Binance comes to {p51(bq_m51)} maker and {p51(bq_t51)} taker, which widens its lead over BingX a little. The catch is that you hold a coin whose price moves, and a 10% saving on a small fee does not cover much of a drop in BNB.</p>
+<p>Both exchanges cut fees for high-volume VIP accounts. BingX's fee schedule says VIP users get a discount without listing the levels on that page, and Binance's live tier table loads by script and showed us no numbers. We have not quoted VIP rates for either. If you already trade at VIP size, compare the tier you actually hold on each exchange rather than the entry rates here.</p>
+<p class="src">BNB discount: <a href="{BN_FEES}" target="_blank" rel="noopener">Binance fee page</a> (checked 11 Dec 2026). BingX VIP wording: <a href="{B_FEE}" target="_blank" rel="noopener">BingX fee schedule</a> (checked 25 Nov 2026).</p>
+
+<h2>Funding and liquidation</h2>
+<p>Funding is the payment between long and short holders that keeps a perpetual near the spot price. It moves from trader to trader rather than to the exchange, so no rebate applies to it on either venue. The schedules line up more closely than they first look. Binance settles by default at 00:00, 08:00 and 16:00 UTC, with some contracts every four hours and hourly after a rate hits its cap or floor. BingX quotes 00:00, 08:00 and 16:00 in UTC+8, which is 16:00, 00:00 and 08:00 UTC: the same three moments. BingX's schedule also clamps the rate between −0.3% and 0.3% per settlement. At an illustrative 0.01%, a {s51(pos51)} position pays or receives {s51(pos51 * 0.0001)} per settlement; real rates move far more, and on a position held for days they can matter more than the fee gap above. See <a href="how-funding-fees-work.html">how funding fees work</a>.</p>
+<p>On liquidation, BingX's fee page says a position is liquidated when its margin rate falls to the maintenance margin rate (0.5%) plus the taker fee rate, so the cost of the closing fill is built into the trigger. Binance charges an insurance clearance fee on a forcibly closed position. On either exchange, liquidation is the most expensive way to leave a trade, and lower leverage is the simplest way to stay clear of it.</p>
+<p class="src">Funding: <a href="{BN_FUND}" target="_blank" rel="noopener">Introduction to Binance Futures Funding Rates</a> (updated 6 Mar 2026, checked 11 Dec 2026) and the <a href="{B_FEE}" target="_blank" rel="noopener">BingX fee schedule</a> (checked 25 Nov 2026). Liquidation: <a href="{BN_WHAT}" target="_blank" rel="noopener">Binance help centre</a> (checked 11 Dec 2026) and the BingX fee schedule.</p>
+
+<h2>So which one?</h2>
+<p>If fees are the only thing you care about, Binance is cheaper after the rebate on every kind of fill: {p51(bn_t51)} against {p51(bx_t51)} per taker fill and {p51(bn_m51)} against {p51(bx_m51)} per maker fill, a bit more with BNB. The difference is about a tenth of your rebated fee.</p>
+<p>That is a narrow margin, so let the other differences decide. BingX builds copy trading into the same account as its standard perpetuals, which matters if you want to follow other traders. Binance runs the largest futures market by volume and has local entities with their own rules in some countries. Check which of the two serves the country you live in, lists the contracts you actually trade, and how much you are comfortable holding on any one platform. A rebate only applies to a new account opened through a referral link. For each venue in depth, read the <a href="binance-futures-fees.html">Binance futures fees guide</a> and the <a href="bingx-futures-fees.html">BingX futures fees guide</a>, or see <a href="binance-vs-okx-futures-fees.html">Binance vs OKX</a> and <a href="okx-vs-bingx-futures-fees.html">OKX vs BingX</a>. To compare every venue we list, use the <a href="../index.html#venues">exchange ranking</a> or try your own order mix in the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>Binance and BingX each decide where they operate, and Binance has local entities with different rules in some countries. Read their terms for your country of residence first.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign51b}" target="_blank" rel="sponsored nofollow noopener">Sign up to Binance ({rb51}% back)</a> or <a href="{sign51x}" target="_blank" rel="sponsored nofollow noopener">sign up to BingX ({rx51}% back)</a>. The referral travels with the link, so there is nothing to type. On BingX you choose phone or email, set a password of 8 to 30 characters with both letters and numbers, accept the Customer Agreement and enter the code it sends. BingX says a referral cannot be changed once the account exists, so use the link from the start. Full walkthrough: <a href="bingx-sign-up.html">BingX sign-up guide</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, preferably with an authenticator app, and complete the identity check before you deposit. On BingX this is not optional: an unverified account cannot deposit or trade, so do Advanced verification (ID document and selfie) first.</p></div></li>
+  <li><div><b>Copy your UID</b><p>BingX website: hover over the profile icon at the top right; the UID is in the dropdown with a copy icon. BingX app: tap the Profile icon at the upper left; the UID sits beside your avatar. Binance: the user ID shown in your account profile; message us if you cannot find it. Details: <a href="bingx-uid.html">how to find your BingX UID</a>.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "BingX + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">BingX steps from <a href="{X_REG}" target="_blank" rel="noopener">How to Download and Sign Up on BingX</a> and <a href="{X_KYC}" target="_blank" rel="noopener">BingX identity verification</a> (both read 8 Dec 2026) and <a href="{B_UID}" target="_blank" rel="noopener">BingX: How to Find My UID?</a> (checked 27 Nov 2026). More: <a href="../exchanges/binance.html">Binance referral page</a> · <a href="../exchanges/bingx.html">BingX referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Binance and BingX each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs51 = [
+        ("Is Binance or BingX cheaper for futures trading?",
+         f"At list price they are the same: {pct(BN_MAKER)} maker and {pct(BN_TAKER)} taker on both, from each exchange's own fee page (Binance checked 11 Dec 2026, BingX 25 Nov 2026). After {config['brand']}'s rebates ({rb51}% on Binance, {rx51}% on BingX) Binance is slightly cheaper on both sides: {p51(bn_t51)} against {p51(bx_t51)} per taker fill and {p51(bn_m51)} against {p51(bx_m51)} per maker fill."),
+        ("Does paying fees in BNB change the comparison?",
+         f"It widens Binance's lead. Binance takes {BN_BNB}% off standard USDⓈ-M futures fees paid in BNB held in the futures wallet, so with the rebate the Binance rates become {p51(bq_m51)} maker and {p51(bq_t51)} taker. BingX's fee schedule mentions no token discount, only VIP discounts."),
+        ("Does the rebate cover funding fees on Binance or BingX?",
+         "No. Funding passes between long and short holders, three times a day on both exchanges at the same UTC moments by default, and it is not a fee paid to the exchange. Only trading fees are rebated."),
+    ]
+    out.append(dict(
+        slug="binance-vs-bingx-futures-fees",
+        venue=xb51,
+        title=f"Binance vs BingX Futures Fees 2026: Same Rates, Different Rebate | {config['brand']}",
+        h1="Binance vs BingX: <em>same price list, different rebate.</em>",
+        crumb="Binance vs BingX fees",
+        desc=(f"Binance vs BingX futures fees: both {pct(BN_MAKER)} maker / {pct(BN_TAKER)} taker. After {rb51}% / {rx51}% rebates "
+              "Binance edges ahead. A month in dollars, BNB, funding, liquidation and how to claim."),
+        lede=("Binance and BingX publish identical futures fees, so the rebate is the only fee difference. "
+              "Here is what that is worth in dollars, and what should decide it instead, with every rate sourced."),
+        published="2026-12-16", modified="2026-12-16", checked="25 Nov – 11 Dec 2026",
+        keyword="binance vs bingx",
+        body=body51, faqs=faqs51, signup=sign51b,
+        side_big=p51(bn_t51), side_label=f"Binance taker you effectively pay after the {rb51}% rebate (BingX after {rx51}%: {p51(bx_t51)})",
     ))
     return out
 
