@@ -107,6 +107,10 @@
 2026-12-14 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 1·대기 4 보관
 2026-12-14 | 숫자(Savri 7일, 12/7~12/12 완료일 6일 관측) | - | - | 방문 43·페이지뷰 68·이탈 39 · 가입 클릭 목표 30일 누적 7(7일치만 분리 확인 불가) · 페이백 신청 클릭 누적 1 · 유입(referrer): direct 43·perpline.tech 2·producthunt 1 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · Savri 통계는 12/30까지
 
+2026-12-16 | X 예약 점검 | 예약 보류 | - | 12/16~12/18 예약 0건(V·W·X·Y·Z·U는 2027-01-02~01-07 scheduled 유지). Typefully 12월 한도 소진·ORDERS 12/12 '새 예약 금지'에 따라 새 예약 안 만듦. 12/12 이후 신규 게시 없음(published 최신 12/11 T). 세준이 한도를 올리면 대기 6으로 즉시 채움
+2026-12-16 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 1·4·5·6 보관
+2026-12-16 | 숫자(Savri 7일, 12/9~12/14 완료일 6일 관측) | - | - | 방문 52·페이지뷰 109·이탈 45 · 가입 클릭 목표 7일 3(30일 8, 12/15 기록 7 대비 +1) · 페이백 신청 클릭 7일 1 · 유입(referrer 7일): direct 43·producthunt 8·google 3·perpline.tech 2 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · Savri 통계는 12/30까지
+
 ## 대기 글 (브라우저 연결되면 채널당 하루 1건씩 게시)
 공통 규칙(12/10 추가): 예약 전 모든 트윗을 URL=23자로 환산해 280자 이하인지 검사한다(S·M 3번 트윗이 284·초과로 실패한 전례). 링크·면책 든 마지막 트윗이 가장 길어지기 쉬우니 275자 안쪽으로 쓴다.
 공통: 광고 문구·수익 약속·가격 예측 금지. 마지막 줄에만 링크. utm_source는 게시 채널명으로 교체.
@@ -184,3 +188,21 @@ Side-by-side fee tables: https://perpline.tech/guides/bitget-vs-gate-futures-fee
 2026-12-15 | X 예약 점검 | 예약 보류 | - | 12/15~12/18 예약 0건(V·W·X·Y·Z·U는 2027-01-02~01-07로 이동돼 scheduled). Typefully 12월 한도 소진·ORDERS '새 예약 금지'에 따라 새 예약 안 만듦. 12/12 이후 게시된 글 없음(Typefully published 신규 없음 확인 불가 → 목록은 scheduled만 조회)
 2026-12-15 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 1·4·5 보관
 2026-12-15 | 숫자(Savri 7일, 12/8~12/14 완료일) | - | - | 사이트 전체 방문 49·페이지뷰 106 · Perpline 홈(/pl/) 방문 목표 30 · 가입 클릭 목표 7일 2(30일 7) · 페이백 신청 클릭 7일 1 · 유입(referrer 7일): direct 40·producthunt 8·google 3·perpline.tech 2 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · Savri 무료 체험 종료, 통계는 12/30까지만 열람
+
+### 대기 6 — X / 텔레그램용 (가이드: futures-fees-leverage) · 12/16 작성 · 트윗 205/234/237자(URL 23자 환산)
+Your liquidation price is closer than the leverage number suggests.
+
+Example only: BTC long at $100,000, 10x isolated, assumed 0.5% maintenance margin. Liquidation lands near $90,500, a 9.5% drop, not 10%.
+
+(2/3)
+Rough long formula: entry × (1 − 1/leverage + maintenance rate). Exchanges differ.
+
+At 20x: 100,000 × (1 − 0.05 + 0.005) = $95,500, a 4.5% drop.
+
+Fees and funding paid come out of the same margin, so the real cushion is a bit thinner.
+
+(3/3)
+Read the liquidation price your exchange shows before you open, and size the position so you can live with it.
+
+Not available in South Korea or the US. Leveraged trading can lose all your margin.
+Fees vs leverage: https://perpline.tech/guides/futures-fees-leverage.html?utm_source=x
