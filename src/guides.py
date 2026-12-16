@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -5792,6 +5792,136 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="binance vs bitget",
         body=body49, faqs=faqs49, signup=sign49b,
         side_big=p49(bn_t49), side_label=f"Binance taker you effectively pay after the {rb49}% rebate (Bitget: {p49(bg_t49)})",
+    ))
+    # ---- Binance vs BloFin futures fees (2026-12-16, 서이오) ------------------------------------------
+    # Target query: "blofin vs binance" / "binance vs blofin fees" (12/16 SERP: BloFin academy, airdropalert, datawallet,
+    #  iseoptions, cryptofeediscount, cryptowinrate, madeonsol — reviews and feature tables, none working out that the
+    #  after-rebate winner depends on the share of taker fills). Both venues carry Perpline referrals.
+    # No new numbers. 12/16 Deepcoin/official re-reads were blocked (fetch permission), so each fact keeps its check date:
+    #  Binance (BN_FEES upd 2026-05-01, BN_WHAT 2026-01-05, BN_FUND 2026-03-06, all checked 11 Dec 2026): Regular example 0.02/0.05,
+    #   BNB -10% on standard USDS-M fees (BNB in USDS-M futures wallet), commission = notional x rate per fill, funding 8h
+    #   00/08/16 UTC (some 4h, cap/floor -> 1h), insurance clearance fee on liquidation. Live tier table unread.
+    #  BloFin (BF_FEES, BF_CALC, BF_ACAD checked 12 Dec 2026): Regular 0.02/0.06, VIP1 0.006/0.05 at 10M futures OR 1M spot OR
+    #   50K assets, refresh 01:00 UTC, fee = notional x rate, leverage does not change it, funding 00/08/16 UTC+8.
+    #   UID/KYC from BS_ACAD/BS_KYC (13 Dec 2026). BloFin liquidation rule not verified -> not stated.
+    xb50, xf50 = V["binance"], V["blofin"]
+    assert (xb50["maker"], xb50["taker"]) == (BN_MAKER, BN_TAKER) == (0.02, 0.05), "Binance fee in VENUES no longer matches the verified numbers"
+    assert (xf50["maker"], xf50["taker"]) == (BF_MAKER, BF_TAKER) == (0.02, 0.06), "BloFin fee in VENUES no longer matches the verified numbers"
+    rb50, rf50 = xb50["rebate"], xf50["rebate"]
+    bn_m50, bn_t50 = net(BN_MAKER, rb50), net(BN_TAKER, rb50)
+    bf_m50, bf_t50 = net(BF_MAKER, rf50), net(BF_TAKER, rf50)
+    assert bn_t50 < bf_t50 and bf_m50 < bn_m50, "after-rebate split changed: rewrite the prose (Binance cheaper taker, BloFin cheaper maker)"
+    # share of taker fills at which the two cost the same: bn_m + x(bn_t-bn_m) = bf_m + x(bf_t-bf_m)
+    x50 = (bn_m50 - bf_m50) / ((bf_t50 - bf_m50) - (bn_t50 - bn_m50))
+    assert 0 < x50 < 1
+    bnb50 = 1 - BN_BNB / 100
+    bq_m50, bq_t50 = BN_MAKER * bnb50 * (1 - rb50 / 100), BN_TAKER * bnb50 * (1 - rb50 / 100)
+    sign50b, sign50f = link(xb50, "guide-binance-vs-blofin"), link(xf50, "guide-binance-vs-blofin")
+    def s50(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p50(x): return f"{x:.4f}".rstrip("0").rstrip(".") + "%"
+    pos50, n50 = 5000, 20
+    rows50, diff50 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        lb = pos50 * (BN_MAKER * k + BN_TAKER * (2 - k)) / 100 * n50
+        lf = pos50 * (BF_MAKER * k + BF_TAKER * (2 - k)) / 100 * n50
+        b_, f_ = lb * (1 - rb50 / 100), lf * (1 - rf50 / 100)
+        diff50.append(f_ - b_)
+        win = "Binance" if f_ > b_ else "BloFin"
+        rows50 += f"<tr><td>{h}</td><td>{s50(lb)} / {s50(lf)}</td><td>{s50(b_)}</td><td>{s50(f_)}</td><td><b>{win}</b>, {s50(abs(f_ - b_))}</td></tr>"
+    assert diff50[0] > 0 and diff50[1] > 0 and diff50[2] < 0, "monthly winners changed: rewrite the prose"
+    vol50 = pos50 * 2 * n50
+    body50 = f"""
+<h2>The short version</h2>
+<p>Binance and BloFin charge the same to make liquidity on perpetual futures and different amounts to take it. A regular Binance account pays <b>{pct(BN_MAKER)} maker and {pct(BN_TAKER)} taker</b>. A regular BloFin account pays <b>{pct(BF_MAKER)} maker and {pct(BF_TAKER)} taker</b>. On the price list, Binance is cheaper for anyone who uses market orders and level for anyone who doesn't.</p>
+<p>The rebates are where it gets interesting, because they are not the same size. Through {config['brand']}, {rb50}% of your Binance futures fees and {rf50}% of your BloFin futures fees come back in USDT every Monday. That leaves an effective taker rate of <b>{p50(bn_t50)} on Binance</b> against <b>{p50(bf_t50)} on BloFin</b>, but an effective maker rate of <b>{p50(bf_m50)} on BloFin</b> against <b>{p50(bn_m50)} on Binance</b>. Each exchange wins one side of the order book. Which one is cheaper for you depends on how you place your orders, and we work out exactly where the line sits below.</p>
+<p class="src">Sources: <a href="{BN_FEES}" target="_blank" rel="noopener">Binance Futures Fee Structure &amp; Fee Calculations</a> (updated 1 May 2026, checked 11 Dec 2026) and the <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin Fee Schedule</a> (checked 12 Dec 2026). We could not re-open either page on 16 Dec 2026, so each figure carries the date we actually read it. Binance labels its rates as an example for a regular user and keeps the live table on a separate <a href="{BN_TABLE}" target="_blank" rel="noopener">fee-rate page</a>. The rate in your own logged-in order panel always wins.</p>
+
+<h2>Fees side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>Binance (regular)</td><td>{pct(BN_MAKER)}</td><td>{pct(BN_TAKER)}</td><td>{rb50}%</td><td>{p50(bn_m50)}</td><td>{p50(bn_t50)}</td></tr>
+    <tr><td>Binance, fees in BNB</td><td>{p50(BN_MAKER * bnb50)}</td><td>{p50(BN_TAKER * bnb50)}</td><td>{rb50}%</td><td>{p50(bq_m50)}</td><td>{p50(bq_t50)}</td></tr>
+    <tr><td>BloFin (Regular)</td><td>{pct(BF_MAKER)}</td><td>{pct(BF_TAKER)}</td><td>{rf50}%</td><td>{p50(bf_m50)}</td><td>{p50(bf_t50)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links. The rebate is a share of the fee you actually paid, so with BNB switched on it is {rb50}% of the discounted fee.</p>
+<p>Both exchanges charge the rate on the full position value, on the way in and again on the way out, and BloFin's help centre says outright that leverage does not change the fee. So {s50(250)} of margin at 20x is a {s50(pos50)} position: a taker fill costs {s50(pos50 * BN_TAKER / 100)} on Binance and {s50(pos50 * BF_TAKER / 100)} on BloFin before any rebate, a maker fill {s50(pos50 * BN_MAKER / 100)} on either. More in <a href="futures-fees-leverage.html">futures fees and leverage</a>.</p>
+<p class="src">Fee basis: <a href="{BN_WHAT}" target="_blank" rel="noopener">What Fees are Generated in Binance Futures Trading?</a> (checked 11 Dec 2026) and <a href="{BF_CALC}" target="_blank" rel="noopener">BloFin: How are Futures Transaction Fees Calculated?</a> (dated 15 Jul 2026, checked 12 Dec 2026).</p>
+
+<h2>The break-even point: one taker fill in three</h2>
+<p>Because each exchange wins one side, the useful number is the mix of your fills. Call the share of your fills that are taker fills <i>x</i>. Per {s50(10000)} of fills, your cost after the rebate is:</p>
+<ul>
+  <li>Binance: {p50(bn_m50)} on maker fills and {p50(bn_t50)} on taker fills.</li>
+  <li>BloFin: {p50(bf_m50)} on maker fills and {p50(bf_t50)} on taker fills.</li>
+</ul>
+<p>BloFin saves {p50(bn_m50 - bf_m50)} on every maker fill and gives back {p50(bf_t50 - bn_t50)} on every taker fill. The two balance when <b>about {x50 * 100:.0f}% of your fills, one in three, are taker fills</b>. Trade more aggressively than that and Binance is cheaper. Trade more patiently and BloFin is.</p>
+<p>Most retail traders sit above that line without noticing. Stop-losses, market exits in a fast move and limit orders priced through the book all usually fill as taker. Enter with a limit order and exit with a stop, and you are already at one taker fill in two. Only traders who use limit orders on both legs most of the time end up below one in three. The <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders land on which side.</p>
+
+<h2>One month of trading on each</h2>
+<p>Take a trader who opens and closes a {s50(pos50)} position {n50} times a month, about once per working day: {s50(vol50)} of volume, well below BloFin's first VIP threshold.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>List price (Binance / BloFin)</th><th>Binance after {rb50}%</th><th>BloFin after {rf50}%</th><th>Cheaper, by</th></tr></thead>
+  <tbody>{rows50}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above, without the BNB discount. Funding, slippage, VIP tiers and promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>The honest reading: the gaps are small. Binance wins the middle row, how most people trade, by {s50(diff50[1])} a month; BloFin wins the all-limit row by {s50(-diff50[2])}. Neither is a reason to move exchange. What the table does show is that the distance between the top and bottom rows on either exchange, {s50(pos50 * (BN_TAKER - BN_MAKER) / 100 * 2 * n50 * (1 - rb50 / 100))} a month on Binance and {s50(pos50 * (BF_TAKER - BF_MAKER) / 100 * 2 * n50 * (1 - rf50 / 100))} on BloFin, is far bigger than the distance between the exchanges. How you enter and exit matters more than where.</p>
+
+<h2>BNB, VIP tiers and other discounts</h2>
+<p>Binance takes {BN_BNB}% off standard USDⓈ-M futures fees when they are paid in BNB. The BNB has to sit in your USDⓈ-M futures wallet and cover the fee; if it doesn't, the fee is charged in USDT at the full rate. With BNB switched on, the rebated Binance maker rate falls to {p50(bq_m50)}, level with BloFin's {p50(bf_m50)}, and the taker rate to {p50(bq_t50)}. So BNB removes BloFin's maker advantage, at the cost of holding a coin whose price moves.</p>
+<p>BloFin publishes its full VIP ladder. VIP 1 cuts the futures rate to {p50(0.006)} maker and {p50(0.05)} taker, and you qualify with any one of 10 million USDT of 30-day futures volume, 1 million USDT of spot volume or 50,000 USDT held on the exchange. Levels refresh daily at 01:00 UTC. Binance says its rates vary by VIP level, but its live table loads by script and showed us no numbers, so we have not quoted Binance VIP rates. If you already trade at VIP size, compare the tier you actually hold on each exchange rather than the entry rates here.</p>
+<p class="src">BNB discount: <a href="{BN_FEES}" target="_blank" rel="noopener">Binance fee page</a> (checked 11 Dec 2026). BloFin tiers: <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin Fee Schedule</a> (checked 12 Dec 2026).</p>
+
+<h2>Funding and liquidation</h2>
+<p>Funding is the payment between long and short holders that keeps a perpetual near the spot price. It passes from trader to trader, not to the exchange, so no rebate applies to it on either venue. Binance settles by default every eight hours at 00:00, 08:00 and 16:00 UTC (some contracts every four, and hourly after a funding hits its cap or floor). BloFin settles at 00:00, 08:00 and 16:00 UTC+8, and charges nothing if you close before the settlement time. At an illustrative 0.01%, a {s50(pos50)} position pays or receives {s50(pos50 * 0.0001)} per settlement; real rates swing much further, and for a position held over days they can matter more than any fee gap above. See <a href="how-funding-fees-work.html">how funding fees work</a>.</p>
+<p>On liquidation, Binance takes an insurance clearance fee from a forcibly closed position. We did not confirm BloFin's liquidation fee rule for this guide, so we leave it out rather than guess. On either exchange, being liquidated is the most expensive way to leave a trade.</p>
+<p class="src">Funding: <a href="{BN_FUND}" target="_blank" rel="noopener">Introduction to Binance Futures Funding Rates</a> (updated 6 Mar 2026, checked 11 Dec 2026) and <a href="{BF_ACAD}" target="_blank" rel="noopener">BloFin Academy: BloFin fee structure</a> (checked 12 Dec 2026). Liquidation: <a href="{BN_WHAT}" target="_blank" rel="noopener">Binance help centre</a> (checked 11 Dec 2026).</p>
+
+<h2>So which one?</h2>
+<p>If more than about one fill in three is a taker fill, which covers most people who use stop-losses or market exits, Binance is cheaper after the rebate: {p50(bn_t50)} against {p50(bf_t50)} per taker fill, or {s50(pos50 * (bf_t50 - bn_t50) / 100)} less on a {s50(pos50)} taker fill. If you are a patient limit-order trader, BloFin's larger rebate gives it the lower maker rate, {p50(bf_m50)} against {p50(bn_m50)}, unless you pay Binance fees in BNB.</p>
+<p>Fees are rarely the whole decision, and these amounts are small next to a single bad trade. Check which exchange serves the country you live in (Binance runs local entities in some countries; BloFin restricts the United States), lists the contracts you trade, and how much you want to hold on any one platform. A rebate only works on a new account opened through a referral link. For each venue in depth, read the <a href="binance-futures-fees.html">Binance futures fees guide</a> and the <a href="blofin-futures-fees.html">BloFin futures fees guide</a>, or see <a href="binance-vs-okx-futures-fees.html">Binance vs OKX</a> and <a href="blofin-vs-okx-futures-fees.html">BloFin vs OKX</a>. To compare every venue we list, use the <a href="../index.html#venues">exchange ranking</a> or put your own mix into the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>Binance and BloFin each decide where they operate, and Binance has local entities with different rules in some countries. Read their terms for your country of residence first.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign50b}" target="_blank" rel="sponsored nofollow noopener">Sign up to Binance ({rb50}% back)</a> or <a href="{sign50f}" target="_blank" rel="sponsored nofollow noopener">sign up to BloFin ({rf50}% back)</a>. The referral is carried by the link, so there is nothing to type. It only works for a new account. Step-by-step help for BloFin: <a href="blofin-sign-up.html">BloFin sign-up guide</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, preferably with an authenticator app, and complete the identity check the exchange asks for before you deposit. On BloFin, verification is under Identification in the avatar menu and mainly raises the 24-hour withdrawal limit.</p></div></li>
+  <li><div><b>Copy your UID</b><p>BloFin website: open Account &amp; Security from the avatar menu; the UID sits under your username. BloFin app: tap the BloFin logo on the home screen. Binance: the user ID shown in your account profile; message us if you cannot find it.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "BloFin + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">BloFin steps from <a href="{BS_ACAD}" target="_blank" rel="noopener">BloFin Academy: How to create a BloFin account</a> and the <a href="{BS_KYC}" target="_blank" rel="noopener">BloFin identity verification FAQ</a> (both checked 13 Dec 2026). More: <a href="../exchanges/binance.html">Binance referral page</a> · <a href="../exchanges/blofin.html">BloFin referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Binance and BloFin each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs50 = [
+        ("Is Binance or BloFin cheaper for futures trading?",
+         f"It depends on your order mix. At list price Binance is cheaper for takers ({pct(BN_TAKER)} against {pct(BF_TAKER)}) and both charge {pct(BN_MAKER)} for makers. After {config['brand']}'s rebates ({rb50}% on Binance, {rf50}% on BloFin) Binance is cheaper per taker fill ({p50(bn_t50)} vs {p50(bf_t50)}) and BloFin per maker fill ({p50(bf_m50)} vs {p50(bn_m50)}). If more than about one fill in three is a taker fill, Binance costs less overall. Rates from each exchange's own pages, checked 11 and 12 December 2026."),
+        ("Does paying fees in BNB change the comparison?",
+         f"Yes. Binance takes {BN_BNB}% off standard USDⓈ-M futures fees paid in BNB held in the futures wallet. With the rebate on top, the Binance maker rate becomes {p50(bq_m50)}, level with BloFin's {p50(bf_m50)}, and the taker rate {p50(bq_t50)}."),
+        ("Does the rebate cover funding fees on Binance or BloFin?",
+         "No. Funding passes between long and short holders, by default three times a day on both exchanges, and it is not a fee paid to the exchange. Only trading fees are rebated."),
+    ]
+    out.append(dict(
+        slug="binance-vs-blofin-futures-fees",
+        venue=xb50,
+        title=f"Binance vs BloFin Futures Fees 2026: Which Is Cheaper After Rebates? | {config['brand']}",
+        h1="Binance vs BloFin: <em>it comes down to one fill in three.</em>",
+        crumb="Binance vs BloFin fees",
+        desc=(f"Binance vs BloFin futures fees: {pct(BN_MAKER)}/{pct(BN_TAKER)} against {pct(BF_MAKER)}/{pct(BF_TAKER)}. After "
+              f"{rb50}% / {rf50}% rebates each wins one side. The break-even mix, a month in dollars, BNB and funding."),
+        lede=(f"Binance has the lower taker fee, BloFin the larger rebate. After both, Binance wins on taker fills and BloFin on maker fills. "
+              "Here is the order mix where they cost the same, with every rate sourced."),
+        published="2026-12-16", modified="2026-12-16", checked="11 – 13 Dec 2026",
+        keyword="blofin vs binance",
+        body=body50, faqs=faqs50, signup=sign50b,
+        side_big=p50(bn_t50), side_label=f"Binance taker you effectively pay after the {rb50}% rebate (BloFin: {p50(bf_t50)}; BloFin wins on maker fills)",
     ))
     return out
 
