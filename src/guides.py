@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -6041,6 +6041,120 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="binance vs bingx",
         body=body51, faqs=faqs51, signup=sign51b,
         side_big=p51(bn_t51), side_label=f"Binance taker you effectively pay after the {rb51}% rebate (BingX after {rx51}%: {p51(bx_t51)})",
+    ))
+    # ---- BloFin vs BingX futures fees (2026-12-17, 서이오) ----------------------------------------------
+    # Target query: "blofin vs bingx" / "bingx vs blofin fees" (12/17 SERP: iseoptions, madeonsol compare widgets, BloFin's own
+    #  "fees vs other exchanges" academy page, review sites — none works out that BingX's lower list taker loses after rebates).
+    # No new numbers. 12/17 re-reads of both official fee pages were blocked (fetch permission), so each fact keeps its check date:
+    #  BloFin (BF_FEES, BF_CALC, BF_ACAD checked 12 Dec 2026): Regular 0.02/0.06, VIP1 0.006/0.05 at 10M 30d futures OR 1M spot
+    #   OR 50K assets, fee = notional x rate on open and close, leverage does not change it, funding 00/08/16 UTC+8.
+    #   Sign-up/UID/KYC (BS_ACAD, BS_KYC checked 13 Dec 2026): referral can be added later only if no inviter yet
+    #   (Account & Security > My Referrer); UID under username in Account & Security; app: tap BloFin logo. Liquidation rule unverified.
+    #  BingX (B_FEE checked 25 Nov, re-read 1 Dec 2026): 0.02/0.05, VIP discount without a table, funding 00/08/16 UTC+8,
+    #   clamp -0.3%..0.3%, liquidation at margin rate <= MMR 0.5% + taker fee rate. X_REG/X_KYC read 8 Dec, B_UID checked 27 Nov.
+    xf52, xx52 = V["blofin"], V["bingx"]
+    assert (xf52["maker"], xf52["taker"]) == (BF_MAKER, BF_TAKER) == (0.02, 0.06), "BloFin fee in VENUES no longer matches the verified numbers"
+    assert (xx52["maker"], xx52["taker"]) == (B_MAKER, B_TAKER) == (0.02, 0.05), "BingX fee in VENUES no longer matches the verified numbers"
+    rf52, rx52 = xf52["rebate"], xx52["rebate"]
+    bf_m52, bf_t52 = net(BF_MAKER, rf52), net(BF_TAKER, rf52)
+    bx_m52, bx_t52 = net(B_MAKER, rx52), net(B_TAKER, rx52)
+    assert BF_TAKER > B_TAKER and bf_t52 < bx_t52 and bf_m52 < bx_m52, "after-rebate order changed: rewrite the prose (BloFin cheaper on both sides after rebate)"
+    sign52f, sign52x = link(xf52, "guide-blofin-vs-bingx"), link(xx52, "guide-blofin-vs-bingx")
+    def s52(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p52(x): return f"{x:.4f}".rstrip("0").rstrip(".") + "%"
+    pos52, n52 = 5000, 20
+    rows52, diff52 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        lf = pos52 * (BF_MAKER * k + BF_TAKER * (2 - k)) / 100 * n52
+        lx = pos52 * (B_MAKER * k + B_TAKER * (2 - k)) / 100 * n52
+        f_, x_ = lf * (1 - rf52 / 100), lx * (1 - rx52 / 100)
+        diff52.append(x_ - f_)
+        rows52 += f"<tr><td>{h}</td><td>{s52(lf)}</td><td>{s52(lx)}</td><td><b>{s52(f_)}</b></td><td>{s52(x_)}</td><td>{s52(x_ - f_)}</td></tr>"
+    assert all(d > 0 for d in diff52)
+    vol52 = pos52 * 2 * n52
+    BF_V1M, BF_V1T = 0.006, 0.05
+    body52 = f"""
+<h2>The short version</h2>
+<p>Read the two price lists and BingX looks cheaper. A standard BingX account pays <b>{pct(B_MAKER)} maker and {pct(B_TAKER)} taker</b> on perpetual futures. A regular BloFin account pays <b>{pct(BF_MAKER)} maker and {pct(BF_TAKER)} taker</b>. Same maker rate, and BloFin charges one basis point more every time you take liquidity.</p>
+<p>The rebate turns that around. Through {config['brand']}, {rf52}% of your BloFin futures fees and {rx52}% of your BingX futures fees come back in USDT every Monday. After that, BloFin costs <b>{p52(bf_t52)} per taker fill against {p52(bx_t52)} on BingX</b>, and {p52(bf_m52)} against {p52(bx_m52)} per maker fill. BloFin comes out a hair cheaper on both sides. A hair is the right word: the gap is a few dollars a month for most traders, so most of this guide is about what else should decide it.</p>
+<p class="src">Sources: <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin Fee Schedule</a> (checked 12 Dec 2026) and <a href="{B_FEE}" target="_blank" rel="noopener">BingX: Perpetual Futures | Fee Schedule</a> (checked 25 Nov 2026, re-read 1 Dec 2026). We could not re-open either page on 17 Dec 2026, so each figure carries the date we actually read it. The rate shown in your own logged-in order panel always wins.</p>
+
+<h2>Fees side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>BloFin (regular)</td><td>{pct(BF_MAKER)}</td><td>{pct(BF_TAKER)}</td><td>{rf52}%</td><td>{p52(bf_m52)}</td><td>{p52(bf_t52)}</td></tr>
+    <tr><td>BingX (standard)</td><td>{pct(B_MAKER)}</td><td>{pct(B_TAKER)}</td><td>{rx52}%</td><td>{p52(bx_m52)}</td><td>{p52(bx_t52)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links.</p>
+<p>Both exchanges work the fee out the same way: position value times the rate, charged when you open and again when you close. BloFin's help centre spells it out as contract value × number of contracts × average price, then × fee rate, and says plainly that leverage does not change it. So {s52(250)} of margin at 20x is a {s52(pos52)} position, and a taker fill on it costs {s52(pos52 * BF_TAKER / 100)} on BloFin and {s52(pos52 * B_TAKER / 100)} on BingX before the rebate. After the rebate it is {s52(pos52 * bf_t52 / 100)} against {s52(pos52 * bx_t52 / 100)}. More in <a href="futures-fees-leverage.html">futures fees and leverage</a>.</p>
+<p class="src">Fee formula: <a href="{BF_CALC}" target="_blank" rel="noopener">BloFin: How are Futures Transaction Fees Calculated?</a> (dated 15 Jul 2026, checked 12 Dec 2026) and the <a href="{B_FEE}" target="_blank" rel="noopener">BingX fee schedule</a>.</p>
+
+<h2>One month of trading on each</h2>
+<p>Take a trader who opens and closes a {s52(pos52)} position {n52} times a month, roughly once per working day. That is {s52(vol52)} of volume: an ordinary retail month, nowhere near VIP territory.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>BloFin list</th><th>BingX list</th><th>BloFin after {rf52}%</th><th>BingX after {rx52}%</th><th>BloFin cheaper by</th></tr></thead>
+  <tbody>{rows52}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, VIP tiers and promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>The pattern is worth noticing. BingX's lower taker rate keeps it close when every fill is a market order, and the gap is just {s52(diff52[0])} a month. The more you use limit orders, the more BloFin's bigger rebate counts, up to {s52(diff52[2])} a month when both legs are maker fills. Either way the difference between the exchanges is small next to the difference inside each column: switching from market to limit orders on both legs cuts the BloFin bill from {s52(pos52 * BF_TAKER * 2 / 100 * n52 * (1 - rf52 / 100))} to {s52(pos52 * BF_MAKER * 2 / 100 * n52 * (1 - rf52 / 100))}. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders land on which side.</p>
+
+<h2>VIP tiers: one table you can read, one you can't</h2>
+<p>BloFin publishes its whole VIP ladder. VIP 1 drops the rate to {p52(BF_V1M)} maker and {pct(BF_V1T)} taker, and you qualify with any one of three things: 10 million USDT of 30-day futures volume, 1 million USDT of spot volume, or 50,000 USDT in assets on the account. Levels are refreshed daily at 01:00 UTC and the highest tier you meet applies. The asset route is the unusual part. A trader with a large balance but modest volume can reach a lower rate without trading more.</p>
+<p>BingX's fee schedule says only that VIP users get a trading fee discount, without listing the levels on that page, so we have not quoted BingX VIP rates. If you already trade at VIP size on BingX, compare the tier you actually hold with BloFin's table rather than using the entry rates here.</p>
+<p class="src">VIP tiers: <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin Fee Schedule</a> (checked 12 Dec 2026). BingX wording: <a href="{B_FEE}" target="_blank" rel="noopener">BingX fee schedule</a> (checked 25 Nov 2026).</p>
+
+<h2>Funding and liquidation</h2>
+<p>Funding is the payment between long and short holders that keeps a perpetual close to the spot price. It passes from trader to trader rather than to the exchange, so no rebate applies to it on either venue. Here the two exchanges line up exactly: both settle at 00:00, 08:00 and 16:00 in UTC+8, which is 16:00, 00:00 and 08:00 UTC. BloFin's academy adds that you pay or receive nothing if the position is closed before a settlement. BingX's schedule clamps the rate between −0.3% and 0.3% per settlement. At an illustrative 0.01%, a {s52(pos52)} position pays or receives {s52(pos52 * 0.0001)} per settlement. Real rates move far more, and on a position held for days they can outweigh the fee gap above. See <a href="how-funding-fees-work.html">how funding fees work</a>.</p>
+<p>On liquidation, BingX's fee page says a position is liquidated when its margin rate falls to the maintenance margin rate (0.5%) plus the taker fee rate, so the cost of the closing fill is built into the trigger. We have not checked BloFin's liquidation rule on its own pages, so we do not describe it here. On any exchange, liquidation is the most expensive way out of a trade, and lower leverage is the simplest way to stay clear of it.</p>
+<p class="src">Funding: <a href="{BF_ACAD}" target="_blank" rel="noopener">BloFin Academy: BloFin fee structure</a> (checked 12 Dec 2026) and the <a href="{B_FEE}" target="_blank" rel="noopener">BingX fee schedule</a> (checked 25 Nov 2026).</p>
+
+<h2>So which one?</h2>
+<p>On fees alone, BloFin is slightly cheaper after the rebate on every kind of fill: {p52(bf_t52)} against {p52(bx_t52)} per taker fill and {p52(bf_m52)} against {p52(bx_m52)} per maker fill. If you mostly use limit orders, or hold enough on the account to reach BloFin's asset-based VIP 1, the case for BloFin gets a little stronger.</p>
+<p>The margin is thin, so let the rest decide. BingX builds copy trading into the same account as its standard perpetuals. BloFin keeps a futures-first product with a fully published fee ladder. Check which of the two serves the country you live in, lists the contracts you actually trade, and how much you are comfortable holding on any one platform. For each venue in depth, read the <a href="blofin-futures-fees.html">BloFin futures fees guide</a> and the <a href="bingx-futures-fees.html">BingX futures fees guide</a>, or see <a href="binance-vs-blofin-futures-fees.html">Binance vs BloFin</a> and <a href="binance-vs-bingx-futures-fees.html">Binance vs BingX</a>. To compare every venue we list, use the <a href="../index.html#venues">exchange ranking</a> or try your own order mix in the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>BloFin and BingX each decide where they operate; BloFin lists the United States among its restricted locations. Read their terms for your country of residence first.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign52f}" target="_blank" rel="sponsored nofollow noopener">Sign up to BloFin ({rf52}% back)</a> or <a href="{sign52x}" target="_blank" rel="sponsored nofollow noopener">sign up to BingX ({rx52}% back)</a>. The referral travels with the link, so there is nothing to type. The two exchanges differ on fixing a missed referral: BingX says it cannot be changed once the account exists, while BloFin lets you add one later under Account &amp; Security &gt; My Referrer, but only if the account has no inviter yet. Use the link from the start and neither matters. Walkthroughs: <a href="blofin-sign-up.html">BloFin sign-up</a> · <a href="bingx-sign-up.html">BingX sign-up</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, preferably with an authenticator app. On BingX, verification comes first: an unverified account cannot deposit or trade. On BloFin, verification sits under Identification in the avatar menu and mainly raises the 24-hour withdrawal limit.</p></div></li>
+  <li><div><b>Copy your UID</b><p>BloFin website: open Account &amp; Security from the avatar menu; the UID sits under your username. BloFin app: tap the BloFin logo on the home screen. BingX website: hover over the profile icon at the top right; BingX app: tap the Profile icon at the upper left. Details: <a href="bingx-uid.html">how to find your BingX UID</a>.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "BloFin + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">BloFin steps from <a href="{BS_ACAD}" target="_blank" rel="noopener">BloFin Academy: How to create a BloFin account</a> and the <a href="{BS_KYC}" target="_blank" rel="noopener">BloFin identity verification FAQ</a> (both checked 13 Dec 2026). BingX steps from <a href="{X_REG}" target="_blank" rel="noopener">How to Download and Sign Up on BingX</a> and <a href="{X_KYC}" target="_blank" rel="noopener">BingX identity verification</a> (both read 8 Dec 2026) and <a href="{B_UID}" target="_blank" rel="noopener">BingX: How to Find My UID?</a> (checked 27 Nov 2026). More: <a href="../exchanges/blofin.html">BloFin referral page</a> · <a href="../exchanges/bingx.html">BingX referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">BloFin and BingX each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs52 = [
+        ("Is BloFin or BingX cheaper for futures trading?",
+         f"At list price BingX is cheaper for takers ({pct(B_TAKER)} against {pct(BF_TAKER)}) and both charge {pct(B_MAKER)} for makers, from each exchange's own fee page (BloFin checked 12 Dec 2026, BingX 25 Nov 2026). After {config['brand']}'s rebates ({rf52}% on BloFin, {rx52}% on BingX) BloFin is slightly cheaper on both sides: {p52(bf_t52)} against {p52(bx_t52)} per taker fill and {p52(bf_m52)} against {p52(bx_m52)} per maker fill."),
+        ("How do you reach a lower VIP fee on BloFin?",
+         f"BloFin's VIP 1 ({p52(BF_V1M)} maker, {pct(BF_V1T)} taker) needs any one of: 10 million USDT of 30-day futures volume, 1 million USDT of spot volume, or 50,000 USDT in account assets. Levels refresh daily at 01:00 UTC. BingX says VIP users get a discount but does not list the levels on its fee schedule page."),
+        ("Does the rebate cover funding fees on BloFin or BingX?",
+         "No. Funding passes between long and short holders, at 00:00, 08:00 and 16:00 UTC+8 on both exchanges, and it is not a fee paid to the exchange. Only trading fees are rebated."),
+    ]
+    out.append(dict(
+        slug="blofin-vs-bingx-futures-fees",
+        venue=xf52,
+        title=f"BloFin vs BingX Futures Fees 2026: Which Is Cheaper After Rebates? | {config['brand']}",
+        h1="BloFin vs BingX: <em>dearer on paper, cheaper after the rebate.</em>",
+        crumb="BloFin vs BingX fees",
+        desc=(f"BloFin vs BingX futures fees: {pct(BF_MAKER)}/{pct(BF_TAKER)} against {pct(B_MAKER)}/{pct(B_TAKER)}. After "
+              f"{rf52}% / {rx52}% rebates BloFin edges ahead. A month in dollars, VIP tiers, funding and how to claim."),
+        lede=("BingX has the lower taker fee, BloFin the larger rebate, and after both BloFin is a touch cheaper on every fill. "
+              "Here is what that is worth in dollars, and what should decide it instead, with every rate sourced."),
+        published="2026-12-17", modified="2026-12-17", checked="25 Nov – 13 Dec 2026",
+        keyword="blofin vs bingx",
+        body=body52, faqs=faqs52, signup=sign52f,
+        side_big=p52(bf_t52), side_label=f"BloFin taker you effectively pay after the {rf52}% rebate (BingX after {rx52}%: {p52(bx_t52)})",
     ))
     return out
 
