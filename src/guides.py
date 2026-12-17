@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -6155,6 +6155,137 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="blofin vs bingx",
         body=body52, faqs=faqs52, signup=sign52f,
         side_big=p52(bf_t52), side_label=f"BloFin taker you effectively pay after the {rf52}% rebate (BingX after {rx52}%: {p52(bx_t52)})",
+    ))
+    # ---- Binance vs BTCC futures fees (2026-12-17 오후, 서이오) -------------------------------------------
+    # Target query: "binance vs btcc" / "btcc vs binance fees" (12/17 SERP: crypto.news / capwolf / investingcube sponsored
+    #  three-way pieces, BTCC's own academy comparison, TradingView/G2 stubs — none works out the after-rebate split by order mix).
+    # No new numbers. 12/17 re-reads of the official pages were blocked again (fetch permission), so each fact keeps its check date:
+    #  Binance (BN_FEES upd 2026-05-01, BN_WHAT 2026-01-05, BN_FUND 2026-03-06, all checked 11 Dec 2026): Regular example 0.02/0.05,
+    #   BNB -10% on standard USDS-M fees (BNB in the USDS-M futures wallet), commission = notional x rate per fill, funding 8h at
+    #   00/08/16 UTC (some 4h; cap/floor -> 1h), close before settlement = no funding, insurance clearance fee on forced liquidation.
+    #   Live VIP table unread -> no Binance VIP rates.
+    #  BTCC (C_FEE checked 29 Nov 2026): VIP0 0.03/0.055, VIP1 0.025/0.05 at 200 USDT account value OR 500k 30d futures
+    #   (OR 100k spot), VIP2 0.022/0.045, any one condition, refresh 17:00 UTC daily; fee on full position value (C_ACAD 2026-07-23);
+    #   funding every 8h between traders, not kept by BTCC (C_ACAD2 2026-06-03). BTCC funding clock times, liquidation rule and
+    #   UID location not verified -> not stated. Sign-up/KYC from C_REG_AC / C_KYC (read 7-8 Dec 2026).
+    xb53, xc53 = V["binance"], V["btcc"]
+    assert (xb53["maker"], xb53["taker"]) == (BN_MAKER, BN_TAKER) == (0.02, 0.05), "Binance fee in VENUES no longer matches the verified numbers"
+    assert (xc53["maker"], xc53["taker"]) == (C0_M, C0_T) == (0.03, 0.055), "BTCC fee in VENUES no longer matches the verified VIP 0 numbers"
+    rb53, rc53 = xb53["rebate"], xc53["rebate"]
+    C1_M53, C1_T53 = 0.025, 0.05  # BTCC VIP 1 (C_FEE, checked 29 Nov 2026)
+    bn_m53, bn_t53 = net(BN_MAKER, rb53), net(BN_TAKER, rb53)
+    bc_m53, bc_t53 = net(C0_M, rc53), net(C0_T, rc53)
+    b1_m53, b1_t53 = net(C1_M53, rc53), net(C1_T53, rc53)
+    bnb53 = 1 - BN_BNB / 100
+    bq_m53, bq_t53 = round(BN_MAKER * bnb53 * (1 - rb53 / 100), 6), round(BN_TAKER * bnb53 * (1 - rb53 / 100), 6)
+    assert C0_T > BN_TAKER and C0_M > BN_MAKER, "list-price order changed: rewrite the prose (Binance cheaper on both at list)"
+    assert bc_t53 < bn_t53 and bn_m53 < bc_m53, "after-rebate split changed: rewrite the prose (BTCC cheaper taker, Binance cheaper maker)"
+    def even53(am, at, bm, bt):  # share of taker fills at which A and B cost the same
+        return (bm - am) / ((at - am) - (bt - bm))
+    x53 = even53(bn_m53, bn_t53, bc_m53, bc_t53)          # Binance vs BTCC VIP 0
+    xq53 = even53(bq_m53, bq_t53, bc_m53, bc_t53)         # Binance with BNB vs BTCC VIP 0
+    assert 0 < x53 < 1 and 0 < xq53 < 1 and xq53 > x53
+    assert b1_m53 == bn_m53 and b1_t53 < bn_t53, "BTCC VIP 1 vs Binance changed: rewrite the VIP 1 paragraph"
+    sign53b, sign53c = link(xb53, "guide-binance-vs-btcc"), link(xc53, "guide-binance-vs-btcc")
+    def s53(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p53(x): return f"{x:.4f}".rstrip("0").rstrip(".") + "%"
+    def pc53(x): return f"{round(x * 100):.0f}%"
+    pos53, n53 = 5000, 20
+    rows53, diff53 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        lb = pos53 * (BN_MAKER * k + BN_TAKER * (2 - k)) / 100 * n53
+        lc = pos53 * (C0_M * k + C0_T * (2 - k)) / 100 * n53
+        b_, c_ = lb * (1 - rb53 / 100), lc * (1 - rc53 / 100)
+        diff53.append(b_ - c_)
+        who = "BTCC by " + s53(b_ - c_) if b_ > c_ else ("Binance by " + s53(c_ - b_) if c_ > b_ else "Even")
+        rows53 += f"<tr><td>{h}</td><td>{s53(lb)}</td><td>{s53(lc)}</td><td>{s53(b_)}</td><td>{s53(c_)}</td><td>{who}</td></tr>"
+    assert diff53[0] > 0 and diff53[1] > 0 and diff53[2] < 0, "monthly winners changed: rewrite the prose"
+    vol53 = pos53 * 2 * n53
+    body53 = f"""
+<h2>The short version</h2>
+<p>On the price list, Binance is cheaper on both sides. A regular Binance account pays <b>{pct(BN_MAKER)} maker and {pct(BN_TAKER)} taker</b> on USDⓈ-M perpetual futures. A new BTCC account starts at VIP 0, which costs <b>{pct(C0_M)} maker and {pct(C0_T)} taker</b>.</p>
+<p>The rebate changes the picture, but only halfway. Through {config['brand']}, {rb53}% of your Binance futures fees and {rc53}% of your BTCC futures fees come back in USDT every Monday. After that, BTCC is cheaper when you take liquidity ({p53(bc_t53)} per taker fill against {p53(bn_t53)} on Binance) and Binance is cheaper when you make it ({p53(bn_m53)} against {p53(bc_m53)}). Which one costs you less depends on how you place orders: if more than about {pc53(x53)} of your fills are taker fills, BTCC comes out ahead. Two small switches, BNB fee payment on Binance and BTCC's VIP 1, can tip it either way, and both are explained below.</p>
+<p class="src">Sources: <a href="{BN_FEES}" target="_blank" rel="noopener">Binance: Futures Fee Structure &amp; Fee Calculations</a> (updated 1 May 2026, checked 11 Dec 2026) and <a href="{C_FEE}" target="_blank" rel="noopener">BTCC VIP requirements and fee rates</a> (checked 29 Nov 2026). We could not re-open either page on 17 Dec 2026, so each figure carries the date we actually read it. Binance labels its rates as an example for a regular user, and both exchanges can change them, so the rate in your own logged-in order panel always applies.</p>
+
+<h2>Fees side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>Binance (regular)</td><td>{pct(BN_MAKER)}</td><td>{pct(BN_TAKER)}</td><td>{rb53}%</td><td>{p53(bn_m53)}</td><td>{p53(bn_t53)}</td></tr>
+    <tr><td>Binance, fees paid in BNB</td><td>{p53(BN_MAKER * bnb53)}</td><td>{p53(BN_TAKER * bnb53)}</td><td>{rb53}%</td><td>{p53(bq_m53)}</td><td>{p53(bq_t53)}</td></tr>
+    <tr><td>BTCC (VIP 0)</td><td>{pct(C0_M)}</td><td>{pct(C0_T)}</td><td>{rc53}%</td><td>{p53(bc_m53)}</td><td>{p53(bc_t53)}</td></tr>
+    <tr><td>BTCC (VIP 1)</td><td>{pct(C1_M53)}</td><td>{pct(C1_T53)}</td><td>{rc53}%</td><td>{p53(b1_m53)}</td><td>{p53(b1_t53)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links. The rebate is a share of the fee you actually paid, so with BNB switched on it is {rb53}% of the discounted fee.</p>
+<p>Both exchanges charge the fee on the full position value, not on the margin you put up, and both charge it on every fill: once to open and again to close. Binance's help centre describes the commission as notional value times the fee rate, and BTCC's academy makes the same point with a $10,000 position opened at 20x, where the fee is still worked out on the whole $10,000. So {s53(250)} of margin at 20x is a {s53(pos53)} position, and a taker fill on it costs {s53(pos53 * BN_TAKER / 100)} on Binance and {s53(pos53 * C0_T / 100)} on BTCC VIP 0 at list price, or {s53(pos53 * bn_t53 / 100)} against {s53(pos53 * bc_t53 / 100)} after the rebate. More in <a href="futures-fees-leverage.html">futures fees and leverage</a>.</p>
+<p class="src">Fee basis: <a href="{BN_WHAT}" target="_blank" rel="noopener">Binance: What fees are generated in futures trading?</a> (updated 5 Jan 2026, checked 11 Dec 2026) and <a href="{C_ACAD}" target="_blank" rel="noopener">BTCC Academy: Binance vs BTCC fee comparison</a> (updated 23 Jul 2026, checked 29 Nov 2026).</p>
+
+<h2>One month of trading on each</h2>
+<p>Take a trader who opens and closes a {s53(pos53)} position {n53} times a month, about once per working day. That is {s53(vol53)} of volume, an ordinary retail month. The table uses Binance's regular rate without BNB and BTCC's VIP 0, the two rates a brand-new account sees.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Binance list</th><th>BTCC list</th><th>Binance after {rb53}%</th><th>BTCC after {rc53}%</th><th>Cheaper</th></tr></thead>
+  <tbody>{rows53}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, BNB, VIP tiers and promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>The winner flips with the order habit. A trader who uses market orders both ways saves {s53(diff53[0])} a month on BTCC. One who enters with a limit order and exits with a market order or a triggered stop, which is how most people trade, is close to even: BTCC by {s53(diff53[1])}. A patient trader who rests limit orders on both legs saves {s53(-diff53[2])} a month on Binance. None of these gaps is large. The bigger saving sits inside each column: moving from market to limit orders on both legs cuts the bill by roughly half on either exchange. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders count as which.</p>
+
+<h2>The two switches that tip it</h2>
+<p><b>BNB on Binance.</b> Binance takes {BN_BNB}% off standard USDⓈ-M futures fees paid in BNB, as long as the BNB sits in your USDⓈ-M futures wallet and covers the fee; otherwise the fee is charged in USDT at the full rate. With BNB and the rebate together, Binance costs {p53(bq_m53)} per maker fill and {p53(bq_t53)} per taker fill. That is cheaper than BTCC VIP 0 unless almost every fill you make is a taker fill (the crossover moves to about {pc53(xq53)}). The catch is that holding BNB means holding a coin whose price moves, so it is a trade-off, not free money.</p>
+<p><b>VIP 1 on BTCC.</b> BTCC's VIP table places an account at VIP 1 when it meets any one of three conditions, and the easiest is an account value of 200 USDT. The others are 500,000 USDT of futures volume or 100,000 USDT of spot volume in 30 days. VIP 1 costs {pct(C1_M53)} maker and {pct(C1_T53)} taker, which after the {rc53}% rebate is {p53(b1_m53)} and {p53(b1_t53)}. That matches Binance's {p53(bn_m53)} on maker fills and beats its {p53(bn_t53)} on taker fills, so a BTCC account holding 200 USDT or more costs the same or less than Binance for every order habit, unless you pay Binance fees in BNB. Levels are recalculated daily at 17:00 UTC.</p>
+<p>Binance also has VIP levels, but its live tier table is not something we could read on Binance's own pages, so we have not quoted Binance VIP rates. If you already trade at VIP size on Binance, compare your actual tier with BTCC's table rather than using the entry rates here.</p>
+<p class="src">BNB discount: <a href="{BN_FEES}" target="_blank" rel="noopener">Binance fee structure FAQ</a> (checked 11 Dec 2026). BTCC tiers: <a href="{C_FEE}" target="_blank" rel="noopener">BTCC VIP page</a> (checked 29 Nov 2026). Our <a href="btcc-futures-fees.html">BTCC futures fees guide</a> lists the first three levels in full.</p>
+
+<h2>Funding and liquidation</h2>
+<p>Funding is the payment between long and short holders that keeps a perpetual close to the spot price. It passes from trader to trader, so no rebate applies to it on either exchange. Binance settles by default every 8 hours at 00:00, 08:00 and 16:00 UTC; some contracts run every 4 hours, and a contract whose last funding rate hit its cap or floor moves to hourly settlement. If you close before a settlement time, you neither pay nor receive. BTCC's academy describes funding as a payment every eight hours that the exchange does not keep; we have not confirmed BTCC's settlement clock times, so we do not list them. At an illustrative 0.01%, a {s53(pos53)} position pays or receives {s53(pos53 * 0.0001)} per settlement. Real rates move much more than that, and on a position held for days they can outweigh every fee gap in this guide. See <a href="how-funding-fees-work.html">how funding fees work</a>.</p>
+<p>On liquidation, Binance says a forced liquidation carries an insurance clearance fee on top of the loss. We have not checked BTCC's liquidation fee rule on its own pages, so we do not describe it. On any exchange, liquidation is the most expensive way out of a trade, and lower leverage is the simplest way to stay clear of it.</p>
+<p class="src">Funding: <a href="{BN_FUND}" target="_blank" rel="noopener">Binance: Introduction to futures funding rates</a> (updated 6 Mar 2026, checked 11 Dec 2026) and <a href="{C_ACAD2}" target="_blank" rel="noopener">BTCC Academy: About BTCC fees</a> (updated 3 Jun 2026, checked 29 Nov 2026).</p>
+
+<h2>So which one?</h2>
+<p>On fees alone, it comes down to two questions. Do you mostly take liquidity, and will you keep at least 200 USDT on the account? If yes, BTCC after its {rc53}% rebate is the cheaper of the two. Do you mostly rest limit orders, and are you happy to hold BNB in the futures wallet? Then Binance after its {rb53}% rebate edges it. For the in-between trader the difference is a dollar or two a month.</p>
+<p>That is too small to decide on, so let the rest decide. Binance is the bigger venue with more contracts and runs local entities with their own rules in some countries. BTCC is a futures-focused exchange whose fee ladder is published in full. Check which one serves the country you live in, lists the contracts you trade, and how much you want to hold on any one platform. For each venue in depth, read the <a href="binance-futures-fees.html">Binance futures fees guide</a> and the <a href="btcc-futures-fees.html">BTCC futures fees guide</a>, or see <a href="binance-vs-okx-futures-fees.html">Binance vs OKX</a> and <a href="btcc-vs-okx-futures-fees.html">BTCC vs OKX</a>. To compare every venue we list, use the <a href="../index.html#venues">exchange ranking</a> or put your own order mix into the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>Binance and BTCC each decide where they operate, and Binance has local entities with different rules in some countries. Read their terms for your country of residence first.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign53b}" target="_blank" rel="sponsored nofollow noopener">Sign up to Binance ({rb53}% back)</a> or <a href="{sign53c}" target="_blank" rel="sponsored nofollow noopener">sign up to BTCC ({rc53}% back)</a>. The referral is carried by the link, so there is nothing to type. On BTCC, check that the Referral Code box is already filled before you press Next. A rebate only attaches to a new account, not one you already have. Walkthrough: <a href="btcc-sign-up.html">BTCC sign-up guide</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, preferably with an authenticator app, and complete the identity check the exchange asks for. On BTCC it sits under Account Settings &gt; Identity Verification in the app: an ID document first, then a face check.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Binance: the user ID shown in your account profile. BTCC: your account details sit behind the icon at the top left of the app's home screen. If you cannot find either, message us and we will help.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "BTCC + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">BTCC steps from <a href="{C_REG_AC}" target="_blank" rel="noopener">BTCC Academy: How to Register an Account on BTCC</a> (last updated 10 Apr 2026) and <a href="{C_KYC}" target="_blank" rel="noopener">BTCC: What Is KYC Verification</a>, read 7–8 Dec 2026. More: <a href="../exchanges/binance.html">Binance referral page</a> · <a href="../exchanges/btcc.html">BTCC referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Binance and BTCC each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs53 = [
+        ("Is Binance or BTCC cheaper for futures trading?",
+         f"At list price Binance is cheaper on both sides: {pct(BN_MAKER)} maker and {pct(BN_TAKER)} taker against {pct(C0_M)} and {pct(C0_T)} at BTCC VIP 0 (Binance checked 11 Dec 2026, BTCC 29 Nov 2026, on each exchange's own pages). After {config['brand']}'s rebates ({rb53}% on Binance, {rc53}% on BTCC) BTCC is cheaper per taker fill ({p53(bc_t53)} vs {p53(bn_t53)}) and Binance per maker fill ({p53(bn_m53)} vs {p53(bc_m53)}). If more than about {pc53(x53)} of your fills are taker fills, BTCC costs less overall."),
+        ("How do you reach VIP 1 on BTCC?",
+         f"BTCC's VIP table lists three routes, and any one is enough: an account value of 200 USDT, 500,000 USDT of futures volume in 30 days, or 100,000 USDT of spot volume in 30 days. VIP 1 costs {pct(C1_M53)} maker and {pct(C1_T53)} taker, or {p53(b1_m53)} and {p53(b1_t53)} after the {rc53}% rebate. Levels refresh daily at 17:00 UTC."),
+        ("Does the rebate cover funding fees on Binance or BTCC?",
+         "No. Funding passes between long and short holders, every 8 hours by default on both exchanges, and it is not a fee paid to the exchange. Only trading fees are rebated."),
+    ]
+    out.append(dict(
+        slug="binance-vs-btcc-futures-fees",
+        venue=xc53,
+        title=f"Binance vs BTCC Futures Fees 2026: Which Is Cheaper After Rebates? | {config['brand']}",
+        h1="Binance vs BTCC: <em>cheaper to make on one, cheaper to take on the other.</em>",
+        crumb="Binance vs BTCC fees",
+        desc=(f"Binance vs BTCC futures fees: {pct(BN_MAKER)}/{pct(BN_TAKER)} against {pct(C0_M)}/{pct(C0_T)}. After {rb53}% / {rc53}% "
+              "rebates the winner depends on your order mix. A month in dollars, BNB, BTCC VIP 1, funding and how to claim."),
+        lede=("Binance has the lower list price, BTCC the larger rebate. After both, BTCC wins on taker fills and Binance on maker fills. "
+              "Here is where the line falls, what tips it, and the dollars per month, with every rate sourced."),
+        published="2026-12-17", modified="2026-12-17", checked="29 Nov – 11 Dec 2026",
+        keyword="binance vs btcc",
+        body=body53, faqs=faqs53, signup=sign53c,
+        side_big=p53(bc_t53), side_label=f"BTCC VIP 0 taker you effectively pay after the {rc53}% rebate (Binance after {rb53}%: {p53(bn_t53)})",
     ))
     return out
 
