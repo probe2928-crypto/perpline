@@ -111,6 +111,10 @@
 2026-12-16 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 1·4·5·6 보관
 2026-12-16 | 숫자(Savri 7일, 12/9~12/14 완료일 6일 관측) | - | - | 방문 52·페이지뷰 109·이탈 45 · 가입 클릭 목표 7일 3(30일 8, 12/15 기록 7 대비 +1) · 페이백 신청 클릭 7일 1 · 유입(referrer 7일): direct 43·producthunt 8·google 3·perpline.tech 2 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · Savri 통계는 12/30까지
 
+2026-12-17 | X 예약 점검 | 예약 보류 | - | 12/17~12/20 예약 0건(V·W·X·Y·Z·U는 2027-01-02~01-07 scheduled 유지, 12/12 이후 신규 게시 없음). Typefully 12월 한도 소진·ORDERS 11/27·12/12 '새 예약 금지'에 따라 새 예약 안 만듦(만들면 error). 세준이 한도를 올리면 대기 7로 즉시 채움
+2026-12-17 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 1·4·5·6·7 보관
+2026-12-17 | 숫자(Savri 7일, 12/10~12/15 완료일 6일 관측) | - | - | 방문 51·페이지뷰 109·이탈 43 · 가입 클릭 목표 7일 3(30일 8, 12/16 기록과 같아 신규 없음) · 페이백 신청 클릭 7일 1 · 유입(referrer 7일): direct 42·producthunt 8·google 3·perpline.tech 3 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · Savri 통계는 12/30까지
+
 ## 대기 글 (브라우저 연결되면 채널당 하루 1건씩 게시)
 공통 규칙(12/10 추가): 예약 전 모든 트윗을 URL=23자로 환산해 280자 이하인지 검사한다(S·M 3번 트윗이 284·초과로 실패한 전례). 링크·면책 든 마지막 트윗이 가장 길어지기 쉬우니 275자 안쪽으로 쓴다.
 공통: 광고 문구·수익 약속·가격 예측 금지. 마지막 줄에만 링크. utm_source는 게시 채널명으로 교체.
@@ -206,3 +210,25 @@ Read the liquidation price your exchange shows before you open, and size the pos
 
 Not available in South Korea or the US. Leveraged trading can lose all your margin.
 Fees vs leverage: https://perpline.tech/guides/futures-fees-leverage.html?utm_source=x
+
+### 대기 7 — X / 텔레그램용 (가이드: blofin-vs-bingx-futures-fees, 12/17 신규) · 12/17 작성 · 트윗 242/216/221자(URL 23자 환산)
+BloFin vs BingX futures fees: BingX looks cheaper on paper, then the rebate flips it.
+
+Example: a $5,000 position, opened and closed 20 times a month ($200,000 volume). List rates: BloFin 0.02% maker / 0.06% taker, BingX 0.02% / 0.05%.
+
+(1/3)
+
+After a rebate (BloFin 55%, BingX 45%), monthly fees:
+
+Market in/out: $54 vs $55
+Limit in, market out: $36 vs $38.50
+Limit in/out: $18 vs $22
+
+The gap is $1 to $4 a month. A tiebreaker, not a reason to switch.
+
+(2/3)
+
+Fees don't change whether a trade wins. Check the rate in your own order panel before you decide.
+
+Not available in South Korea or the US. Leveraged trading can lose all your margin.
+Both compared: https://perpline.tech/guides/blofin-vs-bingx-futures-fees.html?utm_source=x
