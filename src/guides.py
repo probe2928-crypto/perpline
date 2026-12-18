@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -6414,6 +6414,128 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="binance vs bitunix",
         body=body54, faqs=faqs54, signup=sign54u,
         side_big=p54(bu_t54), side_label=f"Bitunix VIP 0 taker you effectively pay after the {ru54}% rebate (VIP 1: {p54(b1_t54)}; Binance after {rb54}%: {p54(bn_t54)})",
+    ))
+    # ---- Binance vs Gate futures fees (2026-12-18 오후, 서이오) -----------------------------------------
+    # Target query: "binance vs gate" / "gate.io vs binance fees" (12/18; OpenSEO credits 28 -> keyword tool skipped).
+    # No new numbers. 12/18 re-reads of both official pages were blocked again (fetch permission), so each fact keeps its check date:
+    #  Binance (BN_FEES upd 2026-05-01, BN_WHAT 2026-01-05, BN_FUND 2026-03-06, all checked 11 Dec 2026): Regular example 0.02/0.05,
+    #   BNB -10% on standard USDS-M fees (BNB in the USDS-M futures wallet), commission = notional x rate per fill, funding 8h at
+    #   00/08/16 UTC (some 4h; cap/floor -> 1h), close before settlement = no funding, insurance clearance fee on forced liquidation.
+    #  Gate (G_FEES last updated 4 Nov 2026, re-read 1 Dec 2026): VIP0 0.02/0.05, charged on open/close/reduce, unfilled free,
+    #   fees payable in GT (no futures GT rate stated -> none used). G_CALC: position value x rate "regardless of leverage",
+    #   deducted from position margin. G_VIP: VIP 1 yardsticks 2,000 USD assets / 50 GT / 60,000 USD 30d volume (one-or-all not
+    #   stated). G_TRADFI: TradFi perps own schedule from 1 Sep 2026, VIP 0 also 0.02/0.05. G_FUND: 8h contracts 00/08/16 UTC,
+    #   4h contracts, 1h when the rate hits its limit. G_UID: web avatar top right -> first row of Personal Information Overview.
+    #   Sign-up / KYC from GT_REGW, GT_KYCW (read 10 Dec 2026). Gate liquidation fee rule and Binance/Gate VIP rates not verified.
+    xb55, xg55 = V["binance"], V["gate"]
+    assert (xb55["maker"], xb55["taker"]) == (BN_MAKER, BN_TAKER) == (0.02, 0.05), "Binance fee in VENUES no longer matches the verified numbers"
+    assert (xg55["maker"], xg55["taker"]) == (G_MAKER, G_TAKER) == (0.02, 0.05), "Gate fee in VENUES no longer matches the verified VIP 0 numbers"
+    rb55, rg55 = xb55["rebate"], xg55["rebate"]
+    assert rb55 == rg55, "rebates now differ: rewrite the prose (written for an equal rebate)"
+    bn_m55, bn_t55 = net(BN_MAKER, rb55), net(BN_TAKER, rb55)
+    gt_m55, gt_t55 = net(G_MAKER, rg55), net(G_TAKER, rg55)
+    bnb55 = 1 - BN_BNB / 100
+    bq_m55, bq_t55 = round(BN_MAKER * bnb55 * (1 - rb55 / 100), 6), round(BN_TAKER * bnb55 * (1 - rb55 / 100), 6)
+    assert (bn_m55, bn_t55) == (gt_m55, gt_t55), "after-rebate tie broken: rewrite the prose"
+    sign55b, sign55g = link(xb55, "guide-binance-vs-gate"), link(xg55, "guide-binance-vs-gate")
+    def s55(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p55(x): return f"{x:.4f}".rstrip("0").rstrip(".") + "%"
+    pos55, n55 = 5000, 20
+    rows55, bnbsave55 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        lst = pos55 * (BN_MAKER * k + BN_TAKER * (2 - k)) / 100 * n55
+        after = lst * (1 - rb55 / 100)
+        with_bnb = lst * bnb55 * (1 - rb55 / 100)
+        bnbsave55.append(after - with_bnb)
+        rows55 += f"<tr><td>{h}</td><td>{s55(lst)}</td><td>{s55(after)}</td><td>{s55(after)}</td><td>{s55(with_bnb)}</td></tr>"
+    vol55 = pos55 * 2 * n55
+    ex55 = 60000
+    body55 = f"""
+<h2>The short version</h2>
+<p>This is the rare comparison where the price lists agree. A regular Binance account pays <b>{pct(BN_MAKER)} maker and {pct(BN_TAKER)} taker</b> on USDⓈ-M perpetual futures. A new Gate account starts at VIP 0, which is also <b>{pct(G_MAKER)} maker and {pct(G_TAKER)} taker</b> on USDT-margined perpetuals. Through {config['brand']}, both come with a {rb55}% rebate paid in USDT every Monday, so after the rebate they still match: <b>{p55(bn_m55)} maker and {p55(bn_t55)} taker</b> on either one.</p>
+<p>So the default answer is a tie, and the useful question is what breaks it. On fees, there is one clear lever: Binance takes {BN_BNB}% off standard futures fees paid in BNB, which puts it ahead by a small margin. Gate also lets you pay fees in its own token, GT, but it does not publish a futures GT rate we could quote. Beyond that, the choice comes down to things fees cannot tell you: which exchange serves your country, which contracts you trade, and where you are comfortable keeping money.</p>
+<p class="src">Sources: <a href="{BN_FEES}" target="_blank" rel="noopener">Binance: Futures Fee Structure &amp; Fee Calculations</a> (updated 1 May 2026, checked 11 Dec 2026) and <a href="{G_FEES}" target="_blank" rel="noopener">Gate Learn: Gate.com Fees Explained</a> (last updated 4 Nov 2026, checked 1 Dec 2026). We could not re-open either page on 18 Dec 2026, so each figure carries the date we actually read it. Binance labels its rates as an example for a regular user, and both exchanges can change their rates, so the rate in your own logged-in order panel always applies.</p>
+
+<h2>Fees side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>Binance (regular)</td><td>{pct(BN_MAKER)}</td><td>{pct(BN_TAKER)}</td><td>{rb55}%</td><td>{p55(bn_m55)}</td><td>{p55(bn_t55)}</td></tr>
+    <tr><td>Binance, fees paid in BNB</td><td>{p55(BN_MAKER * bnb55)}</td><td>{p55(BN_TAKER * bnb55)}</td><td>{rb55}%</td><td>{p55(bq_m55)}</td><td>{p55(bq_t55)}</td></tr>
+    <tr><td>Gate (VIP 0)</td><td>{pct(G_MAKER)}</td><td>{pct(G_TAKER)}</td><td>{rg55}%</td><td>{p55(gt_m55)}</td><td>{p55(gt_t55)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links. The rebate is a share of the fee you actually paid, so with BNB switched on it is {rb55}% of the discounted fee.</p>
+<p>The fee is worked out the same way on both. Binance's help centre describes it as notional value times the fee rate, charged on every executed order. Gate's help centre puts it as position value times the fee rate, "regardless of leverage", taken from the position margin, and charged when you open, reduce or close a position; an order you cancel or that never fills costs nothing. Gate's own worked example is a {s55(ex55)} position, where a taker fill costs {s55(ex55 * G_TAKER / 100)} and a maker fill {s55(ex55 * G_MAKER / 100)}. At the same rates, that example comes out identical on Binance.</p>
+<p>Leverage does not change the rate on either exchange, but it changes the position you open with the same margin. {s55(250)} at 20x is a {s55(pos55)} position, and one taker fill on it costs {s55(pos55 * BN_TAKER / 100)} at list price on either exchange, or {s55(pos55 * bn_t55 / 100)} after the rebate. More in <a href="futures-fees-leverage.html">futures fees and leverage</a>.</p>
+<p class="src">Fee basis: <a href="{BN_WHAT}" target="_blank" rel="noopener">Binance: What fees are generated in futures trading?</a> (updated 5 Jan 2026, checked 11 Dec 2026) and <a href="{G_CALC}" target="_blank" rel="noopener">Gate: Futures Trading Fee Calculation</a> (checked 26 Nov 2026).</p>
+
+<h2>One month of trading on each</h2>
+<p>Take a trader who opens and closes a {s55(pos55)} position {n55} times a month, roughly once per working day. That is {s55(vol55)} of volume. The first column is what either exchange charges at the entry rate; the next two are after the {rb55}% rebate; the last adds Binance's BNB discount on top.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>List (either)</th><th>Binance after {rb55}%</th><th>Gate after {rg55}%</th><th>Binance + BNB after {rb55}%</th></tr></thead>
+  <tbody>{rows55}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, VIP tiers, GT payment and promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>Without BNB the two columns are identical to the cent. With BNB, Binance saves between {s55(bnbsave55[2])} and {s55(bnbsave55[0])} a month in this example, depending on order habit. That is real but small, and it comes with a condition: the BNB has to sit in your USDⓈ-M futures wallet and cover the fee, otherwise Binance charges the fee in USDT at the full rate. BNB's price also moves, which can cost more than the discount saves. The bigger saving sits inside each row: switching from market orders to resting limit orders cuts the bill by more than half on either exchange. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders count as which.</p>
+
+<h2>VIP tiers, GT and the TradFi contracts</h2>
+<p>Both exchanges lower fees as an account grows, and neither tier table was something we could quote. Binance keeps its live schedule on a fee-rate page that loads by script and showed us no numbers. Gate's VIP explainer measures tiers against total assets, the 14-day average of GT held and 30-day trading volume, and for VIP 1 lists 2,000 USD of assets, 50 GT, or 60,000 USD of 30-day volume. Gate does not say on that page whether one condition is enough, and it publishes the futures rates per tier as an image, so we have not reproduced them. If you expect to qualify for a tier on either side, compare the live tables after you log in.</p>
+<p>Gate's fees article also says fees can be paid in GT, often at a lower rate than the standard one at the same tier. Unlike Binance's {BN_BNB}% BNB discount, it gives no single futures figure, so we leave GT out of the maths. The same caution applies to both tokens: holding them for a fee discount means carrying their price risk.</p>
+<p>One difference worth knowing if you trade more than crypto: since 1 September 2026 Gate runs a separate fee schedule for its USDT-margined TradFi perpetuals, which cover stocks, metals, indices, forex and commodities. At VIP 0 that schedule is also {pct(G_MAKER)} / {pct(G_TAKER)}. We have not compared it with any Binance equivalent.</p>
+<p class="src">BNB discount: <a href="{BN_FEES}" target="_blank" rel="noopener">Binance fee structure FAQ</a> (checked 11 Dec 2026). Gate: <a href="{G_VIP}" target="_blank" rel="noopener">Gate VIP Trading Fees Discounts Explained</a> (last updated 4 Nov 2026) and <a href="{G_TRADFI}" target="_blank" rel="noopener">Gate TradFi perpetuals fee announcement</a> (26 Aug 2026), both checked 26 Nov 2026. More in our <a href="gate-futures-fees.html">Gate futures fees guide</a>.</p>
+
+<h2>Funding and liquidation</h2>
+<p>Funding is the payment between long and short holders that keeps a perpetual close to the spot price. It passes from trader to trader, the exchange takes no cut, and so no rebate applies to it on either side. The schedules line up closely. Binance settles by default every 8 hours at 00:00, 08:00 and 16:00 UTC, some contracts every 4 hours, and a contract whose last funding rate hit its cap or floor moves to hourly settlement. Gate's 8-hour contracts settle at 00:00, 08:00 and 16:00 UTC, its 4-hour contracts every 4 hours, and the interval can switch to one hour when the rate reaches its limit. On both, a positive rate means longs pay shorts, and a position closed before the settlement time pays nothing.</p>
+<p>At an illustrative 0.01%, a {s55(pos55)} position pays or receives {s55(pos55 * 0.0001)} per settlement. Real rates move much more than that, and on a position held for days they can easily outweigh the BNB saving above. See <a href="how-funding-fees-work.html">how funding fees work</a>.</p>
+<p>On liquidation, Binance says a forced liquidation carries an insurance clearance fee on top of the loss. We have not checked Gate's liquidation fee rule on its own pages, so we do not describe it. On any exchange, liquidation is the most expensive way out of a trade, and lower leverage is the simplest way to stay clear of it.</p>
+<p class="src">Funding: <a href="{BN_FUND}" target="_blank" rel="noopener">Binance: Introduction to futures funding rates</a> (updated 6 Mar 2026, checked 11 Dec 2026) and <a href="{G_FUND}" target="_blank" rel="noopener">Gate: Futures Funding Rate and Funding Fee Overview</a> (checked 26 Nov 2026).</p>
+
+<h2>So which one?</h2>
+<p>On fees alone: at entry level, with the {rb55}% rebate on both, it is a dead heat. If you are willing to hold BNB in your futures wallet, Binance is a little cheaper. If you plan to qualify for a VIP tier, check both live tables, because that is the one place the answer could move by more than a few dollars a month.</p>
+<p>Everything else matters more. Check which exchange is allowed to serve the country you live in, whether it lists the contracts you actually trade, and how much you want to keep on any single platform. For each venue in depth, read the <a href="binance-futures-fees.html">Binance futures fees guide</a> and the <a href="gate-futures-fees.html">Gate futures fees guide</a>, or see <a href="binance-vs-okx-futures-fees.html">Binance vs OKX</a> and <a href="okx-vs-gate-futures-fees.html">OKX vs Gate</a>. To compare every venue we list, use the <a href="../index.html#venues">exchange ranking</a> or try your own order mix in the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>Binance and Gate each decide where they operate, and both run separate local entities in some countries. Read their terms for your country of residence first.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign55b}" target="_blank" rel="sponsored nofollow noopener">Sign up to Binance ({rb55}% back)</a> or <a href="{sign55g}" target="_blank" rel="sponsored nofollow noopener">sign up to Gate ({rg55}% back)</a>. The referral is carried by the link, so there is nothing to type. On Gate, press Register (top right on the website), choose your country or region of residence and accept the terms, enter an email or phone number, then the verification code, and set a login password. A rebate only attaches to a new account, not one you already have. Walkthrough: <a href="gate-sign-up.html">Gate sign-up guide</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, preferably with an authenticator app, and complete the identity check. On Gate's website, open the avatar at the top right, choose Identification, then Verify Now; the residence, nationality and ID type you enter must match your document. Gate says reviews usually take a few minutes and can take up to one business day.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Binance: the user ID shown in your account profile. Gate: on the website, click the avatar at the top right; the UID is the first row of the Personal Information Overview. Step by step: <a href="gate-uid.html">how to find your Gate UID</a>.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "Gate + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">Gate steps from <a href="{GT_REGW}" target="_blank" rel="noopener">Gate: How to register on the web</a> and <a href="{GT_KYCW}" target="_blank" rel="noopener">Gate: identity verification on the web</a> (read 10 Dec 2026), and <a href="{G_UID}" target="_blank" rel="noopener">Gate: How to find my Gate UID</a> (checked 30 Nov 2026). More: <a href="../exchanges/binance.html">Binance referral page</a> · <a href="../exchanges/gate.html">Gate referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Binance and Gate each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs55 = [
+        ("Is Binance or Gate cheaper for futures trading?",
+         f"At entry level they charge the same: {pct(BN_MAKER)} maker and {pct(BN_TAKER)} taker (Binance regular user, checked 11 Dec 2026; Gate VIP 0, checked 1 Dec 2026, on each exchange's own pages). With {config['brand']}'s {rb55}% rebate on both, they still match at {p55(bn_m55)} maker and {p55(bn_t55)} taker. Paying Binance fees in BNB takes a further {BN_BNB}% off, which brings Binance to {p55(bq_m55)} and {p55(bq_t55)}."),
+        ("Does paying fees in GT on Gate work like BNB on Binance?",
+         f"Both exchanges let you pay fees in their own token. Binance states a {BN_BNB}% discount on standard USDⓈ-M futures fees paid in BNB. Gate says GT fee payment is often cheaper than the standard rate but gives no single futures figure, so we have not used one. Either way, holding the token means taking on its price risk."),
+        ("Does the rebate cover funding fees on Binance or Gate?",
+         "No. Funding passes between long and short holders, every 8 hours by default on both exchanges, and it is not a fee paid to the exchange. Only trading fees are rebated."),
+    ]
+    out.append(dict(
+        slug="binance-vs-gate-futures-fees",
+        venue=xg55,
+        title=f"Binance vs Gate Futures Fees 2026: Same Rates, Same Rebate, One Tiebreaker | {config['brand']}",
+        h1="Binance vs Gate: <em>a dead heat on fees, until you hold BNB.</em>",
+        crumb="Binance vs Gate fees",
+        desc=(f"Binance vs Gate.io futures fees: both {pct(BN_MAKER)} maker / {pct(BN_TAKER)} taker at entry level, both {rb55}% back with us. "
+              "A month in dollars, BNB vs GT, VIP tiers, TradFi perps, funding and how to claim."),
+        lede=("Binance and Gate publish the same entry-level futures fees, and both carry the same rebate here. "
+              "So what actually separates them? The BNB discount, VIP tiers and a few things fees cannot tell you, with every rate sourced."),
+        published="2026-12-18", modified="2026-12-18", checked="26 Nov – 11 Dec 2026",
+        keyword="binance vs gate",
+        body=body55, faqs=faqs55, signup=sign55g,
+        side_big=p55(gt_t55), side_label=f"Gate VIP 0 taker you effectively pay after the {rg55}% rebate (Binance the same; with BNB: {p55(bq_t55)})",
     ))
     return out
 
