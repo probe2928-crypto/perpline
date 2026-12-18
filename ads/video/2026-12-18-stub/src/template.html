@@ -1,0 +1,218 @@
+<!doctype html>
+<!-- Perpline "Same Binance. Half your fees back." — 9:16, 15.0 s. Generated from src/template.html by build.py. Everything visible is a pure function of time: renderAt(t). -->
+<html lang="en" data-resolution="1080x1920">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:"Didone";src:url("assets/fonts/dm-serif-display-latin-400-normal.woff2") format("woff2");font-style:normal}
+@font-face{font-family:"Didone";src:url("assets/fonts/dm-serif-display-latin-400-italic.woff2") format("woff2");font-style:italic}
+@font-face{font-family:"JostL";src:url("assets/fonts/jost-latin-400-normal.woff2") format("woff2");font-weight:400}
+@font-face{font-family:"JostL";src:url("assets/fonts/jost-latin-500-normal.woff2") format("woff2");font-weight:500}
+@font-face{font-family:"JostL";src:url("assets/fonts/jost-latin-600-normal.woff2") format("woff2");font-weight:600}
+@font-face{font-family:"PMono";src:url("assets/fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");font-weight:400}
+@font-face{font-family:"PMono";src:url("assets/fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");font-weight:500}
+:root{--paper:#FBF4EC;--rc:#FFFDF8;--ink:#111111;--muted:#5E564F;--klein:#1F2FA0;--down:#9B2335;
+  --f-body:"JostL",sans-serif;--f-disp:"Didone",serif;--f-mono:"PMono",monospace}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--klein)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--klein);color:var(--ink);font-family:var(--f-body);-webkit-font-smoothing:antialiased}
+.full{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.wm{position:absolute;left:60px;top:258px;font:500 46px/1 var(--f-body);letter-spacing:.3em}
+.mono{font-family:var(--f-mono);font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+#grain{z-index:50;opacity:.05;mix-blend-mode:multiply;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ---- S1 receipt on Klein blue ---- */
+#s1{z-index:10;background:var(--klein)}
+#cam1{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:540px 1000px}
+#wm1{color:#fff}
+#h1{position:absolute;left:60px;top:326px;width:900px;font:400 92px/1.04 var(--f-disp);color:#fff;letter-spacing:-.012em;white-space:nowrap}
+#h1 em{font-style:italic}
+#offer{position:absolute;left:60px;top:560px;width:880px;font:500 44px/1.24 var(--f-body);color:rgba(255,255,255,.88)}
+#offer div{white-space:nowrap}
+#rc{position:absolute;left:160px;top:722px;width:720px;height:700px;transform:rotate(-1.5deg);transform-origin:360px 400px}
+.sh{position:absolute;left:0;width:720px;filter:drop-shadow(0 26px 30px rgba(5,10,50,.42)) drop-shadow(0 3px 4px rgba(5,10,50,.25))}
+.pc{position:absolute;left:0;top:0;width:720px;background:var(--rc)}
+#shTop{top:0;height:400px} #pTop{height:400px;clip-path:{{CLIP_TOP}}}
+#shStub{top:400px;height:300px;transform-origin:720px 6px} #pStub{height:300px;clip-path:{{CLIP_STUB}}}
+#pTop .l1{position:absolute;left:48px;top:56px;font-size:30px;color:var(--ink)}
+#pTop .l2{position:absolute;left:48px;top:100px;font-size:32px;color:var(--muted)}
+#pTop .rule{position:absolute;left:48px;right:48px;top:160px;border-top:3px dotted #CFC6BB}
+#pTop .l3{position:absolute;left:48px;top:192px;font-size:28px;color:var(--muted)}
+#amt{position:absolute;left:44px;top:226px;font:600 112px/1 var(--f-body);color:var(--ink);letter-spacing:-.01em}
+#strike{position:absolute;left:40px;top:288px;width:470px;height:9px;background:var(--down);transform-origin:0 50%;transform:scaleX(0);border-radius:2px}
+#perf{position:absolute;left:14px;right:66px;top:388px;border-top:4px dashed #B9AEA2}
+#sci{position:absolute;right:18px;top:366px;font:400 38px/1 var(--f-body);color:#8E8378}
+#pStub .s1{position:absolute;left:48px;top:44px;font-size:28px;color:var(--klein)}
+#pStub .s2{position:absolute;left:42px;top:76px;font:400 150px/1 var(--f-disp);color:var(--klein);letter-spacing:-.01em}
+#ulS{position:absolute;left:46px;top:224px;width:420px;height:5px;background:var(--klein);transform-origin:0 50%;transform:scaleX(0);border-radius:2px}
+#pStub .s3{position:absolute;left:48px;top:246px;font-size:26px;color:var(--ink)}
+
+/* ---- S2 the real page ---- */
+#s2{z-index:20}
+#cap2{color:#fff}
+#cam2{z-index:1;position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:520px 900px}
+#sheet{position:absolute;left:80px;top:330px;width:820px;height:1150px;box-shadow:0 30px 60px rgba(5,10,50,.45),0 4px 8px rgba(5,10,50,.25)}
+#sheet img{position:absolute;left:0;top:0;width:820px;height:1150px}
+#chip{position:absolute;z-index:4;left:80px;top:666px;width:820px;height:262px;background:#fff;border-radius:4px;box-shadow:0 24px 50px rgba(5,10,50,.35),0 3px 6px rgba(5,10,50,.2);opacity:0}
+#chip .cl{position:absolute;left:44px;top:34px;font-size:28px;color:var(--muted)}
+#chip .cn{position:absolute;left:40px;top:78px;white-space:nowrap;font-family:var(--f-disp)}
+#chip .a{font-size:92px;color:#7A7068}
+#chip .ar{font-family:var(--f-body);font-size:64px;color:var(--ink);margin:0 26px;position:relative;top:-12px}
+#chip .b{font-size:120px;color:var(--klein)}
+#chip .cl2{position:absolute;left:44px;top:214px;font-size:24px;color:var(--ink)}
+#sheet .dim{position:absolute;left:0;width:820px;background:#FAF3EC;opacity:0}
+#sheet svg{position:absolute;left:0;top:0;width:820px;height:1150px;overflow:visible}
+
+/* ---- S3 end on paper ---- */
+#s3{z-index:30;background:var(--paper)}
+#cam3{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:500px 900px}
+#wm3{color:var(--ink)}
+#hd3{position:absolute;left:60px;top:336px;font:400 98px/1.04 var(--f-disp);letter-spacing:-.012em;white-space:nowrap}
+#hd3 em{font-style:italic;color:var(--klein)}
+#ul3{position:absolute;left:62px;top:552px;width:770px;height:6px;background:var(--klein);transform-origin:0 50%;transform:scaleX(0)}
+#cta{position:absolute;left:60px;top:604px;background:var(--ink);color:#fff;font:600 46px/1 var(--f-body);padding:36px 48px;border-radius:6px;transform-origin:50% 50%;white-space:nowrap}
+#arr{display:inline-block;margin-left:8px}
+#url{position:absolute;left:62px;top:748px;font:500 36px/1 var(--f-body);color:var(--ink);letter-spacing:.02em}
+#shCp{position:absolute;left:200px;top:856px;width:640px;height:290px;filter:drop-shadow(0 22px 26px rgba(60,40,20,.22)) drop-shadow(0 2px 3px rgba(60,40,20,.2));transform-origin:320px 145px;scale:1.0}
+#cp{position:absolute;left:0;top:0;width:640px;height:290px;background:#fff;clip-path:{{CLIP_CP}}}
+#cp .s1{position:absolute;left:44px;top:42px;font-size:26px;color:var(--klein)}
+#cp .s2{position:absolute;left:38px;top:72px;font:400 136px/1 var(--f-disp);color:var(--klein)}
+#cp .s3{position:absolute;left:44px;top:222px;font-size:24px;color:var(--ink)}
+#legal{position:absolute;left:60px;top:1196px;width:870px;font:400 32px/1.32 var(--f-body);color:#2B2622}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="15" data-width="1080" data-height="1920" data-motion-blur="off">
+
+  <div id="s1" class="clip full" data-start="0" data-duration="4.4" data-track-index="1" data-track-kind="graphics">
+    <div id="cam1">
+      <div id="wm1" class="wm">PERPLINE</div>
+      <div id="h1">Same Binance.<br><em>Half your fees back.</em></div>
+      <div id="offer"><div id="of1">Open Binance through Perpline.</div><div id="of2">50% back in USDT, every Monday.</div></div>
+      <div id="rc">
+        <div id="shTop" class="sh"><div id="pTop" class="pc">
+          <div class="l1 mono">Binance futures · one month</div>
+          <div class="l2 mono">Example</div>
+          <div class="rule"></div>
+          <div class="l3 mono">Fees paid</div>
+          <div id="amt">$100.00</div>
+          <div id="perf"></div><div id="sci">✂</div>
+        </div></div>
+        <div id="shStub" class="sh"><div id="pStub" class="pc">
+          <div class="s1 mono">Perpline rebate · 50%</div>
+          <div class="s2">$50.00</div><div id="ulS"></div>
+          <div class="s3 mono">Back in USDT · every Monday</div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="s2" class="clip full" data-start="3.9" data-duration="4.5" data-track-index="2" data-track-kind="graphics">
+    <div id="cap2" class="wm mono" style="font-size:30px;letter-spacing:.14em;top:268px">The real page · perpline.tech</div>
+    <svg id="leadsv" class="full" viewBox="0 0 1080 1920" style="position:absolute;z-index:3;overflow:visible"><path id="lead" d="M 772 930 C 776 944, 776 956, 772 968" fill="none" stroke="#1F2FA0" stroke-width="4" stroke-linecap="round"/></svg>
+    <div id="chip"><div class="cl mono">Binance taker fee</div><div class="cn"><span class="a">0.05%</span><span class="ar">→</span><span class="b">0.025%</span></div><div class="cl2 mono">Effective, after Perpline's 50% rebate</div></div>
+    <div id="cam2">
+      <div id="sheet">
+        <img src="assets/img/page-hero.png" alt="">
+        <div id="dimT" class="dim" style="top:0;height:600px"></div><div id="dimB" class="dim" style="top:938px;height:212px"></div>
+        <svg viewBox="0 0 820 1150">
+          <path id="ring" d="M 728 624 C 645 612, 574 632, 576 672 C 578 712, 662 722, 734 718 C 792 713, 810 686, 796 656 C 782 630, 744 617, 676 621" fill="none" stroke="#1F2FA0" stroke-width="6" stroke-linecap="round"/>
+          <path id="ul" d="M 38 1052 C 160 1048, 300 1050, 440 1046" fill="none" stroke="#1F2FA0" stroke-width="6" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div id="s3" class="clip full" data-start="8.1" data-duration="6.9" data-track-index="3" data-track-kind="graphics">
+    <div id="cam3">
+      <div id="wm3" class="wm">PERPLINE</div>
+      <div id="hd3">Same Binance.<br><em>Half your fees back.</em></div>
+      <div id="ul3"></div>
+      <div id="cta">Get 50% of your fees back<span id="arr">→</span></div>
+      <div id="url">perpline.tech</div>
+      <div id="shCp"><div id="cp">
+        <div class="s1 mono">Perpline rebate · 50%</div>
+        <div class="s2">$50.00</div>
+        <div class="s3 mono">Back in USDT · every Monday</div>
+      </div></div>
+      <div id="legal">Example: $5,000 position, 20 round trips, taker 0.05%. Affiliate link. Futures are high risk. Not financial advice. Not for KR / US residents.</div>
+    </div>
+  </div>
+
+  <div id="grain" class="clip full" data-start="0" data-duration="15" data-track-index="5"></div>
+  <audio id="mix" class="clip" src="assets/audio/stub-mix.wav" data-start="0" data-duration="15" data-track-index="6" data-volume="1"></audio>
+
+<script>
+(function(){
+const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const seg=(t,a,b)=>clamp((t-a)/(b-a));
+const eOut3=u=>1-Math.pow(1-u,3), eOut5=u=>1-Math.pow(1-u,5), eIn3=u=>u*u*u;
+const eIO2=u=>u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2, eIO3=u=>u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;
+const $=id=>document.getElementById(id);
+const fade=(el,u,dy)=>{el.style.opacity=u; el.style.transform="translateY("+((1-u)*dy)+"px)";};
+const draw=(el,u)=>{const L=el.getTotalLength(); el.style.strokeDasharray=L; el.style.strokeDashoffset=L*(1-u); el.style.opacity=u>0?1:0;};
+const tl=gsap.timeline({paused:true}); tl.to({},{duration:15});
+
+function drawS1(t){
+  $("s1").style.visibility=t<4.4?"visible":"hidden";
+  $("cam1").style.transform="scale("+(1+0.035*eOut3(seg(t,0,0.6))+0.02*eIO2(seg(t,0.6,3.9)))+")";
+  // tear: at frame 0 already 3deg open on the left (hinge at the right end of the perforation)
+  const u=eOut3(seg(t,0,0.45));
+  $("shStub").style.transform="translate("+(10+12*u)+"px,"+(28+34*u)+"px) rotate("+(5.5+1.5*u)+"deg) scale("+(1+0.08*u)+")";
+  const rec=Math.sin(Math.PI*seg(t,0.05,0.55));
+  $("shTop").style.transform="rotate("+(-1*rec)+"deg)"; $("shTop").style.transformOrigin="40px 400px";
+  [["of1",1.2],["of2",1.32]].forEach(([id,a])=>fade($(id),eOut3(seg(t,a,a+0.35)),8));
+  $("ulS").style.transform="scaleX("+eIO2(seg(t,2.45,2.75))+")";
+  // exit 3.9-4.25
+  const ex=eIn3(seg(t,3.9,4.25));
+  $("rc").style.transform="translateY("+(-1500*ex)+"px) rotate(-1.5deg)";
+  $("h1").style.opacity=1-seg(t,3.82,3.97); $("offer").style.opacity=1-seg(t,3.82,3.97);
+  $("wm1").style.opacity=1-seg(t,3.82,3.97);
+}
+function drawS2(t){
+  $("s2").style.visibility=(t>=3.9&&t<8.35)?"visible":"hidden";
+  $("cap2").style.opacity=eOut3(seg(t,4.1,4.3))*(1-seg(t,7.9,8.05));
+  const up=eOut3(seg(t,4.0,4.5));
+  $("sheet").style.transform="translateY("+((1-up)*1500)+"px)";
+  const p=eIO2(seg(t,4.4,8.2));
+  // punch-in to the rate card (sheet point 410,768 = screen 490,1098), hold, pull back
+  const k=0; // r3: no punch-in; the rate is magnified as a callout chip instead
+  const ch=eOut5(seg(t,5.0,5.45)); $("chip").style.opacity=ch; $("chip").style.transform="translateY("+((1-ch)*60)+"px)";
+  draw($("lead"),eIO2(seg(t,5.35,5.65)));
+  $("cam2").style.transformOrigin="490px 1098px";
+  $("cam2").style.transform="translate("+(5*k)+"px,"+(-218*k)+"px) scale("+((1+0.17*k)*(1+0.03*p))+")";
+  $("dimT").style.opacity=0.55*k; $("dimB").style.opacity=0.55*k;
+  draw($("ring"),eIO2(seg(t,4.65,5.0)));
+  draw($("ul"),eIO2(seg(t,6.75,7.1)));
+}
+function drawS3(t){
+  $("s3").style.visibility=t>=8.1?"visible":"hidden";
+  // push-through: grows from the sheet rectangle to full bleed
+  const w=eIn3(seg(t,8.1,8.28));
+  $("s3").style.clipPath="inset("+((1-w)*300)+"px "+((1-w)*150)+"px "+((1-w)*420)+"px "+((1-w)*55)+"px)";
+  $("cam3").style.transform="scale("+(1+0.03*eIO2(seg(t,8.3,15)))+")";
+  const c=eOut5(seg(t,8.1,8.6));
+  $("shCp").style.transform="translateY("+((1-c)*260)+"px) rotate("+(-7+4*c)+"deg)";
+  fade($("cta"),eOut3(seg(t,8.32,8.7)),20);
+  if(t>10.9) $("cta").style.transform="scale("+(1-0.035*Math.sin(Math.PI*seg(t,11.0,11.22))-0.035*Math.sin(Math.PI*seg(t,13.4,13.62)))+")";
+  fade($("url"),eOut3(seg(t,8.42,8.75)),12);
+  fade($("legal"),eOut3(seg(t,9.15,9.5)),10);
+  $("ul3").style.transform="scaleX("+eIO3(seg(t,9.65,10.1))+")";
+  const ht=eOut3(seg(t,8.26,8.4)); $("wm3").style.opacity=ht;
+  $("arr").style.transform="translateX("+(t>11.9?Math.max(0,Math.sin(((t-11.9)%1.1)*Math.PI/0.55))*(((t-11.9)%1.1)<0.55?12:0):0)+"px)";
+}
+function renderAt(t){ drawS1(t); drawS2(t); drawS3(t); }
+window.addEventListener("hf-seek",e=>renderAt(e.detail.time));
+window.__hf=window.__hf||{}; window.__hf.buildReady=window.__hf.buildReady||{};
+window.__hf.buildReady.fonts=Promise.all([document.fonts.load('400 30px Didone','0'),document.fonts.load('italic 400 30px Didone','r'),document.fonts.load('500 30px JostL','A'),document.fonts.load('600 30px JostL','7'),document.fonts.load('400 30px JostL','A'),document.fonts.load('500 30px PMono','A')]).then(()=>renderAt(0));
+renderAt(0);
+window.__timelines=window.__timelines||{};
+window.__timelines["main"]=tl;
+tl.seek(0);
+})();
+</script>
+</div>
+</body>
+</html>
