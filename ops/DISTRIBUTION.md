@@ -115,6 +115,10 @@
 2026-12-17 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 1·4·5·6·7 보관
 2026-12-17 | 숫자(Savri 7일, 12/10~12/15 완료일 6일 관측) | - | - | 방문 51·페이지뷰 109·이탈 43 · 가입 클릭 목표 7일 3(30일 8, 12/16 기록과 같아 신규 없음) · 페이백 신청 클릭 7일 1 · 유입(referrer 7일): direct 42·producthunt 8·google 3·perpline.tech 3 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · Savri 통계는 12/30까지
 
+2026-12-18 | X 예약 점검 | 예약 보류 | - | 12/18~12/21 예약 0건(V·W·X·Y·Z·U는 2027-01-02~01-07 scheduled 유지, 12/12 이후 신규 게시 없음). Typefully 12월 한도 소진·ORDERS '새 예약 금지'에 따라 새 예약 안 만듦(만들면 error). 세준이 한도를 올리면 대기 8로 즉시 채움
+2026-12-18 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 1·4·5·6·7·8 보관
+2026-12-18 | 숫자(Savri 7일, 12/11~12/16 완료일 6일 관측) | - | - | 방문 50·페이지뷰 111·이탈 82% · 가입 클릭 목표 7일 3(신규 첫 발생 아님) · 페이백 신청 클릭 7일 1 · 유입(referrer): direct 40·producthunt 9·perpline.tech 4·google 3 · utm_source별은 확인 불가 · ⚠ Savri 무료 체험 종료, 통계 조회는 12/30까지만 가능
+
 ## 대기 글 (브라우저 연결되면 채널당 하루 1건씩 게시)
 공통 규칙(12/10 추가): 예약 전 모든 트윗을 URL=23자로 환산해 280자 이하인지 검사한다(S·M 3번 트윗이 284·초과로 실패한 전례). 링크·면책 든 마지막 트윗이 가장 길어지기 쉬우니 275자 안쪽으로 쓴다.
 공통: 광고 문구·수익 약속·가격 예측 금지. 마지막 줄에만 링크. utm_source는 게시 채널명으로 교체.
@@ -232,3 +236,20 @@ Fees don't change whether a trade wins. Check the rate in your own order panel b
 
 Not available in South Korea or the US. Leveraged trading can lose all your margin.
 Both compared: https://perpline.tech/guides/blofin-vs-bingx-futures-fees.html?utm_source=x
+
+### 대기 8 — X / 텔레그램용 (가이드: binance-vs-btcc-futures-fees, 12/18 신규) · 12/18 작성 · 트윗 199/230/220자(URL 23자 환산) · 수치는 가이드의 환급 후 요율(Binance 0.01/0.025%, BTCC VIP0 0.012/0.022%)로 계산
+Binance vs BTCC futures fees: Binance is cheaper at list price, but the rebate changes who wins on market orders.
+
+Example: $5,000 position opened and closed 20 times a month = $200,000 traded. (1/3)
+
+Assumed rates after rebate (Binance 50%, BTCC VIP 0 60%):
+
+All taker: $50 vs $44
+All maker: $20 vs $24
+
+BTCC wins if more than ~40% of your fills are taker. Gap is a few dollars a month. A tiebreaker, not a reason to switch. (2/3)
+
+Fees don't change whether a trade wins. Check the rate in your own order panel; both exchanges can change them.
+
+Not available in South Korea or the US. Leveraged trading can lose all your margin.
+https://perpline.tech/guides/binance-vs-btcc-futures-fees.html?utm_source=x
