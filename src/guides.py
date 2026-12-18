@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -6286,6 +6286,134 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="binance vs btcc",
         body=body53, faqs=faqs53, signup=sign53c,
         side_big=p53(bc_t53), side_label=f"BTCC VIP 0 taker you effectively pay after the {rc53}% rebate (Binance after {rb53}%: {p53(bn_t53)})",
+    ))
+    # ---- Binance vs Bitunix futures fees (2026-12-18, 서이오) -----------------------------------------
+    # Target query: "binance vs bitunix" / "bitunix vs binance fees" (12/18 SERP: airdropalert, cryptowinrate, iseoptions,
+    #  ccwebsite, a Bitget academy piece — feature reviews, none doing the after-rebate maths by order mix).
+    # No new numbers. 12/18 re-reads of both official pages were blocked again (fetch permission), so each fact keeps its check date:
+    #  Binance (BN_FEES upd 2026-05-01, BN_WHAT 2026-01-05, BN_FUND 2026-03-06, all checked 11 Dec 2026): Regular example 0.02/0.05,
+    #   BNB -10% on standard USDS-M fees (BNB in the USDS-M futures wallet), commission = notional x rate per fill, funding 8h at
+    #   00/08/16 UTC (some 4h; cap/floor -> 1h), close before settlement = no funding, insurance clearance fee on forced liquidation.
+    #  Bitunix (U_FEE upd 2026-09-07, checked 26 Nov 2026): VIP0 0.02/0.06, VIP1 0.02/0.05 on any one of 1,000 USDT balance /
+    #   1M 30d futures / 100k 30d spot; fee = amount x rate, on entry and exit. U_TERMS (upd 2026-09-22): funding typically 8h at
+    #   UTC+8 00/08/16, some low-liquidity pairs hourly. Sign-up / KYC from U_REG_WEB, U_KYC (read 7 Dec 2026).
+    #   Bitunix liquidation fee rule and UID screen not verified -> not stated beyond "open your profile".
+    xb54, xu54 = V["binance"], V["bitunix"]
+    assert (xb54["maker"], xb54["taker"]) == (BN_MAKER, BN_TAKER) == (0.02, 0.05), "Binance fee in VENUES no longer matches the verified numbers"
+    assert (xu54["maker"], xu54["taker"]) == (U_MAKER, U_TAKER) == (0.02, 0.06), "Bitunix fee in VENUES no longer matches the verified VIP 0 numbers"
+    rb54, ru54 = xb54["rebate"], xu54["rebate"]
+    bn_m54, bn_t54 = net(BN_MAKER, rb54), net(BN_TAKER, rb54)
+    bu_m54, bu_t54 = net(U_MAKER, ru54), net(U_TAKER, ru54)
+    b1_m54, b1_t54 = net(U1_MAKER, ru54), net(U1_TAKER, ru54)
+    bnb54 = 1 - BN_BNB / 100
+    bq_m54, bq_t54 = round(BN_MAKER * bnb54 * (1 - rb54 / 100), 6), round(BN_TAKER * bnb54 * (1 - rb54 / 100), 6)
+    assert BN_MAKER == U_MAKER and BN_TAKER < U_TAKER, "list-price order changed: rewrite the prose (same maker, Binance cheaper taker)"
+    assert bu_m54 < bn_m54 and bn_t54 < bu_t54, "after-rebate split changed: rewrite the prose (Bitunix cheaper maker, Binance cheaper taker)"
+    x54 = (bn_m54 - bu_m54) / ((bu_t54 - bu_m54) - (bn_t54 - bn_m54))   # taker share where the two cost the same
+    assert 0 < x54 < 1
+    assert b1_m54 < bn_m54 and b1_t54 < bn_t54, "Bitunix VIP 1 vs Binance changed: rewrite the VIP 1 paragraph"
+    assert abs(bq_m54 - b1_m54) < 1e-9 and abs(bq_t54 - b1_t54) < 1e-9, "BNB vs Bitunix VIP 1 tie changed: rewrite the prose"
+    assert abs(bq_m54 - bu_m54) < 1e-9 and bq_t54 < bu_t54, "BNB vs Bitunix VIP 0 changed: rewrite the prose"
+    sign54b, sign54u = link(xb54, "guide-binance-vs-bitunix"), link(xu54, "guide-binance-vs-bitunix")
+    def s54(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p54(x): return f"{x:.4f}".rstrip("0").rstrip(".") + "%"
+    def pc54(x): return f"{round(x * 100):.0f}%"
+    pos54, n54 = 5000, 20
+    rows54, diff54 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        lb = pos54 * (BN_MAKER * k + BN_TAKER * (2 - k)) / 100 * n54
+        lu = pos54 * (U_MAKER * k + U_TAKER * (2 - k)) / 100 * n54
+        b_, u_ = lb * (1 - rb54 / 100), lu * (1 - ru54 / 100)
+        diff54.append(b_ - u_)
+        who = "Bitunix by " + s54(b_ - u_) if b_ > u_ else ("Binance by " + s54(u_ - b_) if u_ > b_ else "Even")
+        rows54 += f"<tr><td>{h}</td><td>{s54(lb)}</td><td>{s54(lu)}</td><td>{s54(b_)}</td><td>{s54(u_)}</td><td>{who}</td></tr>"
+    assert diff54[0] < 0 and diff54[1] < 0 and diff54[2] > 0, "monthly winners changed: rewrite the prose"
+    vol54 = pos54 * 2 * n54
+    body54 = f"""
+<h2>The short version</h2>
+<p>On the price list the two start level on one side and apart on the other. A regular Binance account pays <b>{pct(BN_MAKER)} maker and {pct(BN_TAKER)} taker</b> on USDⓈ-M perpetual futures. A new Bitunix account sits at VIP 0, which costs <b>{pct(U_MAKER)} maker and {pct(U_TAKER)} taker</b>. Same maker rate, and Binance is a basis point cheaper when you take liquidity.</p>
+<p>The rebate narrows that gap and flips one side of it. Through {config['brand']}, {rb54}% of your Binance futures fees and {ru54}% of your Bitunix futures fees come back in USDT every Monday. After that, Binance is cheaper per taker fill ({p54(bn_t54)} against {p54(bu_t54)}) and Bitunix is cheaper per maker fill ({p54(bu_m54)} against {p54(bn_m54)}). If more than about {pc54(x54)} of your fills are taker fills, Binance costs less. Two switches change the answer: paying Binance fees in BNB, and holding 1,000 USDT on Bitunix. With both switched on, the two cost exactly the same.</p>
+<p class="src">Sources: <a href="{BN_FEES}" target="_blank" rel="noopener">Binance: Futures Fee Structure &amp; Fee Calculations</a> (updated 1 May 2026, checked 11 Dec 2026) and <a href="{U_FEE}" target="_blank" rel="noopener">Bitunix Fees 2026</a> (updated 7 Sep 2026, checked 26 Nov 2026). We could not re-open either page on 18 Dec 2026, so each figure carries the date we actually read it. Binance labels its rates as an example for a regular user, and both exchanges can change their rates, so the rate in your own logged-in order panel always applies.</p>
+
+<h2>Fees side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>Binance (regular)</td><td>{pct(BN_MAKER)}</td><td>{pct(BN_TAKER)}</td><td>{rb54}%</td><td>{p54(bn_m54)}</td><td>{p54(bn_t54)}</td></tr>
+    <tr><td>Binance, fees paid in BNB</td><td>{p54(BN_MAKER * bnb54)}</td><td>{p54(BN_TAKER * bnb54)}</td><td>{rb54}%</td><td>{p54(bq_m54)}</td><td>{p54(bq_t54)}</td></tr>
+    <tr><td>Bitunix (VIP 0)</td><td>{pct(U_MAKER)}</td><td>{pct(U_TAKER)}</td><td>{ru54}%</td><td>{p54(bu_m54)}</td><td>{p54(bu_t54)}</td></tr>
+    <tr><td>Bitunix (VIP 1)</td><td>{pct(U1_MAKER)}</td><td>{pct(U1_TAKER)}</td><td>{ru54}%</td><td>{p54(b1_m54)}</td><td>{p54(b1_t54)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links. The rebate is a share of the fee you actually paid, so with BNB switched on it is {rb54}% of the discounted fee.</p>
+<p>Both exchanges work the fee out on the full position value, not on your margin, and both charge it on every fill: once when you open and again when you close. Binance's help centre calls it notional value times the fee rate; Bitunix's fee page puts it as trading amount times fee rate, with the example of a $10,000 position paying $6 at {pct(U_TAKER)} taker. So {s54(250)} of margin at 20x is a {s54(pos54)} position, and a taker fill on it costs {s54(pos54 * BN_TAKER / 100)} on Binance and {s54(pos54 * U_TAKER / 100)} on Bitunix VIP 0 at list price, or {s54(pos54 * bn_t54 / 100)} against {s54(pos54 * bu_t54 / 100)} after the rebate. More in <a href="futures-fees-leverage.html">futures fees and leverage</a>.</p>
+<p class="src">Fee basis: <a href="{BN_WHAT}" target="_blank" rel="noopener">Binance: What fees are generated in futures trading?</a> (updated 5 Jan 2026, checked 11 Dec 2026) and <a href="{U_FEE}" target="_blank" rel="noopener">Bitunix Fees 2026</a> (checked 26 Nov 2026).</p>
+
+<h2>One month of trading on each</h2>
+<p>Take a trader who opens and closes a {s54(pos54)} position {n54} times a month, about once per working day. That is {s54(vol54)} of volume. The table uses Binance's regular rate without BNB and Bitunix VIP 0, which are the two rates a brand-new account sees.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Binance list</th><th>Bitunix list</th><th>Binance after {rb54}%</th><th>Bitunix after {ru54}%</th><th>Cheaper</th></tr></thead>
+  <tbody>{rows54}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, BNB, VIP tiers and promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>Market orders both ways favour Binance by {s54(-diff54[0])} a month. Entering with a limit order and leaving with a market order or a stop, which is how many people trade, is almost a tie: Binance by {s54(-diff54[1])}. Resting limit orders on both legs favours Bitunix by {s54(diff54[2])}. These are small sums next to the saving inside each column, where moving from market orders to limit orders cuts the monthly bill by more than half on either exchange. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders count as which.</p>
+
+<h2>The two switches that change the answer</h2>
+<p><b>BNB on Binance.</b> Binance takes {BN_BNB}% off standard USDⓈ-M futures fees paid in BNB, provided the BNB sits in your USDⓈ-M futures wallet and covers the fee; if it does not, the fee is charged in USDT at the full rate. With BNB and the rebate together, Binance costs {p54(bq_m54)} per maker fill and {p54(bq_t54)} per taker fill. That matches Bitunix VIP 0 on maker fills and beats it on taker fills, so with BNB switched on Binance is never the more expensive of the two at entry level. The trade-off: BNB's price moves, which can cost more than the discount saves.</p>
+<p><b>VIP 1 on Bitunix.</b> Bitunix sets VIP levels from 30-day spot volume, 30-day futures volume or account balance, and you only need to meet one. The entry to VIP 1 is a <b>1,000 USDT balance</b>, 1,000,000 USDT of futures volume, or 100,000 USDT of spot volume. VIP 1 keeps maker at {pct(U1_MAKER)} and lowers taker to {pct(U1_TAKER)}, which after the {ru54}% rebate is {p54(b1_m54)} and {p54(b1_t54)}. That is cheaper than Binance's regular rate on both sides, whatever your order mix.</p>
+<p>Put the two switches together and something unusual happens: Binance with BNB and Bitunix at VIP 1 land on identical effective rates, {p54(bq_m54)} maker and {p54(bq_t54)} taker. At that point fees stop being a reason to choose. Binance also has VIP levels, but we could not read its live tier table on Binance's own pages, so we have not quoted Binance VIP rates here.</p>
+<p class="src">BNB discount: <a href="{BN_FEES}" target="_blank" rel="noopener">Binance fee structure FAQ</a> (checked 11 Dec 2026). Bitunix tiers: <a href="{U_FEE}" target="_blank" rel="noopener">Bitunix Fees 2026</a> (checked 26 Nov 2026). Our <a href="bitunix-futures-fees.html">Bitunix futures fees guide</a> lists more of the ladder.</p>
+
+<h2>Funding and liquidation</h2>
+<p>Funding is the payment between long and short holders that keeps a perpetual near the spot price. It passes from trader to trader, so no rebate applies to it on either exchange. Binance settles by default every 8 hours at 00:00, 08:00 and 16:00 UTC; some contracts run every 4 hours, and a contract whose last funding rate hit its cap or floor moves to hourly settlement. Bitunix's academy says funding is typically settled every 8 hours at 00:00, 08:00 and 16:00 UTC+8, which is 16:00, 00:00 and 08:00 UTC, with some low-liquidity pairs settling hourly. On both, a positive rate means longs pay shorts. At an illustrative 0.01%, a {s54(pos54)} position pays or receives {s54(pos54 * 0.0001)} per settlement. Real rates move far more than that, and on a position held for days they can outweigh every fee gap in this guide. See <a href="how-funding-fees-work.html">how funding fees work</a>.</p>
+<p>On liquidation, Binance says a forced liquidation carries an insurance clearance fee on top of the loss. We have not checked Bitunix's liquidation fee rule on its own pages, so we do not describe it. On any exchange, liquidation is the most expensive way out of a trade, and lower leverage is the simplest way to stay clear of it.</p>
+<p class="src">Funding: <a href="{BN_FUND}" target="_blank" rel="noopener">Binance: Introduction to futures funding rates</a> (updated 6 Mar 2026, checked 11 Dec 2026) and <a href="{U_TERMS}" target="_blank" rel="noopener">Bitunix Academy: futures page terms</a> (updated 22 Sep 2026, checked 26 Nov 2026).</p>
+
+<h2>So which one?</h2>
+<p>On fees alone there are three cases. If you mostly use market orders and keep a small balance, Binance after its {rb54}% rebate is slightly cheaper. If you mostly rest limit orders, Bitunix after its {ru54}% rebate is. If you will keep 1,000 USDT or more on Bitunix, Bitunix is cheaper on every fill unless you also pay Binance fees in BNB, in which case it is a dead heat. In every case the gap for an ordinary month is a few dollars.</p>
+<p>So let the rest decide: which exchange serves the country you live in, lists the contracts you trade, and how much you are willing to keep on any single platform. For each venue in depth, read the <a href="binance-futures-fees.html">Binance futures fees guide</a> and the <a href="bitunix-futures-fees.html">Bitunix futures fees guide</a>, or see <a href="binance-vs-blofin-futures-fees.html">Binance vs BloFin</a> and <a href="blofin-vs-bitunix-futures-fees.html">BloFin vs Bitunix</a>. To compare every venue we list, use the <a href="../index.html#venues">exchange ranking</a> or put your own order mix into the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>Binance and Bitunix each decide where they operate, and Binance has local entities with different rules in some countries. Read their terms for your country of residence first.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign54b}" target="_blank" rel="sponsored nofollow noopener">Sign up to Binance ({rb54}% back)</a> or <a href="{sign54u}" target="_blank" rel="sponsored nofollow noopener">sign up to Bitunix ({ru54}% back)</a>. The referral is carried by the link, so there is nothing to type. On Bitunix, press Sign Up (top right on the website), enter an email or phone number and a password, then the verification code, and finish with Access Bitunix. A rebate only attaches to a new account, not one you already have. Walkthrough: <a href="bitunix-sign-up.html">Bitunix sign-up guide</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, preferably with an authenticator app, and complete the identity check. Bitunix asks all users to verify: open your profile, choose Identity Verification, then Basic Verification, with a government-issued ID and a face check. Bitunix says reviews usually take from minutes to 24 hours.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Binance: the user ID shown in your account profile. Bitunix: open your profile; the UID is the account number shown there. If you cannot find either, message us and we will help.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "Bitunix + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">Bitunix steps from <a href="{U_REG_WEB}" target="_blank" rel="noopener">Bitunix: How to register an account (web)</a> and <a href="{U_KYC}" target="_blank" rel="noopener">Bitunix: How to complete KYC verification</a> (last updated 13 Aug 2026), read 7 Dec 2026. More: <a href="../exchanges/binance.html">Binance referral page</a> · <a href="../exchanges/bitunix.html">Bitunix referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Binance and Bitunix each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs54 = [
+        ("Is Binance or Bitunix cheaper for futures trading?",
+         f"At list price they share a {pct(BN_MAKER)} maker rate and Binance is cheaper on taker ({pct(BN_TAKER)} against {pct(U_TAKER)} at Bitunix VIP 0; Binance checked 11 Dec 2026, Bitunix 26 Nov 2026, on each exchange's own pages). After {config['brand']}'s rebates ({rb54}% on Binance, {ru54}% on Bitunix) Binance is cheaper per taker fill ({p54(bn_t54)} vs {p54(bu_t54)}) and Bitunix per maker fill ({p54(bu_m54)} vs {p54(bn_m54)}). If more than about {pc54(x54)} of your fills are taker fills, Binance costs less overall."),
+        ("How do you reach VIP 1 on Bitunix?",
+         f"Meet any one of three conditions: a 1,000 USDT account balance, 1,000,000 USDT of futures volume in 30 days, or 100,000 USDT of spot volume in 30 days. VIP 1 costs {pct(U1_MAKER)} maker and {pct(U1_TAKER)} taker, or {p54(b1_m54)} and {p54(b1_t54)} after the {ru54}% rebate, which is cheaper than Binance's regular rate after its {rb54}% rebate on both sides."),
+        ("Does the rebate cover funding fees on Binance or Bitunix?",
+         "No. Funding passes between long and short holders, every 8 hours by default on both exchanges, and it is not a fee paid to the exchange. Only trading fees are rebated."),
+    ]
+    out.append(dict(
+        slug="binance-vs-bitunix-futures-fees",
+        venue=xu54,
+        title=f"Binance vs Bitunix Futures Fees 2026: Which Is Cheaper After Rebates? | {config['brand']}",
+        h1="Binance vs Bitunix: <em>a few dollars either way, until you hold 1,000 USDT.</em>",
+        crumb="Binance vs Bitunix fees",
+        desc=(f"Binance vs Bitunix futures fees: {pct(BN_MAKER)}/{pct(BN_TAKER)} against {pct(U_MAKER)}/{pct(U_TAKER)}. After {rb54}% / {ru54}% "
+              "rebates it turns on your order mix. A month in dollars, BNB, Bitunix VIP 1, funding and how to claim."),
+        lede=("Binance has the lower taker fee, Bitunix the larger rebate. After both, Binance wins on taker fills and Bitunix on maker fills, "
+              "and a 1,000 USDT balance tips it. Here is where the line falls, in dollars, with every rate sourced."),
+        published="2026-12-18", modified="2026-12-18", checked="26 Nov – 11 Dec 2026",
+        keyword="binance vs bitunix",
+        body=body54, faqs=faqs54, signup=sign54u,
+        side_big=p54(bu_t54), side_label=f"Bitunix VIP 0 taker you effectively pay after the {ru54}% rebate (VIP 1: {p54(b1_t54)}; Binance after {rb54}%: {p54(bn_t54)})",
     ))
     return out
 
