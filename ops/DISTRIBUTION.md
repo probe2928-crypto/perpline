@@ -253,3 +253,24 @@ Fees don't change whether a trade wins. Check the rate in your own order panel; 
 
 Not available in South Korea or the US. Leveraged trading can lose all your margin.
 https://perpline.tech/guides/binance-vs-btcc-futures-fees.html?utm_source=x
+
+### 대기 9 — X / 텔레그램용 (가이드: binance-vs-bitunix-futures-fees) · 12/19 작성 · 트윗 약 215/225/215자(URL 23자 환산) · 가이드의 환급 후 요율(Binance 0.01/0.025%, Bitunix VIP0 0.009/0.027%)로 계산
+Binance vs Bitunix futures fees: who is cheaper depends on one number, your share of taker fills.
+
+Example: $5,000 position opened and closed 20 times a month = $200,000 traded. (1/3)
+
+Assumed rates after rebate (Binance 50%, Bitunix VIP 0 55%):
+
+All taker: $50 vs $54
+All maker: $20 vs $18
+
+The line sits near 33% taker fills. Below it Bitunix costs less, above it Binance does. At 50/50: $35 vs $36. (2/3)
+
+A few dollars a month either way. Fees don't change whether a trade wins. Check the rate in your own order panel; both exchanges can change them.
+
+Not available in South Korea or the US. Leveraged trading can lose all your margin.
+https://perpline.tech/guides/binance-vs-bitunix-futures-fees.html?utm_source=x
+
+2026-12-19 | X 예약 점검 | 예약 보류 | - | 12/19~12/26 예약 큐 0건(V·W·X·Y·Z·U는 2027-01-02~01-07 scheduled 유지). Typefully 12월 한도 소진·ORDERS '새 예약 금지'에 따라 새 예약 안 만듦. 세준이 한도를 올리면 대기 9로 즉시 채움
+2026-12-19 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 1·4·5·6·7·8·9 보관
+2026-12-19 | 숫자(Savri 7일, 12/12~12/18 완료일, 12/18 미집계 6일 관측) | - | - | 방문 52·페이지뷰 91·이탈 87% · Perpline 홈(/pl/) 목표 7일 22 · 가입 클릭 목표 7일 1(30일 8, 신규 첫 발생 아님) · 페이백 신청 클릭 7일 0 · 유입(referrer 7일): direct 42·producthunt 9·google 3·perpline.tech 2 · utm_source별은 확인 불가 · ⚠ Savri 통계 12/30까지
