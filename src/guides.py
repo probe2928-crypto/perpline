@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -6661,6 +6661,134 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="binance sign up",
         body=body56, faqs=faqs56, signup=sign56,
         side_big=pct(net(BN_TAKER, rbn)), side_label=f"Binance taker you effectively pay after the {rbn}% rebate (standard {pct(BN_TAKER)})",
+    ))
+    # ---- BTCC vs BloFin futures fees (2026-12-19 오후, 서이오) -------------------------------------------
+    # Target query: "btcc vs blofin" / "blofin vs btcc fees" — the two referral brands with the largest search demand on our list
+    #  (SEO-INDEX 11/18: blofin referral code 1,000/mo, btcc referral code 110/mo); the last uncovered pair between them.
+    # No new numbers. 12/19 re-reads of both official fee pages were blocked (fetch permission), so each fact keeps its check date:
+    #  BTCC (C_FEE checked 29 Nov 2026): VIP0 0.03/0.055, VIP1 0.025/0.05 at 200 USDT account value OR 500k 30d futures OR 100k spot,
+    #   any one condition, refresh 17:00 UTC daily; fee on full position value (C_ACAD 2026-07-23); funding every 8h between traders,
+    #   not kept by BTCC (C_ACAD2 2026-06-03). BTCC funding clock times, liquidation rule and exact UID screen not verified.
+    #   Sign-up (Referral Code box) / KYC from C_REG_AC / C_KYC (read 7-8 Dec 2026).
+    #  BloFin (BF_FEES, BF_CALC, BF_ACAD checked 12 Dec 2026): Regular 0.02/0.06, VIP1 0.006/0.05 at 10M 30d futures OR 1M spot OR
+    #   50K assets, refresh 01:00 UTC; fee = notional x rate, leverage does not change it; funding 00/08/16 UTC+8, none if closed before.
+    #   Sign-up/UID/KYC (BS_ACAD, BS_KYC checked 13 Dec 2026): My Referrer only if no inviter; UID under username in Account & Security.
+    xc57, xf57 = V["btcc"], V["blofin"]
+    assert (xc57["maker"], xc57["taker"]) == (C0_M, C0_T) == (0.03, 0.055), "BTCC fee in VENUES no longer matches the verified VIP 0 numbers"
+    assert (xf57["maker"], xf57["taker"]) == (BF_MAKER, BF_TAKER) == (0.02, 0.06), "BloFin fee in VENUES no longer matches the verified numbers"
+    rc57, rf57 = xc57["rebate"], xf57["rebate"]
+    C1_M57, C1_T57 = 0.025, 0.05      # BTCC VIP 1 (C_FEE, checked 29 Nov 2026)
+    BF_V1M57, BF_V1T57 = 0.006, 0.05  # BloFin VIP 1 (BF_FEES, checked 12 Dec 2026)
+    c_m57, c_t57 = net(C0_M, rc57), net(C0_T, rc57)
+    c1_m57, c1_t57 = net(C1_M57, rc57), net(C1_T57, rc57)
+    f_m57, f_t57 = net(BF_MAKER, rf57), net(BF_TAKER, rf57)
+    assert C0_T < BF_TAKER and C0_M > BF_MAKER, "list-price split changed: rewrite the prose (BTCC cheaper taker, BloFin cheaper maker at list)"
+    assert c_t57 < f_t57 and f_m57 < c_m57, "after-rebate split changed: rewrite the prose"
+    assert c1_t57 < f_t57 and f_m57 < c1_m57, "BTCC VIP 1 vs BloFin changed: rewrite the VIP 1 paragraph"
+    def even57(am, at, bm, bt):  # share of taker fills at which A and B cost the same
+        return (bm - am) / ((at - am) - (bt - bm))
+    x57 = even57(f_m57, f_t57, c_m57, c_t57)     # BloFin vs BTCC VIP 0
+    x1_57 = even57(f_m57, f_t57, c1_m57, c1_t57)  # BloFin vs BTCC VIP 1
+    assert 0 < x1_57 < x57 < 1
+    sign57c, sign57f = link(xc57, "guide-btcc-vs-blofin"), link(xf57, "guide-btcc-vs-blofin")
+    def s57(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p57(x): return f"{round(x, 6):.4f}".rstrip("0").rstrip(".") + "%"
+    def pc57(x): return f"{x * 100:.1f}".rstrip("0").rstrip(".") + "%"
+    pos57, n57 = 5000, 20
+    rows57, diff57 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        lc = pos57 * (C0_M * k + C0_T * (2 - k)) / 100 * n57
+        lf = pos57 * (BF_MAKER * k + BF_TAKER * (2 - k)) / 100 * n57
+        c_, f_ = lc * (1 - rc57 / 100), lf * (1 - rf57 / 100)
+        diff57.append(f_ - c_)
+        who = "BTCC by " + s57(f_ - c_) if f_ > c_ else ("BloFin by " + s57(c_ - f_) if c_ > f_ else "Even")
+        rows57 += f"<tr><td>{h}</td><td>{s57(lc)}</td><td>{s57(lf)}</td><td>{s57(c_)}</td><td>{s57(f_)}</td><td>{who}</td></tr>"
+    assert diff57[0] > 0 and diff57[1] > 0 and diff57[2] < 0, "monthly winners changed: rewrite the prose"
+    vol57 = pos57 * 2 * n57
+    body57 = f"""
+<h2>The short version</h2>
+<p>BTCC and BloFin split the price list between them. A new BTCC account starts at VIP 0, which costs <b>{pct(C0_M)} maker and {pct(C0_T)} taker</b> on perpetual futures. A regular BloFin account pays <b>{pct(BF_MAKER)} maker and {pct(BF_TAKER)} taker</b>. So BTCC is cheaper when you take liquidity with a market order, and BloFin is cheaper when you rest a limit order on the book.</p>
+<p>The rebates keep that split in place rather than erasing it. Through {config['brand']}, {rc57}% of your BTCC futures fees and {rf57}% of your BloFin futures fees come back in USDT every Monday. After that, a taker fill costs <b>{p57(c_t57)} on BTCC against {p57(f_t57)} on BloFin</b>, and a maker fill costs {p57(f_m57)} on BloFin against {p57(c_m57)} on BTCC. Put simply: if more than about {pc57(x57)} of your fills are taker fills, BTCC is the cheaper of the two. BTCC's low VIP 1 threshold moves that line a long way.</p>
+<p class="src">Sources: <a href="{C_FEE}" target="_blank" rel="noopener">BTCC VIP requirements and fee rates</a> (checked 29 Nov 2026) and the <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin Fee Schedule</a> (checked 12 Dec 2026). We could not re-open either page on 19 Dec 2026, so each figure carries the date we actually read it. Fee tables change, and the rate in your own logged-in order panel always applies.</p>
+
+<h2>Fees side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>BTCC (VIP 0)</td><td>{pct(C0_M)}</td><td>{pct(C0_T)}</td><td>{rc57}%</td><td>{p57(c_m57)}</td><td>{p57(c_t57)}</td></tr>
+    <tr><td>BTCC (VIP 1)</td><td>{pct(C1_M57)}</td><td>{pct(C1_T57)}</td><td>{rc57}%</td><td>{p57(c1_m57)}</td><td>{p57(c1_t57)}</td></tr>
+    <tr><td>BloFin (regular)</td><td>{pct(BF_MAKER)}</td><td>{pct(BF_TAKER)}</td><td>{rf57}%</td><td>{p57(f_m57)}</td><td>{p57(f_t57)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links.</p>
+<p>Both exchanges charge the fee on the full position value, once when you open and again when you close; BloFin's help centre says plainly that leverage does not change it, and BTCC's academy works its example on the whole position too. So {s57(250)} of margin at 20x is a {s57(pos57)} position, and a taker fill on it costs {s57(pos57 * C0_T / 100)} on BTCC VIP 0 and {s57(pos57 * BF_TAKER / 100)} on BloFin at list price, or {s57(pos57 * c_t57 / 100)} against {s57(pos57 * f_t57 / 100)} after the rebate. More in <a href="futures-fees-leverage.html">futures fees and leverage</a>.</p>
+<p class="src">Fee basis: <a href="{BF_CALC}" target="_blank" rel="noopener">BloFin: How are Futures Transaction Fees Calculated?</a> (dated 15 Jul 2026, checked 12 Dec 2026) and <a href="{C_ACAD}" target="_blank" rel="noopener">BTCC Academy fee comparison</a> (updated 23 Jul 2026, checked 29 Nov 2026).</p>
+
+<h2>One month of trading on each</h2>
+<p>Take a trader who opens and closes a {s57(pos57)} position {n57} times a month, about once per working day. The table uses the two rates a brand-new account sees: BTCC VIP 0 and BloFin regular.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>BTCC list</th><th>BloFin list</th><th>BTCC after {rc57}%</th><th>BloFin after {rf57}%</th><th>Cheaper</th></tr></thead>
+  <tbody>{rows57}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, VIP tiers and promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>The answer flips with the order habit. Market orders both ways save {s57(diff57[0])} a month on BTCC. A limit entry with a market exit or a triggered stop, the way most people actually trade, still leans BTCC, by {s57(diff57[1])}. Resting limit orders on both legs reverses it, and BloFin saves {s57(-diff57[2])} a month. None of these gaps is large. The bigger lever sits inside each column: moving from market to limit orders on both legs cuts the bill by roughly half on BTCC and by two thirds on BloFin. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders land on which side.</p>
+
+<h2>BTCC's 200 USDT step, and BloFin's high bar</h2>
+<p>The two VIP ladders start in very different places. BTCC moves an account to <b>VIP 1</b> once it meets any one of three conditions: an account value of 200 USDT, 500,000 USDT of futures volume in 30 days, or 100,000 USDT of spot volume in 30 days. Levels are recalculated daily at 17:00 UTC. VIP 1 costs {pct(C1_M57)} maker and {pct(C1_T57)} taker, which after the {rc57}% rebate is {p57(c1_m57)} and {p57(c1_t57)}.</p>
+<p>That is a big move against BloFin. At VIP 1, BTCC's maker rate after rebate ({p57(c1_m57)}) is within a thousandth of a percent of BloFin's ({p57(f_m57)}), while the taker gap widens to {p57(c1_t57)} against {p57(f_t57)}. The break-even line drops from about {pc57(x57)} taker fills to about {pc57(x1_57)}: unless nearly every fill you make is a resting limit order, a BTCC account holding 200 USDT costs less than a regular BloFin account.</p>
+<p>BloFin's <b>VIP 1</b> is {p57(BF_V1M57)} maker and {pct(BF_V1T57)} taker, but it starts at 10 million USDT of 30-day futures volume, 1 million USDT of spot volume, or 50,000 USDT in assets on the account. Levels refresh daily at 01:00 UTC. For most retail traders that means BloFin's regular rate is the one that applies. Whichever ladder you look at, keep only money you would hold there anyway: a balance on any exchange carries that exchange's risk.</p>
+<p class="src">BTCC tiers: <a href="{C_FEE}" target="_blank" rel="noopener">BTCC VIP page</a> (checked 29 Nov 2026). BloFin tiers: <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin Fee Schedule</a> (checked 12 Dec 2026). Our <a href="btcc-futures-fees.html">BTCC futures fees guide</a> and <a href="blofin-futures-fees.html">BloFin futures fees guide</a> list more levels.</p>
+
+<h2>Funding and liquidation</h2>
+<p>Funding is the payment between long and short holders that keeps a perpetual close to the spot price. It passes from trader to trader, so no rebate applies to it on either exchange. BloFin settles at 00:00, 08:00 and 16:00 UTC+8 (16:00, 00:00 and 08:00 UTC), and its academy notes that you pay or receive nothing if the position is closed before a settlement. BTCC's academy describes funding as a payment every eight hours that the exchange does not keep; we have not confirmed BTCC's settlement clock times, so we do not list them. At an illustrative 0.01%, a {s57(pos57)} position pays or receives {s57(pos57 * 0.0001)} per settlement. Real rates move far more than that, and on a position held for days they can outweigh every fee gap on this page. See <a href="how-funding-fees-work.html">how funding fees work</a>.</p>
+<p>We have not checked either exchange's liquidation fee rule on its own pages, so we do not describe them here. On any exchange, liquidation is the most expensive way out of a trade, and lower leverage is the simplest way to stay clear of it.</p>
+<p class="src">Funding: <a href="{BF_ACAD}" target="_blank" rel="noopener">BloFin Academy: BloFin fee structure</a> (checked 12 Dec 2026) and <a href="{C_ACAD2}" target="_blank" rel="noopener">BTCC Academy: About BTCC fees</a> (updated 3 Jun 2026, checked 29 Nov 2026).</p>
+
+<h2>So which one?</h2>
+<p>On fees alone, two questions settle it. Do you mostly use market orders and stops, and will you keep at least 200 USDT on the account? Then BTCC, after its {rc57}% rebate, is the cheaper of the two by a clear margin. Do you trade almost entirely with resting limit orders and keep a small balance? Then BloFin, after its {rf57}% rebate, edges it. For the trader in between, the difference is a couple of dollars a month.</p>
+<p>That is not much to choose on. Check which exchange serves your country and lists the contracts you trade. For other pairings, see <a href="binance-vs-btcc-futures-fees.html">Binance vs BTCC</a>, <a href="binance-vs-blofin-futures-fees.html">Binance vs BloFin</a>, <a href="btcc-vs-bitunix-futures-fees.html">BTCC vs Bitunix</a> and <a href="blofin-vs-bitunix-futures-fees.html">BloFin vs Bitunix</a>. To compare every venue we list, use the <a href="../index.html#venues">exchange ranking</a> or try your own order mix in the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>BTCC and BloFin each decide where they operate; BloFin lists the United States among its restricted locations. Read their terms for your country of residence first.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign57c}" target="_blank" rel="sponsored nofollow noopener">Sign up to BTCC ({rc57}% back)</a> or <a href="{sign57f}" target="_blank" rel="sponsored nofollow noopener">sign up to BloFin ({rf57}% back)</a>. The referral travels with the link, so there is nothing to type. On BTCC, check that the Referral Code box is already filled before you press Next. BloFin lets you add a referrer later under Account &amp; Security &gt; My Referrer, but only if the account has no inviter yet. Walkthroughs: <a href="btcc-sign-up.html">BTCC sign-up</a> · <a href="blofin-sign-up.html">BloFin sign-up</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, preferably with an authenticator app. On BTCC, identity verification sits under Account Settings &gt; Identity Verification in the app: an ID document first, then a face check. On BloFin it sits under Identification in the avatar menu and mainly raises the 24-hour withdrawal limit.</p></div></li>
+  <li><div><b>Copy your UID</b><p>BloFin website: open Account &amp; Security from the avatar menu; the UID sits under your username. BloFin app: tap the BloFin logo on the home screen. BTCC: your account details sit behind the icon at the top left of the app's home screen. If you cannot find it, message us and we will help.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "BTCC + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">BTCC steps from <a href="{C_REG_AC}" target="_blank" rel="noopener">BTCC Academy: How to Register an Account on BTCC</a> (last updated 10 Apr 2026) and <a href="{C_KYC}" target="_blank" rel="noopener">BTCC: What Is KYC Verification</a>, read 7–8 Dec 2026. BloFin steps from <a href="{BS_ACAD}" target="_blank" rel="noopener">BloFin Academy: How to create a BloFin account</a> and the <a href="{BS_KYC}" target="_blank" rel="noopener">BloFin identity verification FAQ</a> (both checked 13 Dec 2026). More: <a href="../exchanges/btcc.html">BTCC referral page</a> · <a href="../exchanges/blofin.html">BloFin referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">BTCC and BloFin each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs57 = [
+        ("Is BTCC or BloFin cheaper for futures trading?",
+         f"It depends on your orders. At list price BTCC VIP 0 is cheaper for takers ({pct(C0_T)} vs {pct(BF_TAKER)}) and BloFin for makers ({pct(BF_MAKER)} vs {pct(C0_M)}), from each exchange's own fee page (BTCC checked 29 Nov 2026, BloFin 12 Dec 2026). After {config['brand']}'s rebates ({rc57}% on BTCC, {rf57}% on BloFin) it is {p57(c_t57)} vs {p57(f_t57)} per taker fill and {p57(c_m57)} vs {p57(f_m57)} per maker fill, so BTCC costs less overall once more than about {pc57(x57)} of your fills are taker fills."),
+        ("How do you reach VIP 1 on BTCC or BloFin?",
+         f"BTCC: any one of an account value of 200 USDT, 500,000 USDT of 30-day futures volume or 100,000 USDT of 30-day spot volume; VIP 1 is {pct(C1_M57)} maker and {pct(C1_T57)} taker, refreshed daily at 17:00 UTC. BloFin: any one of 10 million USDT of 30-day futures volume, 1 million USDT of spot volume or 50,000 USDT in assets; VIP 1 is {p57(BF_V1M57)} maker and {pct(BF_V1T57)} taker, refreshed daily at 01:00 UTC."),
+        ("Does the rebate cover funding fees on BTCC or BloFin?",
+         "No. Funding passes between long and short holders, every 8 hours on both exchanges, and it is not a fee paid to the exchange. Only trading fees are rebated."),
+    ]
+    out.append(dict(
+        slug="btcc-vs-blofin-futures-fees",
+        venue=xc57,
+        title=f"BTCC vs BloFin Futures Fees 2026: Which Is Cheaper After Rebates? | {config['brand']}",
+        h1="BTCC vs BloFin: <em>cheaper to take on one, cheaper to make on the other.</em>",
+        crumb="BTCC vs BloFin fees",
+        desc=(f"BTCC vs BloFin futures fees: {pct(C0_M)}/{pct(C0_T)} against {pct(BF_MAKER)}/{pct(BF_TAKER)}. After {rc57}% / {rf57}% "
+              "rebates the winner depends on your order mix. A month in dollars, BTCC's 200 USDT VIP 1, funding and how to claim."),
+        lede=("BTCC charges less to take liquidity, BloFin less to make it, and the rebates keep that split. "
+              "Here is where the line falls, how BTCC's 200 USDT tier moves it, and the dollars per month, with every rate sourced."),
+        published="2026-12-19", modified="2026-12-19", checked="29 Nov – 13 Dec 2026",
+        keyword="btcc vs blofin",
+        body=body57, faqs=faqs57, signup=sign57c,
+        side_big=p57(c_t57), side_label=f"BTCC VIP 0 taker you effectively pay after the {rc57}% rebate (BloFin after {rf57}%: {p57(f_t57)})",
     ))
     return out
 
