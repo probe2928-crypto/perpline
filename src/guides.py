@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -6536,6 +6536,131 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="binance vs gate",
         body=body55, faqs=faqs55, signup=sign55g,
         side_big=p55(gt_t55), side_label=f"Gate VIP 0 taker you effectively pay after the {rg55}% rebate (Binance the same; with BNB: {p55(bq_t55)})",
+    ))
+    # ---- Binance sign-up guide (2026-12-19, 서이오) ---------------------------------------------------
+    # Target query: "binance sign up" / "binance referral sign up" (no Binance sign-up guide yet; pairs with exchanges/binance.html).
+    # Read 19 Dec 2026 on Binance's own pages:
+    #  BNS_WEB  FAQ "How to Register on the Binance Website?" (published 2022-07-06, updated 2025-11-24): email/phone, Apple/Google,
+    #           Telegram; 6-digit code within 30 minutes; password >= 8 chars, >= 1 uppercase, >= 1 number; final screen shows the
+    #           referral auto-filled with a green tick and [Linked] when referred by link, cannot be changed once linked; "Once
+    #           registered, you cannot change the account type."
+    #  BNS_APP  FAQ "How to Register on the Binance App?" (published 2020-05-06, updated 2025-11-24): Sign up -> Create a Binance
+    #           Account -> method; same code/password rules; "If you have no referral code, you can skip this step"; then sent to ID
+    #           verification.
+    #  BNS_KYC  FAQ "How to Complete Identity Verification for a Personal Account?" (2019-04-23): all new users must complete
+    #           [Verified] for deposits, trades and withdrawals; country must match ID; personal info cannot be changed once
+    #           confirmed; passport / ID card / driver's licence depending on country; selfie + face check; 10 attempts per day.
+    #  BNS_FUT  Binance blog "A 2025 Step-by-Step Guide to Trading on Binance Futures as a Beginner" (2025-05-14): [Open Account],
+    #           "You need to pass a quiz to activate your Binance Futures account"; choose USDⓈ-M or COIN-M.
+    #  BNS_TRF  FAQ "How to Transfer Funds to the Futures Wallet?" (updated 2026-01-02): [Assets] widget -> [Transfer] -> asset,
+    #           amount -> [Confirm]; USDⓈ-M and COIN-M wallets are separate; 30 days inactive and under 1,000 USDT -> funds move
+    #           back to Spot automatically.
+    #  UID location: no official Binance page found that states it -> text stays generic ("account profile"), offers help.
+    #  Fees: reuse BN_MAKER/BN_TAKER/BN_BNB (checked 11 Dec 2026, BN_FEES/BN_WHAT).
+    BNS_WEB = "https://www.binance.com/en/support/faq/08f314ad219e45fc9b7a27b67801a5c4"
+    BNS_APP = "https://www.binance.com/en/support/faq/360042718372"
+    BNS_KYC = "https://www.binance.com/en/support/faq/360027287111"
+    BNS_FUT = "https://www.binance.com/en/blog/futures/4199062775325595641"
+    BNS_TRF = "https://www.binance.com/en/support/articles/360033773532"
+    sign56 = link(bn, "guide-binance-signup")
+    pos56, n56 = 5000, 20
+    keep56 = 1 - rbn / 100
+    bnb56 = 1 - BN_BNB / 100
+    rt56 = pos56 * BN_TAKER / 100 * 2
+    mix56 = pos56 * (BN_MAKER + BN_TAKER) / 100
+    mo56, momix56 = rt56 * n56, mix56 * n56
+    def usd56(x): return f"${x:,.2f}"
+    body56 = f"""
+<h2>The short version</h2>
+<p>Opening a Binance account is a five-screen job: an email or phone number, a six-digit code, a password, and a final screen where the referral sits. Futures is a separate switch you flip later, after a short quiz and an identity check. Most of the mistakes people make here are not about the form. They are about order: signing up before checking that Binance serves their country, skipping past the referral screen, or sending money to the wrong futures wallet.</p>
+<p>This guide follows Binance's own help pages step by step, then shows what {rbn}% of your futures fees back is worth in dollars on a regular account.</p>
+<p class="src">Sources: Binance FAQ, <a href="{BNS_WEB}" target="_blank" rel="noopener">How to Register on the Binance Website?</a> and <a href="{BNS_APP}" target="_blank" rel="noopener">How to Register on the Binance App?</a> (both updated 24 Nov 2025), read 19 Dec 2026. Button labels can change after an app update.</p>
+
+<h2>Before you start</h2>
+<ul>
+  <li><b>Check that Binance serves you.</b> Binance does not operate in every country, and some regions are served by a separate local entity with its own rules and products. Read the terms for your country of residence first. {config['brand']} is not for residents of the Republic of Korea or the United States.</li>
+  <li><b>Decide personal or entity.</b> Binance's web guide warns that the account type cannot be changed once you register. Most traders want a personal account.</li>
+  <li><b>Have your ID nearby.</b> Binance requires identity verification before you can deposit or trade, so the sign-up only really ends once that is done.</li>
+</ul>
+
+<h2>Step 1: create the account</h2>
+<p>Open our <a href="{sign56}" target="_blank" rel="sponsored nofollow noopener">Binance sign-up link</a> on the device you will use. The referral travels inside the link, so there is no code to copy.</p>
+<ol class="gd-steps">
+  <li><div><b>Choose how to register</b><p>Enter an email address or phone number and press Sign Up, or use Continue with Google, Apple or Telegram. In the app, tap Sign up, then Create a Binance Account, then pick a method.</p></div></li>
+  <li><div><b>Accept the terms</b><p>Agree to Binance's Terms of Service and Privacy Policy and press Next.</p></div></li>
+  <li><div><b>Enter the six-digit code</b><p>Binance sends it by email or text. Its guide says to enter it within 30 minutes.</p></div></li>
+  <li><div><b>Set a password</b><p>At least 8 characters with at least one uppercase letter and one number. Use one you have never used anywhere else.</p></div></li>
+  <li><div><b>Check the referral screen before you press Next</b><p>Binance's final screen shows the referral. When you arrive through a link, it is filled in for you with a green tick and the word Linked. Do not skip or edit it.</p></div></li>
+</ol>
+
+<h2>The referral screen is the one that matters</h2>
+<p>Binance's app guide says that if you have no referral code, you can skip that last step. That is true, and it is also where a rebate is most often lost. Binance's guides say a referral cannot be changed once it is linked, and they only show it being added on that final registration screen. So the order matters: arrive through the link, confirm the Linked tick, then continue.</p>
+<p>If you already have a Binance account, opening a second one to get a rebate is not the answer; check Binance's terms on multiple accounts first. If you are not sure whether an account you opened recently carries our referral, message us on Telegram before you trade on it and we will check our partner report.</p>
+
+<h2>Step 2: verify your identity</h2>
+<p>Binance's verification FAQ is blunt: all new users must complete the Verified level to use deposits, trading and withdrawals. On the website, it starts from the Get verified button on the homepage or from your user centre under Identification.</p>
+<ul>
+  <li><b>Country of residence first.</b> It has to match your ID document.</li>
+  <li><b>Personal details.</b> Binance says these cannot be changed once confirmed, so type your name exactly as it appears on the document.</li>
+  <li><b>Document and face check.</b> Most users can choose a passport, national ID card or driver's licence, depending on the country. Photograph the full document (front and back for a card), then take a selfie and complete face verification without a hat, glasses or filters.</li>
+</ul>
+<p>Binance allows up to 10 attempts a day; after 10 refusals in 24 hours you wait a day. Higher limits sit behind a further level, Verified Plus.</p>
+<p class="src">Source: <a href="{BNS_KYC}" target="_blank" rel="noopener">How to Complete Identity Verification for a Personal Account?</a>, read 19 Dec 2026.</p>
+
+<h2>Step 3: secure the account</h2>
+<p>Before you deposit, switch on two-factor authentication. An authenticator app is the stronger choice because it does not rely on your mobile carrier; keep its backup key offline. Bookmark the real Binance address and log in only from that bookmark, since fake login pages are a common way accounts are emptied.</p>
+
+<h2>Step 4: open the futures account</h2>
+<p>A Binance account does not come with futures switched on. Binance's beginner guide says you go to Futures, click Open Account, and "need to pass a quiz" to activate it. The quiz checks that you understand margin, leverage and liquidation; read the questions rather than guessing through them. You then choose between USDⓈ-M contracts, settled in stablecoins, and COIN-M contracts, settled in the coin itself.</p>
+<p>Funding is a separate step. Binance's transfer FAQ says the two futures types do not share a wallet, so to trade USDⓈ-M perpetuals, open the USDⓈ-M trading screen, find the Assets panel and click Transfer, choose the asset and amount, and confirm. One detail worth knowing: if a futures wallet sits inactive for 30 days with under 1,000 USDT in it, Binance moves the funds back to your spot wallet automatically.</p>
+<p class="src">Sources: Binance blog, <a href="{BNS_FUT}" target="_blank" rel="noopener">A Step-by-Step Guide to Trading on Binance Futures as a Beginner</a> (14 May 2025), and FAQ, <a href="{BNS_TRF}" target="_blank" rel="noopener">How to Transfer Funds to the Futures Wallet?</a> (updated 2 Jan 2026), both read 19 Dec 2026.</p>
+
+<h2>Step 5: find your UID and register it</h2>
+<p>Your UID is the numeric user ID on your Binance account profile. It identifies the account in our partner report; it cannot be used to log in or move funds. If you cannot spot it in your version of the app, message us and we will point you to it.</p>
+<p>Send "Binance + your UID" to <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a> on Telegram. We confirm the link within 24 hours. From then on, {rbn}% of the futures trading fees you pay on Binance comes back in USDT every Monday. The minimum payout is 10 USDT; smaller amounts roll into the next week. Never send a password, 2FA code, backup key or API key to anyone, including us.</p>
+
+<h2>What {rbn}% back is worth</h2>
+<p>Binance's fee-calculation page uses {pct(BN_MAKER)} maker and {pct(BN_TAKER)} taker for a regular user on USDⓈ-M futures, charged on the full position value every time an order fills. Here is a ${pos56:,} position opened and closed {n56} times in a month:</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Per month</th><th>Market in, market out</th><th>Limit in, market out</th></tr></thead>
+  <tbody>
+    <tr><td>Fee per round trip</td><td>{usd56(rt56)}</td><td>{usd56(mix56)}</td></tr>
+    <tr><td>Fees paid to Binance ({n56} round trips)</td><td>{usd56(mo56)}</td><td>{usd56(momix56)}</td></tr>
+    <tr><td>{config['brand']} rebate ({rbn}%)</td><td>+{usd56(mo56 * rbn / 100)}</td><td>+{usd56(momix56 * rbn / 100)}</td></tr>
+    <tr class="tot"><td>Net trading cost</td><td>{usd56(mo56 * keep56)}</td><td>{usd56(momix56 * keep56)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Regular-user rates from Binance's <a href="{BN_FEES}" target="_blank" rel="noopener">Futures Fee Structure &amp; Fee Calculations</a>, checked 11 Dec 2026. Binance labels these as example rates; the order panel in your account shows the rate that applies. Funding, slippage and VIP discounts are not included. This is arithmetic on costs, not a forecast of anyone's trading.</p>
+<p>Paying fees in BNB takes a further {BN_BNB}% off, as long as the BNB sits in your USDⓈ-M futures wallet. With both, the market-in, market-out month above comes to {usd56(mo56 * bnb56 * keep56)}. In rate terms, the rebate alone takes the taker fee you effectively pay from {pct(BN_TAKER)} to <b>{pct(net(BN_TAKER, rbn))}</b>. Our <a href="binance-futures-fees.html">Binance futures fees guide</a> covers the fee formula, BNB discount and funding schedule, and <a href="lowest-futures-fees.html">lowest crypto futures fees, ranked</a> puts Binance next to the other exchanges we list. If you are still choosing, <a href="binance-vs-okx-futures-fees.html">Binance vs OKX</a> and <a href="binance-vs-bitget-futures-fees.html">Binance vs Bitget</a> compare the bills directly.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Perpetual futures are leveraged, and you can lose your whole margin quickly, sometimes in a single move. Binance's quiz exists for a reason. Start small, keep leverage low and only trade money you can afford to lose. A fee rebate lowers your costs; it does not make a losing strategy profitable, and it is not income.</p>
+  <p style="margin-top:12px">Binance decides which countries it serves, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns a referral commission from Binance and shares part of it with you as the rebate.</p>
+</div>
+"""
+    faqs56 = [
+        ("Do I need a referral code to sign up on Binance?",
+         f"No. Binance's app guide says you can skip the referral step if you have none. But the {config['brand']} rebate only works on an account that carries our referral, so register through our link: the referral is filled in automatically and shows as Linked on the last sign-up screen. Then send your UID on Telegram."),
+        ("Can I change or add a referral on an existing Binance account?",
+         "Binance's registration guides say a referral cannot be changed once it is linked, and they only show it being added on the final sign-up screen. If you are unsure whether a recently opened account carries our referral, message us before you trade on it."),
+        ("Do I need to verify my identity to trade futures on Binance?",
+         "Yes. Binance's verification FAQ says all new users must complete the Verified level to deposit, trade and withdraw. Futures also needs its own activation: you click Open Account on the futures page and pass a short quiz."),
+    ]
+    out.append(dict(
+        slug="binance-sign-up",
+        venue=bn,
+        title=f"Binance Sign Up 2026: Register, Verify, Open Futures and Get {rbn}% of Fees Back | {config['brand']}",
+        h1="Signing up on Binance, <em>with the referral where it counts.</em>",
+        crumb="Binance sign-up guide",
+        desc=(f"How to sign up on Binance by email, phone, Google, Apple or Telegram, verify your ID, pass the futures quiz, fund USDⓈ-M "
+              f"and get {rbn}% of your futures fees back weekly. Steps from Binance's own help pages."),
+        lede=("Five screens to an account, then an ID check, a futures quiz and a wallet transfer. Here is every step as Binance describes it, "
+              "and the one screen where a referral is won or lost."),
+        published="2026-12-19", modified="2026-12-19", checked="19 Dec 2026 (sign-up steps) · 11 Dec 2026 (fees)",
+        keyword="binance sign up",
+        body=body56, faqs=faqs56, signup=sign56,
+        side_big=pct(net(BN_TAKER, rbn)), side_label=f"Binance taker you effectively pay after the {rbn}% rebate (standard {pct(BN_TAKER)})",
     ))
     return out
 
