@@ -119,6 +119,10 @@
 2026-12-18 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 1·4·5·6·7·8 보관
 2026-12-18 | 숫자(Savri 7일, 12/11~12/16 완료일 6일 관측) | - | - | 방문 50·페이지뷰 111·이탈 82% · 가입 클릭 목표 7일 3(신규 첫 발생 아님) · 페이백 신청 클릭 7일 1 · 유입(referrer): direct 40·producthunt 9·perpline.tech 4·google 3 · utm_source별은 확인 불가 · ⚠ Savri 무료 체험 종료, 통계 조회는 12/30까지만 가능
 
+2026-12-20 | X 예약 점검 | 예약 보류 | - | 12/20~12/27 예약 큐 0건(V·W·X·Y·Z·U는 2027-01-02~01-07 scheduled 유지, 12/12 이후 신규 게시 없음). Typefully 12월 한도 소진·ORDERS '새 예약 금지'에 따라 새 예약 안 만듦(만들면 error). 한도 풀리면 대기 10으로 즉시 채움
+2026-12-20 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음, 클라우드 실행) → 못 올림. 대기 1·4~10 보관
+2026-12-20 | 숫자(Savri 7일, 12/13~12/19 완료일 6일 관측) | - | - | 방문 49·페이지뷰 85·이탈 44(89.8%) · 가입 클릭 목표 7일 1(목표 창 12/13~12/20, 신규 첫 발생 아님) · 페이백 신청 클릭 0 · 유입(referrer 7일): direct 39·producthunt 8·google 3·perpline.tech 2 · utm_source별은 확인 불가 · ⚠ Savri 통계 조회는 12/30까지
+
 ## 대기 글 (브라우저 연결되면 채널당 하루 1건씩 게시)
 공통 규칙(12/10 추가): 예약 전 모든 트윗을 URL=23자로 환산해 280자 이하인지 검사한다(S·M 3번 트윗이 284·초과로 실패한 전례). 링크·면책 든 마지막 트윗이 가장 길어지기 쉬우니 275자 안쪽으로 쓴다.
 공통: 광고 문구·수익 약속·가격 예측 금지. 마지막 줄에만 링크. utm_source는 게시 채널명으로 교체.
@@ -274,3 +278,17 @@ https://perpline.tech/guides/binance-vs-bitunix-futures-fees.html?utm_source=x
 2026-12-19 | X 예약 점검 | 예약 보류 | - | 12/19~12/26 예약 큐 0건(V·W·X·Y·Z·U는 2027-01-02~01-07 scheduled 유지). Typefully 12월 한도 소진·ORDERS '새 예약 금지'에 따라 새 예약 안 만듦. 세준이 한도를 올리면 대기 9로 즉시 채움
 2026-12-19 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음) → 못 올림. 대기 1·4·5·6·7·8·9 보관
 2026-12-19 | 숫자(Savri 7일, 12/12~12/18 완료일, 12/18 미집계 6일 관측) | - | - | 방문 52·페이지뷰 91·이탈 87% · Perpline 홈(/pl/) 목표 7일 22 · 가입 클릭 목표 7일 1(30일 8, 신규 첫 발생 아님) · 페이백 신청 클릭 7일 0 · 유입(referrer 7일): direct 42·producthunt 9·google 3·perpline.tech 2 · utm_source별은 확인 불가 · ⚠ Savri 통계 12/30까지
+
+### 대기 10 — X / 텔레그램용 (가이드: how-funding-fees-work) · 12/20 작성 · 트윗 157/210/256자(URL 23자 환산) · 요율은 가정 예시
+How long you hold a futures position can cost more than how often you trade it.
+
+Example: a $10,000 long with an assumed funding rate of 0.01% every 8 hours.
+
+That's $1 per interval, $3 per day, $21 per week, paid to shorts when funding is positive.
+
+For comparison, an assumed 0.02% maker round trip on the same size is $4. A week of holding costs about five of those.
+
+Funding flips sign with the market, so shorts pay when it's negative. Check the live rate on your exchange before you hold overnight.
+
+Not available in South Korea or the US. Leveraged trading can lose all your margin.
+Funding math: https://perpline.tech/guides/how-funding-fees-work.html?utm_source=x
