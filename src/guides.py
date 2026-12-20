@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -6913,6 +6913,128 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="blofin uid",
         body=body58, faqs=faqs58, signup=sign58,
         side_big=p58(net(BF_TAKER, r58)), side_label=f"BloFin taker you effectively pay after the {r58}% rebate (standard {pct(BF_TAKER)})",
+    ))
+
+    # ---- BloFin vs Gate futures fees (2026-12-20 오후, 서이오) ---------------------------------------------------
+    # Target query: "blofin vs gate" / "gate vs blofin fees" — BloFin is the referral brand with the largest search demand
+    #  (SEO-INDEX: blofin referral code 1,000/mo) and Gate was the last listed major venue without a BloFin pairing.
+    # No new numbers. 12/20 PM re-reads of the Gate and BloFin fee pages were blocked by fetch permission, so each fact keeps
+    #  the date it was actually read:
+    #  Gate (G_FEES checked 26 Nov 2026): VIP 0 perpetuals 0.02/0.05; fee on open, reduce and close, unfilled/cancelled = no fee;
+    #   G_CALC: fee = position value x rate "regardless of leverage", taken from position margin. G_FUND: 8h contracts settle
+    #   00/08/16 UTC, positive = longs pay shorts, Gate charges no fee, interval can switch to 1h at the rate limit.
+    #   G_TRADFI: TradFi perps own schedule from 1 Sep 2026, VIP 0 also 0.02/0.05. Gate futures VIP rates are an image -> not used.
+    #   UID: G_UID (checked 30 Nov 2026). Sign-up/KYC: GT_REGW / GT_KYCW (read 10 Dec 2026); no referral-field wording on Gate's
+    #   pages -> the text only says the link carries it and to message us if unsure.
+    #  BloFin (BF_FEES re-read 20 Dec 2026 AM for blofin-uid): Regular 0.02/0.06, VIP1 0.006/0.05 at 10M 30d futures OR 1M spot
+    #   OR 50K assets; BF_CALC leverage does not change the fee; BF_ACAD funding 00/08/16 UTC+8 (checked 12 Dec 2026).
+    xf59, xg59 = V["blofin"], V["gate"]
+    assert (xf59["maker"], xf59["taker"]) == (BF_MAKER, BF_TAKER) == (0.02, 0.06), "BloFin fee in VENUES no longer matches the verified numbers"
+    assert (xg59["maker"], xg59["taker"]) == (G_MAKER, G_TAKER) == (0.02, 0.05), "Gate fee in VENUES no longer matches the verified numbers"
+    rf59, rg59 = xf59["rebate"], xg59["rebate"]
+    BF_V1M59, BF_V1T59 = 0.006, 0.05
+    f_m59, f_t59 = net(BF_MAKER, rf59), net(BF_TAKER, rf59)
+    g_m59, g_t59 = net(G_MAKER, rg59), net(G_TAKER, rg59)
+    assert G_TAKER < BF_TAKER and G_MAKER == BF_MAKER, "list prices changed: rewrite the prose (Gate cheaper taker, same maker)"
+    assert g_t59 < f_t59 and f_m59 < g_m59, "after-rebate split changed: rewrite the prose"
+    x59 = (g_m59 - f_m59) / ((f_t59 - f_m59) - (g_t59 - g_m59))  # taker share at which both cost the same
+    assert 0 < x59 < 0.5
+    sign59f, sign59g = link(xf59, "guide-blofin-vs-gate"), link(xg59, "guide-blofin-vs-gate")
+    def s59(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p59(x): return f"{round(x, 6):.4f}".rstrip("0").rstrip(".") + "%"
+    def pc59(x): return f"{x * 100:.0f}%"
+    pos59, n59 = 5000, 20
+    rows59, diff59 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        lf = pos59 * (BF_MAKER * k + BF_TAKER * (2 - k)) / 100 * n59
+        lg = pos59 * (G_MAKER * k + G_TAKER * (2 - k)) / 100 * n59
+        f_, g_ = lf * (1 - rf59 / 100), lg * (1 - rg59 / 100)
+        diff59.append(f_ - g_)
+        who = "Gate by " + s59(f_ - g_) if f_ > g_ else ("BloFin by " + s59(g_ - f_) if g_ > f_ else "Even")
+        rows59 += f"<tr><td>{h}</td><td>{s59(lf)}</td><td>{s59(lg)}</td><td>{s59(f_)}</td><td>{s59(g_)}</td><td>{who}</td></tr>"
+    assert diff59[0] > 0 and diff59[1] > 0 and diff59[2] < 0, "monthly winners changed: rewrite the prose"
+    body59 = f"""
+<h2>The short version</h2>
+<p>On paper, Gate is the cheaper of the two. Both exchanges charge <b>{pct(G_MAKER)}</b> to a maker on a new account, but Gate's entry-level taker fee is <b>{pct(G_TAKER)}</b> against BloFin's <b>{pct(BF_TAKER)}</b>. Every market order, every stop that fires, costs a little less on Gate.</p>
+<p>The rebates narrow that gap and flip one side of it. Through {config['brand']}, {rf59}% of your BloFin futures fees and {rg59}% of your Gate futures fees come back in USDT every Monday. After that, a taker fill costs <b>{p59(g_t59)} on Gate against {p59(f_t59)} on BloFin</b>, while a maker fill costs {p59(f_m59)} on BloFin against {p59(g_m59)} on Gate. The line falls at roughly <b>one taker fill in three</b>: if more than about {pc59(x59)} of your fills take liquidity, Gate costs less; below that, BloFin does.</p>
+<p class="src">Sources: <a href="{G_FEES}" target="_blank" rel="noopener">Gate Learn: Gate.com Fees Explained</a> (checked 26 Nov 2026) and the <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin Fee Schedule</a> (checked 20 Dec 2026). We could not re-open the Gate page today, so its figure carries the date we read it. The rate in your own logged-in order panel always applies.</p>
+
+<h2>Fees side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>BloFin (regular)</td><td>{pct(BF_MAKER)}</td><td>{pct(BF_TAKER)}</td><td>{rf59}%</td><td>{p59(f_m59)}</td><td>{p59(f_t59)}</td></tr>
+    <tr><td>Gate (VIP 0)</td><td>{pct(G_MAKER)}</td><td>{pct(G_TAKER)}</td><td>{rg59}%</td><td>{p59(g_m59)}</td><td>{p59(g_t59)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links.</p>
+<p>The fee works the same way on both. It is charged on the full position value each time an order fills, when you open and again when you close or reduce, and leverage does not change it. Gate's help centre says the fee is calculated on position value "regardless of leverage", and BloFin's FAQ makes the same point. So {s59(250)} of margin at 20x is a {s59(pos59)} position, and a taker fill on it costs {s59(pos59 * BF_TAKER / 100)} on BloFin and {s59(pos59 * G_TAKER / 100)} on Gate at list price, or {s59(pos59 * f_t59 / 100)} against {s59(pos59 * g_t59 / 100)} after the rebate. On Gate, an order you cancel or that never fills costs nothing. More in <a href="futures-fees-leverage.html">futures fees and leverage</a>.</p>
+<p class="src">Fee basis: <a href="{G_CALC}" target="_blank" rel="noopener">Gate Help Center: Futures Trading Fee Calculation</a> (checked 26 Nov 2026) and <a href="{BF_CALC}" target="_blank" rel="noopener">BloFin: How are Futures Transaction Fees Calculated?</a> (dated 15 Jul 2026, checked 12 Dec 2026).</p>
+
+<h2>One month of trading on each</h2>
+<p>Take a trader who opens and closes a {s59(pos59)} position {n59} times a month, roughly once per working day. The table uses the rates a brand-new account sees on each exchange.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>BloFin list</th><th>Gate list</th><th>BloFin after {rf59}%</th><th>Gate after {rg59}%</th><th>Cheaper</th></tr></thead>
+  <tbody>{rows59}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, VIP tiers and promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>Gate wins the first two rows and BloFin the third, and none of the gaps is large: {s59(diff59[0])} a month for a trader who uses market orders both ways, {s59(diff59[1])} for the common limit-in, market-out habit, and {s59(-diff59[2])} the other way for someone who only rests limit orders. The bigger number is inside each column. Moving both legs from market to limit orders cuts the bill by more than half on Gate and by two thirds on BloFin, before any rebate. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders land on which side.</p>
+
+<h2>Where the VIP ladders start</h2>
+<p>BloFin publishes its full futures ladder as text. <b>VIP 1</b> costs {p59(BF_V1M59)} maker and {pct(BF_V1T59)} taker, and an account reaches it by meeting any one of three conditions: 10 million USDT of futures volume in 30 days, 1 million USDT of spot volume, or 50,000 USDT in assets. Levels are recalculated every day at 01:00 UTC. For most retail traders, that puts VIP 1 out of reach, so the regular rate in the table above is the one that applies.</p>
+<p>Gate's VIP levels depend on assets, average GT holdings and 30-day volume, but its futures VIP rates are published as an image that we could not read reliably, so we do not quote them here. Gate also runs a separate fee schedule for its TradFi perpetuals (contracts on stocks, metals, indices, forex and commodities) since 1 September 2026; at VIP 0 it is the same {pct(G_MAKER)} / {pct(G_TAKER)}. One thing holds on both exchanges: the rebate is a share of the fee you actually pay, so a lower VIP rate means a smaller rebate in dollars but a lower total cost.</p>
+<p class="src">BloFin tiers: <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin Fee Schedule</a> (checked 20 Dec 2026). Gate tiers: <a href="{G_VIP}" target="_blank" rel="noopener">Gate VIP Trading Fees Discounts Explained</a> and <a href="{G_TRADFI}" target="_blank" rel="noopener">Gate TradFi fee announcement</a> (checked 26 Nov 2026). Full detail in our <a href="blofin-futures-fees.html">BloFin futures fees guide</a> and <a href="gate-futures-fees.html">Gate futures fees guide</a>.</p>
+
+<h2>Funding: same clock, no rebate</h2>
+<p>Funding is the payment between long and short holders that keeps a perpetual close to the spot price. Neither exchange keeps it, so no rebate applies to it. The two schedules line up: Gate settles 8-hour contracts at 00:00, 08:00 and 16:00 UTC, and BloFin settles at 00:00, 08:00 and 16:00 UTC+8, which is 16:00, 00:00 and 08:00 UTC. On Gate, a positive rate means longs pay shorts, and BloFin notes that a position closed before settlement pays or receives nothing. Gate adds that some contracts settle every 4 hours, and that the interval can move to 1 hour when the rate hits its limit.</p>
+<p>At an illustrative 0.01%, a {s59(pos59)} position pays or receives {s59(pos59 * 0.0001)} per settlement. Real rates move far more than that, and on a position held for days, funding can outweigh every fee gap on this page. See <a href="how-funding-fees-work.html">how funding fees work</a>.</p>
+<p class="src">Funding: <a href="{G_FUND}" target="_blank" rel="noopener">Gate Help Center: Futures Funding Rate and Funding Fee Overview</a> (checked 26 Nov 2026) and <a href="{BF_ACAD}" target="_blank" rel="noopener">BloFin Academy: BloFin fee structure</a> (checked 12 Dec 2026).</p>
+
+<h2>So which one?</h2>
+<p>On fees alone, one question settles it: how often do you hit the market? If you trade with market orders, or let stops close most of your positions, Gate after its {rg59}% rebate is the cheaper of the two. If you work almost entirely with resting limit orders on both legs, BloFin after its {rf59}% rebate edges it. For a trader somewhere in between, the gap is a dollar or two a month.</p>
+<p>That is a small number to choose on. Gate lists one of the widest ranges of altcoin perpetuals, which matters more than a few cents per trade if the contract you want only exists on one of them. Check which exchange serves your country first. For other pairings, see <a href="blofin-vs-bitunix-futures-fees.html">BloFin vs Bitunix</a>, <a href="blofin-vs-okx-futures-fees.html">BloFin vs OKX</a>, <a href="bitunix-vs-gate-futures-fees.html">Bitunix vs Gate</a> and <a href="binance-vs-gate-futures-fees.html">Binance vs Gate</a>, or every venue at once in the <a href="lowest-futures-fees.html">lowest futures fees ranking</a> and the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>BloFin and Gate each decide where they operate, and Gate asks for your country or region of residence on its first registration screen. Read each exchange's terms for where you live before you start.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign59f}" target="_blank" rel="sponsored nofollow noopener">Sign up to BloFin ({rf59}% back)</a> or <a href="{sign59g}" target="_blank" rel="sponsored nofollow noopener">sign up to Gate ({rg59}% back)</a>. The referral travels with the link, so there is nothing to type. On BloFin you can confirm it afterwards under Account &amp; Security &gt; My Referrer. Walkthroughs: <a href="blofin-sign-up.html">BloFin sign-up</a> · <a href="gate-sign-up.html">Gate sign-up</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication. On Gate's website, identity verification starts from the avatar at the top right, then Identification, then Verify Now; on BloFin it sits under Identification in the avatar menu.</p></div></li>
+  <li><div><b>Copy your UID</b><p>BloFin website: Account &amp; Security in the avatar menu; the UID is under your username. BloFin app: tap the BloFin logo on the home screen. Gate website: click your avatar at the top right; the UID is the first row of Personal Information Overview. Gate app: tap your avatar at the top left, then the top of the page to open User Center. Step by step: <a href="blofin-uid.html">BloFin UID</a> · <a href="gate-uid.html">Gate UID</a>.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "Gate + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">Gate steps from <a href="{GT_REGW}" target="_blank" rel="noopener">Gate: How to register on the web</a> and <a href="{GT_KYCW}" target="_blank" rel="noopener">Gate: identity verification on the web</a> (read 10 Dec 2026) and <a href="{G_UID}" target="_blank" rel="noopener">Gate: How to find my Gate UID</a> (checked 30 Nov 2026). BloFin steps from <a href="{BF_REG}" target="_blank" rel="noopener">BloFin: How to Register an Account</a> (checked 20 Dec 2026). More: <a href="../exchanges/blofin.html">BloFin referral page</a> · <a href="../exchanges/gate.html">Gate referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">BloFin and Gate each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs59 = [
+        ("Is BloFin or Gate cheaper for futures trading?",
+         f"At list price Gate is: both charge {pct(G_MAKER)} maker, and Gate's VIP 0 taker is {pct(G_TAKER)} against BloFin's {pct(BF_TAKER)} (Gate checked 26 Nov 2026, BloFin 20 Dec 2026). After {config['brand']}'s rebates ({rf59}% on BloFin, {rg59}% on Gate) a taker fill costs {p59(f_t59)} on BloFin and {p59(g_t59)} on Gate, and a maker fill {p59(f_m59)} and {p59(g_m59)}. Gate costs less once more than about {pc59(x59)} of your fills are taker fills."),
+        ("Does leverage change the trading fee on BloFin or Gate?",
+         f"No. Both charge the fee on the full position value, not on your margin. A {s59(pos59)} position pays the same fee whether it is opened with {s59(500)} at 10x or {s59(250)} at 20x."),
+        ("Does the rebate cover funding fees on BloFin or Gate?",
+         "No. Funding passes between long and short holders and neither exchange keeps it, so it is not a trading fee and is not rebated. Both settle 8-hour contracts three times a day."),
+    ]
+    out.append(dict(
+        slug="blofin-vs-gate-futures-fees",
+        venue=xg59,
+        title=f"BloFin vs Gate Futures Fees 2026: Which Is Cheaper After Rebates? | {config['brand']}",
+        h1="BloFin vs Gate: <em>Gate for market orders, BloFin for patient limits.</em>",
+        crumb="BloFin vs Gate fees",
+        desc=(f"BloFin vs Gate futures fees: {pct(BF_MAKER)}/{pct(BF_TAKER)} against {pct(G_MAKER)}/{pct(G_TAKER)}. After {rf59}% / {rg59}% "
+              "rebates, where the line falls, a month in dollars, VIP tiers, funding and how to claim."),
+        lede=("Same maker fee, cheaper taker on Gate. The rebates leave BloFin ahead only for traders who almost never hit the market. "
+              "Here is where the line falls, with every rate sourced and dated."),
+        published="2026-12-20", modified="2026-12-20", checked="26 Nov – 20 Dec 2026",
+        keyword="blofin vs gate",
+        body=body59, faqs=faqs59, signup=sign59g,
+        side_big=p59(g_t59), side_label=f"Gate VIP 0 taker you effectively pay after the {rg59}% rebate (BloFin after {rf59}%: {p59(f_t59)})",
     ))
     return out
 
