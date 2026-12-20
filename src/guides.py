@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -5153,7 +5153,7 @@ def _guides(V, pct, net, link, config, tg_dm):
 <p>Our advice is to verify before you deposit anything meaningful. Discovering a withdrawal limit on the day you want your money out is the worst time to start an identity check.</p>
 
 <h2>Step 4: find your UID</h2>
-<p>On the website, open <b>Account &amp; Security</b> from the avatar menu; BloFin's guide says the UID sits under your username (new usernames start with "Blofin_"). In the app, tap the BloFin logo on the home screen. The UID is an account number. It lets us match your account in our partner report, but it cannot be used to log in or move funds.</p>
+<p>On the website, open <b>Account &amp; Security</b> from the avatar menu; BloFin's guide says the UID sits under your username (new usernames start with "Blofin_"). In the app, tap the BloFin logo on the home screen. The UID is an account number. It lets us match your account in our partner report, but it cannot be used to log in or move funds. Screens and the My Referrer check are in <a href="blofin-uid.html">how to find your BloFin UID</a>.</p>
 
 <h2>Step 5: register the UID for your rebate</h2>
 <p>Send "BloFin + your UID" to <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a> on Telegram. We confirm the account is linked within 24 hours. After that, {rbf}% of the futures trading fees you pay on BloFin comes back in USDT every Monday. The minimum payout is 10 USDT; smaller amounts roll into the next week. Never send a password, 2FA code, backup key or API key to anyone, including us.</p>
@@ -6789,6 +6789,130 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="btcc vs blofin",
         body=body57, faqs=faqs57, signup=sign57c,
         side_big=p57(c_t57), side_label=f"BTCC VIP 0 taker you effectively pay after the {rc57}% rebate (BloFin after {rf57}%: {p57(f_t57)})",
+    ))
+    # ---- BloFin UID (2026-12-20 오전, 서이오) --------------------------------------------------------------
+    # Target query: "blofin uid" / "how to find blofin uid" (BloFin = top referral-demand brand, 'blofin referral code' 1,000/mo;
+    #  UID guides existed for OKX/Bitget/BingX/Gate only). OpenSEO credits 28 -> keyword tools skipped.
+    # Facts re-read 2026-12-20 on BloFin's own pages:
+    #  BF_REG FAQ "How to Register an Account on BloFin?" (dated 28 Jul 2026), section "How to find my user ID (UID)?":
+    #   UID = "a unique identifier assigned to each account"; used for "customer support inquiries, security verification,
+    #   affiliate programs, and certain transactions". Web: hover [profile avatar] top right -> [Account & Security] -> UID under
+    #   username. App: tap the BloFin logo on the homepage -> account overview, UID under username.
+    #   My Referrer (Profile -> Account & Security) shows Referrer Nickname / Referrer UID / Referrer's Referral Code.
+    #   "Adding an inviter/invitation code is only supported if your account does not already have an inviter."
+    #   "Once an invitation code has been successfully applied during registration, it cannot be changed or replaced."
+    #  BF_FEES blofin.com/en/fees (no date shown), re-read 2026-12-20: Regular 0.0200/0.0600 (<10M futures AND <1M spot AND <50K
+    #   assets); VIP1 0.0060/0.0500 (>=10M futures OR >=1M spot OR >=50K assets); VIP levels updated daily 01:00 UTC.
+    #  Funding 00:00/08:00/16:00 UTC+8 from BF_ACAD (checked 12 Dec 2026; 12/20 re-read failed) -> keeps its own date.
+    #  Our own referral code is never printed (FEEDBACK 10/29).
+    BF_REG = "https://blofin.com/en/support/FAQ/Account-Functions/12788450828687-How-to-Register-an-Account-on-BloFin"
+    xf58 = V["blofin"]
+    assert (xf58["maker"], xf58["taker"]) == (BF_MAKER, BF_TAKER), "BloFin fee in VENUES no longer matches the verified numbers"
+    r58 = xf58["rebate"]
+    sign58 = link(xf58, "guide-blofin-uid")
+    def s58(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p58(x): return f"{x:.4f}".rstrip("0").rstrip(".") + "%"
+    BF_V1M58, BF_V1T58 = 0.006, 0.05
+    size58, trips58 = 8000, 25
+    habits58 = [("Market in, market out", BF_TAKER * 2), ("Limit in, market out", BF_MAKER + BF_TAKER), ("Limit in, limit out", BF_MAKER * 2)]
+    rows58 = "".join(
+        f"<tr><td>{h}</td><td>{s58(size58 * rt / 100)}</td><td>{s58(size58 * rt / 100 * trips58)}</td>"
+        f"<td>+{s58(size58 * rt / 100 * trips58 * r58 / 100)}</td><td>{s58(size58 * rt / 100 * trips58 * (1 - r58 / 100))}</td></tr>"
+        for h, rt in habits58)
+    mid58 = size58 * (BF_MAKER + BF_TAKER) / 100 * trips58
+    body58 = f"""
+<h2>The short version</h2>
+<p>Your BloFin UID is the account number BloFin gives every user. On the website, log in, hover over the <b>profile avatar in the top-right corner</b> and click <b>Account &amp; Security</b>; the UID sits <b>directly under your username</b>. In the BloFin app, tap the <b>BloFin logo on the home screen</b> to open the account overview, and the UID is shown under your username there too.</p>
+<p>BloFin describes the UID as a unique identifier for each account and lists four uses for it: customer support inquiries, security verification, affiliate programs and certain transactions. The third one is why a rebate service asks for it. The rest of this page covers how to copy it without mistakes, what is and is not safe to send, a BloFin-specific check that tells you whether your referral actually attached, and what {r58}% of your fees back is worth at BloFin's current rates.</p>
+<p class="src">Source: BloFin FAQ, <a href="{BF_REG}" target="_blank" rel="noopener">How to Register an Account on BloFin?</a>, section "How to find my user ID (UID)?" (page dated 28 Jul 2026), checked 20 Dec 2026. BloFin updates its interface from time to time; if a button has moved in your version, the help article is the reference.</p>
+
+<h2>How to find your BloFin UID on the website</h2>
+<ol class="gd-steps">
+  <li><div><b>Log in at blofin.com</b><p>Use the account you trade futures on. If you keep sub-accounts, the main account is the one that matters for a referral, so make sure that is the one you are looking at.</p></div></li>
+  <li><div><b>Hover over the profile avatar at the top right</b><p>A menu drops down from the right-hand end of the navigation bar.</p></div></li>
+  <li><div><b>Click Account &amp; Security</b><p>This is the same page where you set up two-factor authentication and your anti-phishing code.</p></div></li>
+  <li><div><b>Copy the number under your username</b><p>That number is your UID. Select and copy it rather than typing it from the screen.</p></div></li>
+</ol>
+
+<h2>How to find your BloFin UID in the app</h2>
+<ol class="gd-steps">
+  <li><div><b>Open the BloFin app and log in</b><p>Same rule as on the web: check it is the account you want the rebate on.</p></div></li>
+  <li><div><b>Tap the BloFin logo on the home screen</b><p>It opens the account overview page.</p></div></li>
+  <li><div><b>Read the UID under your username</b><p>Copy it, paste it into a note, and read it back once against the screen before you send it anywhere.</p></div></li>
+</ol>
+<p style="margin-top:20px">The read-back is not fussiness. One wrong digit points at somebody else's account, and a rebate can only be matched to your trades once the number is exactly right. Pasting is safer than retyping, and a quick look at the last three digits catches most slips.</p>
+
+<h2>Check that your referral attached: My Referrer</h2>
+<p>BloFin has a feature most exchanges do not show you. On the website, go to the profile avatar, then <b>Account &amp; Security</b>, then <b>My Referrer</b>. If your account was opened through a referral link, this panel shows the referrer's nickname, the referrer's UID and the referral code that was used. If it is empty, no referrer is attached.</p>
+<p>That gives you a two-second test after you register through a referral link: open My Referrer and confirm something is listed there. If you opened your account through our link and the panel is blank, message us before you start trading, so we can look into it while it is still easy to fix.</p>
+<p>BloFin's FAQ is also unusually specific about the rules around this panel:</p>
+<ul>
+  <li><b>An inviter can only be added if there is none.</b> BloFin says adding an inviter or invitation code "is only supported if your account does not already have an inviter".</li>
+  <li><b>Once applied, it is permanent.</b> A code applied at registration "cannot be changed or replaced".</li>
+</ul>
+<p>So if My Referrer already shows someone else, that account stays with them, and a rebate through {config['brand']} would need a new account opened through our link. If it is empty on an older account, ask us on Telegram before doing anything: we will tell you honestly whether that account can show up in our BloFin partner report. We would rather say no up front than have you trade for a month expecting a rebate that never arrives.</p>
+
+<h2>Is it safe to share your BloFin UID?</h2>
+<p>A UID is an account number, not a key. It tells someone which account you mean, and BloFin itself uses it for support and affiliate programs. It does not let anyone log in, place an order or withdraw; those need your password, your two-factor codes or an API key. So sending your UID to a service you chose to contact is routine.</p>
+<p>The risk is in what tends to come with it. Scammers like to open with a UID to sound official, or ask for the UID first and a "verification code" second. A few simple rules cover nearly every case:</p>
+<ul>
+  <li><b>Fine to send to a service you chose:</b> the exchange name and the number, for example "BloFin 12345678" with your own UID in place of the example.</li>
+  <li><b>Never send to anyone:</b> passwords, 2FA or email codes, API keys or their secrets, seed phrases, or screenshots that show any of them.</li>
+  <li><b>Be wary of:</b> anyone who messages you first. {config['brand']} only answers conversations you start with <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a> and will never ask for login details or for you to move funds.</li>
+</ul>
+
+<h2>What the rebate is worth on BloFin</h2>
+<p>BloFin's fee schedule lists a regular account at <b>{pct(BF_MAKER)} maker</b> and <b>{pct(BF_TAKER)} taker</b> on futures. The fee is charged on the full position value, not on your margin, every time an order fills. A {s58(800)} margin at 10× is a {s58(size58)} position, and the fee is worked out on the {s58(size58)}.</p>
+<p>Here is a trader who opens and closes that {s58(size58)} position {trips58} times in a month, under three order habits, and what comes back through {config['brand']}'s {r58}% rebate on BloFin:</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Per round trip</th><th>Fees for {trips58}</th><th>Rebate {r58}%</th><th>Net cost</th></tr></thead>
+  <tbody>{rows58}</tbody>
+</table></div>
+<p class="src">Regular-tier rates {pct(BF_MAKER)} / {pct(BF_TAKER)} from <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin's fee schedule</a>, checked 20 Dec 2026. Funding, slippage and promotions are not included. The table is arithmetic on those two rates, not a forecast of anyone's trading. The rate in your own order panel always applies.</p>
+<p>Most traders land near the middle row: a limit order to get in, a market order or a stop to get out. On that habit, {s58(mid58)} of monthly fees returns {s58(mid58 * r58 / 100)}. In rate terms, the rebate takes the taker fee you effectively pay from {pct(BF_TAKER)} to <b>{p58(net(BF_TAKER, r58))}</b>, and the maker fee from {pct(BF_MAKER)} to {p58(net(BF_MAKER, r58))}. You still pay BloFin's normal fee when you trade; the rebate arrives afterwards, in USDT, every Monday.</p>
+<p>For scale, BloFin's VIP 1 tier charges {p58(BF_V1M58)} maker and {pct(BF_V1T58)} taker, but it starts at 10 million USDT of futures volume in 30 days, 1 million USDT of spot volume or 50,000 USDT in assets. At the regular tier, the rebate brings the taker fee you effectively pay well under VIP 1's {pct(BF_V1T58)} without any volume target.</p>
+<p>Funding is the one cost no rebate touches. BloFin settles it three times a day, at 00:00, 08:00 and 16:00 UTC+8 according to its Academy (checked 12 Dec 2026), and the payment goes between long and short holders rather than to BloFin. For the full fee picture read <a href="blofin-futures-fees.html">BloFin futures fees explained</a>, or try your own size in the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the {r58}% rebate on BloFin</h2>
+<ol class="gd-steps">
+  <li><div><b>Open a new BloFin account through our link</b><p><a href="{sign58}" target="_blank" rel="sponsored nofollow noopener">Sign up to BloFin ({r58}% back)</a>. The referral travels with the link, so there is nothing to type. Our <a href="blofin-sign-up.html">BloFin sign-up guide</a> walks through the form.</p></div></li>
+  <li><div><b>Check My Referrer</b><p>Avatar, Account &amp; Security, My Referrer. Something should be listed. If it is empty, tell us before you trade.</p></div></li>
+  <li><div><b>Secure the account</b><p>Turn on two-factor authentication and set an anti-phishing code. Complete identity verification if you want higher withdrawal limits.</p></div></li>
+  <li><div><b>Send "BloFin + your UID" on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>. We confirm within 24 hours. Never send a password, 2FA code or API key.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your BloFin futures fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p style="margin-top:20px">Still choosing an exchange? The <a href="../index.html#venues">exchange ranking</a> sorts every venue we list by the taker fee left after the rebate. On another exchange, the same lookup is covered in <a href="okx-uid.html">how to find your OKX UID</a>, <a href="bitget-uid.html">your Bitget UID</a>, <a href="bingx-uid.html">your BingX UID</a> and <a href="gate-uid.html">your Gate UID</a>. For the account itself, see our <a href="../exchanges/blofin.html">BloFin referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Perpetual futures are leveraged and can lose you your whole margin in a single move. Start small, keep leverage low and only trade money you can afford to lose. A fee rebate lowers your costs; it does not make a losing strategy profitable, and it is not income.</p>
+  <p style="margin-top:12px">BloFin decides which countries it serves, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns a referral commission from BloFin and shares part of it with you as the rebate.</p>
+</div>
+"""
+    faqs58 = [
+        ("Where do I find my BloFin UID?",
+         "On the website, hover over the profile avatar in the top-right corner and click Account & Security; the UID is under your username. In the app, tap the BloFin logo on the home screen to open the account overview, where the UID is shown under your username. These steps are from BloFin's own FAQ, checked 20 December 2026."),
+        ("How do I check whether my BloFin account has a referrer?",
+         "Go to the profile avatar, then Account & Security, then My Referrer. It shows the referrer's nickname, UID and referral code if one is attached, and nothing if not. BloFin says an inviter can only be added when the account has none, and that a code applied at registration cannot be changed or replaced."),
+        ("Is it safe to share my BloFin UID?",
+         f"Yes, with a service you chose to contact. BloFin uses the UID for support, security checks and affiliate programs, and on its own it cannot be used to log in, trade or withdraw. Never share your password, 2FA or email codes, API keys or seed phrase. {config['brand']} only needs the exchange name and your UID."),
+    ]
+    out.append(dict(
+        slug="blofin-uid",
+        venue=xf58,
+        title=f"How to Find Your BloFin UID (App & Web) and Claim a {r58}% Fee Rebate | {config['brand']}",
+        h1="Your BloFin UID: <em>where it is, and how to check your referral.</em>",
+        crumb="Find your BloFin UID",
+        desc=(f"Find your BloFin UID on the website or app in under a minute, check your referrer under My Referrer, "
+              f"what is safe to share, and how the UID gets {r58}% of your BloFin futures fees back every week."),
+        lede=("Website: profile avatar, then Account & Security, and the UID is under your username. App: tap the BloFin logo. "
+              f"Plus the My Referrer check most traders never use, and what {r58}% back is worth."),
+        published="2026-12-20", modified="2026-12-20", checked="20 Dec 2026 (UID steps, fees) · 12 Dec 2026 (funding)",
+        keyword="blofin uid",
+        body=body58, faqs=faqs58, signup=sign58,
+        side_big=p58(net(BF_TAKER, r58)), side_label=f"BloFin taker you effectively pay after the {r58}% rebate (standard {pct(BF_TAKER)})",
     ))
     return out
 
