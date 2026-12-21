@@ -292,3 +292,25 @@ Funding flips sign with the market, so shorts pay when it's negative. Check the 
 
 Not available in South Korea or the US. Leveraged trading can lose all your margin.
 Funding math: https://perpline.tech/guides/how-funding-fees-work.html?utm_source=x
+
+2026-12-21 | X 예약 점검 | 예약 보류 | - | 12/21~12/31 예약 큐 0건(V·W·X·Y·Z·U는 2027-01-02~01-07 scheduled 유지, 12/12 이후 신규 게시 없음). Typefully 확인: publishing_quota used 10·remaining 0, 리셋 2027-01-01 00:00 KST → 새 예약 안 만듦(만들면 error). 대기 11 저장
+2026-12-21 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음, 클라우드 실행) → 못 올림. 대기 1·4~11 보관
+2026-12-21 | 숫자(Savri 7일, 12/14~12/20 완료일 6일 관측) | - | - | 방문 45·페이지뷰 49·이탈 43(95.6%) · 가입 클릭 목표 7일 1(30일 8, 신규 첫 발생 아님) · 페이백 신청 클릭 7일 0 · 유입(referrer 7일): direct 43·producthunt 2·perpline.tech 2 · utm_source별 확인 불가(referrer만 집계) · ⚠ Savri 통계 12/30까지 열람 가능(체험 종료)
+
+### 대기 11 — X / 텔레그램용 (가이드: binance-vs-okx-futures-fees) · 12/21 작성 · 트윗 203/220/약 262자(URL 23자 환산) · 가이드의 환급 후 요율(Binance 0.01/0.025%, OKX Lv1 0.012/0.03%)로 계산
+Binance vs OKX futures fees: same list price, different bill.
+
+Both charge 0.02% maker / 0.05% taker at entry level. Example: a $5,000 position opened and closed 20 times a month = $200,000 traded. (1/3)
+
+Assumed rates after rebate (Binance 50%, OKX 40%):
+
+All taker: $50 vs $60
+Limit in, market out: $35 vs $42
+All maker: $20 vs $24
+
+At list price, all taker would be $100 on either. The rebate share is the whole gap. (2/3)
+
+The gap is $4 to $10 a month depending on how you fill orders. A tiebreaker, not a reason to switch. Check the rate in your own order panel; both can change it.
+
+Not available in South Korea or the US. Leveraged trading can lose all your margin.
+https://perpline.tech/guides/binance-vs-okx-futures-fees.html?utm_source=x
