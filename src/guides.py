@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -204,7 +204,7 @@ def _guides(V, pct, net, link, config, tg_dm):
   <li><b>Maker:</b> an order that sits on the book, in whole or in part, until someone else fills it. A limit order placed below the current price when buying, or above it when selling, is the usual example.</li>
 </ul>
 <p>A limit order is not automatically a maker order. If you place a buy limit above the best ask, it crosses the spread and fills at once, so it is charged as a taker. Many exchanges offer a "post-only" option that cancels the order instead of letting it take, which is the simplest way to guarantee the maker rate when you are entering a position.</p>
-<p>The trades that quietly push traders onto the taker rate are exits. A stop-loss that triggers a market order is a taker trade. So is closing a position in a hurry, and so is a liquidation. Even a patient trader who enters with limit orders usually pays the taker rate on a good share of exits.</p>
+<p>The trades that quietly push traders onto the taker rate are exits. A stop-loss that triggers a market order is a taker trade. So is closing a position in a hurry, and a liquidation is charged at the taker rate or more (see <a href="crypto-liquidation-fees.html">crypto liquidation fees</a>). Even a patient trader who enters with limit orders usually pays the taker rate on a good share of exits.</p>
 <p class="src">Source: <a href="{BLOFIN_FEE_URL}" target="_blank" rel="noopener">BloFin help centre, "Trading Fee"</a>, read 5 Nov 2026.</p>
 
 <h2>How the fee is calculated</h2>
@@ -3049,7 +3049,7 @@ def _guides(V, pct, net, link, config, tg_dm):
 
 <h2>Funding is separate on both</h2>
 <p>Perpetual futures also carry funding, a payment between long and short holders that keeps the contract price close to spot. The amount is your position value times the live funding rate; when the rate is positive, longs pay shorts, and when it is negative, shorts pay longs. Bitget's FAQ says funding is exchanged every 8 hours. Gate settles its 8-hour contracts at 00:00, 08:00 and 16:00 UTC, runs some contracts on a 4-hour cycle, and says a contract can switch to hourly settlement when its rate hits the limit.</p>
-<p>Funding moves from trader to trader rather than to the exchange, and Gate states that it charges no fee on it, so no rebate applies to funding on either venue. For a position held over several days, the live rate on the contract page can matter more than the fee gap above. The <a href="how-funding-fees-work.html">funding fees guide</a> shows the arithmetic, and the <a href="futures-break-even-price.html">break-even guide</a> shows how fees move the price you need to reach. We did not confirm either exchange's liquidation fee rule for this guide, so we leave it out rather than guess.</p>
+<p>Funding moves from trader to trader rather than to the exchange, and Gate states that it charges no fee on it, so no rebate applies to funding on either venue. For a position held over several days, the live rate on the contract page can matter more than the fee gap above. The <a href="how-funding-fees-work.html">funding fees guide</a> shows the arithmetic, and the <a href="futures-break-even-price.html">break-even guide</a> shows how fees move the price you need to reach. Liquidation is charged separately, and the rules differ a lot: see <a href="crypto-liquidation-fees.html">crypto liquidation fees on eight exchanges</a>.</p>
 <p class="src">Funding: <a href="{FAQ_URL}" target="_blank" rel="noopener">Bitget Trading Fees FAQ</a> (checked 23 Nov 2026) and <a href="{G_FUND}" target="_blank" rel="noopener">Gate: Futures Funding Rate and Funding Fee Overview</a> (checked 26 Nov 2026).</p>
 
 <h2>So which one?</h2>
@@ -3303,7 +3303,7 @@ def _guides(V, pct, net, link, config, tg_dm):
 <h2>Funding is separate, and lands at the same times</h2>
 <p>Perpetual futures also carry funding, a payment between long and short holders that keeps the contract near the spot price. The amount is position value × the funding rate; when the rate is positive, longs pay shorts.</p>
 <p>Bitunix says it typically settles every 8 hours at 00:00, 08:00 and 16:00 UTC+8, which is 16:00, 00:00 and 08:00 UTC. Gate settles its 8-hour contracts at 00:00, 08:00 and 16:00 UTC. That is the same three moments of the day. The exceptions differ: some low-liquidity Bitunix pairs settle every hour, and Gate runs some contracts on a 4-hour cycle and can switch a contract to hourly settlement when its rate hits the limit. Funding goes from trader to trader, so no rebate applies to it on either exchange. Over several days of holding, the live funding rate can outweigh the fee gap in the table; the <a href="how-funding-fees-work.html">funding fees guide</a> shows the arithmetic.</p>
-<p>We did not confirm either exchange's liquidation fee rule for this guide, so we leave it out rather than guess. The safer habit on both is leverage low enough that one move cannot reach liquidation. The <a href="futures-break-even-price.html">break-even guide</a> shows how fees move the price you need.</p>
+<p>Liquidation is charged separately, and the rules differ a lot: see <a href="crypto-liquidation-fees.html">crypto liquidation fees on eight exchanges</a>. The safer habit on both is leverage low enough that one move cannot reach liquidation. The <a href="futures-break-even-price.html">break-even guide</a> shows how fees move the price you need.</p>
 <p class="src">Funding: <a href="{U_TERMS}" target="_blank" rel="noopener">Bitunix Academy: terms on the futures trading page</a> (dated 22 Sep 2026, checked 26 Nov 2026) and <a href="{G_FUND}" target="_blank" rel="noopener">Gate: Futures Funding Rate and Funding Fee Overview</a> (checked 26 Nov 2026).</p>
 
 <h2>So which one?</h2>
@@ -3435,7 +3435,7 @@ def _guides(V, pct, net, link, config, tg_dm):
 <h2>Funding is a separate cost</h2>
 <p>Perpetual futures also carry funding, a payment between long and short holders that keeps the contract close to the spot price. It is worked out on position value, and when the rate is positive, longs pay shorts.</p>
 <p>BTCC describes funding as a charge longs and shorts pay each other every eight hours, and says the exchange keeps none of it. Gate settles its 8-hour contracts at 00:00, 08:00 and 16:00 UTC, runs some contracts on a 4-hour cycle, and can switch a contract to hourly settlement when its rate reaches the limit. We did not confirm BTCC's settlement clock times, so we do not compare them here. On both exchanges funding moves from trader to trader, which is also why no rebate applies to it. For a position held across several funding times, the live rate can matter more than the fee gaps above; the <a href="how-funding-fees-work.html">funding fees guide</a> shows the arithmetic.</p>
-<p>We also did not confirm either exchange's liquidation fee rule for this guide, so it is left out rather than guessed. Keeping leverage low enough that one move cannot reach your liquidation price is the better protection on both. The <a href="futures-break-even-price.html">break-even guide</a> shows how fees shift the price a trade needs to reach.</p>
+<p>Liquidation is charged separately, and here the two differ a lot: see <a href="crypto-liquidation-fees.html">crypto liquidation fees on eight exchanges</a>. Keeping leverage low enough that one move cannot reach your liquidation price is the better protection on both. The <a href="futures-break-even-price.html">break-even guide</a> shows how fees shift the price a trade needs to reach.</p>
 <p class="src">Funding: <a href="{C_ACAD2}" target="_blank" rel="noopener">BTCC Academy: About BTCC fees</a> (updated 3 Jun 2026, checked 29 Nov 2026) and <a href="{G_FUND}" target="_blank" rel="noopener">Gate: Futures Funding Rate and Funding Fee Overview</a> (checked 26 Nov 2026).</p>
 
 <h2>So which one?</h2>
@@ -3695,7 +3695,7 @@ def _guides(V, pct, net, link, config, tg_dm):
 
 <h2>Why the fee also brings liquidation closer</h2>
 <p>With leverage, the distance between your entry and liquidation shrinks roughly in step with the leverage you pick. At 50×, a move of a little under 2% against you can end the position, and maintenance margin makes the real figure smaller still. Now put the opening fee next to that. A {pct(T_LIST)} taker fee at 50× is {entry50:.1f}% of your margin, paid before the trade has done anything.</p>
-<p>The exchanges build this in. Gate says the fee comes out of the position margin. BingX's fee schedule says a position is liquidated when the margin rate falls to the 0.5% maintenance margin rate plus the taker fee rate, so the cost of closing is reserved in advance. OKX says a forced liquidation is charged at the taker rate of your current level, on top of the loss. In every case, the higher the leverage, the bigger the share of a thin buffer that fees take. A rebate lowers the cost you end up paying, but it is paid back afterwards and does nothing to widen that buffer in the moment.</p>
+<p>The exchanges build this in. Gate says the fee comes out of the position margin. BingX's fee schedule says a position is liquidated when the margin rate falls to the 0.5% maintenance margin rate plus the taker fee rate, so the cost of closing is reserved in advance. OKX says a forced liquidation is charged at the taker rate of your current level, on top of the loss. In every case, the higher the leverage, the bigger the share of a thin buffer that fees take. A rebate lowers the cost you end up paying, but it is paid back afterwards and does nothing to widen that buffer in the moment. What each venue charges when it does force-close you is in our <a href="crypto-liquidation-fees.html">liquidation fee comparison</a>.</p>
 <p class="src">Liquidation rules: <a href="{B_FEE}" target="_blank" rel="noopener">BingX fee schedule</a> and <a href="{OKX_RULES_US}" target="_blank" rel="noopener">OKX trading fee rules</a> (both read 1 Dec 2026), <a href="{G_CALC}" target="_blank" rel="noopener">Gate futures fee calculation</a> (26 Nov 2026). Our <a href="futures-break-even-price.html">break-even guide</a> shows how fees move the price you need to reach.</p>
 
 <h2>The same 20× trade on six exchanges</h2>
@@ -5267,7 +5267,7 @@ def _guides(V, pct, net, link, config, tg_dm):
 <p class="src">BloFin tiers from the <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin Fee Schedule</a> (checked 12 Dec 2026). Bitget VIP basis from the <a href="{BG45_FAQ}" target="_blank" rel="noopener">Bitget Trading Fees FAQ</a> (checked 23 Nov 2026).</p>
 
 <h2>Funding is separate on both</h2>
-<p>Perpetuals also carry funding, a payment between long and short holders that keeps the contract price near spot. It is your position value times the live funding rate, and it passes from trader to trader rather than to the exchange, so no rebate applies to it on either venue. BloFin settles at 00:00, 08:00 and 16:00 UTC+8 (16:00, 00:00 and 08:00 UTC). Bitget's FAQ says funding is exchanged every eight hours. At an illustrative rate of 0.01%, a {s45(pos45)} position pays or receives {s45(pos45 * 0.0001)} per settlement; real rates can be far larger when the market leans one way. For a position held over several days, the live rate on the contract page can matter more than the fee gap above. The <a href="how-funding-fees-work.html">funding fees guide</a> covers the mechanics. We did not confirm either exchange's liquidation fee rule for this guide, so we leave it out rather than guess.</p>
+<p>Perpetuals also carry funding, a payment between long and short holders that keeps the contract price near spot. It is your position value times the live funding rate, and it passes from trader to trader rather than to the exchange, so no rebate applies to it on either venue. BloFin settles at 00:00, 08:00 and 16:00 UTC+8 (16:00, 00:00 and 08:00 UTC). Bitget's FAQ says funding is exchanged every eight hours. At an illustrative rate of 0.01%, a {s45(pos45)} position pays or receives {s45(pos45 * 0.0001)} per settlement; real rates can be far larger when the market leans one way. For a position held over several days, the live rate on the contract page can matter more than the fee gap above. The <a href="how-funding-fees-work.html">funding fees guide</a> covers the mechanics. Liquidation is charged separately, and the rules differ a lot: see <a href="crypto-liquidation-fees.html">crypto liquidation fees on eight exchanges</a>.</p>
 <p class="src">Funding: <a href="{BF_ACAD}" target="_blank" rel="noopener">BloFin Academy: BloFin fee structure</a> (26 May 2026, checked 12 Dec 2026) and the <a href="{BG45_FAQ}" target="_blank" rel="noopener">Bitget Trading Fees FAQ</a> (checked 23 Nov 2026).</p>
 
 <h2>So which one?</h2>
@@ -7164,6 +7164,148 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="binance uid",
         body=body60, faqs=faqs60, signup=sign60,
         side_big=pct(net(BN_TAKER, rbn)), side_label=f"Binance taker you effectively pay after the {rbn}% rebate (standard {pct(BN_TAKER)})",
+    ))
+    # ---- Crypto liquidation fees, 8 exchanges (2026-12-21, 서이오) --------------------------------------------
+    # Target query: "crypto liquidation fee" / "liquidation fee crypto futures". OpenSEO credits 28 -> keyword tools skipped.
+    # All read 21 Dec 2026 on the exchanges' own help pages:
+    #  L_BTCC  "[Updated on November 13, 2026]": 1.2% on listed BTC/ETH/XRP/SOL/DOGE contracts, 1.5% all others; USDT-margined fee =
+    #          liquidation quantity x liquidation price x rate; goes to insurance fund; rate can change without notice. No worked example.
+    #  L_OKX   (updated 5 Oct 2026; copy saved 16 Dec): liquidation fee = taker rate of tier + clearance fee = maintenance margin at trigger;
+    #          net proceeds to security fund; manual close avoids both; warning at 300%, trigger <=100%; mark price only.
+    #  L_BN1   (updated 5 Jan 2026): Insurance Clearance Fee = notional x rate, not charged if bankrupt. Rate is on the trading-rules page,
+    #          which could NOT be read -> no current rate stated. L_BN2: keep margin ratio below 80%; mark price trigger.
+    #  L_BX    (dated 27 Mar 2023): closing fee at taker rate of VIP level; isolated example 10 ETH @1,000, 10x, MMR 0.4%.
+    #  L_GT    (dated 25 Mar 2022; copy saved 26 Oct 2026): "Liquidation Fee Rate" 0.075% inside formulas; surplus -> insurance fund.
+    #  L_BG    (updated 16 Dec 2025): liquidation fee rate 0.0006 cross + isolated; base/recipient not stated.
+    #  L_BF1/2 (FAQ updated 14 Jul 2026): fee mentioned, no rate; mark price. L_UX (updated 28 May 2026): no liquidation fee mentioned.
+    L_BTCC = "https://www.btcc.com/en-US/support-center/detail/25537056593817"
+    L_OKX = "https://www.okx.com/help/forced-liquidation-faq"
+    L_BN1 = "https://www.binance.com/en/support/faq/detail/98488a516eb84e3eb34605683dffd554"
+    L_BN2 = "https://www.binance.com/en-BH/support/faq/binance-futures-liquidation-protocols-360033525271"
+    L_BX = "https://bingx.com/en/support/articles/16934295548441-perpetualfuturesforcedliquidationrules"
+    L_GT = "https://www.gate.com/help/futures/perpetual/22159/liquidation-process"
+    L_BG = "https://www.bitget.com/support/articles/12560603813276"
+    L_BF1 = "https://support.blofin.com/hc/en-us/articles/9049306063247-Forced-Liquidation-Rules"
+    L_BF2 = "https://blofin.com/en/support/FAQ/Futures-Trading/13818424447503-Liquidation-FAQ"
+    L_UX = "https://www.bitunix.com/hub/helpcenter/article/forced-liquidation-in-futures-trading-and-its-calculation-rules?id=151"
+    x61 = V["bingx"]
+    assert (x61["maker"], x61["taker"]) == (B_MAKER, B_TAKER) == (0.02, 0.05), "BingX fee in VENUES no longer matches the verified numbers"
+    r61 = x61["rebate"]
+    sign61 = link(x61, "guide-liquidation-fees")
+    def s61(x):
+        x = round(x + 1e-9, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    n61 = 10000
+    # BingX's own isolated example: 10 ETH long at 1,000, 10x -> 1,000 USDT margin, liquidation price 904
+    m61, q61, e61 = 1000, 10, 1000
+    def exit61(px):
+        loss, fee = (e61 - px) * q61, px * q61 * B_TAKER / 100
+        return loss, fee, m61 - loss - round(fee + 1e-9, 2)
+    ex_rows61 = "".join(
+        f"<tr><td>{lab}</td><td>{s61(exit61(px)[0])}</td><td>{s61(exit61(px)[1])}</td><td>{s61(exit61(px)[2])}</td></tr>"
+        for lab, px in [("You close at 950", 950), ("You close at 905", 905)])
+    mth61 = n61 * (B_MAKER + B_TAKER) / 100 * 20
+    body61 = f"""
+<h2>The short version</h2>
+<p>A liquidation fee is what an exchange charges when it force-closes your futures position. There is no standard rate. On the help pages we read, it runs from the ordinary taker rate, about 0.05% of the position, up to <b>1.2% or 1.5%</b> on BTCC. OKX charges the taker rate <b>plus</b> whatever maintenance margin was left on the position.</p>
+<p>On a {s61(n61)} position, that is the difference between about {s61(n61 * 0.05 / 100)} and {s61(n61 * 1.2 / 100)}. Neither figure includes the trading loss, which is nearly always the bigger number.</p>
+<p>The useful part is that you can usually avoid this fee. It applies when the exchange closes the trade. If you close it yourself first, you pay a normal trading fee.</p>
+
+<h2>Liquidation fees on eight exchanges</h2>
+<p>We read each exchange's own page on 21 December 2026. Where a page gives no number, the table says so.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Exchange</th><th>What its page says</th><th>On {s61(n61)}</th></tr></thead>
+  <tbody>
+    <tr><td><a href="{L_BX}" target="_blank" rel="noopener">BingX</a></td><td>Taker rate for your VIP level ({pct(B_TAKER)} standard)</td><td>{s61(n61 * B_TAKER / 100)}</td></tr>
+    <tr><td><a href="{L_BG}" target="_blank" rel="noopener">Bitget</a></td><td>0.06% liquidation fee rate, cross and isolated</td><td>{s61(n61 * 0.06 / 100)}</td></tr>
+    <tr><td><a href="{L_GT}" target="_blank" rel="noopener">Gate</a></td><td>0.075%, shown inside its formulas (page dated 2022)</td><td>{s61(n61 * 0.075 / 100)}</td></tr>
+    <tr><td><a href="{L_OKX}" target="_blank" rel="noopener">OKX</a></td><td>Taker rate for your tier, plus the maintenance margin at the moment of liquidation</td><td>{s61(n61 * 0.05 / 100)} + maintenance margin</td></tr>
+    <tr><td><a href="{L_BTCC}" target="_blank" rel="noopener">BTCC</a></td><td>1.2% on its main BTC, ETH, SOL, XRP and DOGE contracts, 1.5% on the rest</td><td>{s61(n61 * 1.2 / 100)} or {s61(n61 * 1.5 / 100)}</td></tr>
+    <tr><td><a href="{L_BN1}" target="_blank" rel="noopener">Binance</a></td><td>Position value × a rate set per contract</td><td>Rate not on the page</td></tr>
+    <tr><td><a href="{L_BF1}" target="_blank" rel="noopener">BloFin</a></td><td>Mentions a liquidation fee without a rate</td><td>Not stated</td></tr>
+    <tr><td><a href="{L_UX}" target="_blank" rel="noopener">Bitunix</a></td><td>No liquidation fee mentioned</td><td>Not stated</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Read 21 Dec 2026; the OKX text is a copy saved on 16 Dec and the Gate text one saved on 26 Oct. The dollar column is our arithmetic on the value at liquidation. Bitget and Gate do not spell out the base, so we assume position value. The {pct(0.05)} used for OKX is its entry-level taker rate, checked 1 Dec 2026. "Not stated" does not mean free.</p>
+<p>Three rows need a closer look:</p>
+<ul>
+  <li><b>BTCC.</b> The formula for USDT contracts is liquidation quantity × liquidation price × rate, and the money goes to the insurance fund. BTCC adds that it can change the rate without telling users. BTCC's ordinary fees are a separate matter, covered in our <a href="btcc-futures-fees.html">BTCC futures fees guide</a>, but the liquidation rate is a strong reason to use a stop there.</li>
+  <li><b>OKX.</b> The second charge, the "liquidation clearance fee", is easy to miss. It grows with your position tier, so larger positions lose more. As an illustration only, a 0.5% maintenance rate on {s61(n61)} would be {s61(n61 * 0.005)} on top of the taker fee.</li>
+  <li><b>Binance.</b> It calls the charge an Insurance Clearance Fee and says it is not taken if the position is already bankrupt after liquidation. The current rate sits on its trading rules page, which we could not open, so check it there for your contract.</li>
+</ul>
+
+<h2>Why a small rate can still cost your whole margin</h2>
+<p>A low percentage does not mean a cheap liquidation. BingX, Gate and BloFin take the position over at the <b>bankruptcy price</b>, the price at which your margin is fully used up, even if the market is still slightly better than that. The difference goes to the insurance fund, not to you.</p>
+<p>BingX publishes a worked example. A trader is long 10 ETH from 1,000 USDT at 10× in isolated mode, so the margin is 1,000 USDT. Liquidation triggers at 904. The system takes the position over at a bankruptcy price of about 900.45. The realized loss is 995.50 USDT, the closing fee is 4.50 USDT, and the margin is at zero. If the engine then fills at 902, the extra 15.50 USDT goes to the insurance fund.</p>
+<p>Now compare that with closing the same trade by hand. The first two rows are our own arithmetic at BingX's {pct(B_TAKER)} taker rate:</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Exit</th><th>Trading loss</th><th>Closing fee</th><th>Margin left</th></tr></thead>
+  <tbody>{ex_rows61}
+    <tr class="tot"><td>Liquidated at 904</td><td>$995.50</td><td>$4.50</td><td>$0</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Liquidation row from BingX's <a href="{L_BX}" target="_blank" rel="noopener">Forced Liquidation Rules</a> (dated 27 Mar 2023; maintenance margin 0.4%), read 21 Dec 2026. The opening fee, funding and slippage are left out, and 1 USDT is treated as $1. An example of costs, not a trading plan.</p>
+<p>The fee line barely changes, at {s61(exit61(905)[1])} against $4.50. What changes is the margin you keep: {s61(exit61(905)[2])} by closing one dollar before the liquidation price, and {s61(exit61(950)[2])} by accepting the loss about halfway down.</p>
+
+<h2>What sets off a liquidation</h2>
+<p>Your position is closed when the margin behind it no longer covers the <b>maintenance margin</b>, the minimum the exchange requires. Two details surprise people.</p>
+<p>First, the trigger is usually the <b>mark price</b>, not the last traded price on your chart. OKX, Binance and BloFin all say so. BloFin's reason is to reduce unnecessary liquidations caused by short-lived volatility.</p>
+<p>Second, fees can be part of the test. BingX adds the closing fee to the maintenance margin when it works out your risk, and BloFin's formula does the same with a transaction fee. A higher taker rate therefore brings liquidation slightly closer. We show the effect in <a href="futures-fees-leverage.html">how leverage changes your futures fees</a>.</p>
+<p>You may not lose the whole position at once. OKX steps larger futures positions down by two tiers at a time and checks again after each step. Gate reduces in batches and stops once your margin level recovers.</p>
+<p class="src">Sources: <a href="{L_OKX}" target="_blank" rel="noopener">OKX: Forced liquidation FAQ</a> (updated 5 Oct 2026), <a href="{L_BN2}" target="_blank" rel="noopener">Binance Futures Liquidation Protocols</a>, <a href="{L_BF2}" target="_blank" rel="noopener">BloFin: Liquidation FAQ</a> (updated 14 Jul 2026), all read 21 Dec 2026.</p>
+
+<h2>How to avoid paying it</h2>
+<ul>
+  <li><b>Close it yourself.</b> OKX says a manual close "doesn't incur the two liquidation-related fees", only the normal trading fee.</li>
+  <li><b>Place a stop-loss when you open.</b> Set it well before the liquidation price. A triggered stop is normally a taker order and can slip in a fast market, so leave room.</li>
+  <li><b>Use less leverage.</b> This moves the liquidation price further away and does not change the fee on a position of the same size.</li>
+  <li><b>Watch the margin ratio, not just the price.</b> Binance recommends staying below 80%, where 100% means liquidation. OKX's ratio runs the other way: it warns you at 300% and liquidates at 100%.</li>
+  <li><b>Think about isolated margin.</b> It limits the damage to the margin you gave that one trade. In cross mode, the rest of your futures balance is behind it.</li>
+</ul>
+
+<h2>Does a fee rebate cover liquidation fees?</h2>
+<p>Do not plan on it. A rebate is a share of the <b>trading fees</b> you pay. Charges that go to an insurance or security fund, such as BTCC's liquidation fee, are not ordinary trading fees. Where a rebate does help is on every normal entry and exit, including the stop that keeps you from being liquidated.</p>
+<p>On BingX, {config['brand']} returns {r61}% of your futures trading fees. Take twenty {s61(n61)} round trips in a month with a limit order in and a market order out. At {pct(B_MAKER)} maker and {pct(B_TAKER)} taker, that is {s61(mth61)} in fees, {s61(mth61 * r61 / 100)} back and {s61(mth61 * (1 - r61 / 100))} net. The taker rate you effectively pay falls from {pct(B_TAKER)} to <b>{pct(net(B_TAKER, r61))}</b>.</p>
+<p class="src">Rates from BingX's <a href="{B_FEE}" target="_blank" rel="noopener">Perpetual Futures Fee Schedule</a>, read again 21 Dec 2026 from a copy saved the same day. VIP discounts and funding are not included. Try your own size in the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and register your UID</h2>
+<ol class="gd-steps">
+  <li><div><b>Pick the exchange</b><p>The <a href="../index.html#venues">exchange ranking</a> sorts every venue we list by the taker fee left after the rebate. Check the liquidation rule above as well.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p>For BingX: <a href="{sign61}" target="_blank" rel="sponsored nofollow noopener">sign up to BingX ({r61}% back)</a>. The referral is attached by the link. The <a href="bingx-sign-up.html">BingX sign-up guide</a> covers each screen.</p></div></li>
+  <li><div><b>Copy your UID</b><p>In the BingX app, tap the Profile icon at the upper left; the number is beside your avatar. On the website, hover over the profile icon at the top right. More in <a href="bingx-uid.html">how to find your BingX UID</a>.</p></div></li>
+  <li><div><b>Send "BingX + your UID" on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>. We confirm within 24 hours. Never send a password, 2FA code or API key.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p style="margin-top:20px">See also our <a href="../exchanges/bingx.html">BingX referral page</a> and the <a href="futures-break-even-price.html">break-even price guide</a>, which shows how far a trade has to move to cover its fees.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can wipe out your whole margin in one move, and a stop-loss is not guaranteed to fill at the price you set. A rebate lowers your costs; it does not make a losing strategy profitable, and it is not income. Only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Each exchange decides which countries it serves, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns a referral commission from the exchanges it lists and shares part of it with you as the rebate.</p>
+</div>
+"""
+    faqs61 = [
+        ("How much is a liquidation fee in crypto futures?",
+         "It depends on the exchange. On pages read 21 December 2026, BingX charges your taker rate (0.05% standard), Bitget lists 0.06%, Gate shows 0.075%, and BTCC charges 1.2% on its main contracts and 1.5% on others. OKX charges the taker rate plus the maintenance margin at the moment of liquidation. Binance sets a rate per contract."),
+        ("Do I pay a liquidation fee if my stop-loss triggers?",
+         "Not normally. A stop-loss closes the position with your own order, so you pay the usual trading fee, most often the taker rate. The liquidation fee applies when the exchange force-closes the position. A stop can slip in a fast market, so set it well before the liquidation price."),
+        ("Do I get any margin back after a liquidation?",
+         "Often not. On BingX the position is closed at the bankruptcy price, so the margin on it goes to zero and any better fill goes to the insurance fund. OKX's FAQ says that under isolated margin any remaining balance goes back to your account, after its two liquidation charges. Check your exchange's own rule."),
+    ]
+    out.append(dict(
+        slug="crypto-liquidation-fees",
+        venue=x61,
+        title=f"Crypto Liquidation Fees: What 8 Exchanges Charge (2026) | {config['brand']}",
+        h1="Crypto liquidation fees: <em>what 8 exchanges charge.</em>",
+        crumb="Crypto liquidation fees",
+        desc=("Liquidation fees run from 0.05% to 1.5% of your position. See what BingX, Bitget, Gate, OKX, BTCC and Binance say, "
+              "with a worked example and ways to avoid it."),
+        lede=("Get force-closed and the exchange adds its own charge on top of the loss. Some take the normal taker fee, one takes 1.2% or more. "
+              "Here is what each exchange's own page says, in dollars."),
+        published="2026-12-21", modified="2026-12-21", checked="21 Dec 2026",
+        keyword="crypto liquidation fee",
+        body=body61, faqs=faqs61, signup=sign61,
+        side_big=pct(net(B_TAKER, r61)), side_label=f"BingX taker you effectively pay after the {r61}% rebate (standard {pct(B_TAKER)})",
     ))
     return out
 
