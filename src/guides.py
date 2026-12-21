@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -6555,7 +6555,7 @@ def _guides(V, pct, net, link, config, tg_dm):
     #  BNS_TRF  FAQ "How to Transfer Funds to the Futures Wallet?" (updated 2026-01-02): [Assets] widget -> [Transfer] -> asset,
     #           amount -> [Confirm]; USDⓈ-M and COIN-M wallets are separate; 30 days inactive and under 1,000 USDT -> funds move
     #           back to Spot automatically.
-    #  UID location: no official Binance page found that states it -> text stays generic ("account profile"), offers help.
+    #  UID location + 30-day late-bind rule: added 21 Dec 2026 from BN_UID / BN_REFQ (see the Binance UID guide below).
     #  Fees: reuse BN_MAKER/BN_TAKER/BN_BNB (checked 11 Dec 2026, BN_FEES/BN_WHAT).
     BNS_WEB = "https://www.binance.com/en/support/faq/08f314ad219e45fc9b7a27b67801a5c4"
     BNS_APP = "https://www.binance.com/en/support/faq/360042718372"
@@ -6594,7 +6594,7 @@ def _guides(V, pct, net, link, config, tg_dm):
 </ol>
 
 <h2>The referral screen is the one that matters</h2>
-<p>Binance's app guide says that if you have no referral code, you can skip that last step. That is true, and it is also where a rebate is most often lost. Binance's guides say a referral cannot be changed once it is linked, and they only show it being added on that final registration screen. So the order matters: arrive through the link, confirm the Linked tick, then continue.</p>
+<p>Binance's app guide says that if you have no referral code, you can skip that last step. That is true, and it is also where a rebate is most often lost. Binance's guides say a referral cannot be changed once it is linked. If you skipped it, Binance's referral FAQ describes a narrow second chance: within 30 days of registering, with no deposit or trade made yet, among other conditions (<a href="binance-uid.html#late">the full list</a>). So the order matters: arrive through the link, confirm the Linked tick, then continue.</p>
 <p>If you already have a Binance account, opening a second one to get a rebate is not the answer; check Binance's terms on multiple accounts first. If you are not sure whether an account you opened recently carries our referral, message us on Telegram before you trade on it and we will check our partner report.</p>
 
 <h2>Step 2: verify your identity</h2>
@@ -6616,7 +6616,7 @@ def _guides(V, pct, net, link, config, tg_dm):
 <p class="src">Sources: Binance blog, <a href="{BNS_FUT}" target="_blank" rel="noopener">A Step-by-Step Guide to Trading on Binance Futures as a Beginner</a> (14 May 2025), and FAQ, <a href="{BNS_TRF}" target="_blank" rel="noopener">How to Transfer Funds to the Futures Wallet?</a> (updated 2 Jan 2026), both read 19 Dec 2026.</p>
 
 <h2>Step 5: find your UID and register it</h2>
-<p>Your UID is the numeric user ID on your Binance account profile. It identifies the account in our partner report; it cannot be used to log in or move funds. If you cannot spot it in your version of the app, message us and we will point you to it.</p>
+<p>On the website, go to Profile, then Dashboard; the User ID is at the top of the page. In the app, tap the Account Center icon in the top-left corner and it appears above your nickname. The UID identifies the account in our partner report; it cannot be used to log in or move funds. More detail is in <a href="binance-uid.html">how to find your Binance UID</a>.</p>
 <p>Send "Binance + your UID" to <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a> on Telegram. We confirm the link within 24 hours. From then on, {rbn}% of the futures trading fees you pay on Binance comes back in USDT every Monday. The minimum payout is 10 USDT; smaller amounts roll into the next week. Never send a password, 2FA code, backup key or API key to anyone, including us.</p>
 
 <h2>What {rbn}% back is worth</h2>
@@ -6643,7 +6643,7 @@ def _guides(V, pct, net, link, config, tg_dm):
         ("Do I need a referral code to sign up on Binance?",
          f"No. Binance's app guide says you can skip the referral step if you have none. But the {config['brand']} rebate only works on an account that carries our referral, so register through our link: the referral is filled in automatically and shows as Linked on the last sign-up screen. Then send your UID on Telegram."),
         ("Can I change or add a referral on an existing Binance account?",
-         "Binance's registration guides say a referral cannot be changed once it is linked, and they only show it being added on the final sign-up screen. If you are unsure whether a recently opened account carries our referral, message us before you trade on it."),
+         "It cannot be changed once it is linked. If no referral is attached, Binance's referral FAQ allows one to be added within 30 days of registration, only on a parent account with no deposit or trading activity yet, plus some identity conditions. If you are unsure whether a recently opened account carries our referral, message us before you deposit or trade on it."),
         ("Do I need to verify my identity to trade futures on Binance?",
          "Yes. Binance's verification FAQ says all new users must complete the Verified level to deposit, trade and withdraw. Futures also needs its own activation: you click Open Account on the futures page and pass a short quiz."),
     ]
@@ -6657,7 +6657,7 @@ def _guides(V, pct, net, link, config, tg_dm):
               f"and get {rbn}% of your futures fees back weekly. Steps from Binance's own help pages."),
         lede=("Five screens to an account, then an ID check, a futures quiz and a wallet transfer. Here is every step as Binance describes it, "
               "and the one screen where a referral is won or lost."),
-        published="2026-12-19", modified="2026-12-19", checked="19 Dec 2026 (sign-up steps) · 11 Dec 2026 (fees)",
+        published="2026-12-19", modified="2026-12-21", checked="19 Dec 2026 (sign-up steps) · 21 Dec 2026 (UID, late referral) · 11 Dec 2026 (fees)",
         keyword="binance sign up",
         body=body56, faqs=faqs56, signup=sign56,
         side_big=pct(net(BN_TAKER, rbn)), side_label=f"Binance taker you effectively pay after the {rbn}% rebate (standard {pct(BN_TAKER)})",
@@ -6883,7 +6883,7 @@ def _guides(V, pct, net, link, config, tg_dm):
   <li><div><b>Send "BloFin + your UID" on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>. We confirm within 24 hours. Never send a password, 2FA code or API key.</p></div></li>
   <li><div><b>Get paid every Monday</b><p>Last week's rebate on your BloFin futures fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
 </ol>
-<p style="margin-top:20px">Still choosing an exchange? The <a href="../index.html#venues">exchange ranking</a> sorts every venue we list by the taker fee left after the rebate. On another exchange, the same lookup is covered in <a href="okx-uid.html">how to find your OKX UID</a>, <a href="bitget-uid.html">your Bitget UID</a>, <a href="bingx-uid.html">your BingX UID</a> and <a href="gate-uid.html">your Gate UID</a>. For the account itself, see our <a href="../exchanges/blofin.html">BloFin referral page</a>.</p>
+<p style="margin-top:20px">Still choosing an exchange? The <a href="../index.html#venues">exchange ranking</a> sorts every venue we list by the taker fee left after the rebate. On another exchange, the same lookup is covered in <a href="okx-uid.html">how to find your OKX UID</a>, <a href="bitget-uid.html">your Bitget UID</a>, <a href="bingx-uid.html">your BingX UID</a>, <a href="gate-uid.html">your Gate UID</a> and <a href="binance-uid.html">your Binance UID</a>. For the account itself, see our <a href="../exchanges/blofin.html">BloFin referral page</a>.</p>
 
 <div class="gd-risk">
   <h2>Before you trade</h2>
@@ -7036,6 +7036,135 @@ def _guides(V, pct, net, link, config, tg_dm):
         body=body59, faqs=faqs59, signup=sign59g,
         side_big=p59(g_t59), side_label=f"Gate VIP 0 taker you effectively pay after the {rg59}% rebate (BloFin after {rf59}%: {p59(f_t59)})",
     ))
+    # ---- Binance UID (2026-12-21, 서이오) ------------------------------------------------------------------
+    # Target query: "binance uid" / "how to find binance uid". OpenSEO credits 28 -> keyword tools skipped.
+    # Read 21 Dec 2026 on Binance's own pages:
+    #  BN_UID  "How to Find My Binance User ID (BUID)?" (published 2021-08-16, updated 2025-11-24). Web: [Profile] - [Dashboard],
+    #          "You'll see your User ID at the top of the page." App: [Account Center] icon top left, "User ID above your nickname".
+    #          "The Binance ID or UID is a unique identifier assigned to each account." Needed for customer support. No digit count.
+    #  BN_REFQ "FAQ on Binance Standard Referral Mode" (updated 2026-09-29; served copy dated 16 Dec 2026). Late bind only if ALL: KYC not
+    #          used on another account in past 180 days; no existing referral; parent account; within 30 days of registration; no
+    #          deposit or trading activity; not flagged as wash trader. "once the referral relationship has been established, it
+    #          cannot be changed or removed." Sub-account commissions go to the master account's referrer. Close-and-reopen for
+    #          referral benefits -> Binance may terminate commissions. No referee-side "who referred me" view described.
+    #  BN_VER  "What Is Binance Verify?" (published 2025-04-30; served copy dated 3 Dec 2026).
+    #  Fees: reuse BN_MAKER/BN_TAKER/BN_BNB (checked 11 Dec 2026). 12/21 re-read not permitted -> keeps its own date.
+    BN_UID = "https://www.binance.com/en/support/faq/how-to-find-my-binance-user-id-buid-e23f61cafb5a4307bfb32506bd39f89d"
+    BN_REFQ = "https://www.binance.com/en-NZ/support/faq/detail/6233094e540b4ea4ac50387d1518911b"
+    BN_VER = "https://www.binance.com/en/support/faq/detail/c3108d940718424091a9f6cc7d3ce896"
+    sign60 = link(bn, "guide-binance-uid")
+    size60, trips60 = 10000, 15
+    keep60, bnb60 = 1 - rbn / 100, 1 - BN_BNB / 100
+    def s60(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    habits60 = [("Market in, market out", BN_TAKER * 2), ("Limit in, market out", BN_MAKER + BN_TAKER), ("Limit in, limit out", BN_MAKER * 2)]
+    rows60 = "".join(
+        f"<tr><td>{h}</td><td>{s60(size60 * rt / 100)}</td><td>{s60(size60 * rt / 100 * trips60)}</td>"
+        f"<td>+{s60(size60 * rt / 100 * trips60 * rbn / 100)}</td><td>{s60(size60 * rt / 100 * trips60 * keep60)}</td></tr>"
+        for h, rt in habits60)
+    mid60 = size60 * (BN_MAKER + BN_TAKER) / 100 * trips60
+    body60 = f"""
+<h2>The short version</h2>
+<p>On the Binance website, log in and go to <b>Profile</b>, then <b>Dashboard</b>. Your User ID is at the top of the page. In the app, tap the <b>Account Center icon in the top-left corner</b>; the User ID is shown <b>above your nickname</b>.</p>
+<p>Binance uses three names for the same number: User ID, UID and BUID (Binance User ID). It describes it as "a unique identifier assigned to each account" and asks for it when you contact customer support. A rebate service needs it for a similar reason, to know which account is yours.</p>
+<p>Finding the number takes a minute. The part that catches people out is whether a referral is attached to the account behind it, because Binance gives you only a short window to fix that. We cover both below.</p>
+<p class="src">Source: Binance FAQ, <a href="{BN_UID}" target="_blank" rel="noopener">How to Find My Binance User ID (BUID)?</a> (updated 24 Nov 2025), read 21 Dec 2026. Menus can move after an app update; if yours looks different, that page is the reference.</p>
+
+<h2>How to find your Binance UID on the website</h2>
+<ol class="gd-steps">
+  <li><div><b>Log in to your account</b><p>Type the address yourself or use a bookmark. Search ads and links in messages are where fake login pages tend to turn up.</p></div></li>
+  <li><div><b>Go to Profile, then Dashboard</b><p>This is your account overview, not the futures trading screen.</p></div></li>
+  <li><div><b>Copy the User ID at the top of the page</b><p>Select and copy it. Retyping a long number is how digits get swapped.</p></div></li>
+</ol>
+
+<h2>How to find your Binance UID in the app</h2>
+<ol class="gd-steps">
+  <li><div><b>Tap the Account Center icon</b><p>It is in the top-left corner.</p></div></li>
+  <li><div><b>Look above your nickname</b><p>The User ID is printed there.</p></div></li>
+  <li><div><b>Copy it and check the last few digits</b><p>Paste it into a note and compare it with the screen. One wrong digit points to somebody else's account.</p></div></li>
+</ol>
+
+<h2>Send the main account's UID, not a sub-account's</h2>
+<p>If you split your trading across sub-accounts, use the UID of the main account. Binance's referral FAQ says commissions from a sub-account's trading are credited to the master account's referrer, so the referral lives with the main account. Tell us if you trade on sub-accounts and we will check how they appear in our report before you rely on it.</p>
+
+<h2 id="late">Signed up without a referral? You may have 30 days</h2>
+<p>This rule is easy to miss, and it comes with a deadline. If you forgot the referral at registration, Binance says you can still attach one afterwards, but only when <b>every one</b> of these is true:</p>
+<ul>
+  <li>You registered within the last <b>30 days</b>.</li>
+  <li>The account has made <b>no deposit and no trade</b>.</li>
+  <li>No referral is attached to it already.</li>
+  <li>It is a parent account, not a sub-account.</li>
+  <li>Your identity verification has not been used on another Binance account in the past 180 days.</li>
+  <li>Binance has not flagged the account for wash trading.</li>
+</ul>
+<p style="margin-top:20px">So one small deposit is enough to close the door. If you opened a Binance account this month and have not funded it, message us first and deposit second.</p>
+<p>The rule in the other direction is absolute. In Binance's words, "once the referral relationship has been established, it cannot be changed or removed." If your account already belongs to another referrer, we cannot move it. Closing it and opening a new one is not a workaround either: Binance reserves the right to cut off the commission on accounts reopened for referral benefits, and that commission is what pays a rebate.</p>
+<p class="src">Source: Binance, <a href="{BN_REFQ}" target="_blank" rel="noopener">Frequently Asked Questions on Binance Standard Referral Mode</a> (updated 29 Sep 2026), read 21 Dec 2026 from a copy saved on 16 Dec 2026. Binance can change these conditions, so check the page before you act on them.</p>
+
+<h2>Can you see who referred you?</h2>
+<p>There is one moment when it is easy. When you register through a referral link, the last sign-up screen shows the referral filled in with a green tick and the word Linked. Take a screenshot. After that, the Binance help pages we read explain how a referrer sees the accounts they invited, but not how you look up your own referrer.</p>
+<p>The practical answer is to let us check from our side. Send your UID and we look for it in our Binance partner report. If it is there, you are set. If it is not, we will say so, and you will know before you have paid a month of fees.</p>
+
+<h2>Is it safe to share your Binance UID?</h2>
+<p>Yes, with someone you chose to contact. A UID says which account you mean. It is not a password, and nobody can log in, trade or withdraw with it alone. Treat it like an email address: fine to give out for a reason, not something to post in public chats, where it helps a scammer sound as if they already know your account.</p>
+<ul>
+  <li><b>Fine to send us:</b> "Binance" and the number. Nothing else is needed.</li>
+  <li><b>Never send anyone:</b> your password, email or 2FA codes, API keys, a seed phrase, or a screenshot that shows any of them.</li>
+  <li><b>Be suspicious of:</b> "Binance support" that messages you first and quotes your UID as proof. Binance has a free lookup tool, Binance Verify, where you paste a link, email address, phone number or social handle and see whether it is official. You do not need to log in to use it.</li>
+</ul>
+<p>{config['brand']} is an independent rebate site, not part of Binance. We only answer conversations you start with <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, and we never ask for login details or for you to move funds.</p>
+<p class="src">Source: Binance FAQ, <a href="{BN_VER}" target="_blank" rel="noopener">What Is Binance Verify?</a> (30 Apr 2025), read 21 Dec 2026 from a copy saved on 3 Dec 2026.</p>
+
+<h2>What the UID is worth: {rbn}% of your futures fees</h2>
+<p>Binance's fee-calculation page uses <b>{pct(BN_MAKER)} maker</b> and <b>{pct(BN_TAKER)} taker</b> for a regular user on USDⓈ-M futures. The fee applies to the full position, not your margin: {s60(size60 / 10)} at 10× is a {s60(size60)} position, and you pay on the {s60(size60)} when you open and again when you close.</p>
+<p>Here is that position opened and closed {trips60} times in a month:</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Per round trip</th><th>Fees for {trips60}</th><th>Rebate {rbn}%</th><th>Net cost</th></tr></thead>
+  <tbody>{rows60}</tbody>
+</table></div>
+<p class="src">Regular-user rates from Binance's <a href="{BN_FEES}" target="_blank" rel="noopener">Futures Fee Structure &amp; Fee Calculations</a>, checked 11 Dec 2026. Binance labels them as example rates; the order panel in your account shows the rate that applies to you. Funding, slippage and VIP discounts are not included. This is arithmetic on costs, not a forecast of anyone's trading.</p>
+<p>In the middle row, a limit order in and a market order out, {s60(mid60)} of fees becomes {s60(mid60 * keep60)}. Put as a rate, the taker fee you effectively pay drops from {pct(BN_TAKER)} to <b>{pct(net(BN_TAKER, rbn))}</b>. Paying fees in BNB takes a further {BN_BNB}% off USDⓈ-M futures fees, which brings the same month to {s60(mid60 * bnb60 * keep60)}. You still pay Binance's normal fee on each trade; the rebate comes back afterwards.</p>
+<p>Funding is separate. It passes between long and short holders, so no rebate applies to it. Our <a href="binance-futures-fees.html">Binance futures fees guide</a> covers the schedule, and the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a> runs the numbers on your own size.</p>
+
+<h2>How to sign up and register your UID</h2>
+<ol class="gd-steps">
+  <li><div><b>Open a Binance account through our link</b><p><a href="{sign60}" target="_blank" rel="sponsored nofollow noopener">Sign up to Binance ({rbn}% back)</a>. Look for the Linked tick on the last screen. The <a href="binance-sign-up.html">Binance sign-up guide</a> covers each step, the ID check and the futures quiz.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Website: Profile, Dashboard. App: Account Center icon, top left.</p></div></li>
+  <li><div><b>Send "Binance + your UID" on Telegram before you deposit</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>. We confirm within 24 hours. Asking before the first deposit keeps the 30-day option open if something did not link.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your Binance futures fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll into the next week.</p></div></li>
+</ol>
+<p style="margin-top:20px">Not set on Binance? The <a href="../index.html#venues">exchange ranking</a> sorts every venue we list by the taker fee left after the rebate, and our <a href="../exchanges/binance.html">Binance referral page</a> has the account details in one place. Other exchanges have their own lookup: <a href="okx-uid.html">OKX UID</a>, <a href="bitget-uid.html">Bitget UID</a>, <a href="bingx-uid.html">BingX UID</a>, <a href="blofin-uid.html">BloFin UID</a> and <a href="gate-uid.html">Gate UID</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Perpetual futures are leveraged, and you can lose your whole margin in a single move. Start small, keep leverage low and only trade money you can afford to lose. A fee rebate lowers your costs; it does not make a losing strategy profitable, and it is not income.</p>
+  <p style="margin-top:12px">Binance decides which countries it serves, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns a referral commission from Binance and shares part of it with you as the rebate.</p>
+</div>
+"""
+    faqs60 = [
+        ("Where do I find my Binance UID?",
+         "On the website, log in and go to Profile, then Dashboard; the User ID is at the top of the page. In the app, tap the Account Center icon in the top-left corner and the User ID is shown above your nickname. These steps are from Binance's own FAQ, read 21 December 2026."),
+        ("Is a Binance UID the same as a BUID or a referral ID?",
+         "UID, User ID and BUID are the same thing: the number that identifies your account. A referral ID or code is different. It identifies the person who invited you and is entered at registration. To claim a rebate, you send your own UID."),
+        ("Can I add a referral to a Binance account I already opened?",
+         "Only in a narrow case. Binance's referral FAQ says the account must be less than 30 days old, a parent account, with no deposit or trade and no existing referral, plus conditions on identity verification and wash trading. Once a referral is attached, it cannot be changed or removed."),
+    ]
+    out.append(dict(
+        slug="binance-uid",
+        venue=bn,
+        title=f"Binance UID: How to Find It in the App & on the Web | {config['brand']}",
+        h1="Your Binance UID: <em>where it is, and the 30-day rule behind it.</em>",
+        crumb="Find your Binance UID",
+        desc=(f"Find your Binance UID (BUID) in the app or on the web, see the 30-day window to add a missed referral, "
+              f"and get {rbn}% of your futures fees back."),
+        lede=("Website: Profile, then Dashboard. App: the Account Center icon, top left. Then check one thing that is easy to miss: "
+              "whether a referral is attached to the account."),
+        published="2026-12-21", modified="2026-12-21", checked="21 Dec 2026 (UID steps, referral rules) · 11 Dec 2026 (fees)",
+        keyword="binance uid",
+        body=body60, faqs=faqs60, signup=sign60,
+        side_big=pct(net(BN_TAKER, rbn)), side_label=f"Binance taker you effectively pay after the {rbn}% rebate (standard {pct(BN_TAKER)})",
+    ))
     return out
 
 
@@ -7106,7 +7235,7 @@ def build_guides(head, header, footer, esc, common_js, config, fab, venues, pct,
       </div>
       <div class="gd-card">
         <span class="label">Compare first</span>
-        <a href="../index.html#venues">All 11 exchanges ranked by fee</a>
+        <a href="../index.html#venues">All 12 exchanges ranked by fee</a>
         <a href="../tools/futures-fee-calculator.html">Fee calculator: your monthly cost</a>
         <a href="../exchanges/{v['slug']}.html">{esc(v['name'])} referral page</a>
       </div>
