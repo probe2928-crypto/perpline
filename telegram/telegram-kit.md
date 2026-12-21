@@ -9,7 +9,7 @@
 - **설명 (255자 이내)**:
 
 ```
-Up to 60% of your crypto futures trading fees back, paid weekly in USDT. 11 exchanges ranked by fee, BTC desk notes 3×/week. Rebates & support: @btcbullit · perpline.com
+Up to 60% of your crypto futures trading fees back, paid weekly in USDT. 11 exchanges ranked by fee, BTC desk notes 3×/week. Rebates & support: @btcbullit1 · perpline.com
 ```
 
 - **권장 권한**: 일반 멤버는 링크·미디어 전송 금지 (스팸 방지), 슬로우 모드 30초
@@ -25,7 +25,7 @@ We return 40–60% of the futures trading fees you pay, in USDT, every Monday.
 
 How it works
 1. Pick an exchange at perpline.com and sign up through our link
-2. Send your UID to @btcbullit
+2. Send your UID to @btcbullit1
 3. Trade as usual. Your rebate lands every Monday
 
 Rebates by exchange
@@ -47,7 +47,7 @@ Trading with leverage can lose you all of your margin.
 
 ```
 Welcome, {name}. Start here 👉 the pinned message.
-Rebate claims and questions: @btcbullit
+Rebate claims and questions: @btcbullit1
 ```
 
 ---
@@ -113,7 +113,7 @@ Full guide → perpline.com/exchanges/btcc.html
 How to claim your rebate
 
 1. Open your exchange profile and copy your UID
-2. Send "Exchange + UID" to @btcbullit
+2. Send "Exchange + UID" to @btcbullit1
 3. We confirm within 24 hours
 
 Payouts every Monday · minimum 10 USDT · smaller amounts roll over
