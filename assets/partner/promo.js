@@ -158,6 +158,7 @@
     else { var m = document.querySelector('main'); if (m && /\/(exchanges|guides)\//.test(path)) m.appendChild(strip); }
 
     // 2) rotating popup — one featured exchange per 3-day slot, shown once per slot
+    if (window.__plSeason) return;  // monthly event popup has the slot while it runs (assets/event/season.js)
     var n = slot(), ex = ROT[n % ROT.length], K = 'pl_spot_pop';
     var force = /[?&]showpop=1/.test(location.search);
     if (!force && (adClean() || ls(K) === String(n))) return;

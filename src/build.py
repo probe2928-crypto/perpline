@@ -1693,8 +1693,10 @@ def growth_kit():
       "})();</script><!--/gr-->")
 
 NETWORK = ('<script src="https://chainbrief.app/network.js" data-site="perpline" defer></script>'
+           # monthly trading event (banner, top bar, popup; off by itself outside its dates, skips /ko/) — src/season_event.py
+           '<script src="https://perpline.tech/assets/event/season.js?v=1" defer></script>'
            # Binance partner banner + rotating exchange popup (skips /ko/ pages by itself) — assets/partner/promo.js
-           '<script src="https://perpline.tech/assets/partner/promo.js?v=3" data-site="perpline" data-lang="en" defer></script>')
+           '<script src="https://perpline.tech/assets/partner/promo.js?v=4" data-site="perpline" data-lang="en" defer></script>')
 AUTH = f'<script src="{CONFIG["domain"]}/auth-config.js" defer></script>'  # 회원 로그인 — auth-config.js 에 키가 없으면 아무것도 안 함
 # sign-up draw (off unless event/event-config.js says enabled — the config file alone loads, ~1 KB)
 EVENT = '<script src="' + CONFIG["domain"].split("github.io", 1)[-1] + '/event/event-config.js" defer></script>'
@@ -1790,6 +1792,16 @@ def build():
     ev = full_doc(build_event(head, header, footer, esc, COMMON_JS, CONFIG, TG_DM, FAB))
     (OUT / "event" / "index.html").write_text(ev.replace('<html lang="en"><head><meta charset="utf-8">',
         '<html lang="en" data-event-page data-event-hide><head><meta charset="utf-8"><meta name="robots" content="noindex">', 1), encoding="utf-8")
+    # 세준 지시 2026-12-21: 매달 거래량 이벤트 (12월: 크리스마스) — src/season_event.py
+    import re as _re
+    from season_event import build_season_page, season_js, SEASON
+    (OUT / SEASON["path"]).mkdir(parents=True, exist_ok=True)
+    (OUT / SEASON["path"] / "index.html").write_text(full_doc(build_season_page(head, header, footer, esc, COMMON_JS, CONFIG, TG_DM, FAB, logo)), encoding="utf-8")
+    def _logo_src(v):
+        m = _re.search(r'src="([^"]+)"', logo(dict(slug=v["slug"], name=v["name"]), CONFIG["domain"] + "/", "x"))
+        return m.group(1) if m else ""
+    (OUT / "assets" / "event").mkdir(parents=True, exist_ok=True)
+    (OUT / "assets" / "event" / "season.js").write_text(season_js(CONFIG, TG_DM, _logo_src), encoding="utf-8")
     lp = full_doc(build_landing())
     (OUT / "start.html").write_text(lp.replace('<head><meta charset="utf-8">', '<head><meta charset="utf-8"><meta name="robots" content="noindex">', 1), encoding="utf-8")
     nf = full_doc(head(f"Page not found | {CONFIG['brand']}", "This page does not exist.", CONFIG["domain"] + "/404.html") +
