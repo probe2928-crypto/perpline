@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -7436,6 +7436,128 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="reduce crypto futures fees",
         body=body62, faqs=faqs62, signup=sign62,
         side_big=pct(net(U_TAKER, r62)), side_label=f"Bitunix taker you effectively pay after the {r62}% rebate (standard {pct(U_TAKER)})",
+    ))
+    # ---- Deepcoin vs Bitget futures fees (2026-12-22 오후, 서이오) -----------------------------------------
+    # Target query: "deepcoin vs bitget" (GSC 11/22~12/19: "deepcoin referral code" pos 19, "bitget fees"/"bitget trading fees"
+    #  pos 47~55 — the two brands we already get impressions for). OpenSEO credits 28 -> keyword tools skipped.
+    # No new numbers. 12/22 re-read of deepcoin.com was blocked (fetch permission not answered), so each fact keeps its check date:
+    #  Deepcoin DC_CALC (updated 3 Sep 2026, checked 12 Dec): 0.02/0.06, fee = size x qty x rate x price, BTCUSDT 0.001 BTC,
+    #   opening fee reserved at taker rate, unused part released after full fill. DC_PRO (12 Dec): KYC + application, 30d contract
+    #   volume, review usually <= 3 business days, no tier numbers read. DC_SPOT (6 Apr 2026): 0.1/0.1. DC_FUND (12 Dec): interval
+    #   per pair, examples 8h and 4h. DC_PHISH (12 Dec). Deepcoin liquidation fee: not read -> not stated.
+    #  Bitget BG45_FAQ (updated 20 Aug 2026, checked 23 Nov): futures 0.02/0.06, spot 0.1/0.1, VIP by volume/assets/BGB,
+    #   funding every 8 hours. L_BG liquidation 0.06% (read 21 Dec). BG45_UID UID steps (checked 23 Nov).
+    xd63, xg63 = V["deepcoin"], V["bitget"]
+    assert (xd63["maker"], xd63["taker"]) == (DC_MAKER, DC_TAKER) == (MAKER, TAKER), "Deepcoin/Bitget list rates no longer equal: rewrite"
+    rd63, rg63 = xd63["rebate"], xg63["rebate"]
+    assert rd63 > rg63, "rebate order changed: rewrite the prose (Deepcoin assumed higher)"
+    sign63d, sign63g = link(xd63, "guide-deepcoin-vs-bitget"), link(xg63, "guide-deepcoin-vs-bitget")
+    def s63(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    pos63, n63 = 5000, 20
+    dn_m, dn_t = net(DC_MAKER, rd63), net(DC_TAKER, rd63)
+    gn63_m, gn63_t = net(MAKER, rg63), net(TAKER, rg63)
+    rows63, diff63 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        lst = pos63 * (DC_MAKER * k + DC_TAKER * (2 - k)) / 100 * n63
+        d_, g_ = lst * (1 - rd63 / 100), lst * (1 - rg63 / 100)
+        diff63.append(g_ - d_)
+        rows63 += f"<tr><td>{h}</td><td>{s63(lst)}</td><td>{s63(g_)}</td><td><b>{s63(d_)}</b></td><td>{s63(g_ - d_)}</td></tr>"
+    gap_fill63 = pos63 * (gn63_t - dn_t) / 100
+    fund63 = pos63 * 0.0001
+    ex63 = 0.001 * 100 * 18000
+    body63 = f"""
+<h2>The short version</h2>
+<p>Deepcoin and Bitget publish the same headline price for USDT-margined perpetual futures: <b>{pct(MAKER)} for a maker order and {pct(TAKER)} for a taker order</b>. Both charge the fee on the full position value, both charge it when you open and again when you close, and neither pays makers a negative fee. Read the two fee pages side by side and you will not find a cheaper one.</p>
+<p>What separates them for a new account is the share of fees that comes back. Through {config['brand']}, {rd63}% of your Deepcoin futures fees and {rg63}% of your Bitget futures fees are returned in USDT every Monday. The taker rate you effectively pay ends up at <b>{p4d(dn_t)} on Deepcoin</b> against <b>{p4d(gn63_t)} on Bitget</b>, and the maker rate at {p4d(dn_m)} against {p4d(gn63_m)}.</p>
+<p>That gap is real but small, and this guide also looks at the costs that can outweigh it: how each exchange reserves the fee, how often funding settles, and what is known about liquidation.</p>
+<p class="src">Sources: <a href="{DC_CALC}" target="_blank" rel="noopener">Deepcoin Help Center: USDT contract trading fee calculation</a> (updated 3 Sep 2026, checked 12 Dec 2026) and <a href="{BG45_FAQ}" target="_blank" rel="noopener">Bitget Trading Fees FAQ</a> (updated 20 Aug 2026, checked 23 Nov 2026). We could not re-open Deepcoin's pages on 22 Dec 2026, so every figure keeps the date we actually read it. The rate on your own order panel always takes precedence.</p>
+
+<h2>The two fee schedules side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>Deepcoin (standard)</td><td>{pct(DC_MAKER)}</td><td>{pct(DC_TAKER)}</td><td>{rd63}%</td><td>{p4d(dn_m)}</td><td>{p4d(dn_t)}</td></tr>
+    <tr><td>Bitget (standard)</td><td>{pct(MAKER)}</td><td>{pct(TAKER)}</td><td>{rg63}%</td><td>{p4d(gn63_m)}</td><td>{p4d(gn63_t)}</td></tr>
+    <tr><td>Spot, both exchanges</td><td>0.1%</td><td>0.1%</td><td>–</td><td>–</td><td>–</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Spot rates from <a href="{DC_SPOT}" target="_blank" rel="noopener">Deepcoin's spot fee article</a> (updated 6 Apr 2026) and Bitget's FAQ; the rebate covers futures fees only. Rebate shares are {config['brand']}'s current terms for new accounts opened through our links.</p>
+<p>The two exchanges describe the same maths in different words. Bitget's fee guide says fee equals order value times fee rate. Deepcoin counts in contracts, so its formula reads <i>contract size × number of contracts × fee rate × fill price</i>, with one BTCUSDT contract worth 0.001 BTC. Its own example, 100 contracts filled at 18,000 USDT, is a {ex63:,.0f} USDT position and a {ex63 * DC_TAKER / 100:.2f} USDT taker fee. Convert the contracts to dollars and you land on exactly the same number Bitget would charge.</p>
+
+<h2>A month of trades on each exchange</h2>
+<p>Per fill the gap is {p4d(gn63_t - dn_t)} of the position, which is {s63(gap_fill63)} on a {s63(pos63)} taker fill. To see what it adds up to, take a trader who opens and closes a {s63(pos63)} position {n63} times in a month. That is {s63(pos63 * 2 * n63)} of volume, well short of any VIP or PRO threshold, so both accounts pay the standard rate.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>List price (both)</th><th>Bitget after {rg63}%</th><th>Deepcoin after {rd63}%</th><th>Deepcoin saves</th></tr></thead>
+  <tbody>{rows63}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, VIP, PRO or token discounts and promotions are not included. The table shows costs only, not whether any of these trades would make or lose money.</p>
+<p>On the most common habit, a limit order in and a market order or stop out, Deepcoin comes out {s63(diff63[1])} a month cheaper, about {s63(diff63[1] * 12)} a year. Look down either column, though, and you will see a bigger swing: going from market orders to limit orders on both legs cuts the bill by two thirds on either exchange. Order type is still the largest lever you hold. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains when a limit order still fills as a taker.</p>
+
+<h2>One Deepcoin detail: the fee is reserved up front</h2>
+<p>When you place a futures order on Deepcoin, it sets aside the opening fee on top of your margin, and it reserves that fee at the taker rate even if your order goes on to fill as a maker. Once the order has fully filled, the unused part is released back to your available balance. Nothing is lost, but if you size an order to use every last dollar of your balance, it can be rejected even though the fee you finally pay would have fitted. Leave a small buffer.</p>
+<p>Leverage does not change the rate on either exchange. A {s63(250)} margin at 20x is a {s63(pos63)} position, and each fill is charged on {s63(pos63)}. That is why fees feel heavier at high leverage; our guide to <a href="futures-fees-leverage.html">futures fees and leverage</a> works through a small account.</p>
+<p class="src">Fee reservation: <a href="{DC_CALC}" target="_blank" rel="noopener">Deepcoin fee calculation article</a>, checked 12 Dec 2026.</p>
+
+<h2>Funding can matter more than the fee gap</h2>
+<p>Funding is the periodic payment between long and short holders that keeps a perpetual's price near spot. It is position value × the funding rate at each settlement, it passes from trader to trader rather than to the exchange, and no rebate covers it on either venue.</p>
+<p>Bitget's FAQ says funding is exchanged every eight hours. Deepcoin sets the interval contract by contract, and its API documentation shows both eight-hour and four-hour settlements in its examples. A four-hour contract settles six times a day instead of three. At an illustrative 0.01% rate, a {s63(pos63)} position pays or receives {s63(fund63)} per settlement: {s63(fund63 * 3)} a day on an eight-hour contract, {s63(fund63 * 6)} on a four-hour one. Real rates move with the market and can be many times larger when traders crowd one side.</p>
+<p>Compare that with the {s63(gap_fill63)} rebate difference on a taker fill and the point is clear. If you hold positions for days, check the funding countdown and recent rates on the contract page before you choose a venue for that trade. Our <a href="how-funding-fees-work.html">funding fees guide</a> covers the mechanics.</p>
+<p class="src">Funding: <a href="{DC_FUND}" target="_blank" rel="noopener">Deepcoin API: Get Funding Rate</a> (checked 12 Dec 2026) and the <a href="{BG45_FAQ}" target="_blank" rel="noopener">Bitget Trading Fees FAQ</a> (checked 23 Nov 2026).</p>
+
+<h2>Lower tiers, liquidation and the rest</h2>
+<ul>
+  <li><b>Bitget VIP.</b> Bitget says its VIP levels depend on trading volume, assets or holdings of its BGB token. We have not printed Bitget VIP rates because we did not read a current futures tier table on its own pages.</li>
+  <li><b>Deepcoin PRO.</b> Deepcoin's lower rates sit behind a programme called PRO. It is open only to verified (KYC) accounts that apply, the level follows 30-day contract volume, and review usually takes up to three business days. The tier table did not show any figures when we checked, so we have not quoted them.</li>
+  <li><b>Liquidation.</b> If Bitget force-closes a position, its help page lists a 0.06% liquidation fee rate for cross and isolated margin. We have not read a liquidation fee on Deepcoin's own pages, so we do not state one; that does not mean it is free. Closing a position yourself before the exchange does means you pay a normal trading fee instead. See <a href="crypto-liquidation-fees.html">crypto liquidation fees on eight exchanges</a>.</li>
+  <li><b>Products.</b> Bitget is the larger venue, with copy trading and <a href="bitget-stock-perps-fees.html">stock perpetuals</a>. If you need those, that may outweigh a few dollars a month.</li>
+</ul>
+<p class="src">PRO: <a href="{DC_PRO}" target="_blank" rel="noopener">Deepcoin PRO</a> (checked 12 Dec 2026). Liquidation: <a href="{L_BG}" target="_blank" rel="noopener">Bitget help centre</a> (read 21 Dec 2026).</p>
+
+<h2>So which one costs less?</h2>
+<p>On standard-rate trading fees, Deepcoin. The list prices are identical and the rebate is {rd63}% against {rg63}%, so it is cheaper on every maker fill and every taker fill. The difference is modest, {s63(diff63[1])} a month on the example above, and a choice of contract with a four-hour funding interval or a single liquidation can erase it. Pick the exchange that serves your country and lists the contracts you trade, then use the cheaper order habits on whichever you choose.</p>
+<p>For each exchange in depth, read the <a href="deepcoin-futures-fees.html">Deepcoin futures fees guide</a> and the <a href="bitget-futures-fees.html">Bitget futures fees guide</a>. <a href="blofin-vs-bitget-futures-fees.html">BloFin vs Bitget</a> runs the same test against another {pct(TAKER)} exchange. To see every venue we list, use the <a href="../index.html#venues">exchange ranking</a> or the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>Deepcoin and Bitget each decide where they operate. Read their terms for your country of residence first.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign63d}" target="_blank" rel="sponsored nofollow noopener">Sign up to Deepcoin ({rd63}% back)</a> or <a href="{sign63g}" target="_blank" rel="sponsored nofollow noopener">sign up to Bitget ({rg63}% back)</a>. The referral travels with the link, so there is no code to type. It applies to a new account, not one you already have. Bitget step by step: <a href="bitget-sign-up.html">Bitget sign-up guide</a>.</p></div></li>
+  <li><div><b>Secure the account</b><p>Turn on two-factor authentication. On Deepcoin you can also set an anti-phishing code under avatar → Security Settings, which then appears in every genuine Deepcoin email (<a href="{DC_PHISH}" target="_blank" rel="noopener">how to set it</a>). Complete identity verification if the exchange asks for it.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Deepcoin: the help centre article "How to view my UID / invitation link" shows it under Account Settings. Bitget website: hover over the profile icon at the top right and click the UID to copy it. Bitget app: tap the profile icon at the top left of the Home page, then Profile (<a href="bitget-uid.html">screens here</a>).</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "Deepcoin + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key; we will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">Bitget UID steps from <a href="{BG45_UID}" target="_blank" rel="noopener">Bitget: How to check your Bitget account UID</a> (checked 23 Nov 2026). More: <a href="../exchanges/deepcoin.html">Deepcoin referral page</a> · <a href="../exchanges/bitget.html">Bitget referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Perpetual futures are leveraged, and you can lose your whole margin quickly, sometimes in a single move. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Keep leverage low, know that stops can slip, and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Deepcoin and Bitget each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs63 = [
+        ("Is Deepcoin or Bitget cheaper for futures?",
+         f"At list price they are the same: {pct(MAKER)} maker and {pct(TAKER)} taker on USDT-margined perpetuals (Deepcoin checked 12 Dec 2026, Bitget 23 Nov 2026). After {config['brand']}'s rebates, {rd63}% on Deepcoin and {rg63}% on Bitget, the effective taker rate is {p4d(dn_t)} on Deepcoin and {p4d(gn63_t)} on Bitget, and maker is {p4d(dn_m)} against {p4d(gn63_m)}."),
+        ("Why did Deepcoin hold more balance than the fee I paid?",
+         "Deepcoin reserves the opening fee at the taker rate when you place an order. If the order fills as a maker, or at a better price, the unused part is released back to your available balance once the order has fully filled."),
+        ("Does the rebate cover funding on Deepcoin or Bitget?",
+         "No. Funding passes between long and short holders, every 8 hours on Bitget and on a per-contract interval on Deepcoin (8 or 4 hours in its examples). Only trading fees are rebated."),
+    ]
+    out.append(dict(
+        slug="deepcoin-vs-bitget-futures-fees",
+        venue=xd63,
+        title=f"Deepcoin vs Bitget Futures Fees 2026: Same Rates, Which Is Cheaper? | {config['brand']}",
+        h1="Deepcoin vs Bitget: <em>one price list, two different bills.</em>",
+        crumb="Deepcoin vs Bitget fees",
+        desc=(f"Deepcoin vs Bitget futures fees: both {pct(MAKER)} maker / {pct(TAKER)} taker. A month of trades in dollars, fee reserve, "
+              f"funding intervals, liquidation, and the rate after {rd63}% / {rg63}% rebates."),
+        lede=(f"Both charge {pct(MAKER)} to make and {pct(TAKER)} to take on USDT perpetuals. With {rd63}% back on Deepcoin and {rg63}% on Bitget, "
+              "one is cheaper on every fill. Here is by how much, and what can matter more."),
+        published="2026-12-22", modified="2026-12-22", checked="23 Nov 2026 (Bitget) · 12 Dec 2026 (Deepcoin)",
+        keyword="deepcoin vs bitget",
+        body=body63, faqs=faqs63, signup=sign63d,
+        side_big=p4d(dn_t), side_label=f"Deepcoin taker you effectively pay after the {rd63}% rebate (Bitget: {p4d(gn63_t)})",
     ))
     return out
 
