@@ -32,7 +32,7 @@ CUPS = [
                  ("4th", 0, "Apple Watch SE", "watch", 250, 5), ("5th", 0, "Apple Watch SE", "watch", 250, 5)] + [(f"{n}th", 100, None, "usdt", 0, 2) for n in range(6, 11)]),
     dict(slug="bitget", path="cup/bitget/", ex="Bitget", code="CUP-BITGET", fmt="duo", team=(2, 2), tag="Duo Cup",
          title=("Bitget", "Duo Cup."), card="Bring one friend. Pairs only.",
-         ref="https://partner.bitget.com/bg/UN4442", refnote="the Perpline Bitget link", rebate=40,
+         ref="https://www.bitget.com/expressly?vipCode=AU19EC&languageType=0", refnote="referral code AU19EC", rebate=40,
          a="#22D3E6", a2="#A5F3FC", a3="#0E7490", ink="#04141A", b2="#2563EB", b3="#14B8A6",
          places=[("1st", 4000, None, "trophy", 0, 80), ("2nd", 2000, None, "usdt", 0, 40), ("3rd", 0, "MacBook Air", "laptop", 1100, 22)]
                 + [(f"{n}th", 0, "AirPods Pro", "buds", 250, 5) for n in range(4, 7)]),

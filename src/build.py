@@ -55,8 +55,8 @@ VENUES = [
          ref="https://www.orangex.com/register?i=4htatgs2",
          note="Standard 0.02% / 0.05% perpetual rate.",
          about="OrangeX charges the common 0.02% maker / 0.05% taker rate on perpetuals. With our rebate, the taker fee you actually pay drops below most of the market."),
-    dict(slug="bitget",   name="Bitget",   maker=0.02, taker=0.06, rebate=40, code=None,
-         ref="https://partner.bitget.com/bg/UN4442",
+    dict(slug="bitget",   name="Bitget",   maker=0.02, taker=0.06, rebate=40, code="AU19EC",
+         ref="https://www.bitget.com/expressly?vipCode=AU19EC&languageType=0",
          note="Fee depends on account level; BGB holders get discounts.",
          about="Bitget is known for copy trading and a large futures market. Fees fall with account level, and holding its BGB token unlocks further discounts."),
     dict(slug="bitunix",  name="Bitunix",  maker=0.02, taker=0.06, rebate=55, code="Lbya",
@@ -1696,7 +1696,7 @@ NETWORK = ('<script src="https://chainbrief.app/network.js" data-site="perpline"
            # monthly trading event (banner, top bar, popup; off by itself outside its dates, skips /ko/) — src/season_event.py
            '<script src="https://perpline.tech/assets/event/season.js?v=6" defer></script>'
            # Binance partner banner + rotating exchange popup (skips /ko/ pages by itself) — assets/partner/promo.js
-           '<script src="https://perpline.tech/assets/partner/promo.js?v=4" data-site="perpline" data-lang="en" defer></script>')
+           '<script src="https://perpline.tech/assets/partner/promo.js?v=5" data-site="perpline" data-lang="en" defer></script>')
 AUTH = f'<script src="{CONFIG["domain"]}/auth-config.js" defer></script>'  # 회원 로그인 — auth-config.js 에 키가 없으면 아무것도 안 함
 # sign-up draw (off unless event/event-config.js says enabled — the config file alone loads, ~1 KB)
 EVENT = '<script src="' + CONFIG["domain"].split("github.io", 1)[-1] + '/event/event-config.js" defer></script>'
