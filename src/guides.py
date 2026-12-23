@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -7679,6 +7679,125 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="binance vs deepcoin",
         body=body64, faqs=faqs64, signup=sign64b,
         side_big=p4d(b_t64), side_label=f"Binance taker you effectively pay after the {rb64}% rebate (Deepcoin: {p4d(d_t64)})",
+    ))
+    # ---- OKX vs Deepcoin futures fees (2026-12-23, 서이오) ---------------------------------------------
+    # Target query: "okx vs deepcoin" / "deepcoin vs okx fees" (12/23 SERP: OKX Learn fee roundups, tradersunion Deepcoin fee page —
+    #  none works out the cost after a rebate). OpenSEO credits 28 -> keyword tools skipped.
+    # No new numbers. okx.com + deepcoin.com re-read blocked on 12/23 (fetch permission unanswered), so each fact keeps its check date:
+    #  OKX OKX_CALC (updated 26 Aug 2026, checked 20 Nov, re-confirmed 1 Dec): Lv1 0.02/0.05, contract value x contracts x price x rate.
+    #   OKX_RULES (updated 9 Sep 2026, checked 20 Nov): Regular/VIP by assets or 30d volume (better of the two), liquidation at current
+    #   taker rate. OKX_FUND (updated 28 Oct 2026, checked 20 Nov): 8h default 00/08/16 UTC, may switch to 1/2/4h, no service fee.
+    #  Deepcoin DC_CALC (updated 3 Sep 2026, checked 12 Dec): 0.02/0.06, opening fee reserved at taker rate. DC_PRO, DC_FUND (12 Dec).
+    # Result: list price -> OKX cheaper on taker (0.05 vs 0.06), maker equal. After rebate (40% / 55%) -> Deepcoin cheaper on both.
+    xo65, xd65 = V["okx"], V["deepcoin"]
+    assert (xo65["maker"], xo65["taker"]) == (O_MAKER, O_TAKER) == (0.02, 0.05), "OKX fee in VENUES no longer matches the verified numbers"
+    assert (xd65["maker"], xd65["taker"]) == (DC_MAKER, DC_TAKER) == (0.02, 0.06), "Deepcoin fee in VENUES no longer matches the verified numbers"
+    ro65, rd65 = xo65["rebate"], xd65["rebate"]
+    o_m65, o_t65 = net(O_MAKER, ro65), net(O_TAKER, ro65)
+    d_m65, d_t65 = net(DC_MAKER, rd65), net(DC_TAKER, rd65)
+    assert O_TAKER < DC_TAKER and d_t65 < o_t65 and d_m65 < o_m65, "after-rebate order changed: rewrite the prose"
+    sign65o, sign65d = link(xo65, "guide-okx-vs-deepcoin"), link(xd65, "guide-okx-vs-deepcoin")
+    def s65(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    pos65, n65 = 5000, 20
+    rows65, res65 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        ol_ = pos65 * (O_MAKER * k + O_TAKER * (2 - k)) / 100 * n65
+        dl_ = pos65 * (DC_MAKER * k + DC_TAKER * (2 - k)) / 100 * n65
+        o_ = pos65 * (o_m65 * k + o_t65 * (2 - k)) / 100 * n65
+        d_ = pos65 * (d_m65 * k + d_t65 * (2 - k)) / 100 * n65
+        res65.append((ol_, dl_, o_, d_))
+        rows65 += f"<tr><td>{h}</td><td>{s65(ol_)}</td><td>{s65(dl_)}</td><td>{s65(o_)}</td><td>{s65(d_)}</td></tr>"
+    assert all(r[0] <= r[1] and r[3] < r[2] for r in res65), "monthly winners changed: rewrite the prose"
+    assert len({round(r[2] - r[3], 2) for r in res65}) == 1, "after-rebate gap no longer equal across habits: rewrite the prose"
+    t_gap65 = pos65 * (o_t65 - d_t65) / 100
+    m_gap65 = pos65 * (o_m65 - d_m65) / 100
+    fund65 = pos65 * 0.0001
+    body65 = f"""
+<h2>The short version</h2>
+<p>Look only at the price lists and OKX wins. At its entry level (Lv1), OKX charges <b>{pct(O_MAKER)} maker and {pct(O_TAKER)} taker</b> on perpetual futures. Deepcoin lists <b>{pct(DC_MAKER)} maker and {pct(DC_TAKER)} taker</b> on its USDT-margined contracts. The maker rate is identical, and OKX charges a hundredth of a percent less every time you take liquidity.</p>
+<p>The rebate turns that around. On accounts opened through {config['brand']}, {ro65}% of your OKX futures fees and {rd65}% of your Deepcoin futures fees come back in USDT every Monday. Deepcoin's bigger share more than covers its higher list price: the taker rate you effectively pay is <b>{p4d(d_t65)}</b> on Deepcoin against <b>{p4d(o_t65)}</b> on OKX, and the maker rate is {p4d(d_m65)} against {p4d(o_m65)}. After the rebate Deepcoin is cheaper on every fill, whether you use market or limit orders.</p>
+<p>How much cheaper, and whether that should decide anything, is what the rest of this guide works out in dollars.</p>
+<p class="src">Sources: <a href="{OKX_CALC}" target="_blank" rel="noopener">How are futures trading fees calculated on OKX?</a> (updated 26 Aug 2026, checked 20 Nov 2026 and again 1 Dec 2026) and <a href="{DC_CALC}" target="_blank" rel="noopener">Deepcoin Help Center: USDT contract trading fee calculation</a> (updated 3 Sep 2026, checked 12 Dec 2026). We could not re-open either page on 23 Dec 2026, so each figure keeps the date we read it. OKX runs regional entities with their own terms; the rate in your own order panel is the one that applies to you.</p>
+
+<h2>The fee schedules side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>OKX (Lv1)</td><td>{pct(O_MAKER)}</td><td>{pct(O_TAKER)}</td><td>{ro65}%</td><td>{p4d(o_m65)}</td><td>{p4d(o_t65)}</td></tr>
+    <tr><td>Deepcoin (standard)</td><td>{pct(DC_MAKER)}</td><td>{pct(DC_TAKER)}</td><td>{rd65}%</td><td>{p4d(d_m65)}</td><td>{p4d(d_t65)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = list rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links.</p>
+<p>Both exchanges charge the fee on the full value of the position, once when you open and again when you close, and neither pays makers a negative fee at these levels. They write the formula differently. OKX multiplies contract value, number of contracts, price and fee rate. Deepcoin uses <i>contract size × number of contracts × fee rate × fill price</i>, with one BTCUSDT contract worth 0.001 BTC. Convert either into dollars and you are back at position value × rate, which is the only number you need for planning.</p>
+
+<h2>A month of trades on each exchange</h2>
+<p>Picture a trader who opens and closes a {s65(pos65)} position {n65} times in a month. That is {s65(pos65 * 2 * n65)} of volume, at the entry rates with no VIP or PRO level. The table shows the bill at list price and after each exchange's rebate, for three order habits.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>OKX list</th><th>Deepcoin list</th><th>OKX after {ro65}%</th><th>Deepcoin after {rd65}%</th></tr></thead>
+  <tbody>{rows65}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, VIP or PRO levels and promotions are not included. The table shows trading costs only, not whether any of these trades would make or lose money.</p>
+<p>The two left-hand columns come straight from the published price lists, and on them OKX looks cheaper: {s65(res65[0][1] - res65[0][0])} a month less for a market-order trader, and no difference at all for someone who only uses limit orders. The two right-hand columns are what you actually end up paying once the rebate lands. There Deepcoin comes out {s65(res65[0][2] - res65[0][3])} a month ahead, and the gap is the same whichever order habit you have, because Deepcoin's effective rate is lower by the same amount on both the maker and the taker side.</p>
+<p>Per fill, that is {s65(t_gap65)} saved on a {s65(pos65)} taker fill and {s65(m_gap65)} on a maker fill. Small numbers. The bigger saving in the table runs down each column rather than across it: switching from market orders to limit orders cuts the bill by more than half on either exchange. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains when a limit order still ends up filling as a taker.</p>
+
+<h2>Fee levels: OKX VIP and Deepcoin PRO</h2>
+<p>Both exchanges cut rates for large accounts, and they decide who counts as large in different ways. OKX splits accounts into Regular and VIP levels and, according to its fee rules, places you on whichever of two measures gives the better rate: your asset balance or your trading volume over the last 30 days, counting spot, futures, options and spreads together. Deepcoin's PRO programme is set by 30-day contract volume, needs identity verification and an application, and is reviewed by Deepcoin.</p>
+<p>For an account trading a few thousand dollars at a time, neither changes much. You will sit on OKX Lv1 or Deepcoin's standard rate, which is why the table above uses them. The rebate, on the other hand, applies from your first trade.</p>
+<p class="src">Sources: <a href="{OKX_RULES}" target="_blank" rel="noopener">OKX Trading Fee Rules FAQ</a> (updated 9 Sep 2026, checked 20 Nov 2026) and <a href="{DC_PRO}" target="_blank" rel="noopener">Deepcoin PRO</a> (checked 12 Dec 2026). Deepcoin's PRO fee table loads by script and we did not read its numbers, so none are quoted here.</p>
+
+<h2>Costs outside the fee schedule</h2>
+<ul>
+  <li><b>Fee reserve on Deepcoin.</b> When you place an order, Deepcoin sets aside the opening fee on top of your margin, calculated at the taker rate, even if the order later fills as a maker. Whatever is not used comes back once the order has fully filled. An order sized to use your whole balance can be rejected, so leave a little room.</li>
+  <li><b>Funding.</b> Holders of longs and shorts pay each other a funding fee that keeps the perpetual near the spot price. OKX exchanges it every 8 hours by default, at 00:00, 08:00 and 16:00 UTC, may switch a contract to every 1, 2 or 4 hours when its rate hits the cap or floor, and says it takes no service fee. Deepcoin sets the interval contract by contract; its API documentation shows both 8-hour and 4-hour examples. At an illustrative 0.01% rate, a {s65(pos65)} position pays or receives {s65(fund65)} each time. That goes from trader to trader, so no rebate covers it on either exchange, and if you hold for days it can easily outweigh the fee gap above.</li>
+  <li><b>Liquidation.</b> OKX's fee rules say a forced liquidation is charged at the taker rate of your current level, on top of the loss itself. We have not read a liquidation fee on Deepcoin's own pages, so we do not quote one. Either way, closing a losing position yourself before the liquidation price costs only a normal trading fee. More in <a href="crypto-liquidation-fees.html">crypto liquidation fees compared</a>.</li>
+</ul>
+<p class="src">Funding: <a href="{OKX_FUND}" target="_blank" rel="noopener">OKX perpetual funding fee mechanism</a> (updated 28 Oct 2026, checked 20 Nov 2026) and <a href="{DC_FUND}" target="_blank" rel="noopener">Deepcoin API: Get Funding Rate</a> (checked 12 Dec 2026). Liquidation: <a href="{OKX_RULES}" target="_blank" rel="noopener">OKX Trading Fee Rules FAQ</a>.</p>
+
+<h2>So which one costs less?</h2>
+<p>Through {config['brand']}, Deepcoin, by a few dollars a month at this size, on market orders and limit orders alike. Without any rebate, OKX is the cheaper of the two on taker fills and level on maker fills. That reversal is the whole story of this comparison: a higher headline fee with a larger share returned can beat a lower headline fee with a smaller one.</p>
+<p>It is not a big enough gap to pick an exchange on by itself. OKX is the larger venue, with perpetuals, dated futures and options in one account; Deepcoin is smaller. Whether either serves your country, which contracts you want to trade and how you move money in and out will matter more than {s65(res65[1][2] - res65[1][3])} a month. Choose on those, then keep your order habits cheap wherever you land. For each exchange in depth, see the <a href="okx-futures-fees.html">OKX futures fees guide</a> and the <a href="deepcoin-futures-fees.html">Deepcoin futures fees guide</a>, or compare <a href="binance-vs-deepcoin-futures-fees.html">Binance vs Deepcoin</a> and <a href="okx-vs-bitget-futures-fees.html">OKX vs Bitget</a>. Every venue we list is sorted by fee after rebate in the <a href="../index.html#venues">exchange ranking</a>, and the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a> runs your own numbers.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>OKX and Deepcoin each decide where they operate, and OKX runs separate regional entities. Read their terms for your country of residence first.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign65o}" target="_blank" rel="sponsored nofollow noopener">Sign up to OKX ({ro65}% back)</a> or <a href="{sign65d}" target="_blank" rel="sponsored nofollow noopener">sign up to Deepcoin ({rd65}% back)</a>. The referral travels with the link, so there is nothing to type. It only works for a new account. OKX step by step: <a href="okx-sign-up.html">OKX sign-up guide</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication and complete identity verification when asked. On Deepcoin you can also set an anti-phishing code under avatar → Security Settings (<a href="{DC_PHISH}" target="_blank" rel="noopener">how to set it</a>).</p></div></li>
+  <li><div><b>Copy your UID</b><p>OKX: see <a href="okx-uid.html">how to find your OKX UID</a>. Deepcoin: the help centre article "How to view my UID / invitation link" shows it under Account Settings.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "Deepcoin + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key; we will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">More: <a href="../exchanges/okx.html">OKX referral page</a> · <a href="../exchanges/deepcoin.html">Deepcoin referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Perpetual futures are leveraged, and you can lose your whole margin quickly, sometimes in a single move. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Keep leverage low, know that stops can slip, and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">OKX and Deepcoin each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs65 = [
+        ("Is OKX or Deepcoin cheaper for futures?",
+         f"At list price OKX is cheaper on taker fills, {pct(O_TAKER)} against Deepcoin's {pct(DC_TAKER)}, and both charge {pct(O_MAKER)} maker (OKX checked 20 Nov 2026, Deepcoin 12 Dec 2026). After {config['brand']}'s rebates, {ro65}% on OKX and {rd65}% on Deepcoin, Deepcoin is cheaper on both sides: {p4d(d_t65)} taker and {p4d(d_m65)} maker, against {p4d(o_t65)} and {p4d(o_m65)} on OKX."),
+        ("Why does the cheaper headline fee end up costing more?",
+         f"Because the rebate is a share of the fee you paid. {rd65}% back on a {pct(DC_TAKER)} fee leaves {p4d(d_t65)}, while {ro65}% back on a {pct(O_TAKER)} fee leaves {p4d(o_t65)}. Compare exchanges on the rate left after the rebate, not on the list price."),
+        ("Does the rebate cover funding on OKX or Deepcoin?",
+         "No. Funding passes between long and short holders, not to the exchange, so only trading fees are rebated. OKX exchanges funding every 8 hours by default; Deepcoin sets the interval per contract."),
+    ]
+    out.append(dict(
+        slug="okx-vs-deepcoin-futures-fees",
+        venue=xd65,
+        title=f"OKX vs Deepcoin Futures Fees 2026: Which Is Cheaper After Rebate? | {config['brand']}",
+        h1="OKX vs Deepcoin: <em>the lower fee isn't the lower bill.</em>",
+        crumb="OKX vs Deepcoin fees",
+        desc=(f"OKX vs Deepcoin futures fees: {pct(O_MAKER)}/{pct(O_TAKER)} vs {pct(DC_MAKER)}/{pct(DC_TAKER)}. A month of trades in dollars, "
+              f"VIP and PRO levels, funding, liquidation, and the rate after {ro65}% / {rd65}% rebates."),
+        lede=(f"OKX lists the lower taker fee. Deepcoin gives back more of what you pay. After {ro65}% and {rd65}% rebates, "
+              "the order flips. Here is the maths in dollars, and what matters more than the gap."),
+        published="2026-12-23", modified="2026-12-23", checked="20 Nov 2026 (OKX) · 12 Dec 2026 (Deepcoin)",
+        keyword="okx vs deepcoin",
+        body=body65, faqs=faqs65, signup=sign65d,
+        side_big=p4d(d_t65), side_label=f"Deepcoin taker you effectively pay after the {rd65}% rebate (OKX: {p4d(o_t65)})",
     ))
     return out
 
