@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -7558,6 +7558,127 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="deepcoin vs bitget",
         body=body63, faqs=faqs63, signup=sign63d,
         side_big=p4d(dn_t), side_label=f"Deepcoin taker you effectively pay after the {rd63}% rebate (Bitget: {p4d(gn63_t)})",
+    ))
+    # ---- Binance vs Deepcoin futures fees (2026-12-23, 서이오) ---------------------------------------------
+    # Target query: "binance vs deepcoin" / "deepcoin vs binance fees" (12/23 SERP: fxempire, coingecko, iseoptions, tradersunion,
+    #  cryptonews review, OKX Learn — none does the maths after a rebate; iseoptions is a feature list). OpenSEO credits 28 -> skipped.
+    # No new numbers. deepcoin.com help-centre re-read blocked again on 12/23 (fetch permission), so each fact keeps its check date:
+    #  Deepcoin DC_CALC (updated 3 Sep 2026, checked 12 Dec): 0.02/0.06, fee reserved at taker rate, BTCUSDT 0.001 BTC.
+    #   DC_PRO (12 Dec): KYC + application, 30d contract volume. DC_FUND (12 Dec): interval per pair (8h / 4h examples). DC_PHISH.
+    #  Binance BN_FEES (updated 1 May 2026, checked 11 Dec): Regular User example 0.02/0.05, BNB -10% on standard USDS-M fees,
+    #   BNB must sit in the USDS-M futures wallet. BN_FUND (updated 6 Mar 2026): 8h default 00/08/16 UTC, some 4h, cap/floor -> 1h.
+    #   L_BN1: insurance clearance fee on liquidation, rate on a page we could not read -> not stated.
+    # Result: taker -> Binance cheaper (0.025 vs 0.027; 0.0225 with BNB). Maker -> Deepcoin cheaper (0.009 vs 0.01), tie with BNB.
+    xb64, xd64 = V["binance"], V["deepcoin"]
+    assert (xb64["maker"], xb64["taker"]) == (BN_MAKER, BN_TAKER) == (0.02, 0.05), "Binance fee in VENUES no longer matches the verified numbers"
+    assert (xd64["maker"], xd64["taker"]) == (DC_MAKER, DC_TAKER) == (0.02, 0.06), "Deepcoin fee in VENUES no longer matches the verified numbers"
+    rb64, rd64 = xb64["rebate"], xd64["rebate"]
+    bnb64 = 1 - BN_BNB / 100
+    b_m64, b_t64 = net(BN_MAKER, rb64), net(BN_TAKER, rb64)
+    bb_m64, bb_t64 = round(BN_MAKER * bnb64 * (1 - rb64 / 100), 4), round(BN_TAKER * bnb64 * (1 - rb64 / 100), 4)
+    d_m64, d_t64 = net(DC_MAKER, rd64), net(DC_TAKER, rd64)
+    assert b_t64 < d_t64 and d_m64 < b_m64 and bb_m64 == d_m64 and bb_t64 < b_t64, "after-rebate order changed: rewrite the prose"
+    sign64b, sign64d = link(xb64, "guide-binance-vs-deepcoin"), link(xd64, "guide-binance-vs-deepcoin")
+    def s64(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    pos64, n64 = 5000, 20
+    rows64, res64 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        b_ = pos64 * (b_m64 * k + b_t64 * (2 - k)) / 100 * n64
+        bb_ = pos64 * (bb_m64 * k + bb_t64 * (2 - k)) / 100 * n64
+        d_ = pos64 * (d_m64 * k + d_t64 * (2 - k)) / 100 * n64
+        res64.append((b_, bb_, d_))
+        rows64 += f"<tr><td>{h}</td><td>{s64(b_)}</td><td>{s64(bb_)}</td><td>{s64(d_)}</td></tr>"
+    assert res64[0][0] < res64[0][2] and res64[1][0] < res64[1][2] and res64[2][2] < res64[2][0], "monthly winners changed: rewrite the prose"
+    t_gap64 = pos64 * (d_t64 - b_t64) / 100
+    m_gap64 = pos64 * (b_m64 - d_m64) / 100
+    fund64 = pos64 * 0.0001
+    body64 = f"""
+<h2>The short version</h2>
+<p>On paper Binance is the cheaper futures exchange. A regular Binance account pays <b>{pct(BN_MAKER)} maker and {pct(BN_TAKER)} taker</b> on USDⓈ-M perpetuals, while Deepcoin lists <b>{pct(DC_MAKER)} maker and {pct(DC_TAKER)} taker</b> on its USDT-margined contracts. The maker rate is the same; Binance charges less on every taker fill.</p>
+<p>Add the rebates and the picture splits in two. Through {config['brand']}, {rb64}% of your Binance futures fees and {rd64}% of your Deepcoin futures fees come back in USDT every Monday. Binance still wins on taker fills, at <b>{p4d(b_t64)}</b> against <b>{p4d(d_t64)}</b>. Deepcoin's larger rebate makes it the cheaper place to rest limit orders, at {p4d(d_m64)} against {p4d(b_m64)}, until you switch on Binance's BNB discount, which brings the maker side level.</p>
+<p>So the answer depends on how you place orders. Below, in dollars.</p>
+<p class="src">Sources: <a href="{BN_FEES}" target="_blank" rel="noopener">Binance Futures Fee Structure &amp; Fee Calculations</a> (updated 1 May 2026, checked 11 Dec 2026) and <a href="{DC_CALC}" target="_blank" rel="noopener">Deepcoin Help Center: USDT contract trading fee calculation</a> (updated 3 Sep 2026, checked 12 Dec 2026). Binance labels its rates as a worked example for a regular user and keeps the live table on a separate page. We could not re-open either exchange's pages on 23 Dec 2026, so each figure keeps the date we read it. Your own order panel is the final word.</p>
+
+<h2>The fee schedules side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>Binance (regular)</td><td>{pct(BN_MAKER)}</td><td>{pct(BN_TAKER)}</td><td>{rb64}%</td><td>{p4d(b_m64)}</td><td>{p4d(b_t64)}</td></tr>
+    <tr><td>Binance, fees paid in BNB</td><td>{p4d(BN_MAKER * bnb64)}</td><td>{p4d(BN_TAKER * bnb64)}</td><td>{rb64}%</td><td>{p4d(bb_m64)}</td><td>{p4d(bb_t64)}</td></tr>
+    <tr><td>Deepcoin (standard)</td><td>{pct(DC_MAKER)}</td><td>{pct(DC_TAKER)}</td><td>{rd64}%</td><td>{p4d(d_m64)}</td><td>{p4d(d_t64)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = rate paid × (1 − rebate share). The BNB row applies Binance's {BN_BNB}% discount on standard USDⓈ-M futures fees; the rebate is a share of the fee you actually paid, so it is calculated on the discounted fee. Rebate shares are {config['brand']}'s current terms for new accounts opened through our links.</p>
+<p>Both exchanges charge the fee on the full value of the position, on the way in and again on the way out, and neither pays makers a negative fee at these levels. Binance states it as notional value times the fee rate. Deepcoin counts in contracts, <i>contract size × number of contracts × fee rate × fill price</i>, with one BTCUSDT contract worth 0.001 BTC. Turn the contracts into dollars and the two formulas are the same thing.</p>
+
+<h2>A month of trades on each exchange</h2>
+<p>Take a trader who opens and closes a {s64(pos64)} position {n64} times in a month: {s64(pos64 * 2 * n64)} of volume, priced at the standard rates with no VIP or PRO tier. Here is what each account costs after the rebate, for three order habits.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Binance after {rb64}%</th><th>Binance + BNB after {rb64}%</th><th>Deepcoin after {rd64}%</th></tr></thead>
+  <tbody>{rows64}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, VIP or PRO tiers and promotions are not included. The table shows costs only, not whether any of these trades would make or lose money.</p>
+<p>Read it row by row. If you trade with market orders, Binance is cheaper by {s64(res64[0][2] - res64[0][0])} a month on this pattern, or {s64(res64[0][2] - res64[0][1])} with BNB. On the most common habit, a limit order in and a market order or stop out, Binance is still ahead, by {s64(res64[1][2] - res64[1][0])}. Only a trader who gets filled as a maker on both legs pays less on Deepcoin, by {s64(res64[2][0] - res64[2][2])} a month, and the BNB discount wipes out even that.</p>
+<p>Per fill the gaps are small: {s64(t_gap64)} on a {s64(pos64)} taker fill in Binance's favour, {s64(m_gap64)} on a maker fill in Deepcoin's. The bigger swing in the table is down each column. Moving from market orders to limit orders cuts the bill by more than half on either exchange. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains when a limit order still fills as a taker.</p>
+
+<h2>The BNB discount: worth it?</h2>
+<p>Binance takes {BN_BNB}% off standard USDⓈ-M futures fees when they are paid in BNB. The BNB has to sit in your USDⓈ-M futures wallet, not in spot, and the balance has to cover the fee; otherwise the fee is charged in USDT at the full rate. Deepcoin has no equivalent discount that we have confirmed on its own pages.</p>
+<p>On this trader's pattern the discount is worth {s64(res64[1][0] - res64[1][1])} a month on the limit-in, market-out habit. Holding BNB means holding a volatile coin whose price can move by more than that in an hour, so keep the buffer small. The <a href="binance-futures-fees.html">Binance futures fees guide</a> covers how to switch it on.</p>
+<p class="src">Source: <a href="{BN_FEES}" target="_blank" rel="noopener">Binance Futures Fee Structure &amp; Fee Calculations</a>, checked 11 Dec 2026.</p>
+
+<h2>Costs outside the fee schedule</h2>
+<ul>
+  <li><b>Fee reserve on Deepcoin.</b> When you place an order, Deepcoin sets aside the opening fee on top of your margin, at the taker rate, even if the order later fills as a maker. The unused part comes back once the order has fully filled. An order sized to use every dollar of your balance can be rejected, so leave a small buffer.</li>
+  <li><b>Funding.</b> Longs and shorts pay each other a funding fee that keeps the perpetual near the spot price. Binance settles every 8 hours by default, at 00:00, 08:00 and 16:00 UTC, with some contracts on 4 hours and a move to hourly when a contract's funding hits its cap or floor. Deepcoin sets the interval per contract and its API documentation shows both 8-hour and 4-hour examples. At an illustrative 0.01%, a {s64(pos64)} position pays or receives {s64(fund64)} per settlement. Funding goes from trader to trader, so no rebate covers it on either exchange.</li>
+  <li><b>Liquidation.</b> Binance charges an insurance clearance fee when it force-closes a position, at a rate set per contract on a page we could not read, so we do not quote one. We have not read a liquidation fee on Deepcoin's own pages either. Neither is free. Closing a losing position yourself costs a normal trading fee instead. See <a href="crypto-liquidation-fees.html">crypto liquidation fees compared</a>.</li>
+</ul>
+<p class="src">Funding: <a href="{BN_FUND}" target="_blank" rel="noopener">Introduction to Binance Futures Funding Rates</a> (updated 6 Mar 2026) and <a href="{DC_FUND}" target="_blank" rel="noopener">Deepcoin API: Get Funding Rate</a>. Liquidation: <a href="{L_BN1}" target="_blank" rel="noopener">What Fees are Generated in Binance Futures Trading?</a> All checked 11–12 Dec 2026.</p>
+
+<h2>So which one costs less?</h2>
+<p>For most retail traders, Binance. Market orders, stops and liquidations all fill as taker, and on taker fills Binance is cheaper both at list price and after the rebate. If almost every order you place rests on the book and fills as a maker, Deepcoin's {rd64}% rebate makes it slightly cheaper, unless you pay Binance fees in BNB, which levels the maker side.</p>
+<p>The differences are a few dollars a month at this size. Availability in your country, the contracts each exchange lists and how you get money in and out will usually matter more. Pick the exchange that suits you on those, then use cheaper order habits on whichever you choose. For each exchange in depth, read the <a href="binance-futures-fees.html">Binance futures fees guide</a> and the <a href="deepcoin-futures-fees.html">Deepcoin futures fees guide</a>, or see <a href="deepcoin-vs-bitget-futures-fees.html">Deepcoin vs Bitget</a> and <a href="binance-vs-okx-futures-fees.html">Binance vs OKX</a>. Every venue we list is sorted by fee after rebate in the <a href="../index.html#venues">exchange ranking</a>, and the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a> runs your own numbers.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>Binance and Deepcoin each decide where they operate. Read their terms for your country of residence first.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign64b}" target="_blank" rel="sponsored nofollow noopener">Sign up to Binance ({rb64}% back)</a> or <a href="{sign64d}" target="_blank" rel="sponsored nofollow noopener">sign up to Deepcoin ({rd64}% back)</a>. The referral travels with the link, so there is no code to type. It only works for a new account. Binance step by step: <a href="binance-sign-up.html">Binance sign-up guide</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication and complete identity verification when asked. On Deepcoin you can also set an anti-phishing code under avatar → Security Settings (<a href="{DC_PHISH}" target="_blank" rel="noopener">how to set it</a>).</p></div></li>
+  <li><div><b>Copy your UID</b><p>Binance: see <a href="binance-uid.html">how to find your Binance UID</a>. Deepcoin: the help centre article "How to view my UID / invitation link" shows it under Account Settings.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "Binance + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key; we will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">More: <a href="../exchanges/binance.html">Binance referral page</a> · <a href="../exchanges/deepcoin.html">Deepcoin referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Perpetual futures are leveraged, and you can lose your whole margin quickly, sometimes in a single move. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Keep leverage low, know that stops can slip, and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Binance and Deepcoin each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price, including BNB's. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs64 = [
+        ("Is Binance or Deepcoin cheaper for futures?",
+         f"At list price Binance is cheaper on taker fills: {pct(BN_TAKER)} against Deepcoin's {pct(DC_TAKER)}, with {pct(BN_MAKER)} maker on both (Binance checked 11 Dec 2026, Deepcoin 12 Dec 2026). After {config['brand']}'s rebates, {rb64}% on Binance and {rd64}% on Deepcoin, Binance's effective taker rate is {p4d(b_t64)} against {p4d(d_t64)}, while Deepcoin's effective maker rate is lower, {p4d(d_m64)} against {p4d(b_m64)}."),
+        ("Does the BNB discount work together with the rebate?",
+         f"Yes. Binance takes {BN_BNB}% off standard USDⓈ-M futures fees paid in BNB held in the futures wallet, and the rebate is a share of the fee you actually paid. With both, the effective Binance rate is {p4d(bb_m64)} maker and {p4d(bb_t64)} taker."),
+        ("Does the rebate cover funding on Binance or Deepcoin?",
+         "No. Funding passes between long and short holders, not to the exchange, so only trading fees are rebated. Binance settles every 8 hours by default; Deepcoin sets the interval per contract."),
+    ]
+    out.append(dict(
+        slug="binance-vs-deepcoin-futures-fees",
+        venue=xb64,
+        title=f"Binance vs Deepcoin Futures Fees 2026: Which Is Cheaper After Rebate? | {config['brand']}",
+        h1="Binance vs Deepcoin: <em>it depends how you fill.</em>",
+        crumb="Binance vs Deepcoin fees",
+        desc=(f"Binance vs Deepcoin futures fees: {pct(BN_MAKER)}/{pct(BN_TAKER)} vs {pct(DC_MAKER)}/{pct(DC_TAKER)}. A month of trades in dollars, "
+              f"the BNB discount, funding, and the rate after {rb64}% / {rd64}% rebates."),
+        lede=(f"Binance charges less to take, Deepcoin gives more back. After {rb64}% and {rd64}% rebates, one wins on market orders "
+              "and the other on resting limit orders. Here is the maths in dollars."),
+        published="2026-12-23", modified="2026-12-23", checked="11 Dec 2026 (Binance) · 12 Dec 2026 (Deepcoin)",
+        keyword="binance vs deepcoin",
+        body=body64, faqs=faqs64, signup=sign64b,
+        side_big=p4d(b_t64), side_label=f"Binance taker you effectively pay after the {rb64}% rebate (Deepcoin: {p4d(d_t64)})",
     ))
     return out
 
