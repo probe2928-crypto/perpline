@@ -127,6 +127,10 @@
 2026-12-22 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음, 클라우드 실행) → 못 올림. 대기 1·4~12 보관
 2026-12-22 | 숫자(Savri 7일, 12/15~12/20 완료일 6일 관측) | - | - | 방문 42·페이지뷰 46·이탈 40(95.2%) · 가입 클릭 목표 7일 2(30일 9, 신규 첫 발생 아님) · 페이백 신청 클릭 7일 0 · 유입(referrer 7일): direct 40·producthunt 2·perpline.tech 2 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · ⚠ Savri 통계 조회는 12/30까지만 가능
 
+2026-12-23 | X 예약 점검 | 예약 보류 | - | 12/23~12/30 예약 큐 0건(V·W·X·Y·Z·U는 2027-01-02~01-07 scheduled 유지, 12/11 T 이후 신규 게시 없음). Typefully 확인: publishing_quota used 10·remaining 0, 리셋 2027-01-01 00:00 KST → 새 예약 안 만듦(만들면 error). 1/1 이후 대기 12·13으로 채움. 새 글 대기 13(Binance vs Deepcoin) 저장
+2026-12-23 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음, 클라우드 실행) → 못 올림. 대기 1·4~13 보관
+2026-12-23 | 숫자(Savri 7일, 12/16~12/21 완료일 6일 관측) | - | - | 방문 44·페이지뷰 53·이탈 42(95.5%) · 가입 클릭 목표 7일 2(경로 /_evt/signup_click/alphax 1 등, 새 발생 아님·페이백 신청 클릭 0) · 유입(referrer 7일): direct 41·producthunt 3·perpline.tech 2 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · ⚠ Savri 통계 조회는 12/30까지만 가능
+
 ## 대기 글 (브라우저 연결되면 채널당 하루 1건씩 게시)
 공통 규칙(12/10 추가): 예약 전 모든 트윗을 URL=23자로 환산해 280자 이하인지 검사한다(S·M 3번 트윗이 284·초과로 실패한 전례). 링크·면책 든 마지막 트윗이 가장 길어지기 쉬우니 275자 안쪽으로 쓴다.
 공통: 광고 문구·수익 약속·가격 예측 금지. 마지막 줄에만 링크. utm_source는 게시 채널명으로 교체.
@@ -336,3 +340,22 @@ A rebate, if you have one, is paid on the fees you actually paid. A 55% rebate w
 
 Not available in South Korea or the US. Leveraged trading can lose all your margin.
 https://perpline.tech/guides/deepcoin-futures-fees.html?utm_source=x
+
+
+### 대기 13 — X / 텔레그램용 (가이드: binance-vs-deepcoin-futures-fees) · 12/23 작성 · 트윗 209/257/248자(URL 23자 환산) · 가이드 표(Binance 0.02/0.05% 리베이트 50%, Deepcoin 0.02/0.06% 55%, $5,000×20회)와 대조
+Binance vs Deepcoin futures fees, in dollars instead of percentages.
+
+Example: a $5,000 position opened and closed 20 times a month. Binance lists 0.02% maker / 0.05% taker; Deepcoin lists 0.02% / 0.06%. (1/3)
+
+Monthly fee bill after each exchange's rebate (Binance 50%, Deepcoin 55%):
+
+Market in, market out: $50 vs $54
+Limit in, market out: $35 vs $36
+Limit in, limit out: $20 vs $18
+
+Binance is cheaper when you take; Deepcoin is cheaper when you rest orders. (2/3)
+
+The gap is $1 to $4 a month. Pick by how you fill orders, not by the rebate headline. Both can change rates, so check your own order panel.
+
+Not available in South Korea or the US. Leveraged trading can lose all your margin.
+https://perpline.tech/guides/binance-vs-deepcoin-futures-fees.html?utm_source=x
