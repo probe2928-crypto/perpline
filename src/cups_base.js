@@ -17,8 +17,10 @@ function cu(el){var to=+el.dataset.count,pre=el.dataset.pre||'',suf=el.dataset.s
  (function f(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/1600),v=Math.round(to*(1-Math.pow(1-p,3)));el.innerHTML=pre+v.toLocaleString('en-US')+suf;if(p<1)requestAnimationFrame(f);})(performance.now());}
 if(fine&&!RM){document.querySelectorAll('.tile').forEach(function(t){t.addEventListener('mousemove',function(e){var r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;t.style.setProperty('--mx',x*100+'%');t.style.setProperty('--my',y*100+'%');t.style.transform='perspective(900px) rotateX('+((.5-y)*6)+'deg) rotateY('+((x-.5)*8)+'deg)';});t.addEventListener('mouseleave',function(){t.style.transform='';});});
  document.querySelectorAll('.yb').forEach(function(b){b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.15)+'px,'+((e.clientY-r.top-r.height/2)*.25)+'px)';});b.addEventListener('mouseleave',function(){b.style.transform='';});});
- var st=document.querySelector('.cstage');if(st)document.querySelector('.ch').addEventListener('mousemove',function(e){var x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;st.style.transform='translate('+x*-18+'px,'+y*-18+'px)';});}
+ }
 var cp=document.getElementById('cpy');if(cp)cp.addEventListener('click',function(){var t=document.getElementById('tmpl').innerText;try{navigator.clipboard.writeText(t);cp.textContent='Copied ✓';setTimeout(function(){cp.textContent='Copy message'},1800);}catch(e){}});
 
 if(C.heats){var now=Date.now();document.querySelectorAll('.heat').forEach(function(h,k){var a=Date.parse(C.heats[k][0]+'T00:00:00Z'),b=Date.parse(C.heats[k][1]+'T00:00:00Z'),st=h.querySelector('.st'),p=now<a?0:now>=b?100:(now-a)/(b-a)*100;h.querySelector('.tl').style.setProperty('--p',p+'%');if(now>=b){st.textContent='Finished';}else if(now>=a){st.textContent='Live now';st.classList.add('live');}});}
+
+var ch=document.querySelector('.ch');if(ch&&fine&&!RM)ch.addEventListener('mousemove',function(e){var r=ch.getBoundingClientRect();ch.style.setProperty('--sx',(e.clientX-r.left)+'px');ch.style.setProperty('--sy',(e.clientY-r.top)+'px');});
 })();

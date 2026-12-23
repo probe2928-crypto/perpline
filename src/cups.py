@@ -91,6 +91,23 @@ def unit(c):
 
 
 CSS = open(__file__.replace("cups.py", "cups_base.css")).read() + r"""
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes ang{to{--ang:360deg}}
+.tile:after,.sc:after,.heat:after,.mile:after,.cs .wrap>div:after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;background:conic-gradient(from var(--ang),transparent 0 55%,var(--c,var(--a)) 72%,var(--a2) 78%,transparent 92%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:ang 5s linear infinite;opacity:0;transition:opacity .5s}
+.tile:hover:after,.sc:hover:after,.heat:hover:after,.mile:hover:after,.tile.big:after,.sc.me:after,.cs .wrap>div:hover:after{opacity:1}
+.cs .wrap>div{position:relative}
+.cstage .gl{position:absolute;inset:-18%;z-index:2;-webkit-mask-image:radial-gradient(closest-side,#000 72%,transparent 100%);mask-image:radial-gradient(closest-side,#000 72%,transparent 100%)}
+.cstage .gl canvas{width:100%!important;height:100%!important;display:block}
+.cstage.gl-on .trophy,.cstage.gl-on .orbit,.cstage.gl-on .glow{display:none}
+.cstage.gl-on .ring{opacity:.55}
+.hubstage{max-width:640px}
+.live{display:inline-flex;align-items:center;gap:8px;margin-left:12px;padding:5px 10px;border-radius:99px;background:color-mix(in srgb,var(--a) 14%,transparent);color:var(--a);font-size:10.5px;letter-spacing:.2em}
+.live:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--a);box-shadow:0 0 0 0 var(--a);animation:ping 1.6s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--a) 70%,transparent)}100%{box-shadow:0 0 0 10px transparent}}
+.ch h1 .ln:first-child span{background:linear-gradient(180deg,#fff 30%,#bdb6a3);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ch .spot{z-index:0;position:absolute;inset:0;pointer-events:none;background:radial-gradient(600px circle at var(--sx,70%) var(--sy,30%),color-mix(in srgb,var(--a) 12%,transparent),transparent 60%);transition:background .2s}
+@media (prefers-reduced-motion:reduce){.tile:after,.sc:after,.heat:after,.mile:after{animation:none}}
+
 .heats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:44px}
 @media (max-width:1000px){.heats{grid-template-columns:1fr 1fr}}@media (max-width:600px){.heats{grid-template-columns:1fr}}
 .heat{position:relative;border-radius:24px;padding:24px;background:#121115;border:1px solid var(--ln);overflow:hidden}
@@ -297,16 +314,16 @@ def build_cup(c, head, header, footer, esc, common_js, config, tg_dm, fab, logo)
             "Not open to residents of Korea or the United States."]
     data = dict(start=START, end=END, dot=c["a"], heats=[["2027-01-01", "2027-01-08"], ["2027-01-08", "2027-01-15"], ["2027-01-15", "2027-01-22"], ["2027-01-22", "2027-02-01"]] if fmt == "heats" else None)
     body = f"""<!--BODY-->{header(pre)}<main class="cu" style="{theme(c)}">
-<section class="ch"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><div class="grid"></div><canvas aria-hidden="true"></canvas><div class="wrap">
+<section class="ch"><span class="spot"></span><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><div class="grid"></div><canvas aria-hidden="true"></canvas><div class="wrap">
  <div>
-  <span class="k fi"><i></i>{MONTH} · {c['ex']} Futures · {c['tag']}</span>
+  <span class="k fi"><i></i>{MONTH} · {c['ex']} Futures · {c['tag']}<span class="live">Registration open</span></span>
   <h1><span class="ln"><span>{esc(c['title'][0])}</span></span><span class="ln"><span>{esc(c['title'][1])}</span></span></h1>
   <div class="champ fi">{icon('trophy')}<div>{champ}</div></div>
   <p class="lede fi">{lede}</p>
   <div class="crow fi"><div><div class="cd-l" id="cdL">Cup starts in</div><div class="cd" id="cd"></div></div>
   <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="yb" href="{c['ref']}" target="_blank" rel="sponsored noopener" data-place="cup_{c['slug']}_hero">Open {c['ex']} account →</a><a class="yb ln" href="#join">How to enter</a></div></div>
  </div>
- <div class="cstage fi" aria-hidden="true" style="animation-delay:.3s"><span class="glow"></span><span class="ring"></span><span class="ring r2"></span>{TROPHY}<div class="orbit"><i>T</i><i>T</i><i>T</i></div></div>
+ <div class="cstage fi" aria-hidden="true" style="animation-delay:.3s"><span class="glow"></span><span class="ring"></span><span class="ring r2"></span>{TROPHY}<div class="orbit"><i>T</i><i>T</i><i>T</i></div><div class="gl" data-mode="single" data-accent="{c['a']}"></div></div>
 </div></section>
 <div class="cmq" aria-hidden="true"><div class="t">{mq}</div></div>
 <div class="cmq mq2" aria-hidden="true"><div class="t">{mq}</div></div>
@@ -339,7 +356,7 @@ def build_cup(c, head, header, footer, esc, common_js, config, tg_dm, fab, logo)
   {_rules(c, config, tg_dm, esc)}
   <p class="fine">Cup ID cup-2027-01-{c['slug']}. Join <a href="{config['telegram_group_url']}" target="_blank" rel="noopener">{esc(config['telegram_group_name'])}</a> on Telegram for standings updates.</p>
 </div></section>
-</main>{footer(pre)}{fab}<script>{common_js}btcPill();</script><script>window.__CUP={json.dumps(data)};{JS}</script>"""
+</main>{footer(pre)}{fab}<script>{common_js}btcPill();</script><script src="{pre}assets/cups/three.min.js" defer></script><script src="{pre}assets/cups/room-env.js" defer></script><script src="{pre}assets/cups/cups3d.js?v=3" defer></script><script>window.__CUP={json.dumps(data)};{JS}</script>"""
     title = f"{c['ex']} {c['tag']}: {tt} top prize, {MONTH} | {config['brand']}"
     desc = f"{MONTH} {c['tag'].lower()} on {c['ex']} Futures by Perpline: {P:,} USDT in prizes, top prize {tt}. Sign up through Perpline and register on Telegram."
     return head(title, desc, pre + c["path"]) + f"<style>{CSS}</style>" + body
@@ -357,16 +374,16 @@ def build_hub(head, header, footer, esc, common_js, config, tg_dm, fab, logo):
     data = dict(start=START, end=END, dot="#F0B90B")
     y = CUPS[0]
     body = f"""<!--BODY-->{header(pre)}<main class="cu" style="{theme(y)};--b2:#22D3E6;--b3:#FF8A1F">
-<section class="ch"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><div class="grid"></div><canvas aria-hidden="true"></canvas><div class="wrap">
+<section class="ch"><span class="spot"></span><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><div class="grid"></div><canvas aria-hidden="true"></canvas><div class="wrap">
  <div>
-  <span class="k fi"><i></i>{MONTH} · 6 exchanges · 6 formats</span>
+  <span class="k fi"><i></i>{MONTH} · 6 exchanges · 6 formats<span class="live">Registration open</span></span>
   <h1><span class="ln"><span>The Cup</span></span><span class="ln"><span>Series.</span></span></h1>
   <div class="champ fi">{icon('trophy')}<div><b>{T:,} USDT</b><small>in cash and gifts across six cups</small></div></div>
   <p class="lede fi">One month, six trading cups: a team cup on Binance, a solo sprint on OKX, a duo cup on Bitget, weekly heats on Gate, a newcomer cup on Bitunix and a squad cup on BloFin. Enter one or all six.</p>
   <div class="crow fi"><div><div class="cd-l" id="cdL">Cups start in</div><div class="cd" id="cd"></div></div>
   <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="yb" href="#cups">Pick your cup ↓</a><a class="yb ln" href="{tg_dm}" target="_blank" rel="noopener">Ask on Telegram</a></div></div>
  </div>
- <div class="cstage fi" aria-hidden="true" style="animation-delay:.3s"><span class="glow"></span><span class="ring"></span><span class="ring r2"></span>{TROPHY}<div class="orbit"><i>T</i><i>T</i><i>T</i></div></div>
+ <div class="cstage hubstage fi" aria-hidden="true" style="animation-delay:.3s"><span class="glow"></span><span class="ring"></span><span class="ring r2"></span>{TROPHY}<div class="orbit"><i>T</i><i>T</i><i>T</i></div><div class="gl" data-mode="ring" data-accent="#F0B90B" data-colors="{','.join(o['a'] for o in CUPS)}"></div></div>
 </div></section>
 <div class="cmq" aria-hidden="true"><div class="t">{''.join(f'<span>{o["ex"]} {o["tag"]}</span>' for o in CUPS) * 2}</div></div>
 <section class="series" id="cups" style="border-top:0"><div class="wrap">
@@ -383,7 +400,7 @@ def build_hub(head, header, footer, esc, common_js, config, tg_dm, fab, logo):
    <div class="rv" style="--i:3"><b>04</b><h3>Get paid</h3><p>USDT {PAYOUT}; gifts ship within 30 days. Not open to Korea or US residents.</p></div>
   </div>
 </div></section>
-</main>{footer(pre)}{fab}<script>{common_js}btcPill();</script><script>window.__CUP={json.dumps(data)};{JS}</script>"""
+</main>{footer(pre)}{fab}<script>{common_js}btcPill();</script><script src="{pre}assets/cups/three.min.js" defer></script><script src="{pre}assets/cups/room-env.js" defer></script><script src="{pre}assets/cups/cups3d.js?v=3" defer></script><script>window.__CUP={json.dumps(data)};{JS}</script>"""
     title = f"{MONTH} Cup Series: six trading cups, {T:,} USDT in prizes | {config['brand']}"
     desc = f"Six January trading cups on Binance, OKX, Bitget, Gate, Bitunix and BloFin: {T:,} USDT in cash and gifts. Sign up through Perpline and register on Telegram."
     return head(title, desc, pre + "cups/") + f"<style>{CSS}</style>" + body
