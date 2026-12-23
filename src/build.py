@@ -1694,7 +1694,7 @@ def growth_kit():
 
 NETWORK = ('<script src="https://chainbrief.app/network.js" data-site="perpline" defer></script>'
            # monthly trading event (banner, top bar, popup; off by itself outside its dates, skips /ko/) — src/season_event.py
-           '<script src="https://perpline.tech/assets/event/season.js?v=3" defer></script>'
+           '<script src="https://perpline.tech/assets/event/season.js?v=4" defer></script>'
            # Binance partner banner + rotating exchange popup (skips /ko/ pages by itself) — assets/partner/promo.js
            '<script src="https://perpline.tech/assets/partner/promo.js?v=4" data-site="perpline" data-lang="en" defer></script>')
 AUTH = f'<script src="{CONFIG["domain"]}/auth-config.js" defer></script>'  # 회원 로그인 — auth-config.js 에 키가 없으면 아무것도 안 함
@@ -1800,6 +1800,10 @@ def build():
     def _logo_src(v):
         m = _re.search(r'src="([^"]+)"', logo(dict(slug=v["slug"], name=v["name"]), CONFIG["domain"] + "/", "x"))
         return m.group(1) if m else ""
+    # 세준 지시 2026-12-23: 1월 바이낸스 팀 트레이딩 컵 (상금 약 30k) — src/cup_page.py
+    from cup_page import build_cup_page, CUP
+    (OUT / CUP["path"]).mkdir(parents=True, exist_ok=True)
+    (OUT / CUP["path"] / "index.html").write_text(full_doc(build_cup_page(head, header, footer, esc, COMMON_JS, CONFIG, TG_DM, FAB)), encoding="utf-8")
     (OUT / "assets" / "event").mkdir(parents=True, exist_ok=True)
     (OUT / "assets" / "event" / "season.js").write_text(season_js(CONFIG, TG_DM, _logo_src), encoding="utf-8")
     lp = full_doc(build_landing())

@@ -529,7 +529,10 @@ var st=document.createElement('style');st.textContent=css;document.head.appendCh
 var U=D.url;
 // 1) slim bar under the header, every page (closable for a day)
 if(!onPage&&ls('pls_bar_'+D.id)!==new Date().toDateString()){
- var bar=h('<div class="pls pls-bar" role="region" aria-label="Holiday event"><div class="in"><span>&#10022; Holiday Volume Event · '+D.short+': up to <b>$'+best+' per 1M USDT</b> traded on 4 exchanges, max '+D.cap.toLocaleString('en-US')+' USDT each</span><a class="go" href="'+U+'" data-place="xmas_bar">See the event</a></div><button type="button" aria-label="Close">&times;</button></div>');
+ var CU=D.url.replace(/xmas\/$/,'cup/'),m1='<span>&#10022; Holiday Volume Event · '+D.short+': up to <b>$'+best+' per 1M USDT</b> traded on 4 exchanges, max '+D.cap.toLocaleString('en-US')+' USDT each</span><a class="go" href="'+U+'" data-place="xmas_bar">See the event</a>',
+ m2='<span>&#9733; January Trading Cup on Binance Futures: <b>30,100 USDT</b> prize pool, <b>20,000 USDT</b> to the winning team</span><a class="go" href="'+CU+'" data-place="cup_bar">Enter your team</a>';
+ var bar=h('<div class="pls pls-bar" role="region" aria-label="Events"><div class="in">'+m1+'</div><button type="button" aria-label="Close">&times;</button></div>');
+ var bi=0,bin=bar.querySelector('.in');if(!/\/cup\//.test(location.pathname))setInterval(function(){bi^=1;bin.style.opacity=0;setTimeout(function(){bin.innerHTML=bi?m2:m1;bin.style.opacity=1;},300);},6000);bin.style.transition='opacity .3s';
  var hd=document.querySelector('header.top');if(hd&&hd.parentNode)hd.parentNode.insertBefore(bar,hd.nextSibling);else document.body.insertBefore(bar,document.body.firstChild);
  bar.querySelector('button').onclick=function(){bar.remove();ls('pls_bar_'+D.id,new Date().toDateString());};
 }
