@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -8052,6 +8052,126 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="bingx vs deepcoin",
         body=body67, faqs=faqs67, signup=sign67d,
         side_big=p67(d_t67), side_label=f"Deepcoin taker you effectively pay after the {rd67}% rebate (BingX after {rb67}%: {p67(b_t67)})",
+    ))
+    # ---- BloFin vs Deepcoin futures fees (2026-12-24 저녁, 서이오) -----------------------------------------
+    # Target query: "blofin vs deepcoin" / "deepcoin vs blofin fees". OpenSEO credits 28 on 12/24 (<100) -> keyword tools skipped.
+    #  12/24 SERP: iseoptions stub, bitdegree "at a glance" card, exchange reviews; none works out that the two cost exactly
+    #  the same at entry level and what then separates them.
+    # No new numbers. 12/24 evening re-reads of blofin.com/en/fees, Deepcoin article 114 and BloFin Academy were refused again
+    #  (fetch permission unanswered), so every fact keeps the date it was read:
+    #  BloFin BF_FEES / BF_CALC / BF_ACAD (checked 12 Dec 2026): Regular 0.02/0.06; VIP1 0.006/0.05 at 10M futures OR 1M spot OR
+    #   50K assets; fee = notional x rate, leverage does not change it; funding 00/08/16 UTC+8, none if closed before settlement.
+    #   BS_ACAD (13 Dec): UID under username (Account & Security), app: tap BloFin logo; restricted locations incl. US.
+    #   BS_KYC (FAQ 6 Mar 2026, checked 13 Dec): Lv0 20,000 USDT / 24h withdrawal, Lv1 1,000,000, Lv2 2,000,000; futures "No limit".
+    #   L_BF2 (FAQ updated 14 Jul 2026, read 21 Dec): a liquidation fee is mentioned, no rate; mark price.
+    #  Deepcoin DC_CALC (updated 3 Sep 2026, checked 12 Dec): 0.02/0.06, opening fee reserved at taker rate, both fees positive.
+    #   DC_PRO, DC_FUND (4h / 8h examples), DC_PHISH (12 Dec). Deepcoin liquidation fee and withdrawal limits: not read -> not stated.
+    # Result: identical list price and identical 55% rebate -> identical effective rate. The page is about what else differs.
+    xf68, xd68 = V["blofin"], V["deepcoin"]
+    assert (xf68["maker"], xf68["taker"]) == (BF_MAKER, BF_TAKER) == (0.02, 0.06), "BloFin fee in VENUES no longer matches the verified numbers"
+    assert (xd68["maker"], xd68["taker"]) == (DC_MAKER, DC_TAKER) == (0.02, 0.06), "Deepcoin fee in VENUES no longer matches the verified numbers"
+    rf68, rd68 = xf68["rebate"], xd68["rebate"]
+    assert rf68 == rd68, "rebate shares differ now: the 'identical after rebate' prose must be rewritten"
+    r68 = rf68
+    F1_MAKER, F1_TAKER = 0.006, 0.05     # BloFin VIP 1 (BF_FEES, checked 12 Dec 2026)
+    e_m68, e_t68 = net(BF_MAKER, r68), net(BF_TAKER, r68)
+    e1_m68, e1_t68 = net(F1_MAKER, r68), net(F1_TAKER, r68)
+    sign68f, sign68d = link(xf68, "guide-blofin-vs-deepcoin"), link(xd68, "guide-blofin-vs-deepcoin")
+    def s68(x):
+        x = round(x + 1e-9, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p68(x): return f"{round(x, 6):.4f}".rstrip("0").rstrip(".") + "%"
+    pos68, n68 = 5000, 20
+    rows68, res68 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        lst = pos68 * (BF_MAKER * k + BF_TAKER * (2 - k)) / 100 * n68      # identical on both at entry level
+        aft = lst * (1 - r68 / 100)
+        res68.append((lst, aft))
+        rows68 += f"<tr><td>{h}</td><td>{s68(lst)}</td><td>{s68(lst - aft)}</td><td><b>{s68(aft)}</b></td></tr>"
+    vol68 = pos68 * 2 * n68
+    # funding illustration: 3-day hold, illustrative 0.01% per settlement
+    days68, fr68 = 3, 0.01
+    set_f68, set_d4 = 3 * days68, 6 * days68
+    fund_one68 = pos68 * fr68 / 100
+    body68 = f"""
+<h2>The short version</h2>
+<p>This one is a dead heat on fees. A regular BloFin account and a standard Deepcoin account pay exactly the same for USDT-margined perpetual futures: <b>{pct(BF_MAKER)} when your order rests on the book and {pct(BF_TAKER)} when it takes liquidity</b>. Neither pays makers a negative fee. Through {config['brand']} the rebate is the same on both too, {r68}% of your futures fees back in USDT every Monday, which leaves an effective <b>{p68(e_t68)} taker and {p68(e_m68)} maker</b> on either exchange.</p>
+<p>So if you came here to find the cheaper exchange, the answer is that there is not one at entry level. What does differ is how often funding is charged, how each exchange handles money you set aside for an order, how you reach a lower tier, and what verification unlocks. Those are the things worth reading about below.</p>
+<p class="src">Sources: <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin Fee Schedule</a> (checked 12 Dec 2026) and <a href="{DC_CALC}" target="_blank" rel="noopener">Deepcoin Help Center: USDT contract trading fee calculation</a> (updated 3 Sep 2026, checked 12 Dec 2026). We could not re-open either page on 24 Dec 2026, so each figure keeps the date we read it. The rate in your own order panel is the one that applies.</p>
+
+<h2>Fees side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>BloFin (Regular)</td><td>{pct(BF_MAKER)}</td><td>{pct(BF_TAKER)}</td><td>{rf68}%</td><td>{p68(e_m68)}</td><td>{p68(e_t68)}</td></tr>
+    <tr><td>Deepcoin (standard)</td><td>{pct(DC_MAKER)}</td><td>{pct(DC_TAKER)}</td><td>{rd68}%</td><td>{p68(e_m68)}</td><td>{p68(e_t68)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links.</p>
+<p>The fee is worked out the same way on both: position value times the rate, once to open and once to close. BloFin's help centre says so in those words and adds that leverage does not change the fee. Deepcoin writes it in contracts (<i>contract size × number of contracts × fee rate × fill price</i>, with one BTCUSDT contract worth 0.001 BTC), which comes to the same number. A {s68(250)} margin at 20x is a {s68(pos68)} position, and a taker fill on it costs {s68(pos68 * BF_TAKER / 100)} on either exchange at list price, {s68(pos68 * e_t68 / 100)} after the rebate. More in <a href="futures-fees-leverage.html">futures fees and leverage</a>.</p>
+
+<h2>One month of trading, in dollars</h2>
+<p>Take a trader who opens and closes a {s68(pos68)} position {n68} times a month, about once each working day: {s68(vol68)} of volume. Because the two exchanges charge the same, one set of numbers covers both.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>List price (either)</th><th>Rebate back ({r68}%)</th><th>You pay (either)</th></tr></thead>
+  <tbody>{rows68}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, VIP or PRO levels and promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>The gap between exchanges is zero. The gap between rows is not: going from market orders to limit orders on both legs takes the monthly bill from {s68(res68[0][1])} to {s68(res68[2][1])} after the rebate. With the taker rate three times the maker rate on both venues, how you place orders is the only fee lever left. The <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders land on which side, including stops, which normally fill as taker.</p>
+
+<h2>Where the two really differ</h2>
+<ul>
+  <li><b>Funding clock.</b> BloFin settles funding three times a day at 00:00, 08:00 and 16:00 UTC+8 (16:00, 00:00 and 08:00 UTC), and says no funding applies if you close before the settlement time. Deepcoin sets the interval contract by contract; its API documentation shows both 8-hour and 4-hour examples. Over a {days68}-day hold that is {set_f68} settlements on BloFin and up to {set_d4} on a 4-hour Deepcoin contract. At an illustrative {fr68}%, a {s68(pos68)} position pays or receives {s68(fund_one68)} per settlement, so {s68(fund_one68 * set_f68)} against {s68(fund_one68 * set_d4)} if the rate held steady, which it rarely does. Funding passes between traders, no rebate covers it, and for anyone who holds for days it is the cost that can actually differ between these two. Check the countdown on the contract you trade; see <a href="how-funding-fees-work.html">how funding fees work</a>.</li>
+  <li><b>Deepcoin holds back the opening fee.</b> When you place an order, Deepcoin sets the opening fee aside on top of the margin, worked out at the taker rate even if the order then fills as a maker. The unused part comes back once the order has fully filled. An order sized to use every last dollar of your balance can be rejected, so leave a little room.</li>
+  <li><b>Getting to a lower tier.</b> BloFin publishes its ladder. VIP 1 cuts the rate to {p68(F1_MAKER)} maker and {pct(F1_TAKER)} taker ({p68(e1_m68)} and {p68(e1_t68)} after the rebate), and you reach it with any one of 10 million USDT of 30-day futures volume, 1 million of spot volume or 50,000 USDT in assets. Deepcoin's discounts run through PRO, set by 30-day contract volume, open only to verified accounts that apply, with review usually taking up to three business days. The PRO table loads by script and we did not read its numbers, so we will not say which ladder is better for a large account.</li>
+  <li><b>What verification changes.</b> BloFin's identity FAQ lists futures trading and leverage as "No limit" at every level, and uses verification to raise the 24-hour withdrawal limit: 20,000 USDT at the basic level, 1,000,000 after ID and a selfie, 2,000,000 with proof of address. On Deepcoin, verification is the entry ticket to PRO; we have not read its withdrawal limits and do not state them.</li>
+  <li><b>Liquidation.</b> BloFin's liquidation FAQ says positions are triggered on mark price and mentions a liquidation fee without giving a rate. We have not read a liquidation fee on Deepcoin's own pages. Neither silence means a forced close is free; it is the dearest way out on any exchange. See <a href="crypto-liquidation-fees.html">crypto liquidation fees compared</a>.</li>
+</ul>
+<p class="src">Funding: <a href="{BF_ACAD}" target="_blank" rel="noopener">BloFin Academy: fee structure</a> (checked 12 Dec 2026) and <a href="{DC_FUND}" target="_blank" rel="noopener">Deepcoin API: Get Funding Rate</a> (checked 12 Dec 2026). Fee reserve: <a href="{DC_CALC}" target="_blank" rel="noopener">Deepcoin fee calculation article</a>. Tiers: <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin Fee Schedule</a> and <a href="{DC_PRO}" target="_blank" rel="noopener">Deepcoin PRO</a> (both checked 12 Dec 2026). Verification: <a href="{BS_KYC}" target="_blank" rel="noopener">BloFin identity verification FAQ</a> (checked 13 Dec 2026). Liquidation: <a href="{L_BF2}" target="_blank" rel="noopener">BloFin Liquidation FAQ</a> (read 21 Dec 2026).</p>
+
+<h2>So which one?</h2>
+<p>On fees, either. The list price, the rebate and the rate you end up paying are identical, so a fee table cannot pick for you. If you hold positions across several funding windows, look at the funding interval on the exact contracts you trade, because a 4-hour contract settles twice as often as an 8-hour one. If you expect to trade at serious size, BloFin's published VIP ladder is at least something you can plan around, while Deepcoin's PRO rates are something to ask about first.</p>
+<p>Beyond that, the choice should come down to the things fees do not cover: whether the exchange serves your country, which contracts it lists, how its app suits you and how much you are willing to keep on any one platform. Each venue in depth: the <a href="blofin-futures-fees.html">BloFin futures fees guide</a> and the <a href="deepcoin-futures-fees.html">Deepcoin futures fees guide</a>. Related: <a href="blofin-vs-bitunix-futures-fees.html">BloFin vs Bitunix</a>, another identical pair, and <a href="bingx-vs-deepcoin-futures-fees.html">BingX vs Deepcoin</a>. Every venue we list is sorted by fee after rebate in the <a href="../index.html#venues">exchange ranking</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>BloFin and Deepcoin each decide where they operate, and BloFin names the United States among its restricted locations. Read each exchange's terms for your country of residence before you open an account.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign68f}" target="_blank" rel="sponsored nofollow noopener">Sign up to BloFin ({rf68}% back)</a> or <a href="{sign68d}" target="_blank" rel="sponsored nofollow noopener">sign up to Deepcoin ({rd68}% back)</a>. The referral travels with the link, so there is nothing to type, and it only works for a new account. Walkthrough: <a href="blofin-sign-up.html">BloFin sign-up guide</a>.</p></div></li>
+  <li><div><b>Secure the account</b><p>Turn on two-factor authentication, preferably with an authenticator app. BloFin's security settings are under Account &amp; Security in the avatar menu. On Deepcoin you can set an anti-phishing code under avatar &gt; Security Settings (<a href="{DC_PHISH}" target="_blank" rel="noopener">how to set it</a>), and complete verification if Deepcoin asks for it.</p></div></li>
+  <li><div><b>Copy your UID</b><p>BloFin website: open Account &amp; Security from the avatar menu; the UID sits under your username. BloFin app: tap the BloFin logo on the home screen. Deepcoin: the help centre article "How to view my UID / invitation link" shows it under Account Settings. Details: <a href="blofin-uid.html">how to find your BloFin UID</a>.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "Deepcoin + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key; we will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">BloFin steps from <a href="{BS_ACAD}" target="_blank" rel="noopener">BloFin Academy: How to create a BloFin account</a> (checked 13 Dec 2026). More: <a href="../exchanges/blofin.html">BloFin referral page</a> · <a href="../exchanges/deepcoin.html">Deepcoin referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Perpetual futures are leveraged, and you can lose your whole margin quickly, sometimes in a single move. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Keep leverage low, know that stops can slip, and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">BloFin and Deepcoin each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs68 = [
+        ("Is BloFin or Deepcoin cheaper for futures trading?",
+         f"Neither at entry level. Both list {pct(BF_MAKER)} maker and {pct(BF_TAKER)} taker for USDT-margined perpetuals (BloFin fee schedule and Deepcoin help centre, both checked 12 Dec 2026), and {config['brand']}'s rebate is {r68}% on both, so you effectively pay {p68(e_m68)} maker and {p68(e_t68)} taker on either. Lower rates need BloFin VIP 1 (10 million USDT monthly futures volume, 1 million spot or 50,000 USDT in assets) or Deepcoin PRO (verified accounts that apply)."),
+        ("How often is funding charged on BloFin and Deepcoin?",
+         "BloFin settles funding three times a day, at 00:00, 08:00 and 16:00 UTC+8, and charges none if you close before settlement. Deepcoin sets the interval per contract, and its API examples include both 8-hour and 4-hour contracts. Funding passes between traders and is not rebated."),
+        ("Can I get the rebate on an existing BloFin or Deepcoin account?",
+         "Open a new account through our link: the referral normally attaches when the account is created, and we can only pay on accounts linked to us. BloFin lets you add a referrer later only if the account has no inviter yet. After sign-up, send the exchange name and your UID on Telegram."),
+    ]
+    out.append(dict(
+        slug="blofin-vs-deepcoin-futures-fees",
+        venue=xd68,
+        title=f"BloFin vs Deepcoin Futures Fees 2026: Same Rate, Different Rules | {config['brand']}",
+        h1="BloFin vs Deepcoin: <em>the same fee, so look elsewhere.</em>",
+        crumb="BloFin vs Deepcoin fees",
+        desc=(f"BloFin vs Deepcoin futures fees: both {pct(BF_MAKER)} maker / {pct(BF_TAKER)} taker, both {r68}% back through us. "
+              "A month in dollars, then what really differs: funding intervals, fee reserve, VIP vs PRO and verification."),
+        lede=("Same maker fee, same taker fee, same rebate. A fee table cannot separate these two, "
+              "so here is the arithmetic once and then the differences that can actually change what you pay."),
+        published="2026-12-24", modified="2026-12-24", checked="12 Dec 2026 (fees, both) · 13–21 Dec 2026 (BloFin account and liquidation pages)",
+        keyword="blofin vs deepcoin",
+        body=body68, faqs=faqs68, signup=sign68f,
+        side_big=p68(e_t68), side_label=f"Taker you effectively pay after the {r68}% rebate, on BloFin or Deepcoin (list {pct(BF_TAKER)})",
     ))
     return out
 
