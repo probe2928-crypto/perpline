@@ -131,6 +131,10 @@
 2026-12-23 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음, 클라우드 실행) → 못 올림. 대기 1·4~13 보관
 2026-12-23 | 숫자(Savri 7일, 12/16~12/21 완료일 6일 관측) | - | - | 방문 44·페이지뷰 53·이탈 42(95.5%) · 가입 클릭 목표 7일 2(경로 /_evt/signup_click/alphax 1 등, 새 발생 아님·페이백 신청 클릭 0) · 유입(referrer 7일): direct 41·producthunt 3·perpline.tech 2 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · ⚠ Savri 통계 조회는 12/30까지만 가능
 
+2026-12-24 | X 예약 점검 | 예약 보류 | - | 12/24~1/1 예약 큐 0건(V·W·X·Y·Z·U는 2027-01-02~01-07 scheduled 유지, 12/11 T 이후 신규 게시 없음). Typefully 12월 한도 소진(12/23 확인 remaining 0, 리셋 1/1)·ORDERS '새 예약 금지'에 따라 새 예약 안 만듦. 1/1 이후 대기 12·13·14로 채움. 새 글 대기 14(청산 수수료) 저장
+2026-12-24 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음, 클라우드 실행) → 못 올림. 대기 1·4~14 보관
+2026-12-24 | 숫자(Savri 7일, 12/17~12/22 완료일 6일 관측) | - | - | 방문 42·페이지뷰 51·이탈 40(95.2%) · 가입 클릭 목표 7일 4(새 발생 아님, 경로별 확인 불가) · 페이백 신청 클릭 7일 0 · 유입(referrer 7일): direct 40·perpline.tech 2·producthunt 2 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · ⚠ Savri 통계 조회는 12/30까지만 가능
+
 ## 대기 글 (브라우저 연결되면 채널당 하루 1건씩 게시)
 공통 규칙(12/10 추가): 예약 전 모든 트윗을 URL=23자로 환산해 280자 이하인지 검사한다(S·M 3번 트윗이 284·초과로 실패한 전례). 링크·면책 든 마지막 트윗이 가장 길어지기 쉬우니 275자 안쪽으로 쓴다.
 공통: 광고 문구·수익 약속·가격 예측 금지. 마지막 줄에만 링크. utm_source는 게시 채널명으로 교체.
@@ -359,3 +363,27 @@ The gap is $1 to $4 a month. Pick by how you fill orders, not by the rebate head
 
 Not available in South Korea or the US. Leveraged trading can lose all your margin.
 https://perpline.tech/guides/binance-vs-deepcoin-futures-fees.html?utm_source=x
+
+
+### 대기 14 — X / 텔레그램용 (가이드: crypto-liquidation-fees) · 12/24 작성 · 트윗 227/244/273자(URL 23자 환산) · 가이드 표(12/21 확인: BingX 0.05% $5, Bitget 0.06% $6, Gate 0.075% $7.50, BTCC 1.2% $120)·BingX 공식 예시(10 ETH, 1,000 USDT, 10배; 950 청산 전 수동 종료 $495.25, 905 $45.47, 904 청산 $0)와 대조
+Liquidation fees on a $10,000 position, from each exchange's own page (read 21 Dec 2026):
+
+BingX: taker rate, 0.05% = $5
+Bitget: 0.06% = $6
+Gate: 0.075% = $7.50
+BTCC: 1.2% on main contracts = $120
+
+Same position, 24x gap. (1/3)
+
+The fee is rarely the real cost. BingX's own example: long 10 ETH, $1,000 margin, 10x.
+
+Close by hand at 950: keep $495.25
+Close at 905: keep $45.47
+Liquidated at 904: keep $0
+
+Closing fee is $4.53 vs $4.50. The margin is what disappears. (2/3)
+
+A stop-loss you choose usually beats a liquidation you don't. Rates can change and some pages show no number (Binance, BloFin, Bitunix), so check your own contract.
+
+Not available in South Korea or the US. Leveraged trading can lose all your margin.
+https://perpline.tech/guides/crypto-liquidation-fees.html?utm_source=x
