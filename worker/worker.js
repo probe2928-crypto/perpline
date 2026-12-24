@@ -19,7 +19,7 @@ const REFS = {
   "gate": "https://www.gate.com/share/vfffufhw",
   "bingx": "https://bingx.com/invite/8PFSGN/",
   "orangex": "https://www.orangex.com/register?i=4htatgs2",
-  "bitget": "https://www.bitget.com/expressly?vipCode=AU19EC&languageType=0",
+  "bitget": "https://partner.bitget.com/bg/1VTF34",
   "bitunix": "https://www.bitunix.com/register?vipCode=Lbya",
   "blofin": "https://blofin.com/register?breferral_code=9mqzvd",
   "deepcoin": "https://s.deepcoin.com/jdhaafj",

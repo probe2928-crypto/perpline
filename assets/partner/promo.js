@@ -137,7 +137,7 @@
     { s: 'bitunix', n: 'Bitunix', r: 55, href: 'https://www.bitunix.com/register?vipCode=Lbya', img: CG + '1185/large/APP_icon_1024.png' },
     { s: 'deepcoin', n: 'Deepcoin', r: 55, href: 'https://s.deepcoin.com/jdhaafj', img: CG + '1005/large/deepcoin.jpeg' },
     { s: 'gate', n: 'Gate', r: 50, href: 'https://www.gate.com/share/vfffufhw', img: CG + '60/large/Frame_1.png' },
-    { s: 'bitget', n: 'Bitget', r: 40, href: 'https://www.bitget.com/expressly?vipCode=AU19EC&languageType=0', img: CG + '540/large/2023-07-25_21.47.43.jpg' },
+    { s: 'bitget', n: 'Bitget', r: 40, href: 'https://partner.bitget.com/bg/1VTF34', img: CG + '540/large/2023-07-25_21.47.43.jpg' },
     { s: 'bingx', n: 'BingX', r: 45, href: 'https://bingx.com/invite/8PFSGN/', img: CG + '812/large/YtFwQwJr_400x400.jpg' },
     { s: 'biconomy', n: 'Biconomy', r: 60, href: 'https://www.biconomy.com/sign-up?r_user_id=W999H2024', img: CG + '633/large/logo_B._200x200.png' },
     { s: 'orangex', n: 'OrangeX', r: 50, href: 'https://www.orangex.com/register?i=4htatgs2', img: CG + '1272/large/Subtract.png' }
