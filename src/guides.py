@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -7930,6 +7930,128 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="btcc vs deepcoin",
         body=body66, faqs=faqs66, signup=sign66c,
         side_big=p66(c_t66), side_label=f"BTCC taker you effectively pay after the {rc66}% rebate (Deepcoin: {p66(d_t66)})",
+    ))
+    # ---- BingX vs Deepcoin futures fees (2026-12-24 오후, 서이오) -----------------------------------------
+    # Target query: "bingx vs deepcoin" / "deepcoin vs bingx fees". OpenSEO credits were 28 on 12/24 (<100) -> keyword tools skipped.
+    # No new numbers. 12/24 re-reads of bingx.com and deepcoin.com fee pages were refused again (fetch permission unanswered),
+    #  so every fact keeps the date it was read:
+    #  BingX B_FEE (checked 25 Nov, re-read 1 Dec 2026): 0.02/0.05, VIP discount without a table, funding 00/08/16 UTC+8,
+    #   clamp -0.3%..0.3%, liquidation at margin rate <= MMR 0.5% + taker fee rate. X_REG / X_KYC read 8 Dec (unverified =
+    #   no deposit or trading; referral cannot be changed after sign-up). B_UID checked 27 Nov.
+    #  Deepcoin DC_CALC (updated 3 Sep 2026, checked 12 Dec): 0.02/0.06, opening fee reserved at taker rate. DC_PRO, DC_FUND,
+    #   DC_PHISH (12 Dec).
+    # Result: list -> same maker, BingX cheaper taker. After 45% / 55% -> Deepcoin cheaper on both sides (taker gap 0.0005%).
+    xb67, xd67 = V["bingx"], V["deepcoin"]
+    assert (xb67["maker"], xb67["taker"]) == (B_MAKER, B_TAKER) == (0.02, 0.05), "BingX fee in VENUES no longer matches the verified numbers"
+    assert (xd67["maker"], xd67["taker"]) == (DC_MAKER, DC_TAKER) == (0.02, 0.06), "Deepcoin fee in VENUES no longer matches the verified numbers"
+    rb67, rd67 = xb67["rebate"], xd67["rebate"]
+    b_m67, b_t67 = net(B_MAKER, rb67), net(B_TAKER, rb67)
+    d_m67, d_t67 = net(DC_MAKER, rd67), net(DC_TAKER, rd67)
+    assert B_MAKER == DC_MAKER and B_TAKER < DC_TAKER, "list-price shape changed: rewrite the prose"
+    assert d_t67 < b_t67 and d_m67 < b_m67, "after-rebate order changed: rewrite the prose (Deepcoin cheaper on both sides)"
+    assert round(b_t67 - d_t67, 6) == 0.0005, "taker gap is no longer 0.0005%: rewrite 'five cents per $10,000'"
+    sign67b, sign67d = link(xb67, "guide-bingx-vs-deepcoin"), link(xd67, "guide-bingx-vs-deepcoin")
+    def s67(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p67(x): return f"{round(x, 6):.4f}".rstrip("0").rstrip(".") + "%"
+    pos67, n67 = 5000, 20
+    rows67, res67 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        lb = pos67 * (B_MAKER * k + B_TAKER * (2 - k)) / 100 * n67
+        ld_ = pos67 * (DC_MAKER * k + DC_TAKER * (2 - k)) / 100 * n67
+        b_, d_ = lb * (1 - rb67 / 100), ld_ * (1 - rd67 / 100)
+        res67.append((lb, ld_, b_, d_))
+        rows67 += f"<tr><td>{h}</td><td>{s67(lb)}</td><td>{s67(ld_)}</td><td>{s67(b_)}</td><td><b>{s67(d_)}</b></td><td>{s67(b_ - d_)}</td></tr>"
+    assert all(r[2] > r[3] for r in res67) and res67[0][1] > res67[0][0] and res67[2][1] == res67[2][0], "monthly pattern changed: rewrite the prose"
+    vol67 = pos67 * 2 * n67
+    yr67 = (res67[1][2] - res67[1][3]) * 12
+    big67 = 100000
+    body67 = f"""
+<h2>The short version</h2>
+<p>On paper BingX wins. Both exchanges charge <b>{pct(B_MAKER)}</b> when your order rests on the book, but a taker fill costs <b>{pct(B_TAKER)} on BingX against {pct(DC_TAKER)} on Deepcoin</b>. If you never claim a rebate, BingX is the cheaper of the two for anyone who uses market orders or stops, and the two are level for pure limit-order traders.</p>
+<p>The rebate changes who comes out ahead. Through {config['brand']}, {rb67}% of your BingX futures fees and {rd67}% of your Deepcoin futures fees come back in USDT every Monday. That leaves a taker fill at <b>{p67(b_t67)} on BingX and {p67(d_t67)} on Deepcoin</b>, and a maker fill at {p67(b_m67)} against {p67(d_m67)}. Deepcoin is now cheaper on both sides. Be clear about the size, though: the taker gap is five cents on every $10,000 traded. This is a comparison where the fee table should be the last thing you look at, not the first.</p>
+<p class="src">Sources: <a href="{B_FEE}" target="_blank" rel="noopener">BingX: Perpetual Futures | Fee Schedule</a> (checked 25 Nov 2026, re-read 1 Dec 2026) and <a href="{DC_CALC}" target="_blank" rel="noopener">Deepcoin Help Center: USDT contract trading fee calculation</a> (updated 3 Sep 2026, checked 12 Dec 2026). We could not re-open either page on 24 Dec 2026, so each figure keeps the date we read it. The rate in your own order panel is the one that applies.</p>
+
+<h2>Fees side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>BingX (standard)</td><td>{pct(B_MAKER)}</td><td>{pct(B_TAKER)}</td><td>{rb67}%</td><td>{p67(b_m67)}</td><td>{p67(b_t67)}</td></tr>
+    <tr><td>Deepcoin (standard)</td><td>{pct(DC_MAKER)}</td><td>{pct(DC_TAKER)}</td><td>{rd67}%</td><td>{p67(d_m67)}</td><td>{p67(d_t67)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links.</p>
+<p>Why does a higher price list end up cheaper? Because a rebate is a share of what you paid. Deepcoin's taker fee is a fifth higher than BingX's, but you get back {rd67}% of it instead of {rb67}%, and those ten percentage points are just enough to tip it. On the maker side there is no list-price gap to overcome, so the bigger share wins outright.</p>
+<p>The fee itself is worked out the same way on both: position value times the rate, once to open and once to close. Deepcoin writes it in contracts (<i>contract size × number of contracts × fee rate × fill price</i>, with one BTCUSDT contract worth 0.001 BTC), which comes to the same thing. Leverage changes how big the position is, not the rate. A {s67(250)} margin at 20x is a {s67(pos67)} position, and a taker fill on it costs {s67(pos67 * B_TAKER / 100)} on BingX and {s67(pos67 * DC_TAKER / 100)} on Deepcoin at list price, or {s67(pos67 * b_t67 / 100)} against {s67(pos67 * d_t67 / 100)} after the rebate. More in <a href="futures-fees-leverage.html">futures fees and leverage</a>.</p>
+
+<h2>One month of trading on each</h2>
+<p>Picture someone who opens and closes a {s67(pos67)} position {n67} times a month, about once each working day: {s67(vol67)} of volume. The table uses the standard rate a new account sees on each exchange.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>BingX list</th><th>Deepcoin list</th><th>BingX after {rb67}%</th><th>Deepcoin after {rd67}%</th><th>Deepcoin cheaper by</th></tr></thead>
+  <tbody>{rows67}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, VIP or PRO levels and promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>Before the rebate, BingX is {s67(res67[0][1] - res67[0][0])} cheaper a month for a trader who uses market orders both ways, and the two tie for limit orders both ways. After it, Deepcoin is cheaper in every row, by {s67(res67[0][2] - res67[0][3])} to {s67(res67[2][2] - res67[2][3])} a month. On the most common habit, a limit order in and a market order or stop out, the gap is {s67(res67[1][2] - res67[1][3])} a month, or about {s67(yr67)} over a year.</p>
+<p>Compare that with the gap inside each column. Moving from market orders to limit orders on both legs takes the after-rebate bill on Deepcoin from {s67(res67[0][3])} to {s67(res67[2][3])}. Your order type matters roughly ten times more than your choice between these two exchanges. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders land on which side.</p>
+
+<h2>Bigger accounts: BingX VIP and Deepcoin PRO</h2>
+<p>Both exchanges cut fees for heavy traders, and neither shows its full discount table in a form we could read. BingX's fee schedule says only that VIP users get a trading fee discount. Deepcoin's discounts run through its PRO programme, set by 30-day contract volume, which needs identity verification and an application that Deepcoin says usually takes up to three business days to review. The PRO table loads by script and we did not read its numbers.</p>
+<p>So for a large account the standard-rate comparison above may not hold, and we will not guess. If you trade, say, {s67(big67)} or more a day, ask each exchange what tier you would land in and run those rates through the <a href="../tools/futures-fee-calculator.html">fee calculator</a>. For everyone else, the standard rates are the ones that apply.</p>
+<p class="src">Tiers: <a href="{B_FEE}" target="_blank" rel="noopener">BingX fee schedule</a> (checked 25 Nov 2026) and <a href="{DC_PRO}" target="_blank" rel="noopener">Deepcoin PRO</a> (checked 12 Dec 2026).</p>
+
+<h2>Where the two really differ</h2>
+<ul>
+  <li><b>Funding clock.</b> BingX settles funding three times a day at fixed times, 00:00, 08:00 and 16:00 in UTC+8 (16:00, 00:00 and 08:00 UTC), and caps the rate between −0.3% and 0.3% per settlement. Deepcoin sets the interval contract by contract; its API documentation shows both 8-hour and 4-hour examples, and a 4-hour contract settles six times a day. At an illustrative 0.01%, a {s67(pos67)} position pays or receives {s67(pos67 * 0.0001)} per settlement. Funding passes between traders, so no rebate covers it, and on a position held for days it can easily outweigh the whole fee gap on this page. Check the countdown on the contract you trade. See <a href="how-funding-fees-work.html">how funding fees work</a>.</li>
+  <li><b>Deepcoin holds back the opening fee.</b> When you place an order, Deepcoin sets the opening fee aside on top of the margin, worked out at the taker rate even if the order then fills as a maker. The unused part returns once the order has fully filled. An order sized to use every last dollar of your balance can be rejected, so leave a little room.</li>
+  <li><b>Liquidation.</b> BingX's fee page says a position is liquidated when its margin rate falls to the maintenance margin rate (0.5%) plus the taker fee rate, so the cost of the closing fill is built into the trigger. We have not read Deepcoin's liquidation rule on its own pages and do not describe one. On any exchange, a forced close is the dearest way out; see <a href="crypto-liquidation-fees.html">crypto liquidation fees compared</a>.</li>
+  <li><b>Verification before trading.</b> BingX's help centre says an unverified account cannot deposit or trade, so identity verification comes first. Plan for that before you move funds.</li>
+</ul>
+<p class="src">Funding and liquidation: <a href="{B_FEE}" target="_blank" rel="noopener">BingX fee schedule</a> (checked 25 Nov 2026) and <a href="{DC_FUND}" target="_blank" rel="noopener">Deepcoin API: Get Funding Rate</a> (checked 12 Dec 2026). Fee reserve: <a href="{DC_CALC}" target="_blank" rel="noopener">Deepcoin fee calculation article</a>. Verification: <a href="{X_KYC}" target="_blank" rel="noopener">BingX identity verification</a> (read 8 Dec 2026).</p>
+
+<h2>So which one?</h2>
+<p>If you claim the rebate, Deepcoin is cheaper on every kind of fill, by a few dollars a month at ordinary size. If you would not claim one, BingX is cheaper for anyone who uses market orders. Neither margin is big enough to decide on.</p>
+<p>What should decide it: which exchange serves the country you live in, which lists the contracts you actually trade, whether you want copy trading inside the same account (BingX offers it alongside standard perpetuals), and how the funding schedule on your contracts fits how long you hold. For each venue in depth, read the <a href="bingx-futures-fees.html">BingX futures fees guide</a> and the <a href="deepcoin-futures-fees.html">Deepcoin futures fees guide</a>. Other pairings: <a href="blofin-vs-bingx-futures-fees.html">BloFin vs BingX</a>, <a href="okx-vs-deepcoin-futures-fees.html">OKX vs Deepcoin</a> and <a href="btcc-vs-deepcoin-futures-fees.html">BTCC vs Deepcoin</a>. Every venue we list is sorted by fee after rebate in the <a href="../index.html#venues">exchange ranking</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>BingX and Deepcoin each decide where they operate. Read their terms for your country of residence before you open an account.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign67b}" target="_blank" rel="sponsored nofollow noopener">Sign up to BingX ({rb67}% back)</a> or <a href="{sign67d}" target="_blank" rel="sponsored nofollow noopener">sign up to Deepcoin ({rd67}% back)</a>. The referral travels with the link, so there is nothing to type. It only works for a new account, and BingX says the referral cannot be changed once the account exists, so use the link from the start. Walkthrough: <a href="bingx-sign-up.html">BingX sign-up guide</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, preferably with an authenticator app. On BingX, complete identity verification before you try to deposit. On Deepcoin you can also set an anti-phishing code under avatar &gt; Security Settings (<a href="{DC_PHISH}" target="_blank" rel="noopener">how to set it</a>), and complete verification if Deepcoin asks for it.</p></div></li>
+  <li><div><b>Copy your UID</b><p>BingX website: hover over the profile icon at the top right and copy the UID from the menu. BingX app: tap the Profile icon at the upper left. Deepcoin: the help centre article "How to view my UID / invitation link" shows it under Account Settings. Details: <a href="bingx-uid.html">how to find your BingX UID</a>.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "Deepcoin + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key; we will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">BingX steps from <a href="{X_REG}" target="_blank" rel="noopener">How to Download and Sign Up on BingX</a> and <a href="{X_KYC}" target="_blank" rel="noopener">BingX identity verification</a> (both read 8 Dec 2026) and <a href="{B_UID}" target="_blank" rel="noopener">BingX: How to Find My UID?</a> (checked 27 Nov 2026). More: <a href="../exchanges/bingx.html">BingX referral page</a> · <a href="../exchanges/deepcoin.html">Deepcoin referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Perpetual futures are leveraged, and you can lose your whole margin quickly, sometimes in a single move. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Keep leverage low, know that stops can slip, and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">BingX and Deepcoin each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs67 = [
+        ("Is BingX or Deepcoin cheaper for futures trading?",
+         f"At list price BingX is cheaper for takers ({pct(B_TAKER)} vs {pct(DC_TAKER)}) and both charge {pct(B_MAKER)} for makers, from each exchange's own fee page (BingX checked 25 Nov 2026, Deepcoin 12 Dec 2026). After {config['brand']}'s rebates ({rb67}% on BingX, {rd67}% on Deepcoin) Deepcoin is slightly cheaper on both sides: {p67(d_t67)} vs {p67(b_t67)} per taker fill and {p67(d_m67)} vs {p67(b_m67)} per maker fill."),
+        ("How can Deepcoin be cheaper when its taker fee is higher?",
+         f"The rebate is a share of the fee you paid. {rd67}% back on a {pct(DC_TAKER)} fee leaves {p67(d_t67)}, while {rb67}% back on a {pct(B_TAKER)} fee leaves {p67(b_t67)}. The difference is five cents per $10,000 traded, so it should not be the reason you pick an exchange."),
+        ("Does the rebate cover funding fees on BingX or Deepcoin?",
+         "No. Funding passes between long and short holders and is not a fee kept by the exchange, so only trading fees are rebated. BingX settles funding three times a day at fixed times; Deepcoin sets the interval per contract, and some contracts settle every four hours."),
+    ]
+    out.append(dict(
+        slug="bingx-vs-deepcoin-futures-fees",
+        venue=xd67,
+        title=f"BingX vs Deepcoin Futures Fees 2026: Which Is Cheaper After Rebates? | {config['brand']}",
+        h1="BingX vs Deepcoin: <em>cheaper on paper, overtaken by the rebate.</em>",
+        crumb="BingX vs Deepcoin fees",
+        desc=(f"BingX vs Deepcoin futures fees: {pct(B_MAKER)}/{pct(B_TAKER)} against {pct(DC_MAKER)}/{pct(DC_TAKER)}. After {rb67}% / {rd67}% "
+              "rebates Deepcoin edges ahead on every fill. A month in dollars, VIP and PRO, funding clocks and how to claim."),
+        lede=("BingX has the lower taker fee, Deepcoin the larger rebate, and after both Deepcoin is cheaper by a hair on every fill. "
+              "Here is the arithmetic in dollars, and the differences that matter more than the fee table."),
+        published="2026-12-24", modified="2026-12-24", checked="25 Nov 2026 (BingX) · 12 Dec 2026 (Deepcoin)",
+        keyword="bingx vs deepcoin",
+        body=body67, faqs=faqs67, signup=sign67d,
+        side_big=p67(d_t67), side_label=f"Deepcoin taker you effectively pay after the {rd67}% rebate (BingX after {rb67}%: {p67(b_t67)})",
     ))
     return out
 
