@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -7798,6 +7798,138 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="okx vs deepcoin",
         body=body65, faqs=faqs65, signup=sign65d,
         side_big=p4d(d_t65), side_label=f"Deepcoin taker you effectively pay after the {rd65}% rebate (OKX: {p4d(o_t65)})",
+    ))
+    # ---- BTCC vs Deepcoin futures fees (2026-12-24, 서이오) ---------------------------------------------
+    # Target query: "btcc vs deepcoin" / "deepcoin vs btcc fees". OpenSEO credits 28 (<100) -> keyword tools skipped.
+    # No new numbers. btcc.com + deepcoin.com re-read blocked on 12/24 (fetch permission unanswered; old-www.deepcoin.com
+    #  help pages returned client errors), so every fact keeps the date it was read:
+    #  BTCC C_FEE VIP table (checked 29 Nov 2026): VIP0 0.03/0.055, VIP1 0.025/0.05 from 200 USDT value or 500k 30d futures
+    #   or 100k 30d spot, daily 17:00 UTC. C_ACAD2 (updated 3 Jun 2026, checked 29 Nov): funding every 8h, not kept by BTCC.
+    #   C_REG_AC (updated 10 Apr 2026) / C_KYC read 7-8 Dec: Referral Code box, KYC under Account Settings > Identity Verification.
+    #  Deepcoin DC_CALC (updated 3 Sep 2026, checked 12 Dec): 0.02/0.06, opening fee reserved at taker rate. DC_PRO, DC_FUND,
+    #   DC_PHISH (12 Dec).
+    # Result: list -> BTCC cheaper taker, Deepcoin cheaper maker. After 60% / 55% -> same split; break-even 37.5% taker fills
+    #  (12.5% at BTCC VIP 1). Limit-in/market-out: Deepcoin cheaper at list, BTCC cheaper after rebate.
+    xc66, xd66 = V["btcc"], V["deepcoin"]
+    assert (xc66["maker"], xc66["taker"]) == (C0_M, C0_T) == (0.03, 0.055), "BTCC fee in VENUES no longer matches the verified VIP 0 numbers"
+    assert (xd66["maker"], xd66["taker"]) == (DC_MAKER, DC_TAKER) == (0.02, 0.06), "Deepcoin fee in VENUES no longer matches the verified numbers"
+    rc66, rd66 = xc66["rebate"], xd66["rebate"]
+    C1_M66, C1_T66 = 0.025, 0.05  # BTCC VIP 1 (C_FEE, checked 29 Nov 2026)
+    c_m66, c_t66 = net(C0_M, rc66), net(C0_T, rc66)
+    c1_m66, c1_t66 = net(C1_M66, rc66), net(C1_T66, rc66)
+    d_m66, d_t66 = net(DC_MAKER, rd66), net(DC_TAKER, rd66)
+    assert C0_T < DC_TAKER and DC_MAKER < C0_M, "list-price split changed: rewrite the prose"
+    assert c_t66 < d_t66 and d_m66 < c_m66, "after-rebate split changed: rewrite the prose"
+    assert c1_t66 < d_t66 and d_m66 < c1_m66, "BTCC VIP 1 vs Deepcoin changed: rewrite the VIP 1 paragraph"
+    def even66(am, at, bm, bt):  # share of taker fills at which A (cheaper maker) and B cost the same
+        return (bm - am) / ((at - am) - (bt - bm))
+    x66 = even66(d_m66, d_t66, c_m66, c_t66)
+    x1_66 = even66(d_m66, d_t66, c1_m66, c1_t66)
+    assert 0 < x1_66 < x66 < 1
+    sign66c, sign66d = link(xc66, "guide-btcc-vs-deepcoin"), link(xd66, "guide-btcc-vs-deepcoin")
+    def s66(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p66(x): return f"{round(x, 6):.4f}".rstrip("0").rstrip(".") + "%"
+    def pc66(x): return f"{x * 100:.1f}".rstrip("0").rstrip(".") + "%"
+    pos66, n66 = 5000, 20
+    rows66, res66 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        lc = pos66 * (C0_M * k + C0_T * (2 - k)) / 100 * n66
+        ld_ = pos66 * (DC_MAKER * k + DC_TAKER * (2 - k)) / 100 * n66
+        c_, d_ = lc * (1 - rc66 / 100), ld_ * (1 - rd66 / 100)
+        res66.append((lc, ld_, c_, d_))
+        who = "BTCC by " + s66(d_ - c_) if d_ > c_ else ("Deepcoin by " + s66(c_ - d_) if c_ > d_ else "Even")
+        rows66 += f"<tr><td>{h}</td><td>{s66(lc)}</td><td>{s66(ld_)}</td><td>{s66(c_)}</td><td>{s66(d_)}</td><td>{who}</td></tr>"
+    assert res66[0][3] > res66[0][2] and res66[1][3] > res66[1][2] and res66[2][3] < res66[2][2], "monthly winners changed: rewrite the prose"
+    assert res66[1][1] < res66[1][0], "middle-row list-price flip gone: rewrite the 'flip' paragraph"
+    vol66 = pos66 * 2 * n66
+    assert 0.4 < 1 - res66[2][2] / res66[0][2] < 0.5 and abs(1 - res66[2][3] / res66[0][3] - 2 / 3) < 0.01, "column savings changed: rewrite 'nearly half' / 'two thirds'"
+    body66 = f"""
+<h2>The short version</h2>
+<p>BTCC and Deepcoin split the price list down the middle. A new BTCC account starts at VIP 0, which charges <b>{pct(C0_M)} maker and {pct(C0_T)} taker</b> on perpetual futures. Deepcoin lists <b>{pct(DC_MAKER)} maker and {pct(DC_TAKER)} taker</b> on its USDT-margined contracts. Market orders cost a little less on BTCC; resting limit orders cost noticeably less on Deepcoin.</p>
+<p>Rebates shift the numbers but not the shape. Through {config['brand']}, {rc66}% of your BTCC futures fees and {rd66}% of your Deepcoin futures fees come back in USDT every Monday. After that, a taker fill costs <b>{p66(c_t66)} on BTCC against {p66(d_t66)} on Deepcoin</b>, and a maker fill costs {p66(d_m66)} on Deepcoin against {p66(c_m66)} on BTCC. The rule of thumb: if more than about {pc66(x66)} of your fills are taker fills, BTCC is the cheaper of the two. Hold 200 USDT on BTCC and that line drops to about {pc66(x1_66)}.</p>
+<p class="src">Sources: <a href="{C_FEE}" target="_blank" rel="noopener">BTCC VIP requirements and fee rates</a> (checked 29 Nov 2026) and <a href="{DC_CALC}" target="_blank" rel="noopener">Deepcoin Help Center: USDT contract trading fee calculation</a> (updated 3 Sep 2026, checked 12 Dec 2026). We could not re-open either page on 24 Dec 2026, so each figure keeps the date we read it. Fee tables change; the rate in your own order panel is the one that applies.</p>
+
+<h2>Fees side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>BTCC (VIP 0)</td><td>{pct(C0_M)}</td><td>{pct(C0_T)}</td><td>{rc66}%</td><td>{p66(c_m66)}</td><td>{p66(c_t66)}</td></tr>
+    <tr><td>BTCC (VIP 1)</td><td>{pct(C1_M66)}</td><td>{pct(C1_T66)}</td><td>{rc66}%</td><td>{p66(c1_m66)}</td><td>{p66(c1_t66)}</td></tr>
+    <tr><td>Deepcoin (standard)</td><td>{pct(DC_MAKER)}</td><td>{pct(DC_TAKER)}</td><td>{rd66}%</td><td>{p66(d_m66)}</td><td>{p66(d_t66)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links.</p>
+<p>Both exchanges charge the fee on the full position value, once to open and once to close, so leverage changes the size of the position, not the rate. Deepcoin writes the formula as <i>contract size × number of contracts × fee rate × fill price</i>, with one BTCUSDT contract worth 0.001 BTC; BTCC's academy works its examples on the whole position too. Either way it comes down to position value × rate. A {s66(250)} margin at 20x is a {s66(pos66)} position, and a taker fill on it costs {s66(pos66 * C0_T / 100)} on BTCC VIP 0 against {s66(pos66 * DC_TAKER / 100)} on Deepcoin at list price, or {s66(pos66 * c_t66 / 100)} against {s66(pos66 * d_t66 / 100)} once the rebate lands. More in <a href="futures-fees-leverage.html">futures fees and leverage</a>.</p>
+
+<h2>One month of trading on each</h2>
+<p>Take a trader who opens and closes a {s66(pos66)} position {n66} times a month, roughly once each working day. That is {s66(vol66)} of volume. The table uses the rates a brand-new account sees: BTCC VIP 0 and Deepcoin's standard rate.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>BTCC list</th><th>Deepcoin list</th><th>BTCC after {rc66}%</th><th>Deepcoin after {rd66}%</th><th>Cheaper</th></tr></thead>
+  <tbody>{rows66}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, VIP or PRO levels and promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>Look at the middle row, the habit most traders actually have: a limit order to get in, a market order or a triggered stop to get out. On the published price lists Deepcoin is cheaper there, {s66(res66[1][1])} against {s66(res66[1][0])}. After the rebates it flips, and BTCC comes out {s66(res66[1][3] - res66[1][2])} a month ahead, because {rc66}% of a {pct(C0_T)} taker fee leaves less behind than {rd66}% of a {pct(DC_TAKER)} one. Market orders on both legs favour BTCC by {s66(res66[0][3] - res66[0][2])}; limit orders on both legs favour Deepcoin by {s66(res66[2][2] - res66[2][3])}.</p>
+<p>None of those gaps is large. The bigger saving runs down each column: moving from market orders to limit orders on both legs cuts the after-rebate bill by nearly half on BTCC and by two thirds on Deepcoin. Our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders end up on which side.</p>
+
+<h2>BTCC's 200 USDT step, and Deepcoin PRO</h2>
+<p>BTCC moves an account to <b>VIP 1</b> once it meets any one of three conditions: an account value of 200 USDT, 500,000 USDT of futures volume in the last 30 days, or 100,000 USDT of spot volume. Levels are recalculated daily at 17:00 UTC. VIP 1 costs {pct(C1_M66)} maker and {pct(C1_T66)} taker, which after the {rc66}% rebate is {p66(c1_m66)} and {p66(c1_t66)}.</p>
+<p>That nearly closes the maker gap with Deepcoin ({p66(c1_m66)} against {p66(d_m66)}) while the taker gap stays wide ({p66(c1_t66)} against {p66(d_t66)}). The break-even line falls from about {pc66(x66)} taker fills to about {pc66(x1_66)}. Put plainly: unless almost every fill you make is a resting limit order, a BTCC account at VIP 1 costs less than a standard Deepcoin account. Only keep a balance you would hold on the exchange anyway, though; money on any exchange carries that exchange's risk.</p>
+<p>Deepcoin's discounts run through its <b>PRO</b> programme instead. The level is set by 30-day contract volume, needs identity verification and an application, and Deepcoin says reviews usually take up to three business days. The PRO fee table loads by script and we did not read its numbers, so none are quoted here. For an account trading a few thousand dollars at a time, the standard rate is the one that applies.</p>
+<p class="src">Tiers: <a href="{C_FEE}" target="_blank" rel="noopener">BTCC VIP page</a> (checked 29 Nov 2026) and <a href="{DC_PRO}" target="_blank" rel="noopener">Deepcoin PRO</a> (checked 12 Dec 2026). More levels in our <a href="btcc-futures-fees.html">BTCC futures fees guide</a> and <a href="deepcoin-futures-fees.html">Deepcoin futures fees guide</a>.</p>
+
+<h2>Costs outside the fee table</h2>
+<ul>
+  <li><b>Deepcoin reserves the opening fee.</b> When you place an order, Deepcoin sets the opening fee aside on top of your margin, calculated at the taker rate even if the order later fills as a maker. The unused part comes back once the order has fully filled. An order sized to use your entire balance can be rejected, so leave a little room.</li>
+  <li><b>Funding.</b> Long and short holders pay each other a funding fee that keeps the perpetual near the spot price. BTCC's academy describes it as a payment every eight hours that the exchange does not keep; we have not confirmed BTCC's settlement clock times, so we do not list them. Deepcoin sets the interval contract by contract, and its API documentation shows both 8-hour and 4-hour examples. At an illustrative 0.01%, a {s66(pos66)} position pays or receives {s66(pos66 * 0.0001)} per settlement. Funding goes from trader to trader, so no rebate covers it, and on a position held for days it can outweigh every fee gap on this page. See <a href="how-funding-fees-work.html">how funding fees work</a>.</li>
+  <li><b>Liquidation.</b> We have not read either exchange's liquidation fee rule on its own pages, so we do not describe one. On any exchange, a forced close is the most expensive way out of a trade; closing yourself before the liquidation price costs a normal trading fee. More in <a href="crypto-liquidation-fees.html">crypto liquidation fees compared</a>.</li>
+</ul>
+<p class="src">Funding: <a href="{C_ACAD2}" target="_blank" rel="noopener">BTCC Academy: About BTCC fees</a> (updated 3 Jun 2026, checked 29 Nov 2026) and <a href="{DC_FUND}" target="_blank" rel="noopener">Deepcoin API: Get Funding Rate</a> (checked 12 Dec 2026). Fee reserve: <a href="{DC_CALC}" target="_blank" rel="noopener">Deepcoin fee calculation article</a>.</p>
+
+<h2>So which one?</h2>
+<p>On fees alone it comes down to two questions. Do you mostly use market orders and stops, or keep 200 USDT or more on the account? Then BTCC, after its {rc66}% rebate, is the cheaper of the two. Do you work almost entirely with resting limit orders on a small balance? Then Deepcoin, after its {rd66}% rebate, edges it. For the trader in between, the difference is a couple of dollars a month.</p>
+<p>That is too little to choose an exchange on. Check first which one serves your country, lists the contracts you trade and handles deposits and withdrawals the way you need. For other pairings, see <a href="btcc-vs-blofin-futures-fees.html">BTCC vs BloFin</a>, <a href="btcc-vs-okx-futures-fees.html">BTCC vs OKX</a>, <a href="okx-vs-deepcoin-futures-fees.html">OKX vs Deepcoin</a> and <a href="binance-vs-deepcoin-futures-fees.html">Binance vs Deepcoin</a>. Every venue we list is sorted by fee after rebate in the <a href="../index.html#venues">exchange ranking</a>, and the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a> runs your own order mix.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>BTCC and Deepcoin each decide where they operate. Read their terms for your country of residence before you open an account.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign66c}" target="_blank" rel="sponsored nofollow noopener">Sign up to BTCC ({rc66}% back)</a> or <a href="{sign66d}" target="_blank" rel="sponsored nofollow noopener">sign up to Deepcoin ({rd66}% back)</a>. The referral travels with the link, so there is nothing to type. It only works for a new account. On BTCC, check that the Referral Code box is already filled before you press Next; the full walkthrough is in our <a href="btcc-sign-up.html">BTCC sign-up guide</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication, preferably with an authenticator app. On BTCC, identity verification sits under Account Settings &gt; Identity Verification in the app: an ID document first, then a face check. On Deepcoin you can also set an anti-phishing code under avatar &gt; Security Settings (<a href="{DC_PHISH}" target="_blank" rel="noopener">how to set it</a>), and complete verification if Deepcoin asks for it.</p></div></li>
+  <li><div><b>Copy your UID</b><p>BTCC: your account details sit behind the icon at the top left of the app's home screen. Deepcoin: the help centre article "How to view my UID / invitation link" shows it under Account Settings. If you cannot find it, message us and we will help.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "Deepcoin + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key; we will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">BTCC steps from <a href="{C_REG_AC}" target="_blank" rel="noopener">BTCC Academy: How to Register an Account on BTCC</a> (last updated 10 Apr 2026) and <a href="{C_KYC}" target="_blank" rel="noopener">BTCC: What Is KYC Verification</a>, read 7–8 Dec 2026. More: <a href="../exchanges/btcc.html">BTCC referral page</a> · <a href="../exchanges/deepcoin.html">Deepcoin referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Perpetual futures are leveraged, and you can lose your whole margin quickly, sometimes in a single move. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Keep leverage low, know that stops can slip, and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">BTCC and Deepcoin each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs66 = [
+        ("Is BTCC or Deepcoin cheaper for futures trading?",
+         f"It depends on your orders. At list price BTCC VIP 0 is cheaper for takers ({pct(C0_T)} vs {pct(DC_TAKER)}) and Deepcoin for makers ({pct(DC_MAKER)} vs {pct(C0_M)}), from each exchange's own fee page (BTCC checked 29 Nov 2026, Deepcoin 12 Dec 2026). After {config['brand']}'s rebates ({rc66}% on BTCC, {rd66}% on Deepcoin) it is {p66(c_t66)} vs {p66(d_t66)} per taker fill and {p66(c_m66)} vs {p66(d_m66)} per maker fill, so BTCC costs less overall once more than about {pc66(x66)} of your fills are taker fills."),
+        ("Why does the order flip after the rebate for limit-in, market-out traders?",
+         f"At list price that habit costs {pct(C0_M + C0_T)} per round trip on BTCC and {pct(DC_MAKER + DC_TAKER)} on Deepcoin. The rebate is a share of the fee paid, and BTCC's {rc66}% share is larger, so the after-rebate round trip is {p66(c_m66 + c_t66)} on BTCC against {p66(d_m66 + d_t66)} on Deepcoin."),
+        ("Does the rebate cover funding fees on BTCC or Deepcoin?",
+         "No. Funding passes between long and short holders and is not a fee kept by the exchange, so only trading fees are rebated. BTCC describes funding as an 8-hour payment; Deepcoin sets the interval per contract."),
+    ]
+    out.append(dict(
+        slug="btcc-vs-deepcoin-futures-fees",
+        venue=xc66,
+        title=f"BTCC vs Deepcoin Futures Fees 2026: Which Is Cheaper After Rebates? | {config['brand']}",
+        h1="BTCC vs Deepcoin: <em>one is cheaper to take, one to make.</em>",
+        crumb="BTCC vs Deepcoin fees",
+        desc=(f"BTCC vs Deepcoin futures fees: {pct(C0_M)}/{pct(C0_T)} against {pct(DC_MAKER)}/{pct(DC_TAKER)}. After {rc66}% / {rd66}% "
+              "rebates the winner depends on your order mix. A month in dollars, BTCC's 200 USDT VIP 1, Deepcoin PRO, funding and how to claim."),
+        lede=("BTCC charges less to take liquidity, Deepcoin less to make it, and the rebates keep that split. "
+              "Here is where the line falls, why the most common order habit flips after the rebate, and the dollars per month."),
+        published="2026-12-24", modified="2026-12-24", checked="29 Nov 2026 (BTCC) · 12 Dec 2026 (Deepcoin)",
+        keyword="btcc vs deepcoin",
+        body=body66, faqs=faqs66, signup=sign66c,
+        side_big=p66(c_t66), side_label=f"BTCC taker you effectively pay after the {rc66}% rebate (Deepcoin: {p66(d_t66)})",
     ))
     return out
 
