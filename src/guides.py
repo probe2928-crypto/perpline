@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees"), ("gate-vs-deepcoin-futures-fees", "Gate vs Deepcoin futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees"), ("gate-vs-deepcoin-futures-fees", "Gate vs Deepcoin futures fees"), ("bitunix-vs-deepcoin-futures-fees", "Bitunix vs Deepcoin futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -8300,6 +8300,128 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="gate vs deepcoin",
         body=body69, faqs=faqs69, signup=sign69g,
         side_big=p69(g_t69), side_label=f"Gate taker you effectively pay after the {rg69}% rebate (Deepcoin after {rd69}%: {p69(d_t69)})",
+    ))
+    # ---- Bitunix vs Deepcoin futures fees (2026-12-25, 서이오) ------------------------------------------
+    # Target query: "bitunix vs deepcoin" / "deepcoin vs bitunix fees" — last missing pair among the nine main venues.
+    # No new numbers. deepcoin.com help pages unreachable again on 12/25 (fetch client_error), so each fact keeps its check date:
+    #  Bitunix U_FEE (dated 7 Sep 2026, checked 26 Nov): VIP0 0.02/0.06, VIP1 0.02/0.05 by ANY ONE of 1,000 USDT balance /
+    #   1,000,000 futures 30d / 100,000 spot 30d; fee = trading amount x rate. U_TERMS (22 Sep, checked 26 Nov): funding usually
+    #   00/08/16 UTC+8, some low-liquidity pairs hourly. U_REG_WEB (checked 7 Dec): all users must complete identity verification.
+    #  Deepcoin DC_CALC (updated 3 Sep, checked 12 Dec): 0.02/0.06, fee reserved at taker rate, released after full fill.
+    #   DC_PRO (12 Dec): KYC + application, 30d contract volume, any one criterion, daily 01:00 UTC+8, review ~3 business days,
+    #   tier table not readable -> no PRO rates. DC_FUND: interval per pair (8h / 4h examples). DC_PHISH: anti-phishing code.
+    #  Liquidation fee rules of both not verified -> not stated.
+    # Result: identical list price and identical 55% rebate -> exact tie at entry level; Bitunix VIP 1 (1,000 USDT balance) is the
+    #  only cheap route off the entry rate.
+    xu70, xd70 = V["bitunix"], V["deepcoin"]
+    assert (xu70["maker"], xu70["taker"]) == (U_MAKER, U_TAKER) == (0.02, 0.06), "Bitunix fee in VENUES no longer matches the verified numbers"
+    assert (xd70["maker"], xd70["taker"]) == (DC_MAKER, DC_TAKER) == (0.02, 0.06), "Deepcoin fee in VENUES no longer matches the verified numbers"
+    ru70, rd70 = xu70["rebate"], xd70["rebate"]
+    assert ru70 == rd70, "rebates no longer equal: rewrite the prose (written as a tie)"
+    r70 = ru70
+    U1_M70, U1_T70 = 0.02, 0.05  # Bitunix VIP 1 (U_FEE, checked 26 Nov 2026)
+    def p70(x): return f"{x:.4f}".rstrip("0").rstrip(".") + "%"
+    def s70(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    e_m70, e_t70 = net(DC_MAKER, r70), net(DC_TAKER, r70)
+    e1_m70, e1_t70 = net(U1_M70, r70), net(U1_T70, r70)
+    sign70u, sign70d = link(xu70, "guide-bitunix-vs-deepcoin"), link(xd70, "guide-bitunix-vs-deepcoin")
+    pos70, n70 = 5000, 20
+    vol70 = pos70 * 2 * n70
+    rows70, gap70 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        lst = pos70 * (DC_MAKER * k + DC_TAKER * (2 - k)) / 100 * n70
+        base = lst * (1 - r70 / 100)
+        v1 = pos70 * (U1_M70 * k + U1_T70 * (2 - k)) / 100 * n70 * (1 - r70 / 100)
+        gap70.append(base - v1)
+        rows70 += f"<tr><td>{h}</td><td>{s70(lst)}</td><td>{s70(base)}</td><td>{s70(v1)}</td><td>{s70(base - v1)}</td></tr>"
+    assert gap70[0] > gap70[1] > gap70[2] == 0, "VIP 1 savings pattern changed: rewrite the prose"
+    hold70 = pos70 * DC_TAKER / 100 * 1.0  # reserve example: one taker opening fee on a $5,000 order
+    body70 = f"""
+<h2>The short version</h2>
+<p>This is the rare comparison with no winner on price. A standard Bitunix account (VIP 0) and a standard Deepcoin account pay exactly the same for USDT-margined perpetual futures: <b>{pct(U_MAKER)} for maker orders and {pct(U_TAKER)} for taker orders</b>, worked out on the full position value and charged when you open and again when you close. Through {config['brand']} the rebate is also the same on both, {r70}% of your futures fees back in USDT every Monday, which leaves an effective <b>{p70(e_m70)} maker and {p70(e_t70)} taker</b> on either exchange.</p>
+<p>So the question to ask is not which list price is lower. It is which account can move off the entry rate, and what each exchange does around the fee: how it holds money for an open order, when it settles funding and what it asks of you before you trade. Those are where Bitunix and Deepcoin actually differ.</p>
+<p class="src">Sources: <a href="{U_FEE}" target="_blank" rel="noopener">Bitunix: Bitunix Fees 2026, Spot, Futures and VIP Rates</a> (page dated 7 Sep 2026, checked 26 Nov 2026) and <a href="{DC_CALC}" target="_blank" rel="noopener">Deepcoin Help Center: USDT contract trading fee calculation</a> (updated 3 Sep 2026, checked 12 Dec 2026). We could not re-open Deepcoin's help pages on 25 Dec 2026, so each figure keeps the date we read it. The rate shown in your own order panel always comes first.</p>
+
+<h2>The fee schedules side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>Bitunix (VIP 0)</td><td>{pct(U_MAKER)}</td><td>{pct(U_TAKER)}</td><td>{r70}%</td><td>{p70(e_m70)}</td><td>{p70(e_t70)}</td></tr>
+    <tr><td>Bitunix (VIP 1)</td><td>{pct(U1_M70)}</td><td>{pct(U1_T70)}</td><td>{r70}%</td><td>{p70(e1_m70)}</td><td>{p70(e1_t70)}</td></tr>
+    <tr><td>Deepcoin (standard)</td><td>{pct(DC_MAKER)}</td><td>{pct(DC_TAKER)}</td><td>{r70}%</td><td>{p70(e_m70)}</td><td>{p70(e_t70)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = rate paid × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links.</p>
+<p>The two exchanges describe the same calculation in different words. Bitunix writes "trading fee = trading amount × fee rate", where the trading amount is the notional value of the order. Deepcoin counts in contracts: <i>contract size × number of contracts × fee rate × fill price</i>, with one BTCUSDT contract worth 0.001 BTC. Convert the contracts to dollars and you arrive at the same number. {s70(250)} of margin at 20x is a {s70(pos70)} position, and a taker fill on it costs {s70(pos70 * DC_TAKER / 100)} on either exchange before the rebate and {s70(pos70 * e_t70 / 100)} after it. Leverage does not change the rate, but it does change the size of the position the rate is applied to; our guide to <a href="futures-fees-leverage.html">futures fees and leverage</a> shows what that means against a small margin.</p>
+
+<h2>The only cheap way off the entry rate</h2>
+<p>Both exchanges have lower tiers, and this is where they part ways. Bitunix's first step, VIP 1, cuts the taker rate to {pct(U1_T70)} and leaves maker at {pct(U1_M70)}. You qualify by meeting any one of three conditions: an account balance of 1,000 USDT, 1,000,000 USDT of futures volume over 30 days, or 100,000 USDT of spot volume over 30 days. The balance route is the unusual one. A trader who already keeps 1,000 USDT on Bitunix reaches VIP 1 without trading any more than before.</p>
+<p>Deepcoin's lower rates sit inside a programme it calls PRO. Its PRO page says the level is based on 30-day contract volume, that any one qualifying criterion sets your level across all pairs, that levels update daily at 01:00 UTC+8, and that you need identity verification and an application, which Deepcoin usually reviews within three business days. The PRO fee table loads inside the page and showed no figures when we checked, so we do not quote PRO rates here. For scale, the trader in the next section does about {s70(vol70)} of volume a month, which is the kind of account a volume programme is usually not built for.</p>
+<p class="src">Bitunix VIP 1 from the <a href="{U_FEE}" target="_blank" rel="noopener">Bitunix fee page</a> (checked 26 Nov 2026). Deepcoin PRO from <a href="{DC_PRO}" target="_blank" rel="noopener">Deepcoin PRO</a> (checked 12 Dec 2026). Any balance held on an exchange is exposed to that exchange, so reach a tier only with money you would keep there anyway.</p>
+
+<h2>A month of trades on each</h2>
+<p>Take a trader who opens and closes a {s70(pos70)} position {n70} times in a month, roughly once each working day. Deepcoin and a VIP 0 Bitunix account cost the same, so they share a column. The last column is what Bitunix's VIP 1 is worth to this trader each month.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>List price (either)</th><th>Deepcoin or Bitunix VIP 0, after {r70}%</th><th>Bitunix VIP 1, after {r70}%</th><th>VIP 1 saves</th></tr></thead>
+  <tbody>{rows70}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, PRO tiers and promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>The gap is real but small: {s70(gap70[0])} a month on market orders, {s70(gap70[1])} on the common limit-in, market-out habit, and nothing at all for a trader filled as a maker on both legs, because Bitunix VIP 1 does not lower the maker rate. Compare that with the drop from the top row to the bottom row on either exchange. Changing how you enter and exit saves several times more than changing venue. The <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders land on which side, including stops that fill as taker.</p>
+
+<h2>What sits around the fee</h2>
+<ul>
+  <li><b>Deepcoin reserves the fee up front.</b> When you place an order, Deepcoin sets aside the opening fee on top of your margin, at the taker rate, even if the order later fills as a maker. The unused part comes back once the order has fully filled. On a {s70(pos70)} order that is {s70(hold70)} held while the order rests, so an order sized to use every last dollar of your balance can be rejected. Leave a small buffer.</li>
+  <li><b>Funding runs on different clocks.</b> Funding is a payment between longs and shorts that keeps the perpetual close to the spot price. Bitunix usually settles at 00:00, 08:00 and 16:00 UTC+8 (16:00, 00:00 and 08:00 UTC) and notes that some low-liquidity pairs settle every hour. Deepcoin sets the interval per contract, and its API documentation shows both 8-hour and 4-hour examples. At an illustrative 0.01%, a {s70(pos70)} position pays or receives {s70(pos70 * 0.0001)} per settlement; real rates swing much further when the market leans one way. Funding passes from trader to trader, so no rebate covers it on either exchange. Check the countdown on the contract page before you hold through a settlement. More in <a href="how-funding-fees-work.html">how funding fees work</a>.</li>
+  <li><b>Identity checks.</b> Bitunix's registration guide says it requires all users to complete identity verification. On Deepcoin we have confirmed only that PRO needs it; verify if Deepcoin asks you to. Doing it before you deposit saves surprises at withdrawal time.</li>
+  <li><b>Liquidation.</b> A forced close is never free, but we have not read a current liquidation fee rule on either exchange's own pages, so we do not quote one. Closing a losing position yourself costs a normal taker fee instead. See <a href="crypto-liquidation-fees.html">crypto liquidation fees compared</a>.</li>
+</ul>
+<p class="src">Funding: <a href="{U_TERMS}" target="_blank" rel="noopener">Bitunix Academy: futures page terms</a> (dated 22 Sep 2026, checked 26 Nov 2026) and <a href="{DC_FUND}" target="_blank" rel="noopener">Deepcoin API: Get Funding Rate</a> (checked 12 Dec 2026). Verification: <a href="{U_REG_WEB}" target="_blank" rel="noopener">Bitunix: how to register on the web</a> (checked 7 Dec 2026).</p>
+
+<h2>So which one?</h2>
+<p>At entry level, neither: same list price, same rebate, same {p70(e_t70)} effective taker rate. If you will keep 1,000 USDT or more on the exchange anyway and you mostly trade with market orders, Bitunix's VIP 1 makes it a little cheaper, {p70(e1_t70)} against {p70(e_t70)} as a taker after the rebate. If you size orders tightly against your balance, Deepcoin's up-front fee reserve is worth knowing about. Beyond that, decide on what fees do not cover: whether the exchange serves your country, which contracts it lists, how its app suits you and how much you are willing to keep on any one platform.</p>
+<p>Each exchange in depth: the <a href="bitunix-futures-fees.html">Bitunix futures fees guide</a> and the <a href="deepcoin-futures-fees.html">Deepcoin futures fees guide</a>. Related comparisons: <a href="blofin-vs-bitunix-futures-fees.html">BloFin vs Bitunix</a>, <a href="deepcoin-vs-bitget-futures-fees.html">Deepcoin vs Bitget</a> and <a href="bitunix-vs-gate-futures-fees.html">Bitunix vs Gate</a>. Every venue we list is sorted by the fee left after the rebate in the <a href="../index.html#venues">exchange ranking</a>, and the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a> runs your own numbers.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>Bitunix and Deepcoin each decide where they operate. Read their terms for your country of residence before you open anything.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign70u}" target="_blank" rel="sponsored nofollow noopener">Sign up to Bitunix ({ru70}% back)</a> or <a href="{sign70d}" target="_blank" rel="sponsored nofollow noopener">sign up to Deepcoin ({rd70}% back)</a>. The referral travels with the link, so there is no code to type. It only works for a new account, not one you already have. Bitunix step by step: <a href="bitunix-sign-up.html">Bitunix sign-up guide</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication and complete identity verification; Bitunix requires it for all users. On Deepcoin you can also set an anti-phishing code under avatar → Security Settings (<a href="{DC_PHISH}" target="_blank" rel="noopener">how to set it</a>).</p></div></li>
+  <li><div><b>Copy your UID</b><p>Bitunix: open your profile; the UID is the account number shown there. Deepcoin: the help centre article "How to view my UID / invitation link" shows it under Account Settings. If you cannot find it, message us and we will help.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "Bitunix + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key; we will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">More: <a href="../exchanges/bitunix.html">Bitunix referral page</a> · <a href="../exchanges/deepcoin.html">Deepcoin referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Perpetual futures are leveraged, and you can lose your whole margin quickly, sometimes in a single move. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Keep leverage low, know that stops can slip, and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Bitunix and Deepcoin each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs70 = [
+        ("Is Bitunix or Deepcoin cheaper for futures?",
+         f"At entry level they cost the same: {pct(U_MAKER)} maker and {pct(U_TAKER)} taker on USDT-margined perpetuals (Bitunix checked 26 Nov 2026, Deepcoin 12 Dec 2026), and {p70(e_m70)} / {p70(e_t70)} on both after {config['brand']}'s {r70}% rebate. Bitunix becomes slightly cheaper for takers at VIP 1, which a 1,000 USDT balance alone qualifies for: {pct(U1_T70)} taker, or {p70(e1_t70)} after the rebate."),
+        ("Why did Deepcoin hold more of my balance than the fee I paid?",
+         "Deepcoin reserves the opening fee at the taker rate when you place an order. If the order fills as a maker, or at a better price, the unused part is released back to your available balance once the order has fully filled."),
+        ("Does the rebate cover funding on Bitunix or Deepcoin?",
+         "No. Funding passes between long and short holders, not to the exchange, so only trading fees are rebated. Bitunix usually settles at 00:00, 08:00 and 16:00 UTC+8, with some pairs hourly; Deepcoin sets the interval per contract."),
+    ]
+    out.append(dict(
+        slug="bitunix-vs-deepcoin-futures-fees",
+        venue=xu70,
+        title=f"Bitunix vs Deepcoin Futures Fees 2026: Same Rates, What Differs? | {config['brand']}",
+        h1="Bitunix vs Deepcoin: <em>a tie on price, a split on everything else.</em>",
+        crumb="Bitunix vs Deepcoin fees",
+        desc=(f"Bitunix vs Deepcoin futures fees: both {pct(U_MAKER)} maker / {pct(U_TAKER)} taker, both {r70}% back. A month in dollars, "
+              "Bitunix VIP 1 at a 1,000 USDT balance, Deepcoin's fee reserve, funding clocks and how to claim."),
+        lede=(f"Same {pct(U_MAKER)} / {pct(U_TAKER)} price list, same {r70}% rebate. What separates Bitunix and Deepcoin is who can leave the entry rate "
+              "and what each does around the fee. Here it is in dollars."),
+        published="2026-12-25", modified="2026-12-25", checked="26 Nov 2026 (Bitunix) · 12 Dec 2026 (Deepcoin)",
+        keyword="bitunix vs deepcoin",
+        body=body70, faqs=faqs70, signup=sign70u,
+        side_big=p70(e_t70), side_label=f"Taker you effectively pay on Bitunix or Deepcoin after the {r70}% rebate (Bitunix VIP 1: {p70(e1_t70)})",
     ))
     return out
 
