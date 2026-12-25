@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees"), ("gate-vs-deepcoin-futures-fees", "Gate vs Deepcoin futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -8172,6 +8172,134 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="blofin vs deepcoin",
         body=body68, faqs=faqs68, signup=sign68f,
         side_big=p68(e_t68), side_label=f"Taker you effectively pay after the {r68}% rebate, on BloFin or Deepcoin (list {pct(BF_TAKER)})",
+    ))
+    # ---- Gate vs Deepcoin futures fees (2026-12-25 오전, 서이오) -----------------------------------------
+    # Target query: "gate vs deepcoin" / "gate.io vs deepcoin fees". OpenSEO keyword tools skipped (credits < 100 on 12/24).
+    #  Last uncovered pair among the two venues' existing guides (Deepcoin had 6 pairings, Gate 7; this one was missing).
+    # No new numbers. 12/25 re-reads of gate.com (fees article, funding page) and Deepcoin article 114 were refused again
+    #  (fetch permission unanswered), so every fact keeps the date it was read:
+    #  Gate G_FEES (last updated 4 Nov 2026, checked 26 Nov 2026): VIP0 0.02/0.05, fee on open/close/reduce, cancelled or unfilled
+    #   orders free, fees payable in GT. G_CALC: fee = position value x rate regardless of leverage, taken from position margin.
+    #   G_VIP: tiers by assets / 14-day avg GT / 30-day volume, VIP1 2,000 USD / 50 GT / 60,000 USD (one-or-all not stated);
+    #   futures VIP table is an image -> no VIP rates. G_FUND: 8h contracts 00/08/16 UTC, some 4h, can switch to 1h when the
+    #   rate hits its limit; exchange takes no cut. GT_REGW / GT_KYCW / GT_KYCA read 10 Dec 2026; G_UID checked 30 Nov 2026.
+    #  Deepcoin DC_CALC (updated 3 Sep 2026, checked 12 Dec): 0.02/0.06, opening fee reserved at taker rate. DC_PRO, DC_FUND,
+    #   DC_PHISH (12 Dec). Gate and Deepcoin liquidation fee rules: not verified -> not stated.
+    # Result: list -> same maker, Gate cheaper taker. After 50% / 55% -> Gate cheaper taker (0.025 vs 0.027),
+    #  Deepcoin cheaper maker (0.009 vs 0.01). Break-even: Deepcoin wins only if more than two-thirds of fills are maker.
+    xg69, xd69 = V["gate"], V["deepcoin"]
+    assert (xg69["maker"], xg69["taker"]) == (G_MAKER, G_TAKER) == (0.02, 0.05), "Gate fee in VENUES no longer matches the verified numbers"
+    assert (xd69["maker"], xd69["taker"]) == (DC_MAKER, DC_TAKER) == (0.02, 0.06), "Deepcoin fee in VENUES no longer matches the verified numbers"
+    rg69, rd69 = xg69["rebate"], xd69["rebate"]
+    g_m69, g_t69 = net(G_MAKER, rg69), net(G_TAKER, rg69)
+    d_m69, d_t69 = net(DC_MAKER, rd69), net(DC_TAKER, rd69)
+    assert G_MAKER == DC_MAKER and G_TAKER < DC_TAKER, "list-price shape changed: rewrite the prose"
+    assert g_t69 < d_t69 and d_m69 < g_m69, "after-rebate split changed: rewrite the prose (Gate cheaper taker, Deepcoin cheaper maker)"
+    # share of fills that must be maker before Deepcoin is cheaper: (d_t - g_t) / ((d_t - g_t) + (g_m - d_m))
+    be69 = (d_t69 - g_t69) / ((d_t69 - g_t69) + (g_m69 - d_m69))
+    assert abs(be69 - 2 / 3) < 1e-9, "break-even is no longer two-thirds maker: rewrite the prose"
+    sign69g, sign69d = link(xg69, "guide-gate-vs-deepcoin"), link(xd69, "guide-gate-vs-deepcoin")
+    def s69(x):
+        x = round(x + 1e-9, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p69(x): return f"{round(x, 6):.4f}".rstrip("0").rstrip(".") + "%"
+    pos69, n69 = 5000, 20
+    rows69, res69 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        lg = pos69 * (G_MAKER * k + G_TAKER * (2 - k)) / 100 * n69
+        ld_ = pos69 * (DC_MAKER * k + DC_TAKER * (2 - k)) / 100 * n69
+        g_, d_ = lg * (1 - rg69 / 100), ld_ * (1 - rd69 / 100)
+        res69.append((lg, ld_, g_, d_))
+        who = "Gate" if g_ < d_ else ("Deepcoin" if d_ < g_ else "Tie")
+        rows69 += f"<tr><td>{h}</td><td>{s69(lg)}</td><td>{s69(ld_)}</td><td>{s69(g_)}</td><td>{s69(d_)}</td><td><b>{who}</b> by {s69(abs(g_ - d_))}</td></tr>"
+    assert res69[0][2] < res69[0][3] and res69[1][2] < res69[1][3] and res69[2][3] < res69[2][2], "monthly pattern changed: rewrite the prose"
+    vol69 = pos69 * 2 * n69
+    days69, fr69 = 3, 0.01
+    fund_one69 = pos69 * fr69 / 100
+    body69 = f"""
+<h2>The short version</h2>
+<p>At list price Gate is the cheaper of the two. Both exchanges charge <b>{pct(G_MAKER)}</b> on an order that rests on the book, but a taker fill costs <b>{pct(G_TAKER)} on Gate VIP 0 against {pct(DC_TAKER)} on a standard Deepcoin account</b>. Without a rebate, anyone who uses market orders or stops pays less on Gate, and pure limit-order traders pay the same on both.</p>
+<p>With a rebate the picture splits in two. Through {config['brand']}, {rg69}% of your Gate futures fees and {rd69}% of your Deepcoin futures fees come back in USDT every Monday. That leaves a taker fill at <b>{p69(g_t69)} on Gate and {p69(d_t69)} on Deepcoin</b>, and a maker fill at <b>{p69(g_m69)} on Gate and {p69(d_m69)} on Deepcoin</b>. Gate stays cheaper for takers; Deepcoin becomes cheaper for makers. Which one costs you less depends on how you place orders, and the tipping point is easy to remember: unless more than two-thirds of your fills are maker fills, Gate comes out ahead.</p>
+<p class="src">Sources: <a href="{G_FEES}" target="_blank" rel="noopener">Gate Learn: Gate.com Fees Explained</a> (last updated 4 Nov 2026, checked 26 Nov 2026) and <a href="{DC_CALC}" target="_blank" rel="noopener">Deepcoin Help Center: USDT contract trading fee calculation</a> (updated 3 Sep 2026, checked 12 Dec 2026). We could not re-open either page on 25 Dec 2026, so each figure keeps the date we read it. The rate in your own order panel is the one that applies.</p>
+
+<h2>Fees side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>Gate (VIP 0)</td><td>{pct(G_MAKER)}</td><td>{pct(G_TAKER)}</td><td>{rg69}%</td><td>{p69(g_m69)}</td><td><b>{p69(g_t69)}</b></td></tr>
+    <tr><td>Deepcoin (standard)</td><td>{pct(DC_MAKER)}</td><td>{pct(DC_TAKER)}</td><td>{rd69}%</td><td><b>{p69(d_m69)}</b></td><td>{p69(d_t69)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links.</p>
+<p>Why the split? A rebate is a share of the fee you paid. On the maker side the list prices are equal, so the larger share wins: {rd69}% back beats {rg69}% back by a thousandth of a percent. On the taker side Deepcoin starts a fifth more expensive, and five extra percentage points of rebate are not enough to close that gap.</p>
+<p>Both exchanges work the fee out the same way: position value times the rate, once to open and once to close. Gate's help centre says this holds regardless of leverage and that the fee comes out of your position margin. Deepcoin writes it in contracts (<i>contract size × number of contracts × fee rate × fill price</i>), which comes to the same number. A {s69(250)} margin at 20x is a {s69(pos69)} position; a taker fill on it costs {s69(pos69 * G_TAKER / 100)} on Gate and {s69(pos69 * DC_TAKER / 100)} on Deepcoin at list price, or {s69(pos69 * g_t69 / 100)} against {s69(pos69 * d_t69 / 100)} after the rebate. More in <a href="futures-fees-leverage.html">futures fees and leverage</a>.</p>
+
+<h2>One month of trading on each</h2>
+<p>Picture someone who opens and closes a {s69(pos69)} position {n69} times a month, roughly once each working day. That is {s69(vol69)} of volume. The table uses the rate a new account starts on at each exchange.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Gate list</th><th>Deepcoin list</th><th>Gate after {rg69}%</th><th>Deepcoin after {rd69}%</th><th>Cheaper after rebate</th></tr></thead>
+  <tbody>{rows69}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, VIP or PRO levels, GT fee payment and promotions are not included. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>For the trader who goes in and out at market, Gate saves {s69(res69[0][3] - res69[0][2])} a month after the rebate. On the most common habit, a limit order in and a market order or stop out, the gap shrinks to {s69(res69[1][3] - res69[1][2])}. Only the trader who uses limit orders on both legs is better off on Deepcoin, by {s69(res69[2][2] - res69[2][3])}. None of these is large. Compare them with the gap inside a single column: moving from market orders to limit orders on both legs takes the Gate bill from {s69(res69[0][2])} to {s69(res69[2][2])}. How you place orders matters far more than which of these two exchanges you use. The <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders land on which side, including stops, which normally fill as taker.</p>
+
+<h2>Bigger accounts: Gate VIP and Deepcoin PRO</h2>
+<p>Both exchanges lower fees as an account grows, and neither publishes its futures discount table in a form we could read. Gate's VIP explainer sets tiers by total assets, the 14-day average of GT (Gate's own token) held, and 30-day trading volume, and lists VIP 1 at 2,000 USD of assets, 50 GT and 60,000 USD of volume. It does not make clear whether one yardstick is enough, and the futures rates per tier sit in an image. Gate also lets you pay fees in GT, which its fees article says is often cheaper than the standard rate; whether that is worth it depends on whether you want to hold a token whose price moves.</p>
+<p>Deepcoin's discounts run through its PRO programme, set by 30-day contract volume. It requires identity verification and an application, which Deepcoin says is usually reviewed within three business days. The PRO table loads by script and we did not read its numbers. So for a large account the comparison above may not hold, and we will not guess. Ask each exchange which tier you would reach, then run those rates through the <a href="../tools/futures-fee-calculator.html">fee calculator</a>.</p>
+<p class="src">Tiers: <a href="{G_VIP}" target="_blank" rel="noopener">Gate Learn: Gate VIP trading fees and discounts</a> (last updated 4 Nov 2026, checked 26 Nov 2026) and <a href="{DC_PRO}" target="_blank" rel="noopener">Deepcoin PRO</a> (checked 12 Dec 2026).</p>
+
+<h2>Where the two really differ</h2>
+<ul>
+  <li><b>Funding clock.</b> On Gate most contracts settle funding every 8 hours, at 00:00, 08:00 and 16:00 UTC; some settle every 4 hours, and Gate says a market whose rate hits its limit can switch to hourly settlement. Deepcoin sets the interval contract by contract, and its API documentation shows both 8-hour and 4-hour examples. At an illustrative {fr69}%, a {s69(pos69)} position pays or receives {s69(fund_one69)} per settlement, so a {days69}-day hold is {s69(fund_one69 * 3 * days69)} on an 8-hour contract and {s69(fund_one69 * 6 * days69)} on a 4-hour one if the rate held steady, which it rarely does. Funding passes between traders, the exchange takes no cut, and no rebate covers it. For anyone who holds for days it can outweigh every fee gap on this page. See <a href="how-funding-fees-work.html">how funding fees work</a>.</li>
+  <li><b>What an order costs before it fills.</b> Gate charges nothing for an order that is cancelled or never fills. Deepcoin sets the opening fee aside on top of your margin when you place the order, worked out at the taker rate even if the order then fills as a maker, and returns the unused part once it has fully filled. Neither costs you money in the end, but on Deepcoin an order sized to use every last dollar of your balance can be rejected, so leave a little room.</li>
+  <li><b>Verification.</b> Gate's app verification guide says an unverified account cannot deposit or withdraw crypto, so plan to verify before you move funds; its web guide says review usually takes a few minutes and up to one business day. On Deepcoin, verification is required for PRO.</li>
+  <li><b>Liquidation.</b> We have not confirmed a liquidation fee rule on either exchange's own pages for this guide, so we do not describe one. A forced close is the dearest way out of a trade on any exchange; see <a href="crypto-liquidation-fees.html">crypto liquidation fees compared</a>.</li>
+</ul>
+<p class="src">Funding: <a href="{G_FUND}" target="_blank" rel="noopener">Gate: Futures Funding Rate and Funding Fee Overview</a> (checked 26 Nov 2026) and <a href="{DC_FUND}" target="_blank" rel="noopener">Deepcoin API: Get Funding Rate</a> (checked 12 Dec 2026). Order costs: <a href="{G_FEES}" target="_blank" rel="noopener">Gate fees article</a> and <a href="{DC_CALC}" target="_blank" rel="noopener">Deepcoin fee calculation article</a>. Verification: <a href="{GT_KYCA}" target="_blank" rel="noopener">Gate app</a> and <a href="{GT_KYCW}" target="_blank" rel="noopener">web</a> identity verification guides (read 10 Dec 2026).</p>
+
+<h2>So which one?</h2>
+<p>If you mostly use market orders, stops or a mix of limit entries and market exits, Gate is cheaper after the rebate, by a few dollars a month at ordinary size. If you work almost entirely with resting limit orders, Deepcoin edges ahead. Either way the margin is too small to decide on by itself.</p>
+<p>What should decide it: whether the exchange serves the country you live in, which contracts it lists, how its funding schedule fits how long you hold, and how much you are willing to keep on any one platform. For each venue in depth, read the <a href="gate-futures-fees.html">Gate futures fees guide</a> and the <a href="deepcoin-futures-fees.html">Deepcoin futures fees guide</a>. Other pairings: <a href="okx-vs-gate-futures-fees.html">OKX vs Gate</a>, <a href="bingx-vs-deepcoin-futures-fees.html">BingX vs Deepcoin</a> and <a href="blofin-vs-deepcoin-futures-fees.html">BloFin vs Deepcoin</a>. Every venue we list is sorted by fee after rebate in the <a href="../index.html#venues">exchange ranking</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>Gate and Deepcoin each decide where they operate. When you register on Gate you are asked for your country or region of residence, and it must be accurate. Read each exchange's terms for where you live before you open an account.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign69g}" target="_blank" rel="sponsored nofollow noopener">Sign up to Gate ({rg69}% back)</a> or <a href="{sign69d}" target="_blank" rel="sponsored nofollow noopener">sign up to Deepcoin ({rd69}% back)</a>. The referral travels with the link, so there is nothing to type, and it only works for a new account. On Gate: Register, choose your country or region and accept the terms, enter an email or phone number, the verification code, then a login password. Gate says each email or phone number can be used for only one account. Walkthrough: <a href="gate-sign-up.html">Gate sign-up guide</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication straight after your first login, preferably with an authenticator app. On Gate, complete identity verification under the avatar menu before you deposit. On Deepcoin you can set an anti-phishing code under avatar &gt; Security Settings (<a href="{DC_PHISH}" target="_blank" rel="noopener">how to set it</a>).</p></div></li>
+  <li><div><b>Copy your UID</b><p>Gate website: click the avatar at the top right; the UID is the first line under Personal Information Overview. Gate app: tap the avatar at the top left, then the top of your profile. Deepcoin: the help centre article "How to view my UID / invitation link" shows it under Account Settings. Details: <a href="gate-uid.html">how to find your Gate UID</a>.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "Gate + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key; we will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">Gate steps from <a href="{GT_REGW}" target="_blank" rel="noopener">How to register on Gate (web)</a> and the identity verification guides (read 10 Dec 2026) and <a href="{G_UID}" target="_blank" rel="noopener">How to find my Gate UID</a> (checked 30 Nov 2026). More: <a href="../exchanges/gate.html">Gate referral page</a> · <a href="../exchanges/deepcoin.html">Deepcoin referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Perpetual futures are leveraged, and you can lose your whole margin quickly, sometimes in a single move. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Keep leverage low, know that stops can slip, and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Gate and Deepcoin each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs69 = [
+        ("Is Gate or Deepcoin cheaper for futures trading?",
+         f"At list price Gate is cheaper for takers ({pct(G_TAKER)} vs {pct(DC_TAKER)}) and both charge {pct(G_MAKER)} for makers (Gate checked 26 Nov 2026, Deepcoin 12 Dec 2026). After {config['brand']}'s rebates ({rg69}% on Gate, {rd69}% on Deepcoin), Gate is cheaper per taker fill ({p69(g_t69)} vs {p69(d_t69)}) and Deepcoin per maker fill ({p69(d_m69)} vs {p69(g_m69)}). Unless more than two-thirds of your fills are maker fills, Gate costs less overall."),
+        ("Does the rebate cover funding on Gate or Deepcoin?",
+         "No. Funding passes between long and short holders and the exchange takes no cut, so only trading fees are rebated. Gate settles most contracts every 8 hours at 00:00, 08:00 and 16:00 UTC, some every 4 hours; Deepcoin sets the interval per contract, with both 8-hour and 4-hour examples."),
+        ("Can I get the rebate on an existing Gate or Deepcoin account?",
+         "Open a new account through our link: the referral attaches when the account is created, and we can only pay on accounts linked to us. After sign-up, send the exchange name and your UID to us on Telegram and we confirm within 24 hours."),
+    ]
+    out.append(dict(
+        slug="gate-vs-deepcoin-futures-fees",
+        venue=xg69,
+        title=f"Gate vs Deepcoin Futures Fees 2026: Which Is Cheaper After Rebates? | {config['brand']}",
+        h1="Gate vs Deepcoin: <em>cheaper taker, cheaper maker.</em>",
+        crumb="Gate vs Deepcoin fees",
+        desc=(f"Gate vs Deepcoin futures fees: {pct(G_MAKER)}/{pct(G_TAKER)} against {pct(DC_MAKER)}/{pct(DC_TAKER)}. After {rg69}% / {rd69}% "
+              "rebates Gate wins on taker fills, Deepcoin on maker fills. A month in dollars, the two-thirds rule, funding and how to claim."),
+        lede=("Gate keeps the lower taker fee after the rebate, Deepcoin takes the lower maker fee. "
+              "Here is where the line falls for your order habits, in dollars, and what matters more than either rate."),
+        published="2026-12-25", modified="2026-12-25", checked="26 Nov 2026 (Gate) · 12 Dec 2026 (Deepcoin)",
+        keyword="gate vs deepcoin",
+        body=body69, faqs=faqs69, signup=sign69g,
+        side_big=p69(g_t69), side_label=f"Gate taker you effectively pay after the {rg69}% rebate (Deepcoin after {rd69}%: {p69(d_t69)})",
     ))
     return out
 
