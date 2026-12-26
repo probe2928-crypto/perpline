@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees"), ("gate-vs-deepcoin-futures-fees", "Gate vs Deepcoin futures fees"), ("bitunix-vs-deepcoin-futures-fees", "Bitunix vs Deepcoin futures fees"), ("add-referral-code-after-sign-up", "Add a referral code after sign-up?")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees"), ("gate-vs-deepcoin-futures-fees", "Gate vs Deepcoin futures fees"), ("bitunix-vs-deepcoin-futures-fees", "Bitunix vs Deepcoin futures fees"), ("add-referral-code-after-sign-up", "Add a referral code after sign-up?"), ("funding-rate-times-by-exchange", "Funding rate times by exchange")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -8540,6 +8540,156 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="add referral code after registration",
         body=body71, faqs=faqs71, signup=sign71,
         side_big=s71(back71), side_label=f"Back per month on BTCC at {s71(vol71)} volume with a {r71}% rebate (standard fees {s71(mo71)})",
+    ))
+    # ---- Funding rate times by exchange (2026-12-26 오후, 서이오) --------------------------------------------
+    # Target query: "funding rate times" / "funding fee time binance okx bitget" / "what time is funding crypto".
+    # OpenSEO credits 28 on 12/26 (<100) -> keyword tools skipped. No new numbers: every schedule below was already read on the
+    #  exchange's own page by earlier guides and keeps that check date:
+    #  Binance BN_FUND (updated 6 Mar 2026, checked 11 Dec): default 8h 00/08/16 UTC, some 4h; cap/floor hit -> 1h (since 2 May 2025),
+    #   back to 4h after 16 cycles at |rate|<=0.025% (since 2 Jan 2026); interest 0.01% per 8h; close before = no funding; no fee.
+    #  OKX OKX_FUND (updated 28 Oct 2026, checked 20 Nov): 8h 00/08/16 UTC by default, can switch to 1/2/4h; interest 0.01%; no fee.
+    #  Gate G_FUND (checked 26 Nov): 8h contracts 00/08/16 UTC, 4h contracts every 4h, can switch to 1h at the rate limit; no fee.
+    #  OrangeX OX_FUND (updated 16 Sep 2026, checked 11 Dec): 00/08/16 UTC, only positions open then, no fee, cap/floor +-0.75%.
+    #  BingX B_FEE (checked 25 Nov, re-read 1 Dec): 00/08/16 UTC+8 (=16/00/08 UTC), clamp -0.3..0.3%, interest 0, pair notices.
+    #  Bitunix U_TERMS (page 22 Sep 2026, checked 26 Nov): typically 8h at 00/08/16 UTC+8, some low-liquidity pairs hourly.
+    #  BloFin BF_ACAD (26 May 2026, checked 12 Dec): 3x/day 00/08/16 UTC+8, between traders, none if closed before settlement.
+    #  Bitget FAQ_URL (checked 3 Nov): every 8 hours (times not listed there). BTCC C_ACAD2 (3 Jun 2026, checked 29 Nov): every 8h,
+    #   exchange does not keep it (times not listed). Deepcoin DC_FUND (checked 12 Dec): interval per contract, 8h and 4h examples.
+    #  Fee comparison: BloFin 0.02/0.06 (BF_FEES, checked 12 Dec) x 55% from VENUES.
+    xf72 = V["blofin"]
+    assert (xf72["maker"], xf72["taker"]) == (BF_MAKER, BF_TAKER) == (0.02, 0.06), "BloFin fee in VENUES no longer matches the verified numbers"
+    r72 = xf72["rebate"]
+    sign72 = link(xf72, "guide-funding-times")
+    FR_BN = "https://www.binance.com/en/support/faq/detail/360033525031"
+    FR_OKX = "https://www.okx.com/en-us/help/iv-introduction-to-perpetual-swap-funding-fee"
+    FR_GATE = "https://www.gate.com/help/futures/futures-logic/27569/funding-rate-and-funding"
+    FR_OX = "https://www.orangex.com/support/help/articles/394-introduction-to-orangex-futures-funding-rates"
+    FR_BX = "https://bingx.com/en/support/articles/360046487573-perpetual-futures-fee-schedule"
+    FR_BU = "https://www.bitunix.com/hub/academy/trading-guide/futures-independent-trading-quick-start/futures-essential-course-understand-the-nouns-on-bitunix-futures-trading-page-in-one-article-web"
+    FR_BF = "https://blofin.com/en/academy/education/blofin-fee-structure/"
+    FR_BG = "https://www.bitget.com/support/articles/12560603892734"
+    FR_BT = "https://www.btcc.com/en-US/academy/btcc-guide/about-btcc-fees-guide"
+    FR_DC = "https://www.deepcoin.com/docs/DeepCoinTrade/fundingRate"
+    def s72(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p72(x): return f"{round(x, 6):.4f}".rstrip("0").rstrip(".") + "%"
+    pos72, rate72 = 5000, 0.01
+    per72 = pos72 * rate72 / 100                      # one settlement
+    assert round(per72, 2) == 0.5, "example changed: rewrite the prose"
+    hold72 = [("One day", 1), ("One week", 7), ("30 days", 30)]
+    rows72 = "".join(f"<tr><td>{h}</td><td>{s72(per72 * 3 * d)}</td><td>{s72(per72 * 6 * d)}</td><td>{s72(per72 * 24 * d)}</td></tr>" for h, d in hold72)
+    rt_list72 = pos72 * BF_TAKER / 100 * 2
+    rt_net72 = rt_list72 * (1 - r72 / 100)
+    n_cross72 = next(k for k in range(1, 100) if per72 * k > rt_net72)
+    assert (round(rt_list72, 2), n_cross72) == (6.0, 6), "fee-vs-funding crossover changed: rewrite 'two days'"
+    sched72 = [
+        ("Binance", "Every 8 hours", "00:00 · 08:00 · 16:00", "Some contracts settle every 4 hours. A contract whose last funding hit the cap or floor moves to hourly settlement, and goes back to 4 hours after 16 calm cycles.", FR_BN, "updated 6 Mar 2026, checked 11 Dec 2026"),
+        ("OKX", "Every 8 hours", "00:00 · 08:00 · 16:00", "A contract can switch to every 1, 2 or 4 hours, and the cap and floor can be adjusted in real time.", FR_OKX, "updated 28 Oct 2026, checked 20 Nov 2026"),
+        ("Gate", "Every 8 hours", "00:00 · 08:00 · 16:00", "Some contracts settle every 4 hours, and a market can move to hourly settlement when its rate hits the limit.", FR_GATE, "checked 26 Nov 2026"),
+        ("OrangeX", "Every 8 hours", "00:00 · 08:00 · 16:00", "Only positions open at the timestamp pay or receive. The rate is capped at 0.75% either way per interval.", FR_OX, "updated 16 Sep 2026, checked 11 Dec 2026"),
+        ("BingX", "3 times a day", "16:00 · 00:00 · 08:00 (listed as 00:00 · 08:00 · 16:00 UTC+8)", "The rate is clamped between &minus;0.3% and 0.3% per settlement. BingX posts a notice when it changes one pair's frequency.", FR_BX, "checked 25 Nov 2026, re-read 1 Dec 2026"),
+        ("Bitunix", "Typically every 8 hours", "16:00 · 00:00 · 08:00 (listed in UTC+8)", "Some low-liquidity pairs may settle hourly.", FR_BU, "page dated 22 Sep 2026, checked 26 Nov 2026"),
+        ("BloFin", "3 times a day", "16:00 · 00:00 · 08:00 (listed in UTC+8)", "Nothing is charged if the position is closed before settlement.", FR_BF, "26 May 2026, checked 12 Dec 2026"),
+        ("Bitget", "Every 8 hours", "Not listed on the page we read", "Use the countdown on the contract page.", FR_BG, "checked 3 Nov 2026"),
+        ("BTCC", "Every 8 hours", "Not listed on the page we read", "BTCC notes that it does not keep funding.", FR_BT, "updated 3 Jun 2026, checked 29 Nov 2026"),
+        ("Deepcoin", "Set per contract", "Not listed on the page we read", "Its API documentation shows both 8-hour and 4-hour contracts.", FR_DC, "checked 12 Dec 2026"),
+    ]
+    tbl72 = "".join(
+        f'<tr><td><a href="../exchanges/{n.lower()}.html">{n}</a></td><td>{i}</td><td>{t}</td><td style="text-align:left">{x} '
+        f'<span class="src">(<a href="{u}" target="_blank" rel="noopener">source</a>, {d})</span></td></tr>'
+        for n, i, t, x, u, d in sched72)
+    assert all(V.get(n.lower()) for n, *_ in sched72), "an exchange in the funding table is no longer in VENUES"
+    body72 = f"""
+<h2>The short version</h2>
+<p>On most of the big futures exchanges, funding on a standard perpetual is settled <b>three times a day, at 00:00, 08:00 and 16:00 UTC</b>. Binance, OKX, Gate and OrangeX write those times in UTC. BingX, Bitunix and BloFin write them as 00:00, 08:00 and 16:00 in UTC+8, which looks different but is the same three moments: midnight in UTC+8 is 16:00 UTC the day before.</p>
+<p>The catch is the word "standard". Several exchanges move individual contracts to 4-hour or even hourly settlement, and on those the payment comes round three to eight times as often. Before you hold a position overnight, the countdown on the contract page tells you more than any table, including ours.</p>
+<p>Funding passes between long and short holders, so the exchange does not keep it and a fee rebate does not cover it. That is why it is worth knowing when it hits. Below: the schedule on each of the ten exchanges we list, what the timing means in dollars, and how it compares with the trading fee.</p>
+
+<h2>Funding times on 10 exchanges</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Exchange</th><th>Default</th><th>Times (UTC)</th><th style="text-align:left">Exceptions and rules</th></tr></thead>
+  <tbody>{tbl72}</tbody>
+</table></div>
+<p class="src">Each row comes from the exchange's own help centre, academy or API documentation, with the date we read it. Schedules change and can differ by contract; the countdown on the contract page is the one that applies.</p>
+<p>Three of the ten (Bitget, BTCC and Deepcoin) do not print the clock times on the pages we could read. Bitget and BTCC both say funding is exchanged every eight hours. Deepcoin sets the interval contract by contract. For those three, check the "next funding" timer before you open.</p>
+
+<h2>What the time is where you live</h2>
+<p>00:00, 08:00 and 16:00 UTC convert like this in a few common time zones (standard time, without daylight saving):</p>
+<div class="tbl"><table>
+  <thead><tr><th>Time zone</th><th>Funding times, local</th></tr></thead>
+  <tbody>
+    <tr><td>UTC / London (winter)</td><td>00:00 · 08:00 · 16:00</td></tr>
+    <tr><td>Central Europe (UTC+1)</td><td>01:00 · 09:00 · 17:00</td></tr>
+    <tr><td>Dubai (UTC+4)</td><td>04:00 · 12:00 · 20:00</td></tr>
+    <tr><td>India (UTC+5:30)</td><td>05:30 · 13:30 · 21:30</td></tr>
+    <tr><td>Singapore, Hong Kong (UTC+8)</td><td>08:00 · 16:00 · 00:00</td></tr>
+  </tbody>
+</table></div>
+<p>If a 4-hour contract is in play, add 04:00, 12:00 and 20:00 UTC to the list. If a contract has gone hourly, it settles on every hour.</p>
+
+<h2>Why the timing matters in dollars</h2>
+<p>The payment itself is simple. Every exchange in the table works it out as <b>position value × funding rate</b>, charged or credited only on positions that are open at the settlement moment. Take a {s72(pos72)} position and a rate of {p72(rate72)}, which is the default interest component Binance, OKX and OrangeX use per 8-hour interval. One settlement moves {s72(per72)} from one side to the other.</p>
+<p>The rate on any given interval is set by the market and is often well above or below that figure. What the schedule decides is <b>how many times</b> the rate is applied. Here is the same {s72(pos72)} position, at a constant {p72(rate72)} per settlement, on three schedules:</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Held for</th><th>8-hour (3 a day)</th><th>4-hour (6 a day)</th><th>Hourly (24 a day)</th></tr></thead>
+  <tbody>{rows72}</tbody>
+</table></div>
+<p class="src">Arithmetic only: {s72(pos72)} × {p72(rate72)} × number of settlements. Exchanges set the rate for each settlement, so a contract that settles more often does not necessarily carry the same rate per settlement. The table only shows how the count multiplies whatever rate is shown. Positive or negative, the same amount goes the other way for the other side.</p>
+<p>That is the practical point. A rate shown as {p72(rate72)} on an hourly contract is a very different cost from {p72(rate72)} on an 8-hour contract, even though the number on screen is the same. Read the rate together with the interval.</p>
+
+<h2>Funding against the trading fee</h2>
+<p>For a short trade, funding is usually the smaller line. Opening and closing that {s72(pos72)} position with market orders on BloFin costs {s72(rt_list72)} at the regular {pct(BF_TAKER)} taker rate, or {s72(rt_net72)} once {config['brand']}'s {r72}% rebate comes back. A trade opened and closed between two settlement times pays no funding at all.</p>
+<p>Hold longer and the order flips. At a constant {p72(rate72)} on an 8-hour schedule, the paying side has spent more on funding than on the after-rebate round-trip fee after {n_cross72} settlements, which is two days. On a 4-hour contract it takes one day. This is why a swing trader should look at the funding rate and the interval before the fee table, and a scalper can mostly ignore funding. Our guide to <a href="how-funding-fees-work.html">how funding fees work</a> goes through the mechanism, and <a href="futures-break-even-price.html">futures break-even price</a> shows how both costs move the price you need.</p>
+
+<h2>Using the schedule sensibly</h2>
+<ul>
+  <li><b>Know the next timestamp before you enter.</b> Opening a position a few minutes before settlement exposes you to a full payment for very little time in the trade. Binance, OrangeX and BloFin all say a position closed before the settlement time neither pays nor receives.</li>
+  <li><b>Watch for interval changes.</b> Binance and Gate can move a contract to hourly settlement when its rate hits the limit. OKX can switch a contract to 1, 2 or 4 hours. BingX posts notices when a pair's frequency changes. A schedule you checked last month may not be the one that applies today.</li>
+  <li><b>Check the caps.</b> BingX clamps the rate at 0.3% per settlement and OrangeX at 0.75%. On a {s72(pos72)} position that is up to {s72(pos72 * 0.003)} and {s72(pos72 * 0.0075)} for one settlement. Caps limit the worst case; they do not make it small.</li>
+  <li><b>Remember which side you are on.</b> When the rate is positive, longs pay shorts. When it is negative, shorts pay longs. A rate that has paid you for a week can turn.</li>
+</ul>
+<p>None of this is a strategy, and the funding rate is not a forecast. It is a cost (or a credit) you can see in advance, which makes it worth a glance before every position you plan to hold.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>Each exchange decides where it operates. Read its terms for your country of residence before you open an account.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign72}" target="_blank" rel="sponsored nofollow noopener">Sign up to BloFin ({r72}% back)</a>, or pick another venue from the <a href="../index.html#venues">ranking</a>. The referral is carried by the link, so there is nothing to type, and it only works for a new account. Walkthrough: <a href="blofin-sign-up.html">BloFin sign-up guide</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication and complete identity verification if the exchange asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Your UID is your account number, shown in the profile area of the app and website. Exchange-specific help: <a href="blofin-uid.html">BloFin</a> · <a href="binance-uid.html">Binance</a> · <a href="okx-uid.html">OKX</a> · <a href="bitget-uid.html">Bitget</a> · <a href="bingx-uid.html">BingX</a> · <a href="gate-uid.html">Gate</a>.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "BloFin + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. Funding is not included, because it never goes to the exchange. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">More: <a href="../exchanges/blofin.html">BloFin referral page</a> · <a href="blofin-futures-fees.html">BloFin futures fees guide</a> · <a href="lowest-futures-fees.html">lowest futures fees, ranked</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Perpetual futures are leveraged, and you can lose your whole margin quickly, sometimes in a single move. Funding can add to a losing position's cost day after day. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Keep leverage low, know that stops can slip, and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Each exchange decides which countries it serves, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price or funding rate. {config['brand']} earns referral commissions from the exchanges we list and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs72 = [
+        ("What time is funding paid on crypto futures exchanges?",
+         "On a standard perpetual, Binance, OKX, Gate and OrangeX settle funding at 00:00, 08:00 and 16:00 UTC. BingX, Bitunix and BloFin list 00:00, 08:00 and 16:00 UTC+8, which are the same three moments (16:00, 00:00 and 08:00 UTC). Some contracts settle every 4 hours or hourly, so check the countdown on the contract page."),
+        ("Do I pay funding if I close my position before the funding time?",
+         "No. Funding is charged or credited only on positions that are open at the settlement moment. Binance, OrangeX and BloFin each say a position closed before the settlement time neither pays nor receives."),
+        ("Does a fee rebate cover funding payments?",
+         f"No. Funding passes between long and short holders and does not go to the exchange, so there is no commission on it to share. {config['brand']}'s rebate applies to futures trading fees only, for example {r72}% on BloFin."),
+    ]
+    out.append(dict(
+        slug="funding-rate-times-by-exchange",
+        venue=xf72,
+        title=f"Funding Rate Times by Exchange (2026): When 10 Exchanges Settle Funding | {config['brand']}",
+        h1="Funding rate times, <em>exchange by exchange.</em>",
+        crumb="Funding times by exchange",
+        desc=("What time is funding on Binance, OKX, Bitget, BingX, Gate, BloFin, Bitunix, BTCC, Deepcoin and OrangeX? "
+              "Each exchange's own schedule in UTC, 4-hour and hourly exceptions, and what the timing costs in dollars."),
+        lede=("Most exchanges settle funding at the same three moments a day, even when their pages print different clocks. "
+              "Here is each schedule in UTC, the exceptions that change the count, and what that does to the bill."),
+        published="2026-12-26", modified="2026-12-26", checked="3 Nov – 12 Dec 2026 (schedules)",
+        keyword="funding rate times",
+        body=body72, faqs=faqs72, signup=sign72,
+        side_big=p72(net(BF_TAKER, r72)), side_label=f"BloFin taker you effectively pay after the {r72}% rebate (funding not included)",
     ))
     return out
 
