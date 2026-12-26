@@ -422,10 +422,10 @@ Not available in South Korea or the US. Leveraged trading can lose all your marg
 https://perpline.tech/guides/bingx-vs-deepcoin-futures-fees.html?utm_source=x
 
 
-### 대기 16 — X / 텔레그램용 (가이드: add-referral-code-after-sign-up, 12/26 신규) · 12/26 작성 · 트윗 287/261/275자(URL 23자 환산) · 가이드 표(Binance 30일·입금/거래 전, BloFin 초대자 없을 때만, OKX·BingX 불가)·BTCC VIP0 0.03/0.055% $5,000×20회=$85, 60% 환급 $51·연 $612와 대조 · 1/1 이후 예약 가능
-Forgot to enter a referral code when you signed up? On most futures exchanges you can't add one afterwards.
+### 대기 16 — X / 텔레그램용 (가이드: add-referral-code-after-sign-up, 12/26 신규) · 12/26 작성 · 트윗 253/261/275자(URL 23자 환산) · 가이드 표(Binance 30일·입금/거래 전, BloFin 초대자 없을 때만, OKX·BingX 불가)·BTCC VIP0 0.03/0.055% $5,000×20회=$85, 60% 환급 $51·연 $612와 대조 · 1/1 이후 예약 가능
+Forgot the referral code at sign-up? On most futures exchanges you can't add one afterwards.
 
-We read nine exchanges' own rules (7–21 Dec 2026). Binance: only within 30 days, before any deposit or trade. BloFin: only if the account has no inviter. OKX and BingX: no. (1/3)
+We read nine exchanges' own rules (7–21 Dec 2026). Binance: only within 30 days, before any deposit or trade. BloFin: only if no inviter. OKX, BingX: no. (1/3)
 
 Why it matters, in dollars.
 
