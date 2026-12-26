@@ -139,6 +139,10 @@
 2026-12-25 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음, 클라우드 실행) → 못 올림. 대기 1·4~15 보관
 2026-12-25 | 숫자(Savri 7일, 12/18~12/23 완료일 6일 관측) | - | - | 방문 40·페이지뷰 61·이탈 36(90%) · 가입 클릭 목표 7일 4(12/24 기록과 같아 신규 첫 발생 아님) · 페이백 신청 클릭 0 · 유입(referrer 7일): direct 37·perpline.tech 3·producthunt 2·chainbrief.app 1 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · ⚠ Savri 무료 체험 종료, 통계 조회 12/30까지만 가능
 
+2026-12-26 | X 예약 점검 | 예약 보류 | - | 12/26~12/31 예약 큐 0건(V·W·X·Y(1/2~1/5) scheduled 유지, 12/11 T 이후 신규 게시 없음). Typefully 확인: publishing_quota used 10·remaining 0, 리셋 2027-01-01 00:00 KST → 새 예약 안 만듦(ORDERS '새 예약 금지', 만들면 error). 새 글 대기 16(가입 후 레퍼럴 추가 가능 여부) 저장, 1/1 이후 대기 12~16으로 채움
+2026-12-26 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음, 클라우드 실행) → 못 올림. 대기 1·4~16 보관
+2026-12-26 | 숫자(Savri 7일, 12/19~12/24 완료일 6일 관측) | - | - | 방문 37·페이지뷰 58·이탈 33(89.2%) · 가입 클릭 목표 7일 4(12/24·12/25 기록과 같아 신규 첫 발생 아님) · 페이백 신청 클릭 0 · 유입(referrer 7일): direct 34·perpline.tech 3·producthunt 2·chainbrief.app 1 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · ⚠ Savri 통계 조회는 12/30까지만 가능
+
 ## 대기 글 (브라우저 연결되면 채널당 하루 1건씩 게시)
 공통 규칙(12/10 추가): 예약 전 모든 트윗을 URL=23자로 환산해 280자 이하인지 검사한다(S·M 3번 트윗이 284·초과로 실패한 전례). 링크·면책 든 마지막 트윗이 가장 길어지기 쉬우니 275자 안쪽으로 쓴다.
 공통: 광고 문구·수익 약속·가격 예측 금지. 마지막 줄에만 링크. utm_source는 게시 채널명으로 교체.
@@ -416,3 +420,22 @@ Order type matters about 10x more than the exchange: on Deepcoin, market to limi
 
 Not available in South Korea or the US. Leveraged trading can lose all your margin.
 https://perpline.tech/guides/bingx-vs-deepcoin-futures-fees.html?utm_source=x
+
+
+### 대기 16 — X / 텔레그램용 (가이드: add-referral-code-after-sign-up, 12/26 신규) · 12/26 작성 · 트윗 287/261/275자(URL 23자 환산) · 가이드 표(Binance 30일·입금/거래 전, BloFin 초대자 없을 때만, OKX·BingX 불가)·BTCC VIP0 0.03/0.055% $5,000×20회=$85, 60% 환급 $51·연 $612와 대조 · 1/1 이후 예약 가능
+Forgot to enter a referral code when you signed up? On most futures exchanges you can't add one afterwards.
+
+We read nine exchanges' own rules (7–21 Dec 2026). Binance: only within 30 days, before any deposit or trade. BloFin: only if the account has no inviter. OKX and BingX: no. (1/3)
+
+Why it matters, in dollars.
+
+Example: a $5,000 position opened and closed 20 times a month on BTCC (VIP 0: 0.03% maker, 0.055% taker), limit in, market out.
+
+Fees: $85 a month.
+With a 60% rebate: $51 back, about $612 a year.
+Without the referral: $0 back. (2/3)
+
+Bitget, BTCC, Bitunix and Gate describe no way to add a code later; Deepcoin we could not confirm. Exchanges change rules, so check the live page before you register.
+
+Not available in South Korea or the US. Leveraged trading can lose all your margin.
+https://perpline.tech/guides/add-referral-code-after-sign-up.html?utm_source=x
