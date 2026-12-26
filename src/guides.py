@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees"), ("gate-vs-deepcoin-futures-fees", "Gate vs Deepcoin futures fees"), ("bitunix-vs-deepcoin-futures-fees", "Bitunix vs Deepcoin futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees"), ("gate-vs-deepcoin-futures-fees", "Gate vs Deepcoin futures fees"), ("bitunix-vs-deepcoin-futures-fees", "Bitunix vs Deepcoin futures fees"), ("add-referral-code-after-sign-up", "Add a referral code after sign-up?")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -8422,6 +8422,124 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="bitunix vs deepcoin",
         body=body70, faqs=faqs70, signup=sign70u,
         side_big=p70(e_t70), side_label=f"Taker you effectively pay on Bitunix or Deepcoin after the {r70}% rebate (Bitunix VIP 1: {p70(e1_t70)})",
+    ))
+    # ---- Can you add a referral code after sign-up? (2026-12-26, 서이오) ------------------------------------
+    # Target query: "add referral code after registration" / "<exchange> add referral code after sign up" (12/26 SERP: intercom.help
+    #  and flux.ai referral-spam pages, a github.io stub, crypto.com/coinex help pages; no page comparing the futures venues we list).
+    # No new numbers or rules. Every row reuses a rule already read on the exchange's own page, with that page's check date:
+    #  Binance BN_REFQ (updated 29 Sep 2026, checked 21 Dec): late bind only within 30 days, parent account, no deposit/trade, no referral,
+    #   KYC not used elsewhere in 180 days, not a wash trader; once linked cannot be changed. BNS_WEB (checked 19 Dec): [Linked] tick.
+    #  OKX OK_REF (updated 17 Sep 2026, read 9 Dec): must be applied before sign-up completes, can't be added afterwards; multiple accounts
+    #   violate programme rules.
+    #  BingX X_REG (read 8 Dec): "Once signed up, the referral relationship will not be changed."
+    #  BloFin BS_ACAD (checked 13 Dec): can add later only if no inviter yet, Account & Security > My Referrer.
+    #  Bitget BG_REGW (read 9 Dec): "Enter a referral code (optional)" on the form; no later-add route described.
+    #  Gate GT_REGW (read 10 Dec): no referral field described at all; one account per email/phone.
+    #  BTCC C_REG_AC / C_REG_SC (read 7-8 Dec): Referral Code box before Next; one account per email or mobile.
+    #  Bitunix U_REG_APP (read 7 Dec): invitation code optional, entered at registration (QR/app fallback); no later-add route.
+    #  Deepcoin: help centre unreachable 25-26 Dec (fetch client_error) -> "not confirmed", no rule claimed.
+    #  Dollar example: BTCC VIP 0 (C0_M/C0_T, checked 29 Nov 2026) x 60% rebate; asserted against VENUES.
+    xb71 = V["btcc"]
+    assert (xb71["maker"], xb71["taker"]) == (C0_M, C0_T) == (0.03, 0.055), "BTCC fee in VENUES no longer matches the verified numbers"
+    r71 = xb71["rebate"]
+    sign71 = link(xb71, "guide-add-referral")
+    def s71(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    pos71, n71 = 5000, 20
+    mo71 = pos71 * (C0_M + C0_T) / 100 * n71          # limit in, market out, 20 round trips
+    back71 = mo71 * r71 / 100
+    assert round(mo71, 2) == 85 and round(back71, 2) == 51, "example changed: rewrite the prose"
+    vol71 = pos71 * 2 * n71
+    late_rows71 = [
+        ("Binance", "Sometimes", "Only within 30 days of registration, on a parent account with no deposit or trade yet and no referral attached, plus identity and wash-trading conditions. Once linked, it cannot be changed or removed.", BN_REFQ, "Binance referral FAQ", "checked 21 Dec 2026"),
+        ("BloFin", "Sometimes", "Only if the account does not already have an inviter. You can see it under Account &amp; Security &gt; My Referrer.", BS_ACAD, "BloFin Academy", "checked 13 Dec 2026"),
+        ("OKX", "No", "The code must be applied before sign-up is completed and can't be added afterwards. OKX also says registering multiple accounts breaks its programme rules.", OK_REF, "OKX Referral Program FAQ", "read 9 Dec 2026"),
+        ("BingX", "No", "&ldquo;Once signed up, the referral relationship will not be changed.&rdquo;", X_REG, "BingX sign-up tutorial", "read 8 Dec 2026"),
+        ("Bitget", "No route described", "The code goes in an optional field on the sign-up form. Bitget's guides describe no way to add one later.", BG_REGW, "Bitget registration guide", "read 9 Dec 2026"),
+        ("BTCC", "No route described", "There is a Referral Code box before you press Next. Each email or mobile number can register only one account.", C_REG_AC, "BTCC registration guide", "read 7&ndash;8 Dec 2026"),
+        ("Bitunix", "No route described", "The invitation code is optional and entered while you register (or via the app if a link will not open). No later route is described.", U_REG_APP, "Bitunix registration guide", "read 7 Dec 2026"),
+        ("Gate", "No route described", "Gate's registration guide does not mention a referral field at all, and each email or phone number can register only one account.", GT_REGW, "Gate registration guide", "read 10 Dec 2026"),
+        ("Deepcoin", "Not confirmed", "Deepcoin's help centre did not load when we tried on 25 and 26 Dec 2026, so we make no claim either way. Treat it as fixed at sign-up.", None, "", ""),
+    ]
+    tbl71 = "".join(
+        f'<tr><td>{n}</td><td><b>{a}</b></td><td style="text-align:left">{t}' + (f' <span class="src">(<a href="{u}" target="_blank" rel="noopener">{lab}</a>, {d})</span>' if u else "") + "</td></tr>"
+        for n, a, t, u, lab, d in late_rows71)
+    body71 = f"""
+<h2>The short version</h2>
+<p>Usually, no. On almost every futures exchange a referral is attached at the moment the account is created, and the sign-up form is the only place to enter one. Skip it, or open the link in one browser and register in another, and the account is simply nobody's referral. That matters for more than a welcome coupon: a fee rebate service can only pay you on accounts the exchange records under its referral.</p>
+<p>Of the nine exchanges we list, two leave a narrow door open. <b>Binance</b> lets a referral be added within 30 days of registration if the account has not deposited or traded yet, and <b>BloFin</b> lets you add one later if the account has no inviter. <b>OKX</b> and <b>BingX</b> say plainly that it can't be done. Bitget, BTCC, Bitunix and Gate describe no way to do it. Deepcoin we could not confirm.</p>
+<p>So the practical answer depends on which exchange you are asking about, and on whether you have deposited yet. The table below has each rule with the page it comes from.</p>
+
+<h2>Exchange by exchange</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Exchange</th><th>Add later?</th><th style="text-align:left">What the exchange says</th></tr></thead>
+  <tbody>{tbl71}</tbody>
+</table></div>
+<p class="src">Each rule is from the exchange's own help or academy page, with the date we read it. Exchanges change these rules without much notice, so if something here matters to a decision, check the live page or ask the exchange's support before you act.</p>
+<p>&ldquo;No route described&rdquo; is a deliberately careful phrase. It means the exchange's own guides show the referral field only at sign-up and never mention a way to add it afterwards. Support teams sometimes make exceptions, but we have not seen one documented, so we would not plan around it.</p>
+
+<h2>What a missed referral costs, in dollars</h2>
+<p>It is easy to shrug at a referral field. Here is what it is worth on a rebate account. Take a trader on BTCC who opens and closes a {s71(pos71)} position {n71} times a month, entering with a limit order and leaving with a market order. At BTCC's VIP 0 rates of {pct(C0_M)} maker and {pct(C0_T)} taker, each round trip costs {s71(pos71 * (C0_M + C0_T) / 100)} in fees, or <b>{s71(mo71)} a month</b> on {s71(vol71)} of volume.</p>
+<p>Opened through {config['brand']}'s link, {r71}% of that comes back in USDT every Monday: <b>{s71(back71)} a month</b>, about {s71(back71 * 12)} over a year. Opened without the referral, the same trader pays the full {s71(mo71)} and there is no route to claim any of it back later. The fee itself is identical either way; the only difference is whether the account was created under a referral.</p>
+<p class="src">BTCC VIP 0 rates from the <a href="{C_FEE}" target="_blank" rel="noopener">BTCC fee page</a>, checked 29 Nov 2026. Funding, slippage and VIP discounts left out. This is arithmetic on a hypothetical pattern, not a forecast of anyone's results, and it says nothing about whether those trades make or lose money.</p>
+<p>The same logic holds on every venue we list; only the rates and the rebate share change. Our guide to <a href="how-fee-rebates-work.html">how futures fee rebates work</a> explains where the money comes from, and the <a href="../tools/futures-fee-calculator.html">fee calculator</a> runs your own numbers.</p>
+
+<h2>If you already have an account</h2>
+<p><b>First, check whether a referral is already there.</b> On Binance, the last screen of registration shows the referral filled in with a green tick and the word Linked when you signed up through a link. On BloFin, look under Account &amp; Security &gt; My Referrer. If you opened the account through one of our links and are not sure it stuck, message us with the exchange name and your UID and we will check before you trade.</p>
+<p><b>On Binance, act before you deposit.</b> The late-bind window is 30 days from registration and closes the moment the account deposits or trades. Every condition in Binance's FAQ has to be true at once, including no existing referral and a parent rather than sub-account. If your account qualifies, message us first and we will tell you what to do. If it has already traded, the door is shut.</p>
+<p><b>On BloFin, check for an inviter.</b> If My Referrer is empty, a referral can still be added. If it shows someone, it cannot be changed.</p>
+<p><b>On the others, don't open a second account to get around it.</b> OKX says multiple accounts break its rules, BTCC and Gate allow one account per email or phone number, and Binance says it may terminate referral commissions where an account is closed and reopened to get referral benefits. A rebate is not worth a frozen account. The clean route is a different exchange you have never registered on: the venues we list have broadly similar headline fees, and you can compare them in the <a href="../index.html#venues">exchange ranking</a> or in guides such as <a href="lowest-futures-fees.html">lowest crypto futures fees, ranked</a>.</p>
+
+<h2>Getting it right the first time</h2>
+<p>A referral only attaches if the exchange sees it while the account is being created. A few habits make that reliable:</p>
+<ul>
+  <li><b>Open the link and register in the same browser.</b> Many exchanges carry the referral in the link itself or in a cookie set by it. Copying the address into another browser or the app can drop it.</li>
+  <li><b>Look at the referral field before the last button.</b> On BTCC, Bitget, OKX and BloFin there is a visible referral or invitation box on the form. If you came through our link and it is empty, stop and message us before finishing sign-up.</li>
+  <li><b>Use an email and phone number the exchange has never seen.</b> Several exchanges allow only one account per email or number, so an old registration you forgot about can block a new one.</li>
+  <li><b>Don't sign up through a third-party login first and come back later.</b> BTCC, for example, says to make sure a referral code is entered before you authorise a Google, Apple or Telegram login.</li>
+</ul>
+<p>Step-by-step help for each exchange: <a href="btcc-sign-up.html">BTCC</a> · <a href="binance-sign-up.html">Binance</a> · <a href="okx-sign-up.html">OKX</a> · <a href="bitget-sign-up.html">Bitget</a> · <a href="bingx-sign-up.html">BingX</a> · <a href="gate-sign-up.html">Gate</a> · <a href="bitunix-sign-up.html">Bitunix</a> · <a href="blofin-sign-up.html">BloFin</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>Each exchange decides where it operates. Read its terms for your country of residence before you open an account.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign71}" target="_blank" rel="sponsored nofollow noopener">Sign up to BTCC ({r71}% back)</a>, or pick another venue from the <a href="../index.html#venues">ranking</a>. The referral is carried by the link, so there is nothing to type. Use an email and phone number not already registered on that exchange.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication and complete identity verification if the exchange asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Your UID is your account number, shown in the profile or account area of the app and website. Exchange-specific help: <a href="binance-uid.html">Binance</a> · <a href="okx-uid.html">OKX</a> · <a href="bitget-uid.html">Bitget</a> · <a href="bingx-uid.html">BingX</a> · <a href="gate-uid.html">Gate</a> · <a href="blofin-uid.html">BloFin</a>.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "BTCC + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">More: <a href="../exchanges/btcc.html">BTCC referral page</a> · <a href="btcc-futures-fees.html">BTCC futures fees explained</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Start with low leverage and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Each exchange decides which countries it serves, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from the exchanges it lists and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs71 = [
+        ("Can I add a referral code after I have already signed up?",
+         "On most futures exchanges, no: the referral is attached when the account is created. Binance allows one within 30 days of registration if the account has not deposited or traded and has no referral yet, and BloFin allows one if the account has no inviter. OKX and BingX say it cannot be added or changed afterwards."),
+        ("Can I change my referrer on Binance, OKX or BingX?",
+         "No. Binance says a referral relationship cannot be changed or removed once established, OKX says a relationship usually can't be added or changed after registration, and BingX says the referral relationship will not be changed once you have signed up."),
+        ("Should I open a second account to get a referral rebate?",
+         "Not on the same exchange. OKX says multiple accounts break its rules, BTCC and Gate allow one account per email or phone number, and Binance says it may terminate referral commissions where an account is closed and reopened for referral benefits. Open your rebate account on an exchange you have never registered on instead."),
+    ]
+    out.append(dict(
+        slug="add-referral-code-after-sign-up",
+        venue=xb71,
+        title=f"Can You Add a Referral Code After Sign-Up? 9 Exchanges Checked (2026) | {config['brand']}",
+        h1="Adding a referral code after sign-up, <em>exchange by exchange.</em>",
+        crumb="Add a referral code after sign-up",
+        desc=("Can you add a referral code after registering on Binance, OKX, Bitget, BingX, Gate, BTCC, Bitunix, BloFin or Deepcoin? "
+              "Each exchange's own rule, what a missed referral costs in dollars, and what to do now."),
+        lede=("Forgot the referral field, or opened the link in the wrong browser? Two exchanges still leave a narrow door open. "
+              "Here is each venue's own rule, what the miss costs a year, and the clean way forward."),
+        published="2026-12-26", modified="2026-12-26", checked="7–21 Dec 2026 (rules) · 29 Nov 2026 (BTCC fees)",
+        keyword="add referral code after registration",
+        body=body71, faqs=faqs71, signup=sign71,
+        side_big=s71(back71), side_label=f"Back per month on BTCC at {s71(vol71)} volume with a {r71}% rebate (standard fees {s71(mo71)})",
     ))
     return out
 
