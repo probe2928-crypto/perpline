@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees"), ("gate-vs-deepcoin-futures-fees", "Gate vs Deepcoin futures fees"), ("bitunix-vs-deepcoin-futures-fees", "Bitunix vs Deepcoin futures fees"), ("add-referral-code-after-sign-up", "Add a referral code after sign-up?"), ("funding-rate-times-by-exchange", "Funding rate times by exchange")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees"), ("gate-vs-deepcoin-futures-fees", "Gate vs Deepcoin futures fees"), ("bitunix-vs-deepcoin-futures-fees", "Bitunix vs Deepcoin futures fees"), ("add-referral-code-after-sign-up", "Add a referral code after sign-up?"), ("funding-rate-times-by-exchange", "Funding rate times by exchange"), ("orangex-vs-bitget-futures-fees", "OrangeX vs Bitget futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -8690,6 +8690,125 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="funding rate times",
         body=body72, faqs=faqs72, signup=sign72,
         side_big=p72(net(BF_TAKER, r72)), side_label=f"BloFin taker you effectively pay after the {r72}% rebate (funding not included)",
+    ))
+    # ---- OrangeX vs Bitget futures fees (2026-12-27, 서이오) ------------------------------------------
+    # Target query: "orangex vs bitget" / "bitget vs orangex" / "orangex fees vs bitget". First OrangeX comparison on the site
+    #  (OrangeX detail page is the one page already indexed and clicked in Search Console).
+    # No new numbers: 12/27 fetches of exchange pages were blocked (permission), so every fact keeps its original check date:
+    #  OrangeX (OX_GUIDE / OX_OVER both updated 2026/09/16, OX_CALC 2023-08-30, OX_FUND 2026/09/16, all checked 11 Dec 2026):
+    #   maker 0.02, taker 0.05 (guide) vs 0.06 (overview) -> both worked; fee = notional x rate; funding 00/08/16 UTC, only open
+    #   positions, OrangeX takes no fee, cap/floor +-0.75%; "up to 200x on select pairs"; VIP discounts with no table.
+    #  Bitget (FAQ 12560603892734 updated 20 Aug 2026, checked 23 Nov 2026): standard futures 0.02/0.06, VIP by volume/assets/BGB,
+    #   funding every 8 hours (times not listed); fee = order value x rate (academy guide, checked 3 Nov 2026);
+    #   UID steps (12560603808647, checked 23 Nov 2026). Bitget VIP rates, OrangeX UID menu path, liquidation rules: not stated.
+    xo73, xg73 = V["orangex"], V["bitget"]
+    assert (xo73["maker"], xo73["taker"]) == (OX_MAKER, OX_TAKER) == (0.02, 0.05), "OrangeX fee in VENUES no longer matches the verified numbers"
+    assert (xg73["maker"], xg73["taker"]) == (MAKER, TAKER) == (0.02, 0.06), "Bitget fee in VENUES no longer matches the verified numbers"
+    ro73, rg73 = xo73["rebate"], xg73["rebate"]
+    assert ro73 > rg73, "rebate order changed: rewrite the prose (OrangeX assumed higher)"
+    assert net(OX_TAKER_ALT, ro73) < net(TAKER, rg73), "OrangeX at 0.06% no longer cheaper than Bitget after rebate: rewrite the prose"
+    BG73_FAQ = "https://www.bitget.com/support/articles/12560603892734"
+    BG73_UID = "https://www.bitget.com/support/articles/12560603808647"
+    sign73o, sign73g = link(xo73, "guide-orangex-vs-bitget"), link(xg73, "guide-orangex-vs-bitget")
+    def s73(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    pos73, n73 = 5000, 20
+    vol73 = pos73 * 2 * n73
+    om73, ot73, ot73b = net(OX_MAKER, ro73), net(OX_TAKER, ro73), net(OX_TAKER_ALT, ro73)
+    gm73, gt73 = net(MAKER, rg73), net(TAKER, rg73)
+    rows73, sav73 = "", []
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        o_ = pos73 * (OX_MAKER * k + OX_TAKER * (2 - k)) / 100 * n73 * (1 - ro73 / 100)
+        o2 = pos73 * (OX_MAKER * k + OX_TAKER_ALT * (2 - k)) / 100 * n73 * (1 - ro73 / 100)
+        g_ = pos73 * (MAKER * k + TAKER * (2 - k)) / 100 * n73 * (1 - rg73 / 100)
+        sav73.append((g_ - o_, g_ - o2))
+        rows73 += f"<tr><td>{h}</td><td>{s73(g_)}</td><td><b>{s73(o_)}</b></td><td>{s73(o2)}</td></tr>"
+    lo73, hi73 = sav73[1][1], sav73[1][0]
+    body73 = f"""
+<h2>The short version</h2>
+<p>OrangeX and Bitget both charge <b>{pct(OX_MAKER)} for maker orders</b> on USDT-margined perpetual futures. The taker side is where they differ, and on OrangeX it is not even a single number. Bitget's standard taker rate is <b>{pct(TAKER)}</b>. OrangeX's own futures guide says <b>{pct(OX_TAKER)}</b>, while its fee overview, updated the same day, lists {pct(OX_TAKER_ALT)}. So OrangeX is either cheaper than Bitget at list price or exactly level with it.</p>
+<p>After a rebate the question settles itself. Through {config['brand']}, {ro73}% of your OrangeX futures fees and {rg73}% of your Bitget futures fees come back in USDT every Monday. That puts the taker rate you effectively pay at <b>{pct(ot73)} on OrangeX</b> ({pct(ot73b)} if the higher taker rate applies) against <b>{pct(gt73)} on Bitget</b>, and the maker rate at {pct(om73)} against {pct(gm73)}. On fees alone, OrangeX comes out cheaper under either reading of its own pages.</p>
+<p class="src">Sources: <a href="{OX_GUIDE}" target="_blank" rel="noopener">OrangeX: USDT-M Futures Trading Complete Guide</a> and <a href="{OX_OVER}" target="_blank" rel="noopener">Fee Structures on OrangeX.com</a> (both updated 16 Sep 2026, checked 11 Dec 2026); <a href="{BG73_FAQ}" target="_blank" rel="noopener">Bitget Trading Fees FAQ</a> (updated 20 Aug 2026, checked 23 Nov 2026). We could not reopen these pages on 27 Dec 2026, so each figure carries the date we actually read it. The rate on your own logged-in order panel always wins.</p>
+
+<h2>Fees side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>OrangeX (guide rate)</td><td>{pct(OX_MAKER)}</td><td>{pct(OX_TAKER)}</td><td>{ro73}%</td><td>{pct(om73)}</td><td>{pct(ot73)}</td></tr>
+    <tr><td>OrangeX (overview rate)</td><td>{pct(OX_MAKER)}</td><td>{pct(OX_TAKER_ALT)}</td><td>{ro73}%</td><td>{pct(om73)}</td><td>{pct(ot73b)}</td></tr>
+    <tr><td>Bitget (standard)</td><td>{pct(MAKER)}</td><td>{pct(TAKER)}</td><td>{rg73}%</td><td>{pct(gm73)}</td><td>{pct(gt73)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links.</p>
+<p>Both exchanges work the fee out the same way. OrangeX's support article writes it as <i>notional value × fee rate</i>, and Bitget's fee guide as order value × fee rate. Margin and leverage are not in either formula. A {s73(250)} margin at 20x is a {s73(pos73)} position, and every fill is charged on the full {s73(pos73)}: {s73(pos73 * OX_TAKER / 100)} for an OrangeX taker fill at {pct(OX_TAKER)}, {s73(pos73 * TAKER / 100)} on Bitget, and {s73(pos73 * MAKER / 100)} for a maker fill on either, all before the rebate. You pay once to open and again to close. Our guide to <a href="futures-fees-leverage.html">futures fees and leverage</a> shows what that does to a small account.</p>
+<p class="src">Fee basis: <a href="{OX_CALC}" target="_blank" rel="noopener">OrangeX: Futures Fee Structure &amp; Fee Calculations</a> (updated 30 Aug 2023, checked 11 Dec 2026) and <a href="https://www.bitget.com/academy/Fee-Structure-and-Fee-Calculations-on-Bitget" target="_blank" rel="noopener">Bitget: Fee Structure and Fee Calculations</a> (checked 3 Nov 2026).</p>
+
+<h2>One month of trading on each</h2>
+<p>Percentages this small are easier to judge in dollars. Take a trader who opens and closes a {s73(pos73)} position {n73} times a month, about once each working day. That is {s73(vol73)} of futures volume, nowhere near VIP territory on either exchange, so both accounts stay at their entry rates. The table shows what that month costs after each rebate.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Bitget after {rg73}%</th><th>OrangeX after {ro73}% (taker {pct(OX_TAKER)})</th><th>OrangeX after {ro73}% (taker {pct(OX_TAKER_ALT)})</th></tr></thead>
+  <tbody>{rows73}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, VIP or token discounts and promotions are left out. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>The middle row is the habit most people actually have: a resting limit order to get in, a market order or a triggered stop to get out. On that pattern OrangeX works out between {s73(lo73)} and {s73(hi73)} a month cheaper, depending on which taker rate is live on your account. In the bottom row both legs are maker fills, the list prices are identical, and the whole gap comes from the rebate share.</p>
+<p>Look down each column as well as across. On either exchange, switching from the top row to the bottom row saves more than switching exchange does. Order type is the biggest fee lever you control; our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains which orders land on which side, including when a limit order still fills as taker.</p>
+
+<h2>Funding works the same way, with one difference in what is published</h2>
+<p>Perpetuals also carry funding, a payment between long and short holders that keeps the contract near the spot price. It is the position value times the live funding rate, and it passes from trader to trader, so no rebate applies to it on either venue.</p>
+<p>OrangeX publishes its schedule in full: every eight hours at 00:00, 08:00 and 16:00 UTC, charged only on positions open at that moment, with the rate capped at 0.75% either way per interval and no cut taken by OrangeX. Bitget's fees FAQ says funding is exchanged every eight hours; the contract page shows the countdown for each pair. At an illustrative rate of 0.01%, a {s73(pos73)} position pays or receives {s73(pos73 * 0.0001)} per settlement. Real rates swing with positioning, and on a position held for days funding can outweigh the fee gap above. Our list of <a href="funding-rate-times-by-exchange.html">funding times by exchange</a> and the <a href="how-funding-fees-work.html">funding fees guide</a> cover the details.</p>
+<p class="src">Funding: <a href="{OX_FUND}" target="_blank" rel="noopener">OrangeX: Introduction to Futures Funding Rates</a> (updated 16 Sep 2026, checked 11 Dec 2026) and the <a href="{BG73_FAQ}" target="_blank" rel="noopener">Bitget Trading Fees FAQ</a> (checked 23 Nov 2026).</p>
+
+<h2>What the fee table does not tell you</h2>
+<ul>
+  <li><b>The OrangeX taker question.</b> Two OrangeX pages updated on the same day disagree. Before you size a strategy around the lower figure, place a small trade and check the fee in your trade history. The comparison above holds either way, but your break-even point does not.</li>
+  <li><b>VIP ladders.</b> OrangeX says higher volume unlocks VIP discounts but prints no table on the pages we read. Bitget lowers fees by volume, assets or BGB holdings. We have not quoted a VIP rate for either, so a large trader should compare actual tiers in each account.</li>
+  <li><b>Product range.</b> Bitget is the larger exchange, with copy trading and <a href="bitget-stock-perps-fees.html">stock perpetuals</a>, and some traders will value that over a few dollars a month. OrangeX's guide mentions leverage of up to 200x on select pairs; high leverage does not change the fee rate, but it makes liquidation far closer.</li>
+</ul>
+
+<h2>So which one?</h2>
+<p>On trading fees alone, OrangeX. Its maker rate matches Bitget's, its taker rate is equal or lower, and its rebate share is larger, so after the rebate it costs less on every fill: {s73(pos73 * (gt73 - ot73b) / 100)} to {s73(pos73 * (gt73 - ot73) / 100)} less per {s73(pos73)} taker fill and {s73(pos73 * (gm73 - om73) / 100)} less per maker fill.</p>
+<p>That is not the whole decision. Check that the exchange serves your country, lists the contracts you trade and supports the order types you rely on. For each venue in depth, read <a href="orangex-futures-fees.html">OrangeX futures fees explained</a> and <a href="bitget-futures-fees.html">Bitget futures fees explained</a>. To see every venue we list on one screen, use the <a href="../index.html#venues">exchange ranking</a>, or enter your own size and trade count in the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>OrangeX and Bitget each decide where they operate. Read their terms for your country of residence first.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign73o}" target="_blank" rel="sponsored nofollow noopener">Sign up to OrangeX ({ro73}% back)</a> or <a href="{sign73g}" target="_blank" rel="sponsored nofollow noopener">sign up to Bitget ({rg73}% back)</a>. The referral travels with the link, so there is nothing to type. It works only for a new account, not one you already have. Already signed up elsewhere? See <a href="add-referral-code-after-sign-up.html">whether a referral can be added later</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication and complete identity verification if the exchange asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>OrangeX: the UID is the account ID shown in your profile; message us if you cannot find it. Bitget website: hover over the profile icon at the top right and click the UID to copy it. Bitget app: tap the profile icon at the top left of the Home page, then Profile.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "OrangeX + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">Bitget UID steps from <a href="{BG73_UID}" target="_blank" rel="noopener">Bitget: How to check your account UID</a> (checked 23 Nov 2026). More: <a href="../exchanges/orangex.html">OrangeX referral page</a> · <a href="../exchanges/bitget.html">Bitget referral page</a> · <a href="bitget-uid.html">How to find your Bitget UID</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin, sometimes in a single move. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Keep leverage low, know that stops can slip, and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">OrangeX and Bitget each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs73 = [
+        ("Is OrangeX or Bitget cheaper for futures trading?",
+         f"Both list {pct(MAKER)} maker. Bitget's standard taker is {pct(TAKER)}; OrangeX lists {pct(OX_TAKER)} in its futures guide and {pct(OX_TAKER_ALT)} in its fee overview. After {config['brand']}'s rebates ({ro73}% on OrangeX, {rg73}% on Bitget), you effectively pay {pct(ot73)} or {pct(ot73b)} taker on OrangeX against {pct(gt73)} on Bitget, and {pct(om73)} maker against {pct(gm73)}. Rates from each exchange's own pages, checked 23 November and 11 December 2026."),
+        ("Why does OrangeX show two different taker fees?",
+         f"Two OrangeX help pages, both marked updated 16 September 2026, give {pct(OX_TAKER)} and {pct(OX_TAKER_ALT)} for the same perpetuals, and the live fee table loads by script. The fee shown in your trade history after a small trade tells you which applies to your account."),
+        ("Does the rebate cover funding on OrangeX or Bitget?",
+         "No. Funding passes between long and short holders every eight hours on both exchanges (00:00, 08:00 and 16:00 UTC on OrangeX) and is not a fee paid to the exchange. Only trading fees are rebated."),
+    ]
+    out.append(dict(
+        slug="orangex-vs-bitget-futures-fees",
+        venue=xo73,
+        title=f"OrangeX vs Bitget Fees (2026): Futures Maker, Taker and Rebates Compared | {config['brand']}",
+        h1="OrangeX vs Bitget, <em>fee for fee.</em>",
+        crumb="OrangeX vs Bitget futures fees",
+        desc=(f"OrangeX vs Bitget futures fees: same {pct(MAKER)} maker, taker {pct(OX_TAKER)}–{pct(OX_TAKER_ALT)} vs {pct(TAKER)}. "
+              f"A month of trades in dollars after {ro73}% and {rg73}% rebates, funding and which costs less."),
+        lede=("Same maker fee, a taker fee that OrangeX itself prints two ways, and different rebate shares. "
+              "We ran one month of ordinary trading through both and checked what actually separates them."),
+        published="2026-12-27", modified="2026-12-27", checked="23 Nov 2026 (Bitget) · 11 Dec 2026 (OrangeX)",
+        keyword="orangex vs bitget",
+        body=body73, faqs=faqs73, signup=sign73o,
+        side_big=pct(ot73), side_label=f"OrangeX taker you effectively pay after the {ro73}% rebate (at the {pct(OX_TAKER)} rate)",
     ))
     return out
 
