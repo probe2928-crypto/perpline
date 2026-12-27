@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees"), ("gate-vs-deepcoin-futures-fees", "Gate vs Deepcoin futures fees"), ("bitunix-vs-deepcoin-futures-fees", "Bitunix vs Deepcoin futures fees"), ("add-referral-code-after-sign-up", "Add a referral code after sign-up?"), ("funding-rate-times-by-exchange", "Funding rate times by exchange"), ("orangex-vs-bitget-futures-fees", "OrangeX vs Bitget futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees"), ("gate-vs-deepcoin-futures-fees", "Gate vs Deepcoin futures fees"), ("bitunix-vs-deepcoin-futures-fees", "Bitunix vs Deepcoin futures fees"), ("add-referral-code-after-sign-up", "Add a referral code after sign-up?"), ("funding-rate-times-by-exchange", "Funding rate times by exchange"), ("orangex-vs-bitget-futures-fees", "OrangeX vs Bitget futures fees"), ("orangex-vs-blofin-futures-fees", "OrangeX vs BloFin futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -8809,6 +8809,126 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="orangex vs bitget",
         body=body73, faqs=faqs73, signup=sign73o,
         side_big=pct(ot73), side_label=f"OrangeX taker you effectively pay after the {ro73}% rebate (at the {pct(OX_TAKER)} rate)",
+    ))
+    # ---- OrangeX vs BloFin futures fees (2026-12-27 evening, 서이오) ----------------------------------
+    # Target query: "orangex vs blofin" / "blofin vs orangex" / "blofin or orangex fees". Second OrangeX comparison
+    #  (OrangeX detail page is the indexed/clicked page; BloFin has the largest referral-code demand in SEO-INDEX).
+    # 12/27 re-fetch of all seven exchange pages was blocked (permission not answered), so no new numbers: each fact keeps
+    #  the date it was actually read. OrangeX: OX_GUIDE/OX_OVER/OX_FUND (updated 2026/09/16) and OX_CALC, checked 11 Dec 2026.
+    #  BloFin: BF_FEES re-read 20 Dec 2026 (Regular 0.02/0.06, VIP1 0.006/0.05 at >=10M futures OR >=1M spot OR >=50K assets);
+    #  BF_CALC (dated 15 Jul 2026) fee = notional x rate, checked 12 Dec 2026; BF_ACAD funding 00/08/16 UTC+8, checked 12 Dec 2026;
+    #  BF_REG UID / My Referrer steps, checked 20 Dec 2026. OrangeX UID menu path and VIP table: not stated anywhere we read.
+    # The verdict genuinely flips with OrangeX's taker figure; the asserts below keep the prose honest if VENUES changes.
+    xo74, xb74 = V["orangex"], V["blofin"]
+    assert (xo74["maker"], xo74["taker"]) == (OX_MAKER, OX_TAKER) == (0.02, 0.05), "OrangeX fee in VENUES no longer matches the verified numbers"
+    assert (xb74["maker"], xb74["taker"]) == (BF_MAKER, BF_TAKER) == (0.02, 0.06), "BloFin fee in VENUES no longer matches the verified numbers"
+    ro74, rb74 = xo74["rebate"], xb74["rebate"]
+    om74, ot74, ot74b = net(OX_MAKER, ro74), net(OX_TAKER, ro74), net(OX_TAKER_ALT, ro74)
+    bm74, bt74 = net(BF_MAKER, rb74), net(BF_TAKER, rb74)
+    assert ot74 < bt74 < ot74b, "taker order changed: rewrite the prose (BloFin assumed between OrangeX's two readings)"
+    assert bm74 < om74, "maker order changed: rewrite the prose (BloFin maker assumed cheaper after rebate)"
+    sign74o, sign74b = link(xo74, "guide-orangex-vs-blofin"), link(xb74, "guide-orangex-vs-blofin")
+    def s74(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p74(x): return f"{x:.4f}".rstrip("0").rstrip(".") + "%"
+    pos74, n74 = 5000, 20
+    vol74 = pos74 * 2 * n74
+    rows74, cost74 = "", {}
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        o_ = pos74 * (OX_MAKER * k + OX_TAKER * (2 - k)) / 100 * n74 * (1 - ro74 / 100)
+        o2 = pos74 * (OX_MAKER * k + OX_TAKER_ALT * (2 - k)) / 100 * n74 * (1 - ro74 / 100)
+        b_ = pos74 * (BF_MAKER * k + BF_TAKER * (2 - k)) / 100 * n74 * (1 - rb74 / 100)
+        cost74[k] = (o_, o2, b_)
+        rows74 += f"<tr><td>{h}</td><td>{s74(b_)}</td><td>{s74(o_)}</td><td>{s74(o2)}</td></tr>"
+    assert cost74[1][0] < cost74[1][2] < cost74[1][1] and cost74[2][2] < cost74[2][0], "monthly order changed: rewrite the prose"
+    body74 = f"""
+<h2>The short version</h2>
+<p>OrangeX and BloFin start from the same place: <b>{pct(OX_MAKER)} for maker orders</b> on USDT-margined perpetual futures. BloFin's regular taker rate is <b>{pct(BF_TAKER)}</b>. OrangeX's is either <b>{pct(OX_TAKER)}</b> or {pct(OX_TAKER_ALT)}, because two of its own help pages, both updated on 16 September 2026, print different figures.</p>
+<p>That split matters more here than in most comparisons, because the rebates are close. Through {config['brand']}, {ro74}% of your OrangeX futures fees and {rb74}% of your BloFin futures fees come back in USDT every Monday. After that, the taker rate you effectively pay is <b>{pct(ot74)} on OrangeX</b> at the lower reading, <b>{pct(bt74)} on BloFin</b>, and {pct(ot74b)} on OrangeX at the higher reading. BloFin sits exactly between OrangeX's two possible prices. On maker fills BloFin is slightly cheaper either way: {pct(bm74)} against {pct(om74)}.</p>
+<p>So there is no blanket winner. If your account pays {pct(OX_TAKER)} taker on OrangeX and you trade mostly with market orders, OrangeX costs a little less. If you pay {pct(OX_TAKER_ALT)}, or you trade mostly with limit orders, BloFin does. The rest of this page shows how big those differences are in dollars and how to check which case you are in.</p>
+<p class="src">Sources: <a href="{OX_GUIDE}" target="_blank" rel="noopener">OrangeX: USDT-M Futures Trading Complete Guide</a> and <a href="{OX_OVER}" target="_blank" rel="noopener">Fee Structures on OrangeX.com</a> (both updated 16 Sep 2026, checked 11 Dec 2026); <a href="{BF_FEES}" target="_blank" rel="noopener">BloFin fee schedule</a> (checked 20 Dec 2026). We could not reopen these pages on 27 Dec 2026, so each figure carries the date we actually read it. The rate in your own logged-in order panel always wins.</p>
+
+<h2>Fees side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>OrangeX (guide rate)</td><td>{pct(OX_MAKER)}</td><td>{pct(OX_TAKER)}</td><td>{ro74}%</td><td>{pct(om74)}</td><td>{pct(ot74)}</td></tr>
+    <tr><td>OrangeX (overview rate)</td><td>{pct(OX_MAKER)}</td><td>{pct(OX_TAKER_ALT)}</td><td>{ro74}%</td><td>{pct(om74)}</td><td>{pct(ot74b)}</td></tr>
+    <tr><td>BloFin (regular)</td><td>{pct(BF_MAKER)}</td><td>{pct(BF_TAKER)}</td><td>{rb74}%</td><td>{pct(bm74)}</td><td>{pct(bt74)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links.</p>
+<p>The fee is worked out the same way on both. OrangeX's support article gives it as notional value × fee rate; BloFin's FAQ says position notional × fee rate and adds that leverage does not change the fee. Margin is not in either formula. A {s74(500)} margin at 10x is a {s74(pos74)} position, and each fill is charged on the full {s74(pos74)}: {s74(pos74 * OX_TAKER / 100)} for an OrangeX taker fill at {pct(OX_TAKER)}, {s74(pos74 * BF_TAKER / 100)} on BloFin, and {s74(pos74 * BF_MAKER / 100)} for a maker fill on either, before any rebate. You pay once to open and once to close. If that feels heavy for a small account, our guide to <a href="futures-fees-leverage.html">futures fees and leverage</a> explains why.</p>
+<p class="src">Fee basis: <a href="{OX_CALC}" target="_blank" rel="noopener">OrangeX: Futures Fee Structure &amp; Fee Calculations</a> (checked 11 Dec 2026) and <a href="{BF_CALC}" target="_blank" rel="noopener">BloFin: How are Futures Transaction Fees Calculated?</a> (dated 15 Jul 2026, checked 12 Dec 2026).</p>
+
+<h2>One month of trading on each</h2>
+<p>Take a trader who opens and closes a {s74(pos74)} position {n74} times a month. That is {s74(vol74)} of futures volume, far below BloFin's first VIP tier, so both accounts stay at entry rates. Here is what the month costs after each rebate, under three common order habits:</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>BloFin after {rb74}%</th><th>OrangeX after {ro74}% (taker {pct(OX_TAKER)})</th><th>OrangeX after {ro74}% (taker {pct(OX_TAKER_ALT)})</th></tr></thead>
+  <tbody>{rows74}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage, VIP discounts and promotions are left out. The table shows costs only and says nothing about whether those trades would make or lose money.</p>
+<p>Read the middle row first, because it is what most people actually do: a resting limit order to get in, a market order or a stop to get out. There the three figures sit within {s74(cost74[1][1] - cost74[1][0])} of each other for the whole month: {s74(cost74[1][0])} on OrangeX at the lower taker rate, {s74(cost74[1][2])} on BloFin, {s74(cost74[1][1])} on OrangeX at the higher one. In the bottom row both legs are maker fills and BloFin's larger rebate share wins, {s74(cost74[2][2])} against {s74(cost74[2][0])}. In the top row, all taker, the result depends entirely on OrangeX's taker figure.</p>
+<p>Honestly, the gaps are small. Moving from the top row to the bottom row on the same exchange saves far more than switching between these two. Order type is the fee lever you control; our <a href="maker-vs-taker-fees.html">maker vs taker guide</a> covers which orders land on which side.</p>
+
+<h2>How to find out which OrangeX taker rate you pay</h2>
+<p>OrangeX's live fee-rates page loads its numbers by script, and it showed us none. The reliable check is your own account. Open a small position with a market order, then look up that fill in your futures trade history: the fee column divided by the order's notional value is your taker rate. A {s74(100)} position that shows a {s74(0.05)} fee means {pct(OX_TAKER)}; {s74(0.06)} means {pct(OX_TAKER_ALT)}. Do the same on BloFin if you want to confirm {pct(BF_TAKER)} there. It costs a few cents and settles the comparison for your account rather than for the average reader.</p>
+
+<h2>Funding: same three moments, different clocks</h2>
+<p>Both exchanges settle funding three times a day, and they turn out to be the same three moments. OrangeX lists 00:00, 08:00 and 16:00 UTC. BloFin's Academy lists 00:00, 08:00 and 16:00 in UTC+8, which is 16:00, 00:00 and 08:00 UTC. On both, funding passes between long and short holders, not to the exchange, and only positions open at the settlement moment pay or receive it. OrangeX adds a cap of 0.75% either way per interval.</p>
+<p>No rebate touches funding. At an illustrative rate of 0.01%, a {s74(pos74)} position pays or receives {s74(pos74 * 0.0001)} per settlement, and on a position held for days that can outweigh the fee gaps above. See <a href="funding-rate-times-by-exchange.html">funding times by exchange</a> and <a href="how-funding-fees-work.html">how funding fees work</a> for more.</p>
+<p class="src">Funding: <a href="{OX_FUND}" target="_blank" rel="noopener">OrangeX: Introduction to Futures Funding Rates</a> (updated 16 Sep 2026, checked 11 Dec 2026) and <a href="{BF_ACAD}" target="_blank" rel="noopener">BloFin Academy: fee structure</a> (checked 12 Dec 2026).</p>
+
+<h2>What else separates them</h2>
+<ul>
+  <li><b>VIP ladders.</b> BloFin publishes its: VIP 1 charges {p74(0.006)} maker and {pct(0.05)} taker from 10 million USDT of 30-day futures volume, 1 million USDT of spot volume or 50,000 USDT in assets. OrangeX mentions VIP discounts but showed no table on the pages we read, so we have not quoted one.</li>
+  <li><b>Checking your referral.</b> BloFin has a My Referrer panel under Account &amp; Security that shows whether a referrer is attached, which makes the rebate easy to verify. We did not find an equivalent on OrangeX's pages, so ask us if you want to confirm.</li>
+  <li><b>Leverage.</b> OrangeX's guide mentions up to 200x on select pairs. Leverage does not change the fee rate, but it moves liquidation much closer; see <a href="crypto-liquidation-fees.html">liquidation fees compared</a>.</li>
+</ul>
+
+<h2>So which one?</h2>
+<p>For a mostly-limit-order trader, BloFin, by a small margin. For a mostly-market-order trader, it comes down to OrangeX's taker figure on your account: at {pct(OX_TAKER)} OrangeX is about {s74(pos74 * (bt74 - ot74) / 100)} cheaper per {s74(pos74)} taker fill after rebates; at {pct(OX_TAKER_ALT)} it is {s74(pos74 * (ot74b - bt74) / 100)} dearer. Fees this close should not decide the question alone. Check that the exchange serves your country, lists your contracts and has the order types you use. For each venue in depth, read <a href="orangex-futures-fees.html">OrangeX futures fees explained</a> and <a href="blofin-futures-fees.html">BloFin futures fees explained</a>, compare every venue in the <a href="../index.html#venues">exchange ranking</a>, or try your own numbers in the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>OrangeX and BloFin each decide where they operate. Read their terms for your country of residence first.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign74o}" target="_blank" rel="sponsored nofollow noopener">Sign up to OrangeX ({ro74}% back)</a> or <a href="{sign74b}" target="_blank" rel="sponsored nofollow noopener">sign up to BloFin ({rb74}% back)</a>. The referral travels with the link, so there is nothing to type. It applies to a new account, not one you already have; see <a href="add-referral-code-after-sign-up.html">whether a referral can be added later</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication and complete identity verification if the exchange asks for it where you live.</p></div></li>
+  <li><div><b>Copy your UID</b><p>BloFin website: profile avatar, then Account &amp; Security; the UID is under your username. BloFin app: tap the BloFin logo on the home screen. OrangeX: the UID is the account ID in your profile; message us if you cannot find it.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "BloFin + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key. We will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p class="src">BloFin UID steps from <a href="{BF_REG}" target="_blank" rel="noopener">BloFin: How to Register an Account</a> (checked 20 Dec 2026). More: <a href="../exchanges/orangex.html">OrangeX referral page</a> · <a href="../exchanges/blofin.html">BloFin referral page</a> · <a href="blofin-uid.html">How to find your BloFin UID</a> · <a href="orangex-vs-bitget-futures-fees.html">OrangeX vs Bitget</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin, sometimes in a single move. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Keep leverage low, know that stops can slip, and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">OrangeX and BloFin each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs74 = [
+        ("Is OrangeX or BloFin cheaper for futures trading?",
+         f"It depends on your order mix and on OrangeX's taker rate. Both list {pct(OX_MAKER)} maker. BloFin's regular taker is {pct(BF_TAKER)}; OrangeX lists {pct(OX_TAKER)} in its futures guide and {pct(OX_TAKER_ALT)} in its fee overview. After {config['brand']}'s rebates ({ro74}% on OrangeX, {rb74}% on BloFin) you effectively pay {pct(ot74)} or {pct(ot74b)} taker on OrangeX against {pct(bt74)} on BloFin, and {pct(om74)} maker against {pct(bm74)}. Rates from each exchange's own pages, checked 11 and 20 December 2026."),
+        ("How do I check which taker fee OrangeX charges me?",
+         f"Place a small market order and open the fill in your futures trade history. Divide the fee by the order's notional value: {pct(OX_TAKER)} or {pct(OX_TAKER_ALT)}. OrangeX's live fee-rates page loads by script, and two of its help pages updated on the same day give different figures, so your own fill is the reliable answer."),
+        ("Do OrangeX and BloFin settle funding at the same time?",
+         "Yes, in practice. OrangeX lists 00:00, 08:00 and 16:00 UTC; BloFin lists 00:00, 08:00 and 16:00 UTC+8, which is the same three moments. Funding passes between traders, not to the exchange, so it is not covered by any fee rebate."),
+    ]
+    out.append(dict(
+        slug="orangex-vs-blofin-futures-fees",
+        venue=xb74,
+        title=f"OrangeX vs BloFin Fees (2026): Futures Maker, Taker and Rebates Compared | {config['brand']}",
+        h1="OrangeX vs BloFin, <em>closer than it looks.</em>",
+        crumb="OrangeX vs BloFin futures fees",
+        desc=(f"OrangeX vs BloFin futures fees: same {pct(OX_MAKER)} maker, taker {pct(OX_TAKER)}–{pct(OX_TAKER_ALT)} vs {pct(BF_TAKER)}. "
+              f"After {ro74}% and {rb74}% rebates, the cheaper one depends on how you place orders."),
+        lede=("Same maker fee, rebates five points apart, and an OrangeX taker rate printed two ways. "
+              "We ran a month of ordinary trading through both, and the answer depends on how you place orders."),
+        published="2026-12-27", modified="2026-12-27", checked="11 Dec 2026 (OrangeX) · 20 Dec 2026 (BloFin)",
+        keyword="orangex vs blofin",
+        body=body74, faqs=faqs74, signup=sign74b,
+        side_big=pct(bt74), side_label=f"BloFin taker you effectively pay after the {rb74}% rebate (regular {pct(BF_TAKER)})",
     ))
     return out
 
