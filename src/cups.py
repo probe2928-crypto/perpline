@@ -226,7 +226,7 @@ def _rules(c, config, tg_dm, esc):
     ex, fmt = c["ex"], c["fmt"]
     r = [("Who runs this", f"{config['brand']}. All prizes are paid by {config['brand']} from our partner commission. The Cup is not organised, sponsored or endorsed by {ex}."),
          ("Cup period", f"{PERIOD}. Registration is open {REG}. Volume from the whole Cup period counts for entries registered in time."),
-         ("Who can join", f"Anyone 18 or over whose {ex} account was opened through Perpline ({c['refnote']}) and who lives where {ex} serves users. Residents of the Republic of Korea and the United States cannot take part.")]
+         ("Who can join", f"Anyone 18 or over whose {ex} account was opened through Perpline ({c['refnote']}) and who lives where {ex} serves users. Residents of the Republic of Korea, the United States, Hong Kong, the United Kingdom, the EU/EEA and Singapore cannot take part, and nor can residents of any sanctioned country or of any place where {ex} does not serve users or restricts affiliate promotion.")]
     if fmt in ("team", "duo"):
         lo, hi = c["team"]
         size = f"exactly {lo} members" if lo == hi else f"{lo} to {hi} members"
@@ -250,7 +250,7 @@ def _rules(c, config, tg_dm, esc):
           ("One cup per exchange", "You can enter cups on different exchanges at the same time, each with the account you opened through Perpline on that exchange."),
           ("Fair play", "Wash trading, trading between your own or linked accounts, several accounts per person, or offsetting positions opened only to build volume remove the entry. We may ask for proof, and our check of the partner report is final."),
           ("Taxes", "Winners are responsible for any tax on prizes in their own country."),
-          ("Changes", f"If {ex} changes its partner terms we may change or end the Cup; any change is posted on this page first."),
+          ("Changes", f"If {ex} changes its partner terms we may change or end the Cup; any change is posted on this page first. A change never reduces a prize that an entry had already qualified for before the change was posted."),
           ("Risk", "Leveraged futures can lose all of your margin quickly. Never trade more than you can afford to lose to chase a prize.")]
     return "".join(f"<details><summary>{esc(k)}</summary><p>{v}</p></details>" for k, v in r)
 
@@ -311,7 +311,7 @@ def build_cup(c, head, header, footer, esc, common_js, config, tg_dm, fab, logo)
     good = [f"Ranking uses {c['ex']} futures volume from the partner report, so nobody sends screenshots.",
             f"Your {c['rebate']}% fee rebate keeps coming every week during the Cup.",
             "You can enter cups on other exchanges at the same time.",
-            "Not open to residents of Korea or the United States."]
+            "Not open to residents of Korea, the US, Hong Kong, the UK, the EU/EEA, Singapore or sanctioned countries."]
     data = dict(start=START, end=END, dot=c["a"], heats=[["2027-01-01", "2027-01-08"], ["2027-01-08", "2027-01-15"], ["2027-01-15", "2027-01-22"], ["2027-01-22", "2027-02-01"]] if fmt == "heats" else None)
     body = f"""<!--BODY-->{header(pre)}<main class="cu" style="{theme(c)}">
 <section class="ch"><span class="spot"></span><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><div class="grid"></div><canvas aria-hidden="true"></canvas><div class="wrap">
@@ -397,7 +397,7 @@ def build_hub(head, header, footer, esc, common_js, config, tg_dm, fab, logo):
    <div class="rv"><b>01</b><h3>Sign up through Perpline</h3><p>Use the Perpline link for that exchange. Accounts opened another way can't count.</p></div>
    <div class="rv" style="--i:1"><b>02</b><h3>Register on Telegram</h3><p>Send the cup code and your UID to <a href="{tg_dm}" target="_blank" rel="noopener">@{esc(config['telegram_dm'])}</a> by 20 January.</p></div>
    <div class="rv" style="--i:2"><b>03</b><h3>Trade in January</h3><p>Futures volume from 1 to 31 January, taken from each exchange's partner report.</p></div>
-   <div class="rv" style="--i:3"><b>04</b><h3>Get paid</h3><p>USDT {PAYOUT}; gifts ship within 30 days. Not open to Korea or US residents.</p></div>
+   <div class="rv" style="--i:3"><b>04</b><h3>Get paid</h3><p>USDT {PAYOUT}; gifts ship within 30 days. Winners are responsible for any tax on prizes in their own country. Each cup page has the full rules.</p></div>
   </div>
 </div></section>
 </main>{footer(pre)}{fab}<script>{common_js}btcPill();</script><script src="{pre}assets/cups/three.min.js" defer></script><script src="{pre}assets/cups/room-env.js" defer></script><script src="{pre}assets/cups/cups3d.js?v=3" defer></script><script>window.__CUP={json.dumps(data)};{JS}</script>"""
