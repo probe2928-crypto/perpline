@@ -142,6 +142,9 @@
 2026-12-26 | X 예약 점검 | 예약 보류 | - | 12/26~12/31 예약 큐 0건(V·W·X·Y(1/2~1/5) scheduled 유지, 12/11 T 이후 신규 게시 없음). Typefully 확인: publishing_quota used 10·remaining 0, 리셋 2027-01-01 00:00 KST → 새 예약 안 만듦(ORDERS '새 예약 금지', 만들면 error). 새 글 대기 16(가입 후 레퍼럴 추가 가능 여부) 저장, 1/1 이후 대기 12~16으로 채움
 2026-12-26 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음, 클라우드 실행) → 못 올림. 대기 1·4~16 보관
 2026-12-26 | 숫자(Savri 7일, 12/19~12/24 완료일 6일 관측) | - | - | 방문 37·페이지뷰 58·이탈 33(89.2%) · 가입 클릭 목표 7일 4(12/24·12/25 기록과 같아 신규 첫 발생 아님) · 페이백 신청 클릭 0 · 유입(referrer 7일): direct 34·perpline.tech 3·producthunt 2·chainbrief.app 1 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · ⚠ Savri 통계 조회는 12/30까지만 가능
+2026-12-27 | X 예약 점검 | 예약 보류 | - | 12/27~1/3 예약 큐: 1/2 V·1/3 W만 scheduled, 12/28~12/31·1/1 예약 0건. Typefully 확인: publishing_quota used 10·remaining 0, 리셋 2027-01-01 00:00 KST → 새 예약 안 만듦(ORDERS '새 예약 금지', 만들면 error). 12/11 T 이후 신규 게시 없음. 새 글 대기 17(펀딩 정산 시각) 저장, 1/1 이후 대기 12~17로 채움
+2026-12-27 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음, 클라우드 실행) → 못 올림. 대기 1·4~17 보관
+2026-12-27 | 숫자(Savri 7일, 12/20~12/25 완료일 6일 관측) | - | - | 방문 28·페이지뷰 49·이탈 24(85.7%) · 가입 클릭 목표 7일 4(12/24~26 기록과 같아 신규 첫 발생 아님) · 페이백 신청 클릭 0 · 유입(referrer 7일): direct 26·perpline.tech 3·producthunt 1·chainbrief.app 1 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · ⚠ Savri 통계 조회는 12/30까지만 가능(무료 체험 종료)
 
 ## 대기 글 (브라우저 연결되면 채널당 하루 1건씩 게시)
 공통 규칙(12/10 추가): 예약 전 모든 트윗을 URL=23자로 환산해 280자 이하인지 검사한다(S·M 3번 트윗이 284·초과로 실패한 전례). 링크·면책 든 마지막 트윗이 가장 길어지기 쉬우니 275자 안쪽으로 쓴다.
@@ -439,3 +442,28 @@ Bitget, BTCC, Bitunix and Gate describe no way to add a code later; Deepcoin we 
 
 Not available in South Korea or the US. Leveraged trading can lose all your margin.
 https://perpline.tech/guides/add-referral-code-after-sign-up.html?utm_source=x
+
+
+### 대기 17 — X / 텔레그램용 (가이드: funding-rate-times-by-exchange, 12/27 작성) · 트윗 270/278/약 260자(URL 23자 환산) · 가이드 표(10곳 정산 00:00·08:00·16:00 UTC, 확인일 11/20~12/12)·펀딩 $5,000×0.01%=$0.50, 하루 3회 $1.50, 30일 약 $45(요율은 가정 예시, 예측 아님)와 대조 · 1/1 이후 예약 가능
+Funding on most big futures exchanges settles at 00:00, 08:00 and 16:00 UTC (10 exchanges' own pages, read Nov-Dec 2026).
+
+Singapore: 08:00 / 16:00 / 00:00
+Dubai: 04:00 / 12:00 / 20:00
+Central Europe: 01:00 / 09:00 / 17:00
+
+Only positions open then pay or receive. (1/3)
+
+What one settlement costs, in dollars.
+
+Example: a $5,000 position and a 0.01% funding rate (a common default component, not a forecast).
+
+One settlement: $0.50
+Three a day: $1.50
+A 30-day month: about $45
+
+It moves between longs and shorts. A fee rebate doesn't cover it. (2/3)
+
+Some contracts switch to 4-hour or hourly funding. Bitget, BTCC and Deepcoin print no clock times on pages we read: use the "next funding" timer.
+
+Not available in South Korea or the US. Leveraged trading can lose all your margin.
+https://perpline.tech/guides/funding-rate-times-by-exchange.html?utm_source=x
