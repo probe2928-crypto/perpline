@@ -146,6 +146,10 @@
 2026-12-27 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음, 클라우드 실행) → 못 올림. 대기 1·4~17 보관
 2026-12-27 | 숫자(Savri 7일, 12/20~12/25 완료일 6일 관측) | - | - | 방문 28·페이지뷰 49·이탈 24(85.7%) · 가입 클릭 목표 7일 4(12/24~26 기록과 같아 신규 첫 발생 아님) · 페이백 신청 클릭 0 · 유입(referrer 7일): direct 26·perpline.tech 3·producthunt 1·chainbrief.app 1 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · ⚠ Savri 통계 조회는 12/30까지만 가능(무료 체험 종료)
 
+2026-12-28 | X 예약 점검 | 예약 보류 | - | 12/28~1/1 예약 큐 0건(V·W·X·Y·Z·U는 1/2~1/5+ scheduled 유지, 12/11 T 이후 신규 게시 없음 = 17일째). Typefully 확인: publishing_quota used 10·remaining 0, 리셋 2027-01-01 00:00 KST → 새 예약 안 만듦(만들면 error). 새 글 대기 18(스캘핑 월 수수료) 저장, 1/1 이후 대기 12~18로 채움
+2026-12-28 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음, 클라우드 실행) → 못 올림. 대기 1·4~18 보관
+2026-12-28 | 숫자(Savri 7일, 12/21~12/26 완료일 6일 관측) | - | - | 방문 23·페이지뷰 44·이탈 19(82.6%) · 가입 클릭 목표 7일 4(경로 /_evt/signup_click/alphax·bitget, 새로 생긴 건 아님) · 페이백 신청 클릭 0 · 유입(referrer 7일): direct 21·perpline.tech 3·producthunt 1·chainbrief.app 1 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · ⚠ Savri 통계 조회는 12/30까지만 가능(그 뒤 요금제 필요)
+
 ## 대기 글 (브라우저 연결되면 채널당 하루 1건씩 게시)
 공통 규칙(12/10 추가): 예약 전 모든 트윗을 URL=23자로 환산해 280자 이하인지 검사한다(S·M 3번 트윗이 284·초과로 실패한 전례). 링크·면책 든 마지막 트윗이 가장 길어지기 쉬우니 275자 안쪽으로 쓴다.
 공통: 광고 문구·수익 약속·가격 예측 금지. 마지막 줄에만 링크. utm_source는 게시 채널명으로 교체.
@@ -467,3 +471,26 @@ Some contracts switch to 4-hour or hourly funding. Bitget, BTCC and Deepcoin pri
 
 Not available in South Korea or the US. Leveraged trading can lose all your margin.
 https://perpline.tech/guides/funding-rate-times-by-exchange.html?utm_source=x
+
+
+### 대기 18 — X / 텔레그램용 (가이드: crypto-scalping-fees, 12/28 작성) · 트윗 약 255/245/275자(URL 23자 환산) · 가이드 표(Bitget 0.02/0.06%, 확인 11/3, $5,000×15회×20일=300왕복·$3,000,000, 왕복 $6/$4/$2, 월 $1,800/$1,200/$600, 40% 환급 후 $1,080/$720/$360, 목표 0.3% 때 수수료 비중 40%/27%/13%)와 대조 · 1/1 이후 예약 가능
+What does scalping cost in fees? In dollars, not percentages.
+
+Example: a $5,000 position opened and closed 15 times a day, 20 days a month = 300 round trips, about $3,000,000 of volume.
+
+Bitget standard rates: 0.02% maker, 0.06% taker (read 3 Nov 2026). (1/3)
+
+Fees for the month, by order habit:
+
+Market in, market out: $6 a trade, $1,800
+Limit in, market out: $4 a trade, $1,200
+Limit in, limit out: $2 a trade, $600
+
+After a 40% rebate: $1,080 / $720 / $360. (2/3)
+
+Why scalpers feel it: on a 0.3% target move, market-both-sides fees (0.12%) take 40% of it. Limit-both-sides (0.04%) takes 13%.
+
+Funding, slippage and VIP discounts not included.
+
+Not available in South Korea or the US. Leveraged trading can lose all your margin.
+https://perpline.tech/guides/crypto-scalping-fees.html?utm_source=x
