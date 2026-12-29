@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees"), ("gate-vs-deepcoin-futures-fees", "Gate vs Deepcoin futures fees"), ("bitunix-vs-deepcoin-futures-fees", "Bitunix vs Deepcoin futures fees"), ("add-referral-code-after-sign-up", "Add a referral code after sign-up?"), ("funding-rate-times-by-exchange", "Funding rate times by exchange"), ("orangex-vs-bitget-futures-fees", "OrangeX vs Bitget futures fees"), ("orangex-vs-blofin-futures-fees", "OrangeX vs BloFin futures fees"), ("orangex-vs-binance-futures-fees", "OrangeX vs Binance futures fees"), ("orangex-vs-okx-futures-fees", "OrangeX vs OKX futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees"), ("gate-vs-deepcoin-futures-fees", "Gate vs Deepcoin futures fees"), ("bitunix-vs-deepcoin-futures-fees", "Bitunix vs Deepcoin futures fees"), ("add-referral-code-after-sign-up", "Add a referral code after sign-up?"), ("funding-rate-times-by-exchange", "Funding rate times by exchange"), ("orangex-vs-bitget-futures-fees", "OrangeX vs Bitget futures fees"), ("orangex-vs-blofin-futures-fees", "OrangeX vs BloFin futures fees"), ("orangex-vs-binance-futures-fees", "OrangeX vs Binance futures fees"), ("orangex-vs-okx-futures-fees", "OrangeX vs OKX futures fees"), ("orangex-sign-up", "OrangeX sign-up guide")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -9172,6 +9172,132 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="orangex vs okx",
         body=body76, faqs=faqs76, signup=sign76o,
         side_big=p76(ot76), side_label=f"OrangeX taker you effectively pay after the {ro76}% rebate (OKX: {p76(kt76)})",
+    ))
+    # ---- OrangeX sign-up (2026-12-29, 서이오) --------------------------------------------------
+    # Target query: "orangex referral code" / "orangex sign up" (12/29 SERP: intercom.help / flux.ai / forum spam pages with
+    #  different "invitation codes" and bonus claims of 3,000-5,940 USDT; no page walking through OrangeX's own steps).
+    # Verified 2026-12-29 on OrangeX's own help pages:
+    #  OS_REG  "OrangeX.com Sign Up" (www.orangex.com/support, updated 2026/09/16) + support.orangex.com copy (updated 2024-07-17):
+    #          email registration only described; web "Register now" -> country/region of residence, email, password, confirm
+    #          password, agree to Terms of Service and Privacy Policy -> "Register" -> email verification code -> "Submit";
+    #          app "Sign up / Log in" -> "Register" -> same fields -> "Next". Delayed code: retry or online customer service.
+    #          No invitation-code field, password rule or "add a referral later" rule described -> not stated as fact.
+    #          Footer: does not serve U.S. persons or "persons in other restricted jurisdictions as specified in our Terms of Service".
+    #  OS_KYC  "What is KYC? How to pass KYC verification?" (updated 2024-07-25): KYC0 "can only view OrangeX"; Individual KYC
+    #          unlocks deposit, withdrawal, trading, fiat top-up, daily withdrawal up to 1,000,000 USDT; documents: ID card,
+    #          passport or driver's licence, image jpg/jpeg/png "not exceeding 5M", face video 3-10 s "within 30M"; name must
+    #          match the ID; review "typically takes up to 24 hours".
+    #  OS_GA   "What is Google Authentication? How to enable it?" (updated 2023-08-30): My Account -> Account Overview or Security
+    #          Settings -> Google Authentication -> Set/Bind; scan QR or setup key (time-based); confirm with GA code + email code;
+    #          single-use recovery codes; disabling GA suspends withdrawals for 24 hours.
+    #  OS_UID  "How to check your Account UID?" (updated 2023-08-23): web profile icon top right -> dropdown, or My Account;
+    #          app Home -> profile icon, UID at the top of the profile page.
+    #  Fees reuse OX_* (checked 11 Dec 2026): 0.02% maker, taker 0.05% (futures guide) or 0.06% (overview).
+    xo77 = V["orangex"]
+    assert (xo77["maker"], xo77["taker"]) == (OX_MAKER, OX_TAKER), "OrangeX fee in VENUES no longer matches the verified numbers"
+    ro77 = xo77["rebate"]
+    OS_REG = "https://www.orangex.com/support/faq/articles/719-sign-register-overview"
+    OS_REG2 = "https://support.orangex.com/hc/en-us/articles/24957525837463-OrangeX-Sign-Up-How-to-register-on-OrangeX"
+    OS_KYC = "https://support.orangex.com/hc/en-us/articles/16332095013271-What-is-KYC-How-to-pass-KYC-verification"
+    OS_GA = "https://support.orangex.com/hc/en-us/articles/16663104141975-What-is-Google-Authentication-How-to-enable-it"
+    OS_UID = "https://support.orangex.com/hc/en-us/articles/16966980498839-How-to-check-your-Account-UID"
+    sign77 = link(xo77, "guide-orangex-sign-up")
+    def s77(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p77(x): return f"{x:.4f}".rstrip("0").rstrip(".") + "%"
+    pos77, n77 = 5000, 20
+    vol77 = pos77 * 2 * n77
+    # limit in, market out: one maker + one taker fill per round trip, at both published taker rates
+    fee77a = pos77 * (OX_MAKER + OX_TAKER) / 100 * n77
+    fee77b = pos77 * (OX_MAKER + OX_TAKER_ALT) / 100 * n77
+    back77a, back77b = fee77a * ro77 / 100, fee77b * ro77 / 100
+    assert round(fee77a, 2) == 70 and round(fee77b, 2) == 80, "example maths changed: rewrite the prose"
+    code77 = xo77["code"]
+    body77 = f"""
+<h2>The short version</h2>
+<p>Opening an OrangeX account takes an email address, a password and, before you can trade, an identity check. OrangeX's own sign-up article describes <b>email registration only</b>, on the website or in the app, followed by an emailed verification code. What catches people out comes after that: a freshly registered account on OrangeX can <b>only view the platform</b>. Deposits, withdrawals and trading open up once the individual identity check (KYC) is approved, which OrangeX says typically takes up to 24 hours.</p>
+<p>The other thing worth getting right is the referral. Search for "OrangeX referral code" and you will find dozens of pages pushing different codes and very large bonus figures. We could not find those bonus figures anywhere on OrangeX's help centre, so we do not repeat them. What we can show is plain arithmetic: OrangeX charges {pct(OX_MAKER)} maker and {pct(OX_TAKER)} or {pct(OX_TAKER_ALT)} taker on perpetuals, and on an account opened through {config['brand']}, <b>{ro77}% of those fees comes back in USDT every Monday</b>.</p>
+<p class="src">Sources: <a href="{OS_REG}" target="_blank" rel="noopener">OrangeX.com Sign Up</a> (updated 16 Sep 2026) and <a href="{OS_KYC}" target="_blank" rel="noopener">What is KYC? How to pass KYC verification?</a> (updated 25 Jul 2024), both checked 29 Dec 2026.</p>
+
+<h2>Step 1: register with your email</h2>
+<p>On the website, OrangeX's instructions are short. Click <b>Register now</b>, choose your country or region of residence, enter your email address, set a password and type it again, tick the box agreeing to the Terms of Service and Privacy Policy, then click <b>Register</b>. OrangeX emails you a verification code; enter it and click <b>Submit</b>. In the app the route is <b>Sign up / Log in</b>, then <b>Register</b>, with the same fields and a <b>Next</b> button in place of Register.</p>
+<p>Three small things make this go smoothly:</p>
+<ul>
+  <li><b>Pick your real country of residence.</b> It is the first field on the form, and the identity check later has to match it. OrangeX says it does not serve U.S. persons or people in other restricted jurisdictions listed in its Terms of Service, so read those before you go further.</li>
+  <li><b>Use a password you use nowhere else.</b> OrangeX's article does not publish a password rule, so let a password manager generate a long one.</li>
+  <li><b>If the code is slow,</b> OrangeX's advice is to try again or contact its online customer service. Check your spam folder first.</li>
+</ul>
+<p class="src">Steps from <a href="{OS_REG}" target="_blank" rel="noopener">OrangeX.com Sign Up</a> (updated 16 Sep 2026) and the matching <a href="{OS_REG2}" target="_blank" rel="noopener">support-centre article</a> (updated 17 Jul 2024), checked 29 Dec 2026.</p>
+
+<h2>Where the referral fits in</h2>
+<p>Our sign-up link carries the {config['brand']} invitation code in the address itself (<code>{code77}</code>), so you open the form through the link and there is nothing to type. If the form you land on shows an invitation or referral field, it should already read <code>{code77}</code>; if it is empty, type the code in before you click Register.</p>
+<p>Do this at the start, not afterwards. OrangeX's sign-up and FAQ pages say nothing about adding a referral to an account that has already been created, and on most exchanges we cover that is either impossible or heavily restricted (our guide to <a href="add-referral-code-after-sign-up.html">adding a referral code after sign-up</a> has the rules for nine of them). If you have already registered without one, message us before you trade and we will tell you honestly whether anything can be done.</p>
+
+<h2>What the referral is worth in dollars</h2>
+<p>Take a trader who opens and closes a {s77(pos77)} position {n77} times a month, getting in with a limit order and out with a market order or a stop. That is {s77(vol77)} of monthly volume. Each round trip is one maker fill at {pct(OX_MAKER)} and one taker fill, so the month costs <b>{s77(fee77a)}</b> in fees if the taker rate is {pct(OX_TAKER)}, or <b>{s77(fee77b)}</b> at {pct(OX_TAKER_ALT)}. OrangeX's help centre prints both taker figures on pages updated the same day, which is why we show both. With the {ro77}% rebate, <b>{s77(back77a)} to {s77(back77b)} comes back</b> each month, roughly {s77(back77a * 12)} to {s77(back77b * 12)} over a year at the same pace.</p>
+<p>That is the cost of signing up without a rebate, and it only grows with size. The rebate is a share of fees you have actually paid. It does not change the rates on the order panel, and it is not income: if the trades lose money, the rebate only makes the loss a little smaller. The full fee breakdown, including funding times and the 0.75% funding cap, is in our <a href="orangex-futures-fees.html">OrangeX futures fees guide</a>.</p>
+<p class="src">Fees from OrangeX's <a href="{OX_GUIDE}" target="_blank" rel="noopener">USDT-M futures guide</a> ({pct(OX_TAKER)} taker) and <a href="{OX_OVER}" target="_blank" rel="noopener">fee-structure overview</a> ({pct(OX_TAKER_ALT)} taker), both updated 16 Sep 2026, checked 11 Dec 2026. Arithmetic only; funding, slippage and VIP discounts left out.</p>
+
+<h2>Step 2: turn on Google Authenticator</h2>
+<p>OrangeX's own help page says to enable two-factor authentication before you start trading. Open <b>My Account</b> at the top right, go to <b>Account Overview</b> or <b>Security Settings</b>, find <b>Google Authentication</b> and click <b>Set</b> or <b>Bind</b>. Scan the QR code with the authenticator app, or enter the setup key by hand as a time-based key. Finish by typing the current authenticator code together with the email code OrangeX sends, then click <b>Confirm</b>.</p>
+<p>Store the recovery codes somewhere offline; OrangeX notes that each one works only once. Also know that if you ever switch Google Authentication off, OrangeX <b>suspends withdrawals for 24 hours</b>. That is a safety feature, but it is a bad surprise if you need to move funds quickly.</p>
+<p class="src">Source: <a href="{OS_GA}" target="_blank" rel="noopener">What is Google Authentication? How to enable it?</a> (updated 30 Aug 2023), checked 29 Dec 2026.</p>
+
+<h2>Step 3: pass the identity check (KYC)</h2>
+<p>This is the step that decides when you can actually use the account. OrangeX describes three KYC types:</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Level</th><th>What it unlocks</th><th>Daily withdrawal</th></tr></thead>
+  <tbody>
+    <tr><td>KYC0 (just registered)</td><td>View the platform only</td><td>—</td></tr>
+    <tr><td>Individual KYC</td><td>Deposits, withdrawals, trading, fiat top-up</td><td>Up to 1,000,000 USDT</td></tr>
+    <tr><td>Enterprise KYC</td><td>For companies, with registration documents</td><td>Up to 1,000,000 USDT</td></tr>
+  </tbody>
+</table></div>
+<p>For individual KYC you enter your country of residence, your full name exactly as it appears on the document, the ID type and the ID number. OrangeX accepts a government-issued ID card, a passport or a driver's licence. The ID image has to be a JPG, JPEG or PNG no larger than 5 MB, and you also record a short face video of 3 to 10 seconds, no larger than 30 MB. Good light and a document photographed flat, with no glare across the name, save a resubmission. Review typically takes up to 24 hours.</p>
+<p class="src">Source: <a href="{OS_KYC}" target="_blank" rel="noopener">What is KYC? How to pass KYC verification?</a> (updated 25 Jul 2024), checked 29 Dec 2026. Check the page for current requirements in your country.</p>
+
+<h2>Step 4: find your UID and claim the rebate</h2>
+<p>Your UID is the number that links your account to the rebate. On the website, click the profile icon at the top right and it appears in the dropdown, or open <b>My Account</b> for the full account details. In the app, tap the profile icon on the Home screen; the UID sits at the top of the profile page.</p>
+<ol class="gd-steps">
+  <li><div><b>Open the account through our link</b><p><a href="{sign77}" target="_blank" rel="sponsored nofollow noopener">Sign up to OrangeX ({ro77}% back)</a>. Only a new account opened this way qualifies.</p></div></li>
+  <li><div><b>Verify and secure it</b><p>Pass individual KYC and turn on Google Authenticator, as above.</p></div></li>
+  <li><div><b>Send "OrangeX + your UID" on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>. We confirm the link within 24 hours. Never send a password, 2FA code or API key to anyone, us included.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>The rebate on last week's futures fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over.</p></div></li>
+</ol>
+<p class="src">UID steps from <a href="{OS_UID}" target="_blank" rel="noopener">How to check your Account UID?</a> (updated 23 Aug 2023), checked 29 Dec 2026. More: <a href="../exchanges/orangex.html">OrangeX referral page</a>.</p>
+
+<h2>Before you pick OrangeX</h2>
+<p>A smooth sign-up is not a reason to choose an exchange. Compare the fee after rebate with the venues you already know: <a href="orangex-vs-binance-futures-fees.html">OrangeX vs Binance</a>, <a href="orangex-vs-okx-futures-fees.html">OrangeX vs OKX</a>, <a href="orangex-vs-bitget-futures-fees.html">OrangeX vs Bitget</a> and <a href="orangex-vs-blofin-futures-fees.html">OrangeX vs BloFin</a> each run the same month of trades through both. To see all twelve exchanges we list side by side, use the <a href="../index.html#venues">exchange ranking</a> or the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Perpetual futures are leveraged and you can lose your entire margin quickly, sometimes in a single move. OrangeX offers very high leverage on some pairs; higher leverage makes liquidation more likely, not less. Start small, use stop-losses knowing they can slip, and only trade money you can afford to lose. A fee rebate lowers your costs; it does not make a losing strategy profitable.</p>
+  <p style="margin-top:12px">OrangeX decides which countries it serves, so check its Terms of Service for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns a referral commission from OrangeX and shares part of it with you as the rebate.</p>
+</div>
+"""
+    faqs77 = [
+        ("What is the OrangeX referral code for a fee rebate?",
+         f"{config['brand']}'s OrangeX invitation code is {code77}, and it is already inside our sign-up link, so there is nothing to type. Open a new account through the link, then send 'OrangeX + your UID' on Telegram and {ro77}% of your OrangeX futures fees is paid back in USDT every Monday."),
+        ("Do I need KYC to trade on OrangeX?",
+         "Yes. OrangeX's KYC article says an account at KYC0, straight after registration, can only view the platform. Individual KYC unlocks deposits, withdrawals and trading, with a daily withdrawal limit of up to 1,000,000 USDT, and review typically takes up to 24 hours (page updated 25 July 2024, checked 29 December 2026)."),
+        ("Can I add a referral code to an existing OrangeX account?",
+         "OrangeX's sign-up and FAQ pages do not describe any way to add a referral after an account has been created, so assume you cannot. Register through the referral link from the start. If you already signed up without one, message us before trading."),
+    ]
+    out.append(dict(
+        slug="orangex-sign-up",
+        venue=xo77,
+        title=f"OrangeX Sign Up & Referral Code (2026): Register, KYC, UID and {ro77}% of Fees Back | {config['brand']}",
+        h1="Signing up on OrangeX, <em>step by step and with the referral first.</em>",
+        crumb="OrangeX sign-up guide",
+        desc=(f"How to register on OrangeX by email, turn on Google Authenticator, pass KYC (needed before trading), find your UID "
+              f"and get {ro77}% of futures fees back weekly. Steps from OrangeX's own help pages."),
+        lede=("Registration takes a minute; trading waits for the identity check. Here is every step as OrangeX describes it, "
+              "what the referral code is actually worth, and the settings to get right before you deposit."),
+        published="2026-12-29", modified="2026-12-29", checked="29 Dec 2026 (sign-up steps) · 11 Dec 2026 (fees)",
+        keyword="orangex referral code",
+        body=body77, faqs=faqs77, signup=sign77,
+        side_big=p77(net(OX_TAKER, ro77)), side_label=f"OrangeX taker you effectively pay after the {ro77}% rebate (at the {pct(OX_TAKER)} rate)",
     ))
     return out
 
