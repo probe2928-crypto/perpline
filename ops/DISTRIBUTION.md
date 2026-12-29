@@ -149,6 +149,10 @@
 2026-12-28 | X 예약 점검 | 예약 보류 | - | 12/28~1/1 예약 큐 0건(V·W·X·Y·Z·U는 1/2~1/5+ scheduled 유지, 12/11 T 이후 신규 게시 없음 = 17일째). Typefully 확인: publishing_quota used 10·remaining 0, 리셋 2027-01-01 00:00 KST → 새 예약 안 만듦(만들면 error). 새 글 대기 18(스캘핑 월 수수료) 저장, 1/1 이후 대기 12~18로 채움
 2026-12-28 | 텔레그램·레딧 | 없음 | - | 이번 세션에 맥 미연결(Claude_Browser 도구 없음, 클라우드 실행) → 못 올림. 대기 1·4~18 보관
 2026-12-28 | 숫자(Savri 7일, 12/21~12/26 완료일 6일 관측) | - | - | 방문 23·페이지뷰 44·이탈 19(82.6%) · 가입 클릭 목표 7일 4(경로 /_evt/signup_click/alphax·bitget, 새로 생긴 건 아님) · 페이백 신청 클릭 0 · 유입(referrer 7일): direct 21·perpline.tech 3·producthunt 1·chainbrief.app 1 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · ⚠ Savri 통계 조회는 12/30까지만 가능(그 뒤 요금제 필요)
+2026-12-30 10:13 | X @chainbrief_hq (Typefully 13065130 예약) | 예약 | - | 대기 17 펀딩 정산 시각 3 (가이드 funding-rate-times-by-exchange)
+2026-12-31 10:13 | X @chainbrief_hq (Typefully 13065136 예약) | 예약 | - | 대기 18 스캘핑 수수료 3 (가이드 crypto-scalping-fees)
+2027-01-01 10:13 | X @chainbrief_hq (Typefully 13065137 예약) | 예약 | - | 대기 16 가입 후 레퍼럴 추가 3 (가이드 add-referral-code-after-sign-up)
+2026-12-29 | 텔레그램·레딧 | 없음 | - | 맥 미연결(Claude_Browser 도구 없음, 클라우드 실행) → 못 올림. 대기 1·4~15 보관 (16~18은 X 예약으로 소진)
 
 ## 대기 글 (브라우저 연결되면 채널당 하루 1건씩 게시)
 공통 규칙(12/10 추가): 예약 전 모든 트윗을 URL=23자로 환산해 280자 이하인지 검사한다(S·M 3번 트윗이 284·초과로 실패한 전례). 링크·면책 든 마지막 트윗이 가장 길어지기 쉬우니 275자 안쪽으로 쓴다.
@@ -429,7 +433,7 @@ Not available in South Korea or the US. Leveraged trading can lose all your marg
 https://perpline.tech/guides/bingx-vs-deepcoin-futures-fees.html?utm_source=x
 
 
-### 대기 16 — X / 텔레그램용 (가이드: add-referral-code-after-sign-up, 12/26 신규) · 12/26 작성 · 트윗 253/261/275자(URL 23자 환산) · 가이드 표(Binance 30일·입금/거래 전, BloFin 초대자 없을 때만, OKX·BingX 불가)·BTCC VIP0 0.03/0.055% $5,000×20회=$85, 60% 환급 $51·연 $612와 대조 · 1/1 이후 예약 가능
+### 대기 16 (→ 1/1 Typefully 예약 13065137) — X / 텔레그램용 (가이드: add-referral-code-after-sign-up, 12/26 신규) · 12/26 작성 · 트윗 253/261/275자(URL 23자 환산) · 가이드 표(Binance 30일·입금/거래 전, BloFin 초대자 없을 때만, OKX·BingX 불가)·BTCC VIP0 0.03/0.055% $5,000×20회=$85, 60% 환급 $51·연 $612와 대조 · 1/1 이후 예약 가능
 Forgot the referral code at sign-up? On most futures exchanges you can't add one afterwards.
 
 We read nine exchanges' own rules (7–21 Dec 2026). Binance: only within 30 days, before any deposit or trade. BloFin: only if no inviter. OKX, BingX: no. (1/3)
@@ -448,7 +452,7 @@ Not available in South Korea or the US. Leveraged trading can lose all your marg
 https://perpline.tech/guides/add-referral-code-after-sign-up.html?utm_source=x
 
 
-### 대기 17 — X / 텔레그램용 (가이드: funding-rate-times-by-exchange, 12/27 작성) · 트윗 270/278/약 260자(URL 23자 환산) · 가이드 표(10곳 정산 00:00·08:00·16:00 UTC, 확인일 11/20~12/12)·펀딩 $5,000×0.01%=$0.50, 하루 3회 $1.50, 30일 약 $45(요율은 가정 예시, 예측 아님)와 대조 · 1/1 이후 예약 가능
+### 대기 17 (→ 12/30 Typefully 예약 13065130) — X / 텔레그램용 (가이드: funding-rate-times-by-exchange, 12/27 작성) · 트윗 270/278/약 260자(URL 23자 환산) · 가이드 표(10곳 정산 00:00·08:00·16:00 UTC, 확인일 11/20~12/12)·펀딩 $5,000×0.01%=$0.50, 하루 3회 $1.50, 30일 약 $45(요율은 가정 예시, 예측 아님)와 대조 · 1/1 이후 예약 가능
 Funding on most big futures exchanges settles at 00:00, 08:00 and 16:00 UTC (10 exchanges' own pages, read Nov-Dec 2026).
 
 Singapore: 08:00 / 16:00 / 00:00
@@ -473,7 +477,7 @@ Not available in South Korea or the US. Leveraged trading can lose all your marg
 https://perpline.tech/guides/funding-rate-times-by-exchange.html?utm_source=x
 
 
-### 대기 18 — X / 텔레그램용 (가이드: crypto-scalping-fees, 12/28 작성) · 트윗 약 255/245/275자(URL 23자 환산) · 가이드 표(Bitget 0.02/0.06%, 확인 11/3, $5,000×15회×20일=300왕복·$3,000,000, 왕복 $6/$4/$2, 월 $1,800/$1,200/$600, 40% 환급 후 $1,080/$720/$360, 목표 0.3% 때 수수료 비중 40%/27%/13%)와 대조 · 1/1 이후 예약 가능
+### 대기 18 (→ 12/31 Typefully 예약 13065136) — X / 텔레그램용 (가이드: crypto-scalping-fees, 12/28 작성) · 트윗 약 255/245/275자(URL 23자 환산) · 가이드 표(Bitget 0.02/0.06%, 확인 11/3, $5,000×15회×20일=300왕복·$3,000,000, 왕복 $6/$4/$2, 월 $1,800/$1,200/$600, 40% 환급 후 $1,080/$720/$360, 목표 0.3% 때 수수료 비중 40%/27%/13%)와 대조 · 1/1 이후 예약 가능
 What does scalping cost in fees? In dollars, not percentages.
 
 Example: a $5,000 position opened and closed 15 times a day, 20 days a month = 300 round trips, about $3,000,000 of volume.
