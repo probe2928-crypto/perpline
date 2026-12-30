@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees"), ("gate-vs-deepcoin-futures-fees", "Gate vs Deepcoin futures fees"), ("bitunix-vs-deepcoin-futures-fees", "Bitunix vs Deepcoin futures fees"), ("add-referral-code-after-sign-up", "Add a referral code after sign-up?"), ("funding-rate-times-by-exchange", "Funding rate times by exchange"), ("orangex-vs-bitget-futures-fees", "OrangeX vs Bitget futures fees"), ("orangex-vs-blofin-futures-fees", "OrangeX vs BloFin futures fees"), ("orangex-vs-binance-futures-fees", "OrangeX vs Binance futures fees"), ("orangex-vs-okx-futures-fees", "OrangeX vs OKX futures fees"), ("orangex-sign-up", "OrangeX sign-up guide"), ("orangex-vs-bingx-futures-fees", "OrangeX vs BingX futures fees"), ("orangex-vs-bitunix-futures-fees", "OrangeX vs Bitunix futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees"), ("gate-vs-deepcoin-futures-fees", "Gate vs Deepcoin futures fees"), ("bitunix-vs-deepcoin-futures-fees", "Bitunix vs Deepcoin futures fees"), ("add-referral-code-after-sign-up", "Add a referral code after sign-up?"), ("funding-rate-times-by-exchange", "Funding rate times by exchange"), ("orangex-vs-bitget-futures-fees", "OrangeX vs Bitget futures fees"), ("orangex-vs-blofin-futures-fees", "OrangeX vs BloFin futures fees"), ("orangex-vs-binance-futures-fees", "OrangeX vs Binance futures fees"), ("orangex-vs-okx-futures-fees", "OrangeX vs OKX futures fees"), ("orangex-sign-up", "OrangeX sign-up guide"), ("orangex-vs-bingx-futures-fees", "OrangeX vs BingX futures fees"), ("orangex-vs-bitunix-futures-fees", "OrangeX vs Bitunix futures fees"), ("orangex-vs-btcc-futures-fees", "OrangeX vs BTCC futures fees")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -9554,6 +9554,148 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="orangex vs bitunix",
         body=body79, faqs=faqs79, signup=sign79u,
         side_big=p79(ut79), side_label=f"Bitunix taker you effectively pay after the {ru79}% rebate (OrangeX: {p79(ot79)}–{p79(ot79b)})",
+    ))
+    # ---- OrangeX vs BTCC futures fees (2026-12-30 오후, 서이오) ------------------------------------------
+    # Target query: "orangex vs btcc" / "btcc vs orangex fees". OpenSEO keyword tools skipped (credits < 100 last check).
+    # SERP 12/30 (WebSearch): CB Insights company compare, CoinGecko listing, Traders Union fee page — no page that
+    #  compares the two fee schedules with rebates. No new numbers; each fact keeps the date it was actually read:
+    #  OrangeX OX_GUIDE/OX_OVER (updated 16 Sep 2026, checked 11 Dec 2026): 0.02 maker, taker 0.05 (guide) vs 0.06 (overview);
+    #   OX_CALC fee = notional x rate; OX_FUND 00/08/16 UTC, cap/floor +-0.75%. OS_UID / OS_KYC (checked 29 Dec 2026).
+    #  BTCC C_FEE VIP table (checked 29 Nov 2026): VIP0 0.03/0.055, VIP1 0.025/0.05 from 200 USDT value or 500k 30d futures
+    #   or 100k 30d spot; levels refresh daily 17:00 UTC. C_ACAD2 (updated 3 Jun 2026, checked 29 Nov): funding every 8h,
+    #   paid between traders. C_REG_AC (updated 10 Apr 2026) / C_KYC (read 7-8 Dec): Referral Code box, KYC "strongly
+    #   recommended", live trading not restricted by verification level. No BTCC page found that shows where the UID sits.
+    # Result: list -> OrangeX cheaper on both sides at 0.05 (taker 0.05 < 0.055, maker 0.02 < 0.03); at 0.06 BTCC cheaper taker.
+    #  After 50% / 60% -> BTCC VIP0 cheaper taker (0.022 vs 0.025/0.03), OrangeX cheaper maker (0.01 vs 0.012).
+    #  Break-even taker share: 40% (OrangeX 0.05) / 20% (OrangeX 0.06). BTCC VIP1 (0.01/0.02) never more expensive.
+    xo80, xc80 = V["orangex"], V["btcc"]
+    assert (xo80["maker"], xo80["taker"]) == (OX_MAKER, OX_TAKER) == (0.02, 0.05), "OrangeX fee in VENUES no longer matches the verified numbers"
+    assert (xc80["maker"], xc80["taker"]) == (C0_M, C0_T) == (0.03, 0.055), "BTCC fee in VENUES no longer matches the verified VIP 0 numbers"
+    ro80, rc80 = xo80["rebate"], xc80["rebate"]
+    assert (ro80, rc80) == (50, 60), "rebates changed: rewrite the prose"
+    C1_M80, C1_T80 = 0.025, 0.05  # BTCC VIP 1 (C_FEE, checked 29 Nov 2026)
+    def p80(x): return f"{round(x, 6):.4f}".rstrip("0").rstrip(".") + "%"
+    om80, ot80, ot80b = net(OX_MAKER, ro80), net(OX_TAKER, ro80), net(OX_TAKER_ALT, ro80)
+    cm80, ct80 = net(C0_M, rc80), net(C0_T, rc80)
+    cm80v, ct80v = net(C1_M80, rc80), net(C1_T80, rc80)
+    assert OX_TAKER < C0_T < OX_TAKER_ALT and OX_MAKER < C0_M, "list-price order changed: rewrite the prose"
+    assert ct80 < ot80 < ot80b and om80 < cm80, "after-rebate split changed: rewrite the prose"
+    assert round(cm80v, 6) == round(om80, 6) and ct80v < ot80, "BTCC VIP 1 vs OrangeX changed: rewrite the VIP 1 paragraph"
+    # break-even taker share: OrangeX saves (cm-om) per maker fill, loses (ot-ct) per taker fill
+    be80 = (cm80 - om80) / ((cm80 - om80) + (ot80 - ct80))
+    be80b = (cm80 - om80) / ((cm80 - om80) + (ot80b - ct80))
+    assert round(be80, 4) == 0.4 and round(be80b, 4) == 0.2, "break-even maths changed: rewrite the prose"
+    sign80o, sign80c = link(xo80, "guide-orangex-vs-btcc"), link(xc80, "guide-orangex-vs-btcc")
+    def s80(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    pos80, n80 = 5000, 20
+    vol80 = pos80 * 2 * n80
+    rows80, c80 = "", {}
+    for h, k in [("Market in, market out", 0), ("Limit in, market out", 1), ("Limit in, limit out", 2)]:
+        b0 = pos80 * (C0_M * k + C0_T * (2 - k)) / 100 * n80 * (1 - rc80 / 100)
+        b1 = pos80 * (C1_M80 * k + C1_T80 * (2 - k)) / 100 * n80 * (1 - rc80 / 100)
+        o5 = pos80 * (OX_MAKER * k + OX_TAKER * (2 - k)) / 100 * n80 * (1 - ro80 / 100)
+        o6 = pos80 * (OX_MAKER * k + OX_TAKER_ALT * (2 - k)) / 100 * n80 * (1 - ro80 / 100)
+        c80[k] = (b0, b1, o5, o6)
+        rows80 += f"<tr><td>{h}</td><td>{s80(b0)}</td><td>{s80(b1)}</td><td>{s80(o5)}</td><td>{s80(o6)}</td></tr>"
+    assert [round(c80[k][0], 2) for k in (0, 1, 2)] == [44, 34, 24], "BTCC VIP 0 maths changed: rewrite the prose"
+    assert [round(c80[k][1], 2) for k in (0, 1, 2)] == [40, 30, 20], "BTCC VIP 1 maths changed: rewrite the prose"
+    assert [round(c80[k][2], 2) for k in (0, 1, 2)] == [50, 35, 20], "OrangeX 0.05 maths changed: rewrite the prose"
+    assert [round(c80[k][3], 2) for k in (0, 1, 2)] == [60, 40, 20], "OrangeX 0.06 maths changed: rewrite the prose"
+    lst80_o = pos80 * (OX_MAKER + OX_TAKER) / 100 * n80
+    lst80_c = pos80 * (C0_M + C0_T) / 100 * n80
+    assert (round(lst80_o, 2), round(lst80_c, 2)) == (70, 85), "list-price month changed: rewrite the prose"
+    body80 = f"""
+<h2>The short version</h2>
+<p>Read the two fee schedules on their own and OrangeX looks like the cheaper exchange. Its USDT-M futures guide lists <b>{pct(OX_MAKER)} maker and {pct(OX_TAKER)} taker</b>. A new BTCC account starts at VIP 0, which BTCC's own table puts at <b>{pct(C0_M)} maker and {pct(C0_T)} taker</b>. One catch on the OrangeX side: its fee-structure overview, updated the same day as the guide, gives the taker rate as {pct(OX_TAKER_ALT)}.</p>
+<p>The rebates change the order. Through {config['brand']}, {rc80}% of your BTCC futures fees and {ro80}% of your OrangeX futures fees come back in USDT every Monday. After that, a standard BTCC account effectively pays <b>{p80(ct80)} taker and {p80(cm80)} maker</b>, while OrangeX comes to <b>{p80(ot80)} taker and {p80(om80)} maker</b> ({p80(ot80b)} taker at the higher figure).</p>
+<p>So after rebates BTCC is cheaper every time you take liquidity, and OrangeX is cheaper every time you post a limit order that rests on the book. Which one wins for you depends on your mix of the two, and BTCC has a low VIP threshold that settles it for many traders. The sections below put dollars on each case.</p>
+<p class="src">Sources: <a href="{OX_GUIDE}" target="_blank" rel="noopener">OrangeX: USDT-M Futures Trading Complete Guide</a> and <a href="{OX_OVER}" target="_blank" rel="noopener">Fee Structures on OrangeX.com</a> (both updated 16 Sep 2026, checked 11 Dec 2026); <a href="{C_FEE}" target="_blank" rel="noopener">BTCC VIP requirements and fee rates</a> ("Fee rates" tab, checked 29 Nov 2026). The rate shown in your own logged-in order panel is the one that applies to you.</p>
+
+<h2>Fees side by side</h2>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Account</th><th>Maker</th><th>Taker</th><th>Rebate</th><th>Maker after</th><th>Taker after</th></tr></thead>
+  <tbody>
+    <tr><td>BTCC VIP 0 (new account)</td><td>{pct(C0_M)}</td><td>{pct(C0_T)}</td><td>{rc80}%</td><td>{p80(cm80)}</td><td>{p80(ct80)}</td></tr>
+    <tr><td>BTCC VIP 1</td><td>{pct(C1_M80)}</td><td>{pct(C1_T80)}</td><td>{rc80}%</td><td>{p80(cm80v)}</td><td>{p80(ct80v)}</td></tr>
+    <tr><td>OrangeX (guide rate)</td><td>{pct(OX_MAKER)}</td><td>{pct(OX_TAKER)}</td><td>{ro80}%</td><td>{p80(om80)}</td><td>{p80(ot80)}</td></tr>
+    <tr><td>OrangeX (overview rate)</td><td>{pct(OX_MAKER)}</td><td>{pct(OX_TAKER_ALT)}</td><td>{ro80}%</td><td>{p80(om80)}</td><td>{p80(ot80b)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Effective rate = published rate × (1 − rebate share). Rebate shares are {config['brand']}'s current terms for new accounts opened through our links.</p>
+<p>Both exchanges charge the fee on the full value of the position, not on the margin you put up. OrangeX's support article spells it out as notional value × fee rate, and BTCC's fee guide works the same way. Leverage is not in the formula, but it sets the notional: {s80(250)} of margin at 20x opens a {s80(pos80)} position, and one taker fill on it costs {s80(pos80 * OX_TAKER / 100)} at OrangeX's {pct(OX_TAKER)} or {s80(pos80 * C0_T / 100)} at BTCC's {pct(C0_T)}, before any rebate. <a href="futures-fees-leverage.html">Futures fees and leverage</a> goes through this in more detail.</p>
+<p class="src">Fee basis: <a href="{OX_CALC}" target="_blank" rel="noopener">OrangeX: Futures Fee Structure &amp; Fee Calculations</a> (checked 11 Dec 2026) and <a href="{C_ACAD2}" target="_blank" rel="noopener">BTCC: About BTCC fees</a> (updated 3 Jun 2026, checked 29 Nov 2026).</p>
+
+<h2>BTCC VIP 1 starts at a 200 USDT balance</h2>
+<p>BTCC's VIP table lets you reach a level by meeting <b>any one</b> of three conditions. For VIP 1 those are an estimated account value of <b>200 USDT</b>, 500,000 USDT of futures volume in the last 30 days, or 100,000 USDT of spot volume in the last 30 days. BTCC recalculates levels once a day, at 17:00 UTC. VIP 1 lowers the rates to {pct(C1_M80)} maker and {pct(C1_T80)} taker.</p>
+<p>With the {rc80}% rebate, that becomes {p80(cm80v)} maker, the same as OrangeX after its rebate, and {p80(ct80v)} taker, lower than OrangeX even at its {pct(OX_TAKER)} figure. Put simply, a BTCC account at VIP 1 is never more expensive than OrangeX on any fill. Many traders keep 200 USDT on an exchange anyway. We would not add money to any platform just to reach a fee tier, though: a balance held on an exchange is exposed to that exchange. OrangeX's guide mentions VIP rates but shows no table, so we do not quote any for it.</p>
+
+<h2>A month of trades on each</h2>
+<p>Picture a trader who opens and closes a {s80(pos80)} position {n80} times in a month, roughly once each working day. That adds up to {s80(vol80)} of volume. This is what the month costs after rebates, for three common order habits:</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>BTCC VIP 0, after {rc80}%</th><th>BTCC VIP 1, after {rc80}%</th><th>OrangeX at {pct(OX_TAKER)}, after {ro80}%</th><th>OrangeX at {pct(OX_TAKER_ALT)}, after {ro80}%</th></tr></thead>
+  <tbody>{rows80}</tbody>
+</table></div>
+<p class="src">Arithmetic on the rates above. Funding, slippage and promotions are left out. The table shows trading costs only and says nothing about whether the trades would make or lose money.</p>
+<p>The middle row is the habit most traders have: a resting limit order to get in, then a market order or a stop to get out. At list prices OrangeX looks clearly cheaper here, {s80(lst80_o)} against {s80(lst80_c)} for the month. After rebates the gap closes and reverses: BTCC VIP 0 comes to {s80(c80[1][0])} against {s80(c80[1][2])} on OrangeX at its guide rate, or {s80(c80[1][3])} at the overview rate. BTCC VIP 1 is lowest at {s80(c80[1][1])}.</p>
+<p>The other two rows show the edges. If you only use market orders, BTCC is cheaper by a wider margin, {s80(c80[0][0])} against {s80(c80[0][2])}. If you only use limit orders that rest on the book, you never pay a taker fee, and OrangeX's lower maker rate wins: {s80(c80[2][2])} against {s80(c80[2][0])} on BTCC VIP 0, with BTCC VIP 1 matching OrangeX at {s80(c80[2][1])}.</p>
+<p>You can find the tipping point from the rates. Compared with a BTCC VIP 0 account, each OrangeX maker fill saves {p80(cm80 - om80)} of notional and each taker fill at {pct(OX_TAKER)} costs {p80(ot80 - ct80)} more. So OrangeX only comes out ahead if <b>fewer than {be80 * 100:.0f}% of your fills are taker fills</b>, or fewer than {be80b * 100:.0f}% if your account pays {pct(OX_TAKER_ALT)}. Switching from market to limit orders matters more than either exchange: it cuts the bill by about half or more on both. The <a href="maker-vs-taker-fees.html">maker vs taker guide</a> explains when a limit order still fills as a taker.</p>
+
+<h2>Check your OrangeX taker rate in two minutes</h2>
+<p>OrangeX's live fee-rates page loads its numbers by script and showed us none, so the dependable answer is in your own account. Place a small market order, find the fill in your futures trade history and divide the fee by the notional value. A {s80(100)} fill charged {s80(0.05)} means {pct(OX_TAKER)}; {s80(0.06)} means {pct(OX_TAKER_ALT)}. The test costs a few cents. If you see {pct(OX_TAKER_ALT)}, BTCC is cheaper after rebates unless at least four in five of your fills are maker fills.</p>
+
+<h2>Funding and verification</h2>
+<ul>
+  <li><b>Funding.</b> OrangeX settles funding at 00:00, 08:00 and 16:00 UTC and caps the rate at 0.75% in either direction. BTCC's fee guide says funding is exchanged every eight hours between long and short holders and is not kept by BTCC. Check the countdown on the contract itself before holding a position through a settlement. Because funding passes between traders, no rebate applies to it on either exchange. Background: <a href="funding-rate-times-by-exchange.html">funding times by exchange</a> and <a href="how-funding-fees-work.html">how funding fees work</a>.</li>
+  <li><b>Identity checks.</b> The two exchanges handle this differently. OrangeX says a newly registered account can only view the platform, and individual KYC unlocks deposits, withdrawals and trading, with review typically taking up to 24 hours. BTCC's KYC article calls verification "strongly recommended" and says it raises deposit and withdrawal limits, while live trading is not restricted by verification level. Rules can differ by country, so expect to verify on either.</li>
+  <li><b>Liquidation.</b> We do not quote a liquidation fee for either exchange here. Closing a losing position yourself costs only the normal trading fee; see <a href="crypto-liquidation-fees.html">crypto liquidation fees compared</a>.</li>
+</ul>
+<p class="src">Funding and verification: <a href="{OX_FUND}" target="_blank" rel="noopener">OrangeX: Introduction to Futures Funding Rates</a> (updated 16 Sep 2026, checked 11 Dec 2026), <a href="{C_ACAD2}" target="_blank" rel="noopener">BTCC: About BTCC fees</a> (checked 29 Nov 2026), <a href="{OS_KYC}" target="_blank" rel="noopener">OrangeX: What is KYC?</a> (checked 29 Dec 2026) and <a href="{C_KYC}" target="_blank" rel="noopener">BTCC: What is KYC verification</a> (checked 8 Dec 2026).</p>
+
+<h2>So which one?</h2>
+<p>If most of your exits are market orders or stops, BTCC costs less after rebates, and a BTCC account at VIP 1 costs the same or less on every fill. OrangeX is cheaper only for traders who mostly use resting limit orders and whose account really pays {pct(OX_TAKER)} taker. At the size above, the gaps are a few dollars to {s80(c80[0][3] - c80[0][0])} a month.</p>
+<p>That is not enough to pick an exchange on. Check first which one serves your country, lists the contracts you trade and supports the deposit and withdrawal methods you need. OrangeX advertises very high leverage on some pairs, which is a reason for extra care rather than a feature to use. For each exchange on its own, read <a href="orangex-futures-fees.html">OrangeX futures fees explained</a> and <a href="btcc-futures-fees.html">BTCC futures fees explained</a>, or compare <a href="orangex-vs-bitunix-futures-fees.html">OrangeX vs Bitunix</a> and <a href="btcc-vs-bitunix-futures-fees.html">BTCC vs Bitunix</a>. The <a href="../index.html#venues">exchange ranking</a> sorts every venue we list by fee after rebate, and the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a> runs your own numbers.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<ol class="gd-steps">
+  <li><div><b>Check that the exchange serves your country</b><p>OrangeX and BTCC each decide where they operate. Read their terms for your country of residence first.</p></div></li>
+  <li><div><b>Open a new account through our link</b><p><a href="{sign80c}" target="_blank" rel="sponsored nofollow noopener">Sign up to BTCC ({rc80}% back)</a> or <a href="{sign80o}" target="_blank" rel="sponsored nofollow noopener">sign up to OrangeX ({ro80}% back)</a>. The referral travels with the link, so there is nothing to type, and it applies to new accounts only (<a href="add-referral-code-after-sign-up.html">can a referral be added later?</a>). Step by step: <a href="btcc-sign-up.html">BTCC sign-up guide</a> · <a href="orangex-sign-up.html">OrangeX sign-up guide</a>.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication with an authenticator app. On OrangeX, complete identity verification before you deposit. On BTCC it sits under Account Settings → Identity Verification in the app.</p></div></li>
+  <li><div><b>Copy your UID</b><p>OrangeX website: the profile icon at the top right or My Account; in the app, the profile icon on Home. BTCC: open your account profile in the app or on the website; the UID is the account number shown there. We found no BTCC help article that shows exactly where it is displayed, so ask BTCC's Live Chat if you cannot see it.</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "BTCC + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key; we will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over.</p></div></li>
+</ol>
+<p class="src">Sign-up and UID steps from <a href="{C_REG_AC}" target="_blank" rel="noopener">BTCC: How to register an account</a> (updated 10 Apr 2026, read 7 Dec 2026), <a href="{C_KYC}" target="_blank" rel="noopener">BTCC: What is KYC verification</a> and <a href="{OS_UID}" target="_blank" rel="noopener">OrangeX: How to check your Account UID?</a> (checked 29 Dec 2026). More: <a href="../exchanges/btcc.html">BTCC referral page</a> · <a href="../exchanges/orangex.html">OrangeX referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin, sometimes in a single move. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Keep leverage low, know that stops can slip, and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">OrangeX and BTCC each decide which countries they serve, so check their terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from both exchanges and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs80 = [
+        ("Is OrangeX or BTCC cheaper for futures trading?",
+         f"At list prices OrangeX looks cheaper: {pct(OX_MAKER)} maker and {pct(OX_TAKER)} taker (its fee overview says {pct(OX_TAKER_ALT)} taker) against {pct(C0_M)} and {pct(C0_T)} on a new BTCC account. After {config['brand']}'s rebates ({rc80}% BTCC, {ro80}% OrangeX) BTCC is cheaper on taker fills ({p80(ct80)} vs {p80(ot80)}–{p80(ot80b)}) and OrangeX on maker fills ({p80(om80)} vs {p80(cm80)}). Rates checked 29 November (BTCC) and 11 December 2026 (OrangeX)."),
+        ("How do I reach BTCC VIP 1?",
+         f"BTCC's VIP table says VIP 1 needs any one of: an estimated account value of 200 USDT, 500,000 USDT of futures volume in 30 days, or 100,000 USDT of spot volume in 30 days. Levels update daily at 17:00 UTC. VIP 1 futures fees are {pct(C1_M80)} maker and {pct(C1_T80)} taker, or {p80(cm80v)} and {p80(ct80v)} after a {rc80}% rebate."),
+        ("Can I get a fee rebate on an existing OrangeX or BTCC account?",
+         "Usually not. Referral rebates attach to accounts opened through a referral link, so they apply to new accounts. If you already have an account, check the exchange's own rules before opening another; BTCC, for example, allows only one account per email address or mobile number."),
+    ]
+    out.append(dict(
+        slug="orangex-vs-btcc-futures-fees",
+        venue=xc80,
+        title=f"OrangeX vs BTCC Fees (2026): Futures Maker, Taker, VIP 1 and Rebates Compared | {config['brand']}",
+        h1="OrangeX vs BTCC, <em>where the rebate flips the result.</em>",
+        crumb="OrangeX vs BTCC futures fees",
+        desc=(f"OrangeX vs BTCC futures fees: {pct(OX_MAKER)}/{pct(OX_TAKER)} vs {pct(C0_M)}/{pct(C0_T)} at list, but after "
+              f"{ro80}% vs {rc80}% rebates BTCC wins on taker fills. BTCC's 200 USDT VIP 1 route and a month of trades in dollars."),
+        lede=(f"OrangeX has the lower list prices. BTCC pays a bigger rebate. We ran a month of ordinary trades through both, "
+              "including BTCC's easy VIP 1 tier, to show which one actually costs less for the way you trade."),
+        published="2026-12-30", modified="2026-12-30", checked="29 Nov 2026 (BTCC) · 11 Dec 2026 (OrangeX)",
+        keyword="orangex vs btcc",
+        body=body80, faqs=faqs80, signup=sign80c,
+        side_big=p80(ct80), side_label=f"BTCC taker you effectively pay after the {rc80}% rebate (OrangeX: {p80(ot80)}–{p80(ot80b)})",
     ))
     return out
 
