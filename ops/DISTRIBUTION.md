@@ -498,3 +498,6 @@ Funding, slippage and VIP discounts not included.
 
 Not available in South Korea or the US. Leveraged trading can lose all your margin.
 https://perpline.tech/guides/crypto-scalping-fees.html?utm_source=x
+2026-12-30 | X 예약 점검 | 예약 | - | Typefully 큐 0건 확인 → 12/31 10:13 대기 18 스캘핑(13065136)·1/1 10:13 대기 16 레퍼럴 추가(13065137)·1/2 10:13 대기 17 펀딩 정산 시각(13065130) 예약 성공(한도 오류 없음). 12/29에 draft로 돌아간 V·W·X·Y·Z·U(2027-01-02~07 계획분)는 예약 안 됨 → 1/3 이후 순서대로 채움. 12/11 T 이후 신규 게시 없음 = 19일째
+2026-12-30 | 텔레그램·레딧 | 없음 | - | 맥 미연결(Claude_Browser 도구 없음, 클라우드 실행) → 못 올림. 대기 1·4~15 보관
+2026-12-30 | 숫자(Savri 7일, 12/23~12/28 완료일 6일 관측) | - | - | 방문 36·페이지뷰 48·이탈 34(94%) · 가입 클릭 목표 7일 2(신규 첫 발생 아님, /_evt/signup_click/bitget) · 유입(referrer 7일): direct 35·perpline.tech 1·chainbrief.app 1 · utm_source=x 유입은 referrer에 안 잡혀 확인 불가 · ⚠ Savri 통계 조회는 오늘(12/30 UTC)까지만 — 이후 '확인 불가'(요금제 선택 필요)
