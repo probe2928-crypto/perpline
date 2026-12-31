@@ -154,6 +154,10 @@
 2027-01-01 10:13 | X @chainbrief_hq (Typefully 13065137 예약) | 예약 | - | 대기 16 가입 후 레퍼럴 추가 3 (가이드 add-referral-code-after-sign-up)
 2026-12-29 | 텔레그램·레딧 | 없음 | - | 맥 미연결(Claude_Browser 도구 없음, 클라우드 실행) → 못 올림. 대기 1·4~15 보관 (16~18은 X 예약으로 소진)
 
+2026-12-31 | X 예약 점검 | 예약 | - | 12/30에 예약했다던 13065136·13065137·13065130이 모두 status=draft로 되돌아가 있었음(큐 0건, 12/31 10:13 게시 못 함, 12/11 T 이후 신규 게시 없음 = 20일째). 1/1 리셋 뒤 10:13 KST로 재예약 성공: 1/1 대기 16 레퍼럴 추가(13065137)·1/2 대기 17 펀딩 정산 시각(13065130)·1/3 대기 18 스캘핑(13065136) → 앞으로 3일치 확보. 1/1 10:13에 실제 게시되는지 다음 회차에 확인
+2026-12-31 | 텔레그램·레딧 | 없음 | - | 맥 미연결(Claude_Browser 도구 없음, 클라우드 실행) → 못 올림. 대기 1·4~15 보관
+2026-12-31 | 숫자(Savri 7일) | - | - | 확인 불가 — Savri 무료 체험 종료로 통계·유입·목표 조회가 막힘('Choose a plan'). 방문·가입 클릭·utm_source별 유입 모두 확인 불가. 마지막 확인값: 12/30 기록(방문 36·가입 클릭 7일 2, 신규 아님)
+
 ## 대기 글 (브라우저 연결되면 채널당 하루 1건씩 게시)
 공통 규칙(12/10 추가): 예약 전 모든 트윗을 URL=23자로 환산해 280자 이하인지 검사한다(S·M 3번 트윗이 284·초과로 실패한 전례). 링크·면책 든 마지막 트윗이 가장 길어지기 쉬우니 275자 안쪽으로 쓴다.
 공통: 광고 문구·수익 약속·가격 예측 금지. 마지막 줄에만 링크. utm_source는 게시 채널명으로 교체.
@@ -433,7 +437,7 @@ Not available in South Korea or the US. Leveraged trading can lose all your marg
 https://perpline.tech/guides/bingx-vs-deepcoin-futures-fees.html?utm_source=x
 
 
-### 대기 16 (→ 1/1 Typefully 예약 13065137) — X / 텔레그램용 (가이드: add-referral-code-after-sign-up, 12/26 신규) · 12/26 작성 · 트윗 253/261/275자(URL 23자 환산) · 가이드 표(Binance 30일·입금/거래 전, BloFin 초대자 없을 때만, OKX·BingX 불가)·BTCC VIP0 0.03/0.055% $5,000×20회=$85, 60% 환급 $51·연 $612와 대조 · 1/1 이후 예약 가능
+### 대기 16 (→ 1/1 Typefully 재예약 13065137) — X / 텔레그램용 (가이드: add-referral-code-after-sign-up, 12/26 신규) · 12/26 작성 · 트윗 253/261/275자(URL 23자 환산) · 가이드 표(Binance 30일·입금/거래 전, BloFin 초대자 없을 때만, OKX·BingX 불가)·BTCC VIP0 0.03/0.055% $5,000×20회=$85, 60% 환급 $51·연 $612와 대조 · 1/1 이후 예약 가능
 Forgot the referral code at sign-up? On most futures exchanges you can't add one afterwards.
 
 We read nine exchanges' own rules (7–21 Dec 2026). Binance: only within 30 days, before any deposit or trade. BloFin: only if no inviter. OKX, BingX: no. (1/3)
@@ -452,7 +456,7 @@ Not available in South Korea or the US. Leveraged trading can lose all your marg
 https://perpline.tech/guides/add-referral-code-after-sign-up.html?utm_source=x
 
 
-### 대기 17 (→ 12/30 Typefully 예약 13065130) — X / 텔레그램용 (가이드: funding-rate-times-by-exchange, 12/27 작성) · 트윗 270/278/약 260자(URL 23자 환산) · 가이드 표(10곳 정산 00:00·08:00·16:00 UTC, 확인일 11/20~12/12)·펀딩 $5,000×0.01%=$0.50, 하루 3회 $1.50, 30일 약 $45(요율은 가정 예시, 예측 아님)와 대조 · 1/1 이후 예약 가능
+### 대기 17 (→ 1/2 Typefully 재예약 13065130) — X / 텔레그램용 (가이드: funding-rate-times-by-exchange, 12/27 작성) · 트윗 270/278/약 260자(URL 23자 환산) · 가이드 표(10곳 정산 00:00·08:00·16:00 UTC, 확인일 11/20~12/12)·펀딩 $5,000×0.01%=$0.50, 하루 3회 $1.50, 30일 약 $45(요율은 가정 예시, 예측 아님)와 대조 · 1/1 이후 예약 가능
 Funding on most big futures exchanges settles at 00:00, 08:00 and 16:00 UTC (10 exchanges' own pages, read Nov-Dec 2026).
 
 Singapore: 08:00 / 16:00 / 00:00
@@ -477,7 +481,7 @@ Not available in South Korea or the US. Leveraged trading can lose all your marg
 https://perpline.tech/guides/funding-rate-times-by-exchange.html?utm_source=x
 
 
-### 대기 18 (→ 12/31 Typefully 예약 13065136) — X / 텔레그램용 (가이드: crypto-scalping-fees, 12/28 작성) · 트윗 약 255/245/275자(URL 23자 환산) · 가이드 표(Bitget 0.02/0.06%, 확인 11/3, $5,000×15회×20일=300왕복·$3,000,000, 왕복 $6/$4/$2, 월 $1,800/$1,200/$600, 40% 환급 후 $1,080/$720/$360, 목표 0.3% 때 수수료 비중 40%/27%/13%)와 대조 · 1/1 이후 예약 가능
+### 대기 18 (→ 1/3 Typefully 재예약 13065136) — X / 텔레그램용 (가이드: crypto-scalping-fees, 12/28 작성) · 트윗 약 255/245/275자(URL 23자 환산) · 가이드 표(Bitget 0.02/0.06%, 확인 11/3, $5,000×15회×20일=300왕복·$3,000,000, 왕복 $6/$4/$2, 월 $1,800/$1,200/$600, 40% 환급 후 $1,080/$720/$360, 목표 0.3% 때 수수료 비중 40%/27%/13%)와 대조 · 1/1 이후 예약 가능
 What does scalping cost in fees? In dollars, not percentages.
 
 Example: a $5,000 position opened and closed 15 times a day, 20 days a month = 300 round trips, about $3,000,000 of volume.
