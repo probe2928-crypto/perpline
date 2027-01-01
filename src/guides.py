@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees"), ("gate-vs-deepcoin-futures-fees", "Gate vs Deepcoin futures fees"), ("bitunix-vs-deepcoin-futures-fees", "Bitunix vs Deepcoin futures fees"), ("add-referral-code-after-sign-up", "Add a referral code after sign-up?"), ("funding-rate-times-by-exchange", "Funding rate times by exchange"), ("orangex-vs-bitget-futures-fees", "OrangeX vs Bitget futures fees"), ("orangex-vs-blofin-futures-fees", "OrangeX vs BloFin futures fees"), ("orangex-vs-binance-futures-fees", "OrangeX vs Binance futures fees"), ("orangex-vs-okx-futures-fees", "OrangeX vs OKX futures fees"), ("orangex-sign-up", "OrangeX sign-up guide"), ("orangex-vs-bingx-futures-fees", "OrangeX vs BingX futures fees"), ("orangex-vs-bitunix-futures-fees", "OrangeX vs Bitunix futures fees"), ("orangex-vs-btcc-futures-fees", "OrangeX vs BTCC futures fees"), ("orangex-vs-gate-futures-fees", "OrangeX vs Gate futures fees"), ("orangex-vs-deepcoin-futures-fees", "OrangeX vs Deepcoin futures fees")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees"), ("gate-vs-deepcoin-futures-fees", "Gate vs Deepcoin futures fees"), ("bitunix-vs-deepcoin-futures-fees", "Bitunix vs Deepcoin futures fees"), ("add-referral-code-after-sign-up", "Add a referral code after sign-up?"), ("funding-rate-times-by-exchange", "Funding rate times by exchange"), ("orangex-vs-bitget-futures-fees", "OrangeX vs Bitget futures fees"), ("orangex-vs-blofin-futures-fees", "OrangeX vs BloFin futures fees"), ("orangex-vs-binance-futures-fees", "OrangeX vs Binance futures fees"), ("orangex-vs-okx-futures-fees", "OrangeX vs OKX futures fees"), ("orangex-sign-up", "OrangeX sign-up guide"), ("orangex-vs-bingx-futures-fees", "OrangeX vs BingX futures fees"), ("orangex-vs-bitunix-futures-fees", "OrangeX vs Bitunix futures fees"), ("orangex-vs-btcc-futures-fees", "OrangeX vs BTCC futures fees"), ("orangex-vs-gate-futures-fees", "OrangeX vs Gate futures fees"), ("orangex-vs-deepcoin-futures-fees", "OrangeX vs Deepcoin futures fees"), ("deepcoin-uid", "How to find your Deepcoin UID")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -5047,7 +5047,7 @@ def _guides(V, pct, net, link, config, tg_dm):
   <li><div><b>Check that Deepcoin serves your country</b><p>Deepcoin decides where it operates. Read its terms for your country of residence before you open an account.</p></div></li>
   <li><div><b>Open a new Deepcoin account through our link</b><p>Use the sign-up button on this page. The referral is built into the link, so there is no code to type. The rebate only works on an account created through the link, not on one you already have.</p></div></li>
   <li><div><b>Secure the account</b><p>Use a strong, unique password and two-factor authentication. Deepcoin also lets you set an anti-phishing code under avatar → Security Settings; every genuine Deepcoin email then carries it (<a href="{DC_PHISH}" target="_blank" rel="noopener">how to set it</a>). Complete identity verification if Deepcoin asks for it.</p></div></li>
-  <li><div><b>Copy your UID</b><p>Your UID is your Deepcoin account number. Deepcoin's help centre explains where to find it under Account Settings, in the article "How to view my UID / invitation link".</p></div></li>
+  <li><div><b>Copy your UID</b><p>Your UID is your Deepcoin account number. App: Opportunities page, then the ☰ button at the top left. Website: the profile icon at the top right. Step by step: <a href="deepcoin-uid.html">how to find your Deepcoin UID</a>.</p></div></li>
   <li><div><b>Send "Deepcoin + your UID" on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>. We confirm the account is linked within 24 hours. Never send your password, 2FA codes or API keys to anyone, including us.</p></div></li>
   <li><div><b>Get paid every Monday</b><p>The rebate on the previous week's futures fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
 </ol>
@@ -9960,6 +9960,130 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="orangex vs deepcoin",
         body=body82, faqs=faqs82, signup=sign82d,
         side_big=p82(dt82), side_label=f"Deepcoin taker you effectively pay after the {rd82}% rebate (OrangeX: {p82(ot82)}–{p82(ot82b)})",
+    ))
+    # ---- Deepcoin UID (2027-01-01, 서이오) ------------------------------------------------------------------
+    # Target query: "deepcoin uid" / "how to find deepcoin uid". Last gap among the UID guides for venues whose help centre we
+    #  could actually read (Bitunix/BTCC publish no page that says where the UID is shown). OpenSEO credits 25 -> keyword tools skipped.
+    # Read 2027-01-01 on Deepcoin's own help centre (via fetch, verbatim):
+    #  DC_UID helpcenter/article/323 "APP/PC | How to view my UID / invitation link / invite friends" (Update Time 2026-09-14):
+    #   App: "Log in to Deepcoin → Click the "☰" button in the upper left corner of the Opportunities page → You can obtain your
+    #   account UID." PC: "Click the "profile icon" in the upper right corner to get your account UID".
+    #   "The system automatically generates a default invitation code for each Deepcoin user, which is the same as your account UID."
+    #   New user enters the code on the registration page or registers "through an exclusive invitation link containing the code"
+    #   -> relationship confirmed automatically. "If the user downloads the app first, please remind them to manually enter your
+    #   invitation code during registration. Otherwise, an account will be created directly without binding the invitation
+    #   relationship with you." Validity/rewards "subject to current campaign rules, regional restrictions, and risk control review".
+    #   Nothing on that page about adding a code after registration -> text says we could not confirm.
+    #  DC_CALC article/114 re-read 2027-01-01 (Update Time 2026-09-03): taker 0.06% / maker 0.02%, formula unchanged.
+    #  Help centre category page: article 323 sits under Basic Guidance -> Account Settings.
+    #  DC_PHISH (avatar -> Security Settings -> Anti-Phishing Code) keeps its 12 Dec 2026 date; DC_FUND (interval set per pair) too.
+    #  Our own referral code is never printed (FEEDBACK 10/29).
+    DC_UID = "https://www.deepcoin.com/ps/en/helpcenter/article/323"
+    xd83 = V["deepcoin"]
+    assert (xd83["maker"], xd83["taker"]) == (DC_MAKER, DC_TAKER) == (0.02, 0.06), "Deepcoin fee no longer matches the 1 Jan 2027 read"
+    r83 = xd83["rebate"]
+    sign83 = link(xd83, "guide-deepcoin-uid")
+    def s83(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p83(x): return f"{x:.4f}".rstrip("0").rstrip(".") + "%"
+    size83, trips83 = 6000, 20
+    habits83 = [("Market in, market out", DC_TAKER * 2), ("Limit in, market out", DC_MAKER + DC_TAKER), ("Limit in, limit out", DC_MAKER * 2)]
+    rows83 = "".join(
+        f"<tr><td>{h}</td><td>{s83(size83 * rt / 100)}</td><td>{s83(size83 * rt / 100 * trips83)}</td>"
+        f"<td>+{s83(size83 * rt / 100 * trips83 * r83 / 100)}</td><td>{s83(size83 * rt / 100 * trips83 * (1 - r83 / 100))}</td></tr>"
+        for h, rt in habits83)
+    mid83 = size83 * (DC_MAKER + DC_TAKER) / 100 * trips83
+    assert round(mid83, 2) == 96 and round(mid83 * r83 / 100, 2) == (52.8 if r83 == 55 else round(mid83 * r83 / 100, 2)), "example changed: reread the prose"
+    body83 = f"""
+<h2>The short version</h2>
+<p>Your Deepcoin UID is the account number Deepcoin assigns when you register. In the <b>Deepcoin app</b>, log in, go to the <b>Opportunities</b> page and tap the <b>☰ menu button in the upper-left corner</b>; the UID is shown there. On the <b>website</b>, log in and click the <b>profile icon in the upper-right corner</b>.</p>
+<p>There is one detail about Deepcoin that matters more than on most exchanges: your UID doubles as your personal invitation code. Deepcoin's help centre says the system generates a default invitation code for every user, "which is the same as your account UID". That is useful to know, and it also explains the single most common way a referral goes missing on Deepcoin, which we cover below. After that: what is safe to send, and what {r83}% of your fees back is worth at Deepcoin's published rates.</p>
+<p class="src">Source: Deepcoin Help Center, <a href="{DC_UID}" target="_blank" rel="noopener">APP/PC | How to view my UID / invitation link / invite friends</a> (updated 14 Sep 2026), listed under Basic Guidance → Account Settings, checked 1 Jan 2027. Menus move between app versions; if yours looks different, the help article is the reference.</p>
+
+<h2>How to find your Deepcoin UID in the app</h2>
+<ol class="gd-steps">
+  <li><div><b>Open the Deepcoin app and log in</b><p>Use the account you actually trade futures on. If you have created sub-accounts, check you are signed in to the main one.</p></div></li>
+  <li><div><b>Go to the Opportunities page</b><p>This is the page Deepcoin's guide starts from.</p></div></li>
+  <li><div><b>Tap the ☰ button in the upper-left corner</b><p>The menu that opens shows your account UID.</p></div></li>
+  <li><div><b>Copy it and read it back</b><p>Paste it into a note and compare the last three digits with the screen before you send it anywhere.</p></div></li>
+</ol>
+
+<h2>How to find your Deepcoin UID on the website</h2>
+<ol class="gd-steps">
+  <li><div><b>Log in at deepcoin.com</b><p>Same rule as in the app: the account you trade on.</p></div></li>
+  <li><div><b>Click the profile icon in the upper-right corner</b><p>Your account UID is shown in the panel that opens.</p></div></li>
+  <li><div><b>Select and copy the number</b><p>Copying beats retyping. One wrong digit points at a stranger's account, and a rebate can only be matched once the number is exactly right.</p></div></li>
+</ol>
+<p style="margin-top:20px">You will also see an <b>Invite Friends</b> entry nearby. That is where Deepcoin keeps your own invitation links for inviting other people. You do not need it to claim a rebate through {config['brand']}; the UID alone is what we match.</p>
+
+<h2>Your UID is also your invitation code</h2>
+<p>Because Deepcoin uses each account's UID as its default invitation code, a new user who types a code at registration, or opens an invitation link that contains one, is tied to whoever that code belongs to. Deepcoin says the relationship is confirmed automatically when either happens.</p>
+<p>The catch is in the same help article. Deepcoin tells inviters: if the new user <b>downloads the app first</b>, remind them to enter the invitation code manually during registration, because "otherwise, an account will be created directly without binding the invitation relationship". In plain terms:</p>
+<ul>
+  <li><b>Registering from a link in your browser:</b> the link carries the referral, so there is nothing to type.</li>
+  <li><b>Installing the app first and registering inside it:</b> the referral is not picked up by itself. Either register through the link instead, or make sure the invitation code field is filled in before you submit.</li>
+</ul>
+<p>We did not find anything in Deepcoin's help centre about adding an invitation code to an account after it has been created, so we cannot promise that a missed referral can be fixed later. The safe order is: open our link, register, and message us with your UID <b>before</b> you deposit or trade, so we can confirm the account shows up in our Deepcoin partner report while there is still time to sort out a problem. Deepcoin also notes that referral validity is subject to its campaign rules, regional restrictions and risk review.</p>
+
+<h2>Is it safe to share your Deepcoin UID?</h2>
+<p>Yes, with a service you chose to contact. A UID identifies an account; it does not unlock one. Logging in, placing orders and withdrawing need your password, your verification codes or an API key, and none of those can be worked out from the UID. On Deepcoin the UID is already semi-public by design, since it is the default code people share to invite friends.</p>
+<ul>
+  <li><b>Fine to send to a service you chose:</b> the exchange name and the number, for example "Deepcoin 12345678" with your own UID in place of the example.</li>
+  <li><b>Never send to anyone:</b> passwords, email or SMS codes, 2FA codes, API keys or secrets, seed phrases, or screenshots showing any of them.</li>
+  <li><b>Worth five minutes:</b> set an anti-phishing code under avatar → Security Settings, so genuine Deepcoin emails carry a word only you know (help centre, checked 12 Dec 2026).</li>
+  <li><b>Be wary of:</b> anyone who messages you first. {config['brand']} only answers conversations you start with <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a> and never asks for login details or for you to move funds.</li>
+</ul>
+
+<h2>What the rebate is worth on Deepcoin</h2>
+<p>Deepcoin's help centre lists its USDT-margined contract fees as <b>{pct(DC_MAKER)} maker</b> and <b>{pct(DC_TAKER)} taker</b>. The fee is charged on the value of the position, not on the margin you put up: {s83(600)} of margin at 10× is a {s83(size83)} position, and every fill is charged on the {s83(size83)}.</p>
+<p>Here is a trader who opens and closes that {s83(size83)} position {trips83} times in a month, under three order habits, and what comes back through {config['brand']}'s {r83}% rebate on Deepcoin:</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Order habit</th><th>Per round trip</th><th>Fees for {trips83}</th><th>Rebate {r83}%</th><th>Net cost</th></tr></thead>
+  <tbody>{rows83}</tbody>
+</table></div>
+<p class="src">Rates {pct(DC_MAKER)} / {pct(DC_TAKER)} from <a href="{DC_CALC}" target="_blank" rel="noopener">Deepcoin: USDT contract trading fee calculation</a> (updated 3 Sep 2026), checked 1 Jan 2027. Funding, slippage and promotions are not included. The table is arithmetic on two published rates, not a forecast. The rate in your own order panel always applies.</p>
+<p>The middle row is the common one: a limit order in, a market order or stop out. There, {s83(mid83)} of monthly fees returns {s83(mid83 * r83 / 100)}. As a rate, the rebate takes the taker fee you effectively pay from {pct(DC_TAKER)} to <b>{p83(net(DC_TAKER, r83))}</b> and the maker fee from {pct(DC_MAKER)} to {p83(net(DC_MAKER, r83))}. You pay Deepcoin's normal fee at the time of the trade; the rebate arrives afterwards, in USDT, every Monday.</p>
+<p>Deepcoin also runs a PRO programme with lower rates based on 30-day contract volume, but its fee table loads in a script we could not read, so we quote no PRO numbers. Funding is separate again: it passes between long and short holders, the rebate does not touch it, and Deepcoin sets the settlement interval per pair (API docs, checked 12 Dec 2026). For the full picture see <a href="deepcoin-futures-fees.html">Deepcoin futures fees explained</a>, or put your own size into the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>.</p>
+
+<h2>How to sign up and claim the {r83}% rebate on Deepcoin</h2>
+<ol class="gd-steps">
+  <li><div><b>Open a new Deepcoin account through our link</b><p><a href="{sign83}" target="_blank" rel="sponsored nofollow noopener">Sign up to Deepcoin ({r83}% back)</a>. Register from the link in your browser. If you already installed the app, do not register inside it without the invitation code filled in.</p></div></li>
+  <li><div><b>Secure the account</b><p>Turn on two-factor authentication and set an anti-phishing code. Complete identity verification if Deepcoin asks for it for your region or limits.</p></div></li>
+  <li><div><b>Copy your UID</b><p>App: Opportunities page, ☰ upper left. Website: profile icon upper right.</p></div></li>
+  <li><div><b>Send "Deepcoin + your UID" on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a> before you trade. We confirm within 24 hours. Never send a password, code or API key.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your Deepcoin futures fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p style="margin-top:20px">Comparing first? The <a href="../index.html#venues">exchange ranking</a> sorts every venue we list by the taker fee left after the rebate, and head-to-heads such as <a href="binance-vs-deepcoin-futures-fees.html">Binance vs Deepcoin</a>, <a href="okx-vs-deepcoin-futures-fees.html">OKX vs Deepcoin</a> and <a href="deepcoin-vs-bitget-futures-fees.html">Deepcoin vs Bitget</a> put the numbers side by side. UID lookups for other exchanges: <a href="okx-uid.html">OKX</a>, <a href="bitget-uid.html">Bitget</a>, <a href="bingx-uid.html">BingX</a>, <a href="blofin-uid.html">BloFin</a>, <a href="gate-uid.html">Gate</a>, <a href="binance-uid.html">Binance</a>. Account details in one place: our <a href="../exchanges/deepcoin.html">Deepcoin referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Perpetual futures are leveraged and can wipe out your whole margin in one move. Start small, keep leverage low and only trade money you can afford to lose. A fee rebate lowers your costs; it does not make a losing strategy profitable, and it is not income.</p>
+  <p style="margin-top:12px">Deepcoin decides which countries it serves, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice. {config['brand']} earns a referral commission from Deepcoin and shares part of it with you as the rebate.</p>
+</div>
+"""
+    faqs83 = [
+        ("Where do I find my Deepcoin UID?",
+         "In the app, log in, open the Opportunities page and tap the ☰ button in the upper-left corner; the UID is shown there. On the website, click the profile icon in the upper-right corner. These steps are from Deepcoin's help article on viewing your UID and invitation link (updated 14 September 2026), checked 1 January 2027."),
+        ("Is my Deepcoin UID the same as my invitation code?",
+         "By default, yes. Deepcoin says it generates a default invitation code for each user that is the same as the account UID, and you can create additional invitation links yourself. It also warns that a new user who installs the app first must enter the code manually at registration, or the account is created without the invitation link."),
+        ("Is it safe to share my Deepcoin UID?",
+         f"Yes, with a service you chose to contact. The UID identifies your account but cannot be used to log in, trade or withdraw. Never share your password, verification or 2FA codes, API keys or seed phrase. {config['brand']} only needs the exchange name and your UID."),
+    ]
+    out.append(dict(
+        slug="deepcoin-uid",
+        venue=xd83,
+        title=f"How to Find Your Deepcoin UID (App & Web) and Claim a {r83}% Fee Rebate | {config['brand']}",
+        h1="Your Deepcoin UID: <em>where it is, and why it is also your invite code.</em>",
+        crumb="Find your Deepcoin UID",
+        desc=(f"Find your Deepcoin UID in the app (Opportunities, ☰ menu) or on the web (profile icon), why it doubles as your "
+              f"invitation code, what is safe to share, and how it gets {r83}% of your Deepcoin futures fees back weekly."),
+        lede=("App: Opportunities page, then the ☰ button at the top left. Website: the profile icon at the top right. "
+              "Plus the app-first sign-up mistake that drops a referral, and what the rebate is worth."),
+        published="2027-01-01", modified="2027-01-01", checked="1 Jan 2027 (UID steps, fees) · 12 Dec 2026 (funding, anti-phishing)",
+        keyword="deepcoin uid",
+        body=body83, faqs=faqs83, signup=sign83,
+        side_big=p83(net(DC_TAKER, r83)), side_label=f"Deepcoin taker you effectively pay after the {r83}% rebate (standard {pct(DC_TAKER)})",
     ))
     return out
 
