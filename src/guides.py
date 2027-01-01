@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees"), ("gate-vs-deepcoin-futures-fees", "Gate vs Deepcoin futures fees"), ("bitunix-vs-deepcoin-futures-fees", "Bitunix vs Deepcoin futures fees"), ("add-referral-code-after-sign-up", "Add a referral code after sign-up?"), ("funding-rate-times-by-exchange", "Funding rate times by exchange"), ("orangex-vs-bitget-futures-fees", "OrangeX vs Bitget futures fees"), ("orangex-vs-blofin-futures-fees", "OrangeX vs BloFin futures fees"), ("orangex-vs-binance-futures-fees", "OrangeX vs Binance futures fees"), ("orangex-vs-okx-futures-fees", "OrangeX vs OKX futures fees"), ("orangex-sign-up", "OrangeX sign-up guide"), ("orangex-vs-bingx-futures-fees", "OrangeX vs BingX futures fees"), ("orangex-vs-bitunix-futures-fees", "OrangeX vs Bitunix futures fees"), ("orangex-vs-btcc-futures-fees", "OrangeX vs BTCC futures fees"), ("orangex-vs-gate-futures-fees", "OrangeX vs Gate futures fees"), ("orangex-vs-deepcoin-futures-fees", "OrangeX vs Deepcoin futures fees"), ("deepcoin-uid", "How to find your Deepcoin UID")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees"), ("gate-vs-deepcoin-futures-fees", "Gate vs Deepcoin futures fees"), ("bitunix-vs-deepcoin-futures-fees", "Bitunix vs Deepcoin futures fees"), ("add-referral-code-after-sign-up", "Add a referral code after sign-up?"), ("funding-rate-times-by-exchange", "Funding rate times by exchange"), ("orangex-vs-bitget-futures-fees", "OrangeX vs Bitget futures fees"), ("orangex-vs-blofin-futures-fees", "OrangeX vs BloFin futures fees"), ("orangex-vs-binance-futures-fees", "OrangeX vs Binance futures fees"), ("orangex-vs-okx-futures-fees", "OrangeX vs OKX futures fees"), ("orangex-sign-up", "OrangeX sign-up guide"), ("orangex-vs-bingx-futures-fees", "OrangeX vs BingX futures fees"), ("orangex-vs-bitunix-futures-fees", "OrangeX vs Bitunix futures fees"), ("orangex-vs-btcc-futures-fees", "OrangeX vs BTCC futures fees"), ("orangex-vs-gate-futures-fees", "OrangeX vs Gate futures fees"), ("orangex-vs-deepcoin-futures-fees", "OrangeX vs Deepcoin futures fees"), ("deepcoin-uid", "How to find your Deepcoin UID"), ("stop-loss-fees", "Stop-loss fees: maker or taker?")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -10084,6 +10084,139 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="deepcoin uid",
         body=body83, faqs=faqs83, signup=sign83,
         side_big=p83(net(DC_TAKER, r83)), side_label=f"Deepcoin taker you effectively pay after the {r83}% rebate (standard {pct(DC_TAKER)})",
+    ))
+    # ---- Stop-loss fees: maker or taker? (2027-01-01 오후, 서이오) --------------------------------------------
+    # Target query: "stop loss taker fee" / "do stop loss orders pay maker or taker fee" / "stop limit vs stop market fees".
+    #  No existing page covers stop orders (only one-line mentions). OpenSEO credits 25 (<100) -> keyword tools skipped.
+    # No new exchange numbers this run (WebFetch permission unanswered in this unattended run). Every rate below is the
+    #  VENUES value each venue's own fee guide verified, with that guide's check date (single-venue guides' checked=):
+    #  Deepcoin 0.02/0.06 DC_CALC (re-read 1 Jan 2027), Bitget 23 Nov, OKX 20 Nov, BingX 25 Nov, Bitunix 26 Nov, Gate 26 Nov,
+    #  BTCC 29 Nov, OrangeX 11 Dec (guide rate 0.05; overview prints 0.06 -> footnote), Binance 11 Dec, BloFin 12 Dec 2026.
+    #  BingX liquidation = MMR 0.5% + taker fee rate (B_FEE, checked 25 Nov 2026).
+    # Order-type mechanics (stop-market -> market order -> taker; stop-limit -> limit order, taker if marketable when placed)
+    #  are described generically, not attributed to any one exchange.
+    xd84 = V["deepcoin"]
+    assert (xd84["maker"], xd84["taker"]) == (DC_MAKER, DC_TAKER) == (0.02, 0.06), "Deepcoin fee no longer matches the verified numbers"
+    r84 = xd84["rebate"]
+    sign84 = link(xd84, "guide-stop-loss-fees")
+    def s84(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p84(x): return f"{x:.4f}".rstrip("0").rstrip(".") + "%"
+    pos84 = 5000
+    chk84 = {"binance": "11 Dec 2026", "btcc": "29 Nov 2026", "okx": "20 Nov 2026", "gate": "26 Nov 2026", "bingx": "25 Nov 2026",
+             "orangex": "11 Dec 2026", "bitget": "23 Nov 2026", "bitunix": "26 Nov 2026", "blofin": "12 Dec 2026", "deepcoin": "1 Jan 2027"}
+    vs84 = sorted((V[k] for k in chk84), key=lambda v: (net(v["taker"], v["rebate"]), v["name"]))
+    rows84 = "".join(
+        f'<tr><td><a href="{v["slug"]}-futures-fees.html">{v["name"]}</a></td><td>{pct(v["taker"])}</td><td>{s84(pos84 * v["taker"] / 100)}</td>'
+        f'<td>{s84(pos84 * v["maker"] / 100)}</td><td>{v["rebate"]}%</td><td>{s84(pos84 * net(v["taker"], v["rebate"]) / 100)}</td>'
+        f'<td>{chk84[v["slug"]]}</td></tr>' for v in vs84)
+    # worked month on Deepcoin: 20 trades, $5,000, limit entry every time
+    n84 = 20
+    ent84 = pos84 * DC_MAKER / 100                  # $1 maker entry
+    stop84, tpl84 = pos84 * DC_TAKER / 100, pos84 * DC_MAKER / 100   # $3 taker exit, $1 maker exit
+    a84 = n84 * (ent84 + stop84)                    # every exit a stop/market: 20 x 4 = 80
+    b84 = n84 * ent84 + 10 * stop84 + 10 * tpl84    # half stopped, half resting take-profit: 20 + 30 + 10 = 60
+    assert (round(a84, 2), round(b84, 2)) == (80, 60), "worked month changed: rewrite the prose"
+    _rat84 = [V[k]["taker"] / V[k]["maker"] for k in chk84]
+    assert round(min(_rat84), 1) == 1.8 and max(_rat84) == 3 and {V[k]["rebate"] for k in chk84} <= set(range(40, 61)), "ratio/rebate range changed: rewrite the prose"
+    # fee inside the stop: 1% stop on $5,000 = $50 price loss; fees $1 entry + $3 exit (exit on $4,950 notional ~ $2.97)
+    ex84 = pos84 * 0.99 * DC_TAKER / 100
+    assert round(ex84, 2) == 2.97
+    tot84 = 50 + ent84 + ex84
+    body84 = f"""
+<h2>The short version</h2>
+<p>When a stop-loss on a crypto futures position triggers, the exit is almost always charged the <b>taker</b> fee. A <b>stop-market</b> order becomes a market order the moment the trigger price trades, and market orders take liquidity by definition. A <b>stop-limit</b> order becomes a limit order instead, but in the situation a stop exists for, a price moving against you, that limit order is usually already marketable when it lands on the book, so it fills at once and is charged as a taker too.</p>
+<p>The only exits that reliably pay the cheaper maker rate are ones <b>already resting on the book before price gets there</b>, such as a limit order at your profit target. So the way to pay less is not a clever order type: let profits exit as maker, keep stops as stops, and get part of every fee back.</p>
+<p class="src">Rates are each exchange's published standard USDT-perpetual rates, as verified in our single-exchange fee guides (linked in the table, with the date read). Your logged-in order panel always applies.</p>
+
+<h2>How a stop turns into a fill</h2>
+<p>A stop waits off the book until its trigger price trades, then sends a real order. That order decides the fee:</p>
+<ul>
+  <li><b>Stop-market.</b> Sends a market order. It fills against whatever is resting on the book, so it is a taker fill every time.</li>
+  <li><b>Stop-limit.</b> Sends a limit order at a price you chose in advance. If that limit price is at or beyond the current market (for a long's stop, at or below the best bid), it matches immediately and pays taker, exactly like a market order. If price has already gapped past your limit, it rests unfilled and the position stays open. A stop-limit that earns the maker rate is, almost by definition, a stop that did not stop you out.</li>
+  <li><b>Attached take-profit / stop-loss.</b> The TP/SL fields in an order panel are stop-type orders too. On most platforms they send a market order when triggered unless you switch them to a limit price, so check which one your panel uses.</li>
+  <li><b>A plain limit order at your target.</b> Placed in advance and resting on the book, this one fills when the market trades into it, which makes it a maker fill. It is the one exit where the cheaper rate comes naturally.</li>
+</ul>
+<p>Post-only does not help either: it cancels rather than take, and a cancelled stop is no stop. More in <a href="maker-vs-taker-fees.html">maker vs taker fees</a>.</p>
+
+<h2>What a stop-loss costs on each exchange</h2>
+<p>Here is the fee on a single stop-loss exit from a {s84(pos84)} position, say {s84(250)} of margin at 20x, on the standard account at each exchange we list, with the maker fee you would have paid had the same exit been a resting limit order, and the taker fee you are left with after the {config['brand']} rebate. Sorted by that last column.</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Exchange</th><th>Taker</th><th>Stop exit (taker)</th><th>Same exit as maker</th><th>Rebate</th><th>Stop exit after rebate</th><th>Rate checked</th></tr></thead>
+  <tbody>{rows84}</tbody>
+</table></div>
+<p class="src">Fee = position value × rate, charged on the exit fill. OrangeX is shown at the {pct(V['orangex']['taker'])} taker rate in its futures guide; its fee overview prints {pct(OX_TAKER_ALT)}, which would make that exit {s84(pos84 * OX_TAKER_ALT / 100)} before the rebate (see our <a href="orangex-futures-fees.html">OrangeX guide</a>). VIP levels, promotions and slippage are left out. Figures are arithmetic on published rates and say nothing about whether a trade makes or loses money.</p>
+<p>Two things stand out. A stop-loss exit costs between about 1.8 and 3 times what the same exit would cost as a maker fill, depending on the exchange. And the gap between exchanges is a few tens of cents per stop at this size, while the rebate takes 40% to 60% off whichever one you use. The rebate applies to taker fills in full, so stops are where it returns the most.</p>
+
+<h2>The fee is part of your stop</h2>
+<p>A stop sized as "1% below entry" leaves out two fees. Take a {s84(pos84)} long on Deepcoin at its standard {pct(DC_MAKER)} maker and {pct(DC_TAKER)} taker, entered with a limit order, with a stop 1% below entry:</p>
+<ul>
+  <li><b>Price loss at the stop:</b> 1% of {s84(pos84)} = {s84(50)}.</li>
+  <li><b>Entry fee (maker):</b> {s84(pos84)} × {pct(DC_MAKER)} = {s84(ent84)}.</li>
+  <li><b>Exit fee (taker):</b> charged on the position value at the exit price, {s84(pos84 * 0.99)} × {pct(DC_TAKER)} = {s84(ex84)}.</li>
+  <li><b>What the stop really costs:</b> about {s84(tot84)}, not {s84(50)}. After the {r84}% rebate, about {s84(50 + (ent84 + ex84) * (1 - r84 / 100))}.</li>
+</ul>
+<p>On {s84(250)} of margin, those fees alone are {p84((ent84 + ex84) / 250 * 100)} of the account on every losing trade, before any slippage. That is the arithmetic behind the advice to keep leverage low: the fee is charged on the full position, so the higher the leverage, the bigger it is as a share of your margin. Our guides to the <a href="futures-break-even-price.html">futures break-even price</a> and <a href="futures-fees-leverage.html">fees and leverage</a> go through the same sums for the winning side.</p>
+<p>Slippage is the other cost: a stop-market can fill worse than its trigger in a fast market. A stop-limit caps that but may not fill at all. That choice is about risk, not fees; the fee is the same taker rate when the stop does its job.</p>
+
+<h2>A month of stops, and what to change</h2>
+<p>Picture a trader on Deepcoin who places {n84} trades in a month at {s84(pos84)} each, always entering with a limit order ({s84(ent84)} each). Compare two ways of getting out:</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Exit habit</th><th>Fees for the month</th><th>After {r84}% rebate</th></tr></thead>
+  <tbody>
+    <tr><td>Every exit by stop or market order ({n84} × {s84(stop84)})</td><td>{s84(a84)}</td><td>{s84(a84 * (1 - r84 / 100))}</td></tr>
+    <tr><td>Half stopped out, half closed by a resting take-profit limit (10 × {s84(stop84)} + 10 × {s84(tpl84)})</td><td>{s84(b84)}</td><td><b>{s84(b84 * (1 - r84 / 100))}</b></td></tr>
+  </tbody>
+</table></div>
+<p class="src">Deepcoin standard rates {pct(DC_MAKER)} / {pct(DC_TAKER)} from <a href="{DC_CALC}" target="_blank" rel="noopener">Deepcoin: USDT contract trading fee calculation</a>, checked 1 Jan 2027. Entry fees included in both rows. Funding and slippage are not.</p>
+<p>Switching winning exits to resting limit orders saves {s84(a84 - b84)} of the {s84(a84)}, a quarter of the bill, without touching the stops. The rebate then takes the month from {s84(a84)} to {s84(b84 * (1 - r84 / 100))}.</p>
+<p>What not to do: widen or remove a stop to avoid a taker fee. The fee is a few dollars; the loss a missing stop allows has no limit.</p>
+
+<h2>Stops, liquidation and the fee</h2>
+<p>A stop is also cheaper than being liquidated. BingX's fee schedule, for example, says a position is liquidated when its margin rate falls to the maintenance margin rate (0.5%) plus the taker fee rate (checked 25 Nov 2026). A stop that fires first costs one ordinary taker fee and leaves the rest of your margin intact. For extra liquidation charges, see <a href="crypto-liquidation-fees.html">crypto liquidation fees compared</a>.</p>
+<p class="src">Source: <a href="{B_FEE}" target="_blank" rel="noopener">BingX: Perpetual Futures | Fee Schedule</a>, checked 25 Nov 2026.</p>
+
+<h2>How to sign up and claim the rebate</h2>
+<p>Through {config['brand']} the rebate is between {min(V[k]['rebate'] for k in chk84)}% and {max(V[k]['rebate'] for k in chk84)}% of your futures trading fees depending on the exchange, {r84}% on Deepcoin.</p>
+<ol class="gd-steps">
+  <li><div><b>Open a new account through our link</b><p>First check that the exchange serves your country. Then <a href="{sign84}" target="_blank" rel="sponsored nofollow noopener">sign up to Deepcoin ({r84}% back)</a>, or pick another exchange from the <a href="../index.html#venues">exchange ranking</a>. The referral travels with the link, so there is nothing to type, and it applies to new accounts only (<a href="add-referral-code-after-sign-up.html">can a referral be added later?</a>). On Deepcoin, register from the link in your browser rather than inside an app you installed first.</p></div></li>
+  <li><div><b>Secure and verify the account</b><p>Turn on two-factor authentication with an authenticator app and complete identity verification if the exchange asks for it.</p></div></li>
+  <li><div><b>Copy your UID</b><p>Deepcoin app: Opportunities page, ☰ button upper left; website: profile icon upper right (<a href="deepcoin-uid.html">screens and details</a>).</p></div></li>
+  <li><div><b>Send the exchange name and your UID on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a>, for example "Deepcoin + 12345678". We confirm within 24 hours. Never send a password, 2FA code or API key; we will never ask for them.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>Last week's rebate on your futures trading fees, stops included, arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+<p style="margin-top:20px">Account details in one place: our <a href="../exchanges/deepcoin.html">Deepcoin referral page</a>. To run your own size and trade count, use the <a href="../tools/futures-fee-calculator.html">futures fee calculator</a>; for every other way to trim the bill, see <a href="reduce-crypto-futures-fees.html">how to lower your futures fees</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Leveraged futures can lose you money quickly and can wipe out your whole margin. A stop-loss limits a loss only if it fills: in fast or thin markets a stop-market can fill well beyond its trigger, and a stop-limit may not fill at all. A lower fee or a rebate reduces costs; it does not make a losing strategy profitable, and it is not income. Keep leverage low and only trade money you can afford to lose.</p>
+  <p style="margin-top:12px">Each exchange decides which countries it serves, so check its terms for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns referral commissions from the exchanges it lists and shares part of them with you as the rebate.</p>
+</div>
+"""
+    faqs84 = [
+        ("Do stop-loss orders pay the maker or taker fee?",
+         "Almost always the taker fee. A stop-market order sends a market order when triggered, which takes liquidity. A stop-limit order sends a limit order, but when price is moving against you that order is usually marketable on arrival and fills immediately as a taker. Only an exit that was already resting on the book, such as a limit order at your profit target, reliably pays the maker rate."),
+        ("Is a stop-limit order cheaper than a stop-market order?",
+         "Not in practice. When a stop-limit fills as intended it is normally charged the same taker rate as a stop-market. It can only rest as a maker order if price has already moved past its limit, and then it does not close your position. Choose between them for risk and slippage, not for fees."),
+        ("Does a fee rebate cover stop-loss fees?",
+         f"Yes. A rebate is a share of all the futures trading fees you pay, taker fills from stops included. Through {config['brand']} it is {r84}% on Deepcoin, where a stop exit from a {s84(pos84)} position costs {s84(stop84)} at the standard {pct(DC_TAKER)} taker rate and {s84(stop84 * (1 - r84 / 100))} after the rebate (rate checked 1 January 2027). Funding is not a trading fee and is not rebated."),
+    ]
+    out.append(dict(
+        slug="stop-loss-fees",
+        venue=xd84,
+        title=f"Stop-Loss Fees in Crypto Futures: Maker or Taker? Stop-Market vs Stop-Limit | {config['brand']}",
+        h1="Stop-loss fees: <em>why your stops pay the taker rate.</em>",
+        crumb="Stop-loss fees: maker or taker?",
+        desc=("Do stop-loss orders pay maker or taker fees? Stop-market vs stop-limit explained, what a stop exit costs on ten "
+              f"futures exchanges in dollars, the fee inside your stop, and how a rebate of up to {max(V[k]['rebate'] for k in chk84)}% returns part of it."),
+        lede=("A stop-market is a taker fill, and a stop-limit that does its job usually is too. Here is why, what one stop costs "
+              "on each exchange we list, and the two changes that cut the bill without moving a single stop."),
+        published="2027-01-01", modified="2027-01-01",
+        checked="1 Jan 2027 (Deepcoin) · 20 Nov – 12 Dec 2026 (other exchanges)",
+        keyword="stop loss taker fee",
+        body=body84, faqs=faqs84, signup=sign84,
+        side_big=s84(stop84 * (1 - r84 / 100)), side_label=f"Deepcoin stop-loss exit on {s84(pos84)} after the {r84}% rebate ({s84(stop84)} at the standard {pct(DC_TAKER)} taker)",
     ))
     return out
 
