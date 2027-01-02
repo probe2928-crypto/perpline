@@ -4,7 +4,7 @@ no Korea/US targeting, no return promises or price calls. Referral links and reb
 import json
 
 # footer links (slug, anchor text) — keep in sync with _guides()
-LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees"), ("gate-vs-deepcoin-futures-fees", "Gate vs Deepcoin futures fees"), ("bitunix-vs-deepcoin-futures-fees", "Bitunix vs Deepcoin futures fees"), ("add-referral-code-after-sign-up", "Add a referral code after sign-up?"), ("funding-rate-times-by-exchange", "Funding rate times by exchange"), ("orangex-vs-bitget-futures-fees", "OrangeX vs Bitget futures fees"), ("orangex-vs-blofin-futures-fees", "OrangeX vs BloFin futures fees"), ("orangex-vs-binance-futures-fees", "OrangeX vs Binance futures fees"), ("orangex-vs-okx-futures-fees", "OrangeX vs OKX futures fees"), ("orangex-sign-up", "OrangeX sign-up guide"), ("orangex-vs-bingx-futures-fees", "OrangeX vs BingX futures fees"), ("orangex-vs-bitunix-futures-fees", "OrangeX vs Bitunix futures fees"), ("orangex-vs-btcc-futures-fees", "OrangeX vs BTCC futures fees"), ("orangex-vs-gate-futures-fees", "OrangeX vs Gate futures fees"), ("orangex-vs-deepcoin-futures-fees", "OrangeX vs Deepcoin futures fees"), ("deepcoin-uid", "How to find your Deepcoin UID"), ("stop-loss-fees", "Stop-loss fees: maker or taker?")]
+LINKS = [("bitget-futures-fees", "Bitget futures fees explained"), ("maker-vs-taker-fees", "Maker vs taker fees in futures"), ("how-funding-fees-work", "How funding fees work"), ("how-fee-rebates-work", "How futures fee rebates work"), ("futures-break-even-price", "Futures break-even price after fees"), ("crypto-scalping-fees", "Crypto scalping fees per trade"), ("bitget-uid", "How to find your Bitget UID"), ("okx-futures-fees", "OKX futures fees explained"), ("okx-vs-bitget-futures-fees", "OKX vs Bitget futures fees"), ("okx-uid", "How to find your OKX UID"), ("bingx-futures-fees", "BingX futures fees explained"), ("bingx-vs-bitget-futures-fees", "BingX vs Bitget futures fees"), ("bitunix-futures-fees", "Bitunix futures fees explained"), ("gate-futures-fees", "Gate futures fees explained"), ("bingx-uid", "How to find your BingX UID"), ("btcc-futures-fees", "BTCC futures fees explained"), ("btcc-vs-bitunix-futures-fees", "BTCC vs Bitunix futures fees"), ("bitunix-vs-bingx-futures-fees", "Bitunix vs BingX futures fees"), ("gate-uid", "How to find your Gate UID"), ("okx-vs-bingx-futures-fees", "OKX vs BingX futures fees"), ("okx-vs-gate-futures-fees", "OKX vs Gate futures fees"), ("btcc-vs-okx-futures-fees", "BTCC vs OKX futures fees"), ("bitget-vs-bitunix-futures-fees", "Bitget vs Bitunix futures fees"), ("btcc-vs-bingx-futures-fees", "BTCC vs BingX futures fees"), ("bitget-vs-btcc-futures-fees", "Bitget vs BTCC futures fees"), ("okx-vs-bitunix-futures-fees", "OKX vs Bitunix futures fees"), ("bitget-vs-gate-futures-fees", "Bitget vs Gate futures fees"), ("bingx-vs-gate-futures-fees", "BingX vs Gate futures fees"), ("bitunix-vs-gate-futures-fees", "Bitunix vs Gate futures fees"), ("btcc-vs-gate-futures-fees", "BTCC vs Gate futures fees"), ("lowest-futures-fees", "Lowest crypto futures fees, ranked"), ("futures-fees-leverage", "Futures fees and leverage"), ("bitunix-sign-up", "Bitunix sign-up guide"), ("btcc-sign-up", "BTCC sign-up guide"), ("bingx-sign-up", "BingX sign-up guide"), ("bitget-sign-up", "Bitget sign-up guide"), ("okx-sign-up", "OKX sign-up guide"), ("gate-sign-up", "Gate sign-up guide"), ("bitget-stock-perps-fees", "Bitget stock perps fees"), ("orangex-futures-fees", "OrangeX futures fees explained"), ("binance-futures-fees", "Binance futures fees explained"), ("blofin-futures-fees", "BloFin futures fees explained"), ("deepcoin-futures-fees", "Deepcoin futures fees explained"), ("blofin-sign-up", "BloFin sign-up guide"), ("blofin-vs-bitget-futures-fees", "BloFin vs Bitget futures fees"), ("binance-vs-okx-futures-fees", "Binance vs OKX futures fees"), ("blofin-vs-okx-futures-fees", "BloFin vs OKX futures fees"), ("blofin-vs-bitunix-futures-fees", "BloFin vs Bitunix futures fees"), ("binance-vs-bitget-futures-fees", "Binance vs Bitget futures fees"), ("binance-vs-blofin-futures-fees", "Binance vs BloFin futures fees"), ("binance-vs-bingx-futures-fees", "Binance vs BingX futures fees"), ("blofin-vs-bingx-futures-fees", "BloFin vs BingX futures fees"), ("binance-vs-btcc-futures-fees", "Binance vs BTCC futures fees"), ("binance-vs-bitunix-futures-fees", "Binance vs Bitunix futures fees"), ("binance-vs-gate-futures-fees", "Binance vs Gate futures fees"), ("binance-sign-up", "Binance sign-up guide"), ("btcc-vs-blofin-futures-fees", "BTCC vs BloFin futures fees"), ("blofin-uid", "How to find your BloFin UID"), ("blofin-vs-gate-futures-fees", "BloFin vs Gate futures fees"), ("binance-uid", "How to find your Binance UID"), ("crypto-liquidation-fees", "Crypto liquidation fees compared"), ("reduce-crypto-futures-fees", "How to lower your futures fees"), ("deepcoin-vs-bitget-futures-fees", "Deepcoin vs Bitget futures fees"), ("binance-vs-deepcoin-futures-fees", "Binance vs Deepcoin futures fees"), ("okx-vs-deepcoin-futures-fees", "OKX vs Deepcoin futures fees"), ("btcc-vs-deepcoin-futures-fees", "BTCC vs Deepcoin futures fees"), ("bingx-vs-deepcoin-futures-fees", "BingX vs Deepcoin futures fees"), ("blofin-vs-deepcoin-futures-fees", "BloFin vs Deepcoin futures fees"), ("gate-vs-deepcoin-futures-fees", "Gate vs Deepcoin futures fees"), ("bitunix-vs-deepcoin-futures-fees", "Bitunix vs Deepcoin futures fees"), ("add-referral-code-after-sign-up", "Add a referral code after sign-up?"), ("funding-rate-times-by-exchange", "Funding rate times by exchange"), ("orangex-vs-bitget-futures-fees", "OrangeX vs Bitget futures fees"), ("orangex-vs-blofin-futures-fees", "OrangeX vs BloFin futures fees"), ("orangex-vs-binance-futures-fees", "OrangeX vs Binance futures fees"), ("orangex-vs-okx-futures-fees", "OrangeX vs OKX futures fees"), ("orangex-sign-up", "OrangeX sign-up guide"), ("orangex-vs-bingx-futures-fees", "OrangeX vs BingX futures fees"), ("orangex-vs-bitunix-futures-fees", "OrangeX vs Bitunix futures fees"), ("orangex-vs-btcc-futures-fees", "OrangeX vs BTCC futures fees"), ("orangex-vs-gate-futures-fees", "OrangeX vs Gate futures fees"), ("orangex-vs-deepcoin-futures-fees", "OrangeX vs Deepcoin futures fees"), ("deepcoin-uid", "How to find your Deepcoin UID"), ("stop-loss-fees", "Stop-loss fees: maker or taker?"), ("deepcoin-sign-up", "Deepcoin sign-up guide")]
 
 CSS = """
 .gd-hero{padding-block:clamp(48px,7vw,96px) clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
@@ -10217,6 +10217,148 @@ def _guides(V, pct, net, link, config, tg_dm):
         keyword="stop loss taker fee",
         body=body84, faqs=faqs84, signup=sign84,
         side_big=s84(stop84 * (1 - r84 / 100)), side_label=f"Deepcoin stop-loss exit on {s84(pos84)} after the {r84}% rebate ({s84(stop84)} at the standard {pct(DC_TAKER)} taker)",
+    ))
+    # ---- Deepcoin sign-up (2027-01-02, 서이오) --------------------------------------------------------
+    # Target query: "deepcoin referral code" / "deepcoin sign up" / "deepcoin registration". Last gap in the sign-up series
+    #  (9 of 10 venues had one). OpenSEO credits < 100 -> keyword tools skipped. 1/2 SERP for the article title: tradingfinder,
+    #  intercom/flux.ai pages pushing other invite codes with "15% discount / $100 bonus" claims we cannot find on Deepcoin.
+    # Read 2027-01-02 on Deepcoin's own help centre (TinyFish browser, verbatim):
+    #  DS_REG article/326 "APP / PC | How to Register a Deepcoin Account" (Update Time 2026-12-16): email / phone / username
+    #   registration (app), email/phone + MetaMask/Google/Apple/Telegram (web); password >= 8 chars with upper+lower+number;
+    #   code valid 60 s, same network; each email/phone one account; "trusted device" rule (device logs in only to its linked
+    #   accounts, released after 7 days without login); invitation code "Optional"; "Region Not Supported" -> customer service;
+    #   web: Register -> method -> "Create Account" -> human check -> code -> "Confirm". (App example mentions a region we
+    #   do not target -> not repeated.)
+    #  DS_FAQ article/332 "Basic Guide FAQ" (2026-09-11): password reset -> 24-hour withdrawal restriction; deletion permanent,
+    #   email/phone of a closed account cannot register again; slow codes: spam folder, wait 1-2 min.
+    #  DS_KYC article/335 (2026-05-28): "need to complete KYC in order to use the full range of platform services"; entry
+    #   Account Center -> Identity Verification; ID card / passport / driver's licence matching country of residence; review
+    #   "within 24 hours", result by email; name/ID must match, cannot be modified after submission; one verified ID = one account.
+    #  DS_GA article/316 (2026-04-06): app Deepcoin icon top left -> Security Settings -> Google Authenticator; PC avatar ->
+    #   Account Settings -> Bind Google Authenticator; back up the key; time-based; confirm with email code + 6-digit GA code.
+    #  DS_TOS article/96 Terms (2026-11-05): 18+; residents of China, Hong Kong SAR, the United States or Canada may not hold
+    #   positions or enter contracts; false location -> accounts closed, trades liquidated.
+    #  DC_UID article/323 + DC_CALC article/114 re-read 2027-01-02 (unchanged: 14 Sep / 3 Sep 2026, 0.02% / 0.06%).
+    #  Our referral code is never printed (FEEDBACK 10/29); the link carries it.
+    xd85 = V["deepcoin"]
+    assert (xd85["maker"], xd85["taker"]) == (DC_MAKER, DC_TAKER) == (0.02, 0.06), "Deepcoin fee no longer matches the 2 Jan 2027 read"
+    r85 = xd85["rebate"]
+    sign85 = link(xd85, "guide-deepcoin-sign-up")
+    DS_REG = "https://www.deepcoin.com/ps/en/helpcenter/article/326"
+    DS_FAQ = "https://www.deepcoin.com/ps/en/helpcenter/article/332"
+    DS_KYC = "https://www.deepcoin.com/ps/en/helpcenter/article/335"
+    DS_GA = "https://www.deepcoin.com/ps/en/helpcenter/article/316"
+    DS_TOS = "https://www.deepcoin.com/ps/en/helpcenter/article/96"
+    def s85(x):
+        x = round(x, 2)
+        return f"${x:,.0f}" if x == int(x) else f"${x:,.2f}"
+    def p85(x): return f"{x:.4f}".rstrip("0").rstrip(".") + "%"
+    pos85, n85 = 4000, 25
+    vol85 = pos85 * 2 * n85
+    fee85 = pos85 * (DC_MAKER + DC_TAKER) / 100 * n85          # limit in, market/stop out
+    back85 = fee85 * r85 / 100
+    assert round(fee85, 2) == 80 and vol85 == 200000, "example maths changed: rewrite the prose"
+    body85 = f"""
+<h2>The short version</h2>
+<p>A Deepcoin account takes an email address or phone number, a password of at least eight characters and a 60-second verification code. Deepcoin's own help centre describes the rest: you can register on the website or in the app, the invitation code field is <b>optional</b>, and to use the full range of services you also need to pass an identity check (KYC), which Deepcoin says is completed within 24 hours.</p>
+<p>Two Deepcoin rules trip people up more than the form: the <b>order</b> (register inside an app you installed first and the referral is lost unless you type the code) and the <b>device</b> (a phone already logged in to another Deepcoin account may refuse a new one). Both are covered below, with what {r85}% of your fees back is worth.</p>
+<p class="src">Sources: Deepcoin Help Center, <a href="{DS_REG}" target="_blank" rel="noopener">APP / PC | How to Register a Deepcoin Account</a> (updated 16 Dec 2026) and <a href="{DS_KYC}" target="_blank" rel="noopener">How to Complete Personal Identity Verification (KYC)</a> (updated 28 May 2026), both checked 2 Jan 2027. Screens change between app versions; Deepcoin's article is the reference.</p>
+
+<h2>Before you start: three checks</h2>
+<ul>
+  <li><b>Is your country served?</b> Deepcoin's Terms of Service say you must be at least 18, and that residents of mainland China, Hong Kong SAR, the United States and Canada are not permitted to hold positions or enter into contracts on Deepcoin. If the page shows "Region Not Supported", Deepcoin asks you to contact customer service rather than work around it.</li>
+  <li><b>Use an email or phone number that has never been on Deepcoin.</b> Each one can register only one account, and Deepcoin's FAQ says an email or phone number used for a closed account cannot be used to register again.</li>
+  <li><b>Mind the device.</b> Deepcoin treats the accounts a device has logged in to as that device's "trusted accounts", and the device can only log in to those. The binding is released after 7 consecutive days with no login.</li>
+</ul>
+<p class="src">Sources: <a href="{DS_TOS}" target="_blank" rel="noopener">Terms of Service and Description</a> (updated 5 Nov 2026), <a href="{DS_REG}" target="_blank" rel="noopener">How to Register a Deepcoin Account</a> and <a href="{DS_FAQ}" target="_blank" rel="noopener">Basic Guide FAQ</a> (updated 11 Sep 2026), checked 2 Jan 2027.</p>
+
+<h2>Step 1: register from the link, in your browser</h2>
+<p>On the website the route is short. Open the sign-up page, choose email or phone, set a password, and check the invitation code field. Then click <b>Create Account</b>, pass the human check, enter the code Deepcoin sends you and click <b>Confirm</b>. When the page says "Registration Successful" you are logged in and taken to the Deepcoin home page.</p>
+<ul>
+  <li><b>Password.</b> At least 8 characters with upper-case letters, lower-case letters and numbers. A password manager will generate one you use nowhere else.</li>
+  <li><b>The code expires in 60 seconds.</b> Deepcoin asks you to finish on the same network you started on. If the email does not arrive, check spam and wait a minute or two before asking again: repeated requests can trigger a risk-control block.</li>
+  <li><b>Phone sign-up greyed out?</b> If your country code cannot be selected, Deepcoin does not support phone registration there. Switch to email.</li>
+  <li><b>Google, Apple, Telegram or MetaMask.</b> The website also offers third-party sign-in. Deepcoin's article does not say whether an invitation link survives that route, so for a rebate account we suggest email or phone, where you can see the invitation field yourself.</li>
+</ul>
+<p class="src">Steps from <a href="{DS_REG}" target="_blank" rel="noopener">How to Register a Deepcoin Account</a> (updated 16 Dec 2026) and the <a href="{DS_FAQ}" target="_blank" rel="noopener">Basic Guide FAQ</a>, checked 2 Jan 2027.</p>
+
+<h2>Where the referral fits in</h2>
+<p>Deepcoin links an inviter and a new user in two ways: the new user types an invitation code on the registration page, or registers "through an exclusive invitation link containing the code". Either way, Deepcoin says, the relationship is confirmed automatically. Our sign-up link is that second kind, so on the website there is nothing to type.</p>
+<p>The same help article carries a warning meant for inviters: if the new user <b>downloads the app first</b>, they must enter the invitation code manually during registration, "otherwise, an account will be created directly without binding the invitation relationship". So if the app is already on your phone, open our link in the phone's browser and register there, not in the app.</p>
+<p>We found nothing in Deepcoin's help centre about adding a code after registration (see <a href="add-referral-code-after-sign-up.html">adding a referral code after sign-up</a>), so send us your UID <b>before</b> you deposit and we will confirm the account shows in our partner report while a mistake can still be fixed. Deepcoin adds that referral eligibility is subject to its campaign rules, regional restrictions and risk review.</p>
+<p class="src">Source: <a href="{DC_UID}" target="_blank" rel="noopener">APP/PC | How to view my UID / invitation link / invite friends</a> (updated 14 Sep 2026), checked 2 Jan 2027.</p>
+
+<h2>What the referral is worth in dollars</h2>
+<p>Deepcoin lists its USDT-margined contract fees as <b>{pct(DC_MAKER)} maker and {pct(DC_TAKER)} taker</b>, charged on the value of the position, not on your margin. Take a trader who opens and closes a {s85(pos85)} position {n85} times a month ({s85(400)} of margin at 10×), entering with a limit order and leaving with a market order or a stop. That is {s85(vol85)} of monthly volume and one maker plus one taker fill per round trip:</p>
+<div class="gd-scroll"><table class="gd-tbl">
+  <thead><tr><th>Per month</th><th>Amount</th></tr></thead>
+  <tbody>
+    <tr><td>Fee per round trip ({s85(pos85)} × ({pct(DC_MAKER)} + {pct(DC_TAKER)}))</td><td>{s85(pos85 * (DC_MAKER + DC_TAKER) / 100)}</td></tr>
+    <tr><td>Fees paid to Deepcoin ({n85} round trips)</td><td>{s85(fee85)}</td></tr>
+    <tr><td>{config['brand']} rebate ({r85}%)</td><td>+{s85(back85)}</td></tr>
+    <tr class="tot"><td>Net trading cost</td><td>{s85(fee85 - back85)}</td></tr>
+  </tbody>
+</table></div>
+<p class="src">Rates from <a href="{DC_CALC}" target="_blank" rel="noopener">Deepcoin: USDT contract trading fee calculation</a> (updated 3 Sep 2026), checked 2 Jan 2027. Funding, slippage and Deepcoin PRO discounts are left out. Arithmetic on published rates, not a forecast of anyone's trading.</p>
+<p>Over a year at the same pace that is about {s85(back85 * 12)} returned. As a rate, the rebate takes the taker fee you effectively pay from {pct(DC_TAKER)} to <b>{p85(net(DC_TAKER, r85))}</b> and the maker fee to {p85(net(DC_MAKER, r85))}. You still pay Deepcoin's normal fee on each fill; the rebate comes back afterwards, in USDT, every Monday. It is not income, and it does not rescue a losing trade. We did not find the large sign-up bonuses some referral pages advertise anywhere in Deepcoin's help centre, so we do not quote any. The full fee picture, funding included, is in <a href="deepcoin-futures-fees.html">Deepcoin futures fees explained</a>.</p>
+
+<h2>Step 2: turn on Google Authenticator</h2>
+<p>Do this before the first deposit. In the app, tap the Deepcoin icon at the top left of the home page, then <b>Security Settings</b>, then <b>Google Authenticator</b>. On the website, click your avatar at the top right, then <b>Account Settings</b>, then <b>Bind Google Authenticator</b>.</p>
+<p>Deepcoin then shows a key and a QR code. <b>Back up the key</b> somewhere offline before anything else: Deepcoin warns that without it, losing your phone or deleting the entry in the authenticator app can leave you unable to operate the account. Scan the QR code (or type the key, choosing the time-based type), return to Deepcoin, click <b>Next</b>, and confirm with the emailed code and the 6-digit authenticator code.</p>
+<p>Worth knowing: Deepcoin's FAQ says a password reset restricts withdrawals for 24 hours.</p>
+<p class="src">Sources: <a href="{DS_GA}" target="_blank" rel="noopener">How to Bind Google Authenticator for the First Time</a> (updated 6 Apr 2026) and <a href="{DS_FAQ}" target="_blank" rel="noopener">Basic Guide FAQ</a>, checked 2 Jan 2027.</p>
+
+<h2>Step 3: complete identity verification (KYC)</h2>
+<p>Deepcoin's KYC article is direct: under its compliance requirements you need to complete KYC to use the full range of platform services. The entry is <b>Account Center → Identity Verification</b> in the app, or <b>Account → Identity Verification</b> on the website, then <b>Verify Now</b>.</p>
+<ol class="gd-steps">
+  <li><div><b>Enter your personal details</b><p>Name and ID number exactly as printed on the document. Deepcoin says they cannot be changed after you confirm, so read them twice.</p></div></li>
+  <li><div><b>Photograph your ID</b><p>An ID card, passport or driver's licence that matches your main country of residence. On the website, upload the front and back, with the full name and date of birth clearly visible.</p></div></li>
+  <li><div><b>Face check</b><p>Allow camera access and follow the liveness prompts. In the app, do not switch away mid-check or it starts over.</p></div></li>
+  <li><div><b>Wait for the email</b><p>Deepcoin says verification is completed within 24 hours and the result arrives by email.</p></div></li>
+</ol>
+<p style="margin-top:20px">One more rule: each set of verified ID details can be used for one account only. If the basic information step fails straight away, Deepcoin says it usually means that ID has already been verified on another account.</p>
+<p class="src">Source: <a href="{DS_KYC}" target="_blank" rel="noopener">APP / PC | How to Complete Personal Identity Verification (KYC)</a> (updated 28 May 2026), checked 2 Jan 2027. Requirements can differ by country; the page you see when logged in applies.</p>
+
+<h2>Step 4: send your UID and get paid weekly</h2>
+<p>Your UID is the number that links the account to the rebate. In the app, open the <b>Opportunities</b> page and tap <b>☰</b> in the upper-left corner; on the website, click the profile icon in the upper-right corner. Screens and details are in <a href="deepcoin-uid.html">how to find your Deepcoin UID</a>.</p>
+<ol class="gd-steps">
+  <li><div><b>Open a new account through our link</b><p><a href="{sign85}" target="_blank" rel="sponsored nofollow noopener">Sign up to Deepcoin ({r85}% back)</a>, in your browser. Only a new account opened this way qualifies.</p></div></li>
+  <li><div><b>Secure and verify it</b><p>Google Authenticator and KYC, as above.</p></div></li>
+  <li><div><b>Send "Deepcoin + your UID" on Telegram</b><p>Message <a href="{tg_dm}" target="_blank" rel="noopener">@{config['telegram_dm']}</a> before you trade. We confirm within 24 hours. Never send a password, verification code, 2FA code or API key to anyone, us included.</p></div></li>
+  <li><div><b>Get paid every Monday</b><p>The rebate on last week's Deepcoin futures fees arrives in USDT. The minimum payout is 10 USDT; smaller amounts roll over to the next week.</p></div></li>
+</ol>
+
+<h2>Before you pick Deepcoin</h2>
+<p>An easy sign-up is not a reason to choose an exchange. Compare: <a href="binance-vs-deepcoin-futures-fees.html">Binance vs Deepcoin</a>, <a href="okx-vs-deepcoin-futures-fees.html">OKX vs Deepcoin</a>, <a href="deepcoin-vs-bitget-futures-fees.html">Deepcoin vs Bitget</a>, the <a href="../index.html#venues">exchange ranking</a> and the <a href="../tools/futures-fee-calculator.html">fee calculator</a>. Account details: our <a href="../exchanges/deepcoin.html">Deepcoin referral page</a>.</p>
+
+<div class="gd-risk">
+  <h2>Before you trade</h2>
+  <p>Perpetual futures are leveraged and can wipe out your whole margin in a single move; Deepcoin's own terms describe digital asset trading as extremely high risk and unsuitable for most people. Start small, keep leverage low, know that stop-losses can slip, and only trade money you can afford to lose. A fee rebate lowers your costs; it does not make a losing strategy profitable.</p>
+  <p style="margin-top:12px">Deepcoin decides which countries it serves, so read its Terms of Service for where you live. This site is not for residents of the Republic of Korea or the United States, or of any place where the exchange is not allowed to serve you. Nothing here is investment advice or a view on any price. {config['brand']} earns a referral commission from Deepcoin and shares part of it with you as the rebate.</p>
+</div>
+"""
+    faqs85 = [
+        ("Do I need a Deepcoin referral code to get a fee rebate?",
+         f"No code to type if you register through our link in a browser: the link carries the invitation, and Deepcoin confirms the relationship automatically. If you register inside an app you installed first, Deepcoin says the code must be entered by hand or the account is created without it. After registering, send 'Deepcoin + your UID' on Telegram and {r85}% of your Deepcoin futures fees comes back in USDT every Monday."),
+        ("Do I need KYC on Deepcoin?",
+         "Deepcoin's KYC article says you need to complete identity verification to use the full range of platform services. You need an ID card, passport or driver's licence matching your country of residence and a face check, and Deepcoin says review is completed within 24 hours (page updated 28 May 2026, checked 2 January 2027)."),
+        ("Why can't I register a new Deepcoin account on my phone?",
+         "Usually one of three reasons Deepcoin lists: the email or phone number is already registered (or belonged to a closed account), your region is not supported, or the device is already a trusted device for another Deepcoin account. That device binding is released after 7 consecutive days without a login on the other account."),
+    ]
+    out.append(dict(
+        slug="deepcoin-sign-up",
+        venue=xd85,
+        title=f"Deepcoin Sign Up & Referral Code (2027): Register, KYC, 2FA and {r85}% of Fees Back | {config['brand']}",
+        h1="Signing up on Deepcoin, <em>in the right order for the referral.</em>",
+        crumb="Deepcoin sign-up guide",
+        desc=(f"How to register on Deepcoin by email or phone, why to use the link in a browser and not the app, the device rule, "
+              f"Google Authenticator, KYC in 24 hours, your UID and {r85}% of futures fees back weekly. From Deepcoin's help centre."),
+        lede=("The form takes a minute. The order you do it in decides whether the referral sticks. Here is every step as "
+              "Deepcoin's help centre describes it, the two rules that block most sign-ups, and what the rebate is worth."),
+        published="2027-01-02", modified="2027-01-02", checked="2 Jan 2027 (sign-up, KYC, 2FA, terms, fees)",
+        keyword="deepcoin referral code",
+        body=body85, faqs=faqs85, signup=sign85,
+        side_big=p85(net(DC_TAKER, r85)), side_label=f"Deepcoin taker you effectively pay after the {r85}% rebate (standard {pct(DC_TAKER)})",
     ))
     return out
 
